@@ -3745,3 +3745,14 @@ fieldset.commerce-fields legend+*{clear:both}
 @media(max-width:600px){.ticket-totals{grid-template-columns:1fr}.ticket-totals dd{text-align:left;margin-bottom:10px}.ticket-actions .btn{width:100%}}
 .ticket-detail #tpAgenda,.ticket-detail #tpClubs,.ticket-detail #tpHero{display:none!important}
 .ticket-detail .tp-page{min-height:70vh}
+
+/* ---------- Motion da home (motion.js, receita bang-motion) ---------- */
+/* Enquanto o motion.js não chega, o texto do hero espera escondido; se o script falhar,
+   aparece sozinho em 2,4 s. Quem pede menos movimento vê tudo na hora. */
+@media (prefers-reduced-motion:no-preference){
+  .page-home:not(.motion-on):not(.motion-off) .hero-copy>*{animation:mx-hold 2.4s step-end both}
+}
+@keyframes mx-hold{from{visibility:hidden}to{visibility:visible}}
+.mx-fader{position:absolute;inset:0;z-index:3;pointer-events:none;transform:translateY(100%);will-change:transform}
+.mx-mark{background-image:linear-gradient(transparent 62%,rgba(0,156,59,.6) 62%,rgba(0,156,59,.6) 92%,transparent 92%);background-repeat:no-repeat;background-size:0% 100%;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.motion-off .mx-mark{background-size:100% 100%}
