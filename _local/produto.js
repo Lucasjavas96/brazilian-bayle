@@ -8,8 +8,8 @@ const MEASURES = [["P", "56,5", "72", "21"], ["M", "60", "77", "22"], ["G", "61"
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const money = c => "R$ " + (c / 100).toFixed(2).replace(".", ",");
-const shot = (id, kind) => `/assets/shop/bayle/${id}-${kind}.webp`;
-const backPhoto = (id, color) => `/assets/shop/bayle/${id}${color === "preta" ? "" : "-" + color}-costas.webp`;
+const shot = (id, kind) => id === "15-thay6" && kind === "costas" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v2.webp" : `/assets/shop/bayle/${id}-${kind}.webp`;
+const backPhoto = (id, color) => color === "preta" ? shot(id, "costas") : `/assets/shop/bayle/${id}${color === "preta" ? "" : "-" + color}-costas.webp`;
 
 function schema(p, SITE, url) {
   const policy = { "@type": "MerchantReturnPolicy", "@id": `${SITE}/loja#devolucao`, applicableCountry: "BR", returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow", merchantReturnDays: 7, returnMethod: "https://schema.org/ReturnByMail" };
