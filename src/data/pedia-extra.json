@@ -647,5 +647,12 @@
     "estilo": "House",
     "grupo": "House",
     "pais": "Estados Unidos"
+  },
+  {
+    "nome": "Fezzo",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
   }
 ]

@@ -971,5 +971,12 @@
     "source": "Divulgação",
     "width": 720,
     "height": 720
+  },
+  "fezzo": {
+    "path": "assets/djs/fezzo.webp",
+    "thumb": "assets/djs/thumbs/fezzo.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }
