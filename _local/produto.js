@@ -3,7 +3,7 @@
    checkout (commerce.js atualiza a página se o valor do servidor for diferente). */
 const PRICE_CENTS = 14990;
 const SIZES = ["P", "M", "G", "GG", "XG"];
-const COLORS = [["preta", "Preta", "#0b0b0b"], ["off-white", "Off-white", "#ece6d8"], ["cinza", "Cinza", "#8a8a86"]];
+const COLORS = [["preta", "Preta", "#0b0b0b"], ["off-white", "Off-white", "#ece6d8"], ["cinza", "Grafite", "#373739"]];
 const MEASURES = [["P", "56,5", "72", "21"], ["M", "60", "77", "22"], ["G", "61", "77,5", "22,5"], ["GG", "65", "84", "23,5"], ["XG", "65,5", "88,5", "23,5"]];
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
@@ -85,7 +85,7 @@ ${p.studioOnly ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.i
 </div>
 <div class="pdp-info">
 <section class="pdp-block" aria-labelledby="estampa"><h2 id="estampa">A estampa</h2><p>${esc(p.story)}</p></section>
-<section class="pdp-block" aria-labelledby="detalhes"><h2 id="detalhes">Detalhes da peça</h2><ul class="pdp-list"><li>Camiseta oversized, de ombro caído e corpo amplo</li><li>Estampa grande nas costas: ${esc(p.art)}</li><li>Papagaio verde da Brazilian Bayle no peito</li><li>Cores: preta, off-white e cinza</li><li>Tamanhos do P ao XG</li></ul></section>
+<section class="pdp-block" aria-labelledby="detalhes"><h2 id="detalhes">Detalhes da peça</h2><ul class="pdp-list"><li>Camiseta oversized, de ombro caído e corpo amplo</li><li>Estampa grande nas costas: ${esc(p.art)}</li><li>Papagaio verde da Brazilian Bayle no peito</li><li>Cores: preta, off-white e grafite</li><li>Tamanhos do P ao XG</li></ul></section>
 <section class="pdp-block" aria-labelledby="medidas-titulo" id="medidas"><h2 id="medidas-titulo">Tabela de medidas</h2><table class="pdp-table"><caption class="sr-only">Medidas da camiseta em centímetros</caption><thead><tr><th scope="col">Tamanho</th><th scope="col">Largura</th><th scope="col">Comprimento</th><th scope="col">Manga</th></tr></thead><tbody>${MEASURES.map(([s, w, l, m]) => `<tr><th scope="row">${s}</th><td>${w}</td><td>${l}</td><td>${m}</td></tr>`).join("")}</tbody></table><p class="pdp-note">Medidas da peça em centímetros. Para acertar, estenda uma camiseta sua sobre a mesa e compare a largura de axila a axila. Pode variar até 2 cm.</p></section>
 <section class="pdp-block" aria-labelledby="duvidas"><h2 id="duvidas">Dúvidas frequentes</h2>
 <details><summary>Qual tamanho escolher?</summary><p>A modelagem é oversized, então ela já veste larga. Compare a largura da tabela com uma camiseta que você gosta. Se quiser mais ajustada, escolha um tamanho abaixo do que você costuma usar.</p></details>
@@ -108,7 +108,7 @@ module.exports = function productPages(products, SITE) {
       meta: {
         path: `/loja/${p.slug}`, nav: "produto", funnel: true,
         title: `Camiseta Oversized ${p.name}`,
-        description: `Camiseta oversized ${p.name} da Brazilian Bayle, com estampa grande nas costas. Preta, off-white ou cinza, do P ao XG. ${money(PRICE_CENTS)}.`,
+        description: `Camiseta oversized ${p.name} da Brazilian Bayle, com estampa grande nas costas. Preta, off-white ou grafite, do P ao XG. ${money(PRICE_CENTS)}.`,
         ogImage: SITE + shot(p.id, "completo"), ogImageSize: [1536, 1024], ogImageAlt: `Camiseta ${p.name}, frente e costas`, ogType: "product",
         preload: `<link rel="preload" as="image" href="${shot(p.id, "costas")}" fetchpriority="high">`,
         jsonld: schema(p, SITE, url),
