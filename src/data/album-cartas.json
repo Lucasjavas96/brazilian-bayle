@@ -9040,6 +9040,29 @@
       "ovrManual": 99,
       "fx": "fx-daftpunk",
       "peso": 0.5
+    },
+    {
+      "slug": "fezzo",
+      "nome": "Fezzo",
+      "pais": "br",
+      "paisNome": "Brasil",
+      "genero": "Tech House",
+      "tag": "HOUSE",
+      "bpm": "124–128",
+      "rank": "CENA BR",
+      "pos": "center 25%",
+      "texto": "Dupla de Curitiba de tech house e minimal, com Danger, em parceria com Gabss, pela DRT Records.",
+      "faixa": "Danger",
+      "foto": "/assets/album/fotos/fezzo.webp",
+      "foto_fonte": "Mesma foto do DJ Index",
+      "fontes": [
+        "https://www.deezer.com/artist/4898816"
+      ],
+      "sinais": {
+        "inicio": 2019,
+        "bpm": 126
+      },
+      "ovrManual": 66
     }
   ]
 }
