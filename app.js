@@ -752,7 +752,7 @@ $$("[data-link]").forEach(a => {
   groups.forEach(group => {
    let visible = 0;
    group.querySelectorAll('li').forEach(item => {
-    item.hidden = !words.every(word => slug(item.textContent).includes(word));
+    const flat = slug(item.textContent).replace(/-/g, ''); item.hidden = !words.every(word => flat.includes(word));
     if (!item.hidden) { visible++; count++; }
    });
    group.hidden = visible === 0;
