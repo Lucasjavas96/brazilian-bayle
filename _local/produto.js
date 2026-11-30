@@ -25,7 +25,7 @@ function schema(p, SITE, url) {
   return [
     { "@context": "https://schema.org", "@graph": [
       policy,
-      { "@type": "ProductGroup", "@id": url + "#produto", productGroupID: p.id.toUpperCase(), name: `Camiseta Oversized ${p.name}`, description: `${p.lede} ${p.story}`, url,
+      { "@type": "ProductGroup", "@id": url + "#produto", productGroupID: p.id.toUpperCase(), name: `Camiseta Oversized ${p.name}`, description: [p.lede, p.story].filter(Boolean).join(" "), url,
         brand: { "@type": "Brand", name: "Brazilian Bayle" }, category: "Vestuário > Camisetas", audience: { "@type": "PeopleAudience", suggestedGender: "unisex" },
         image: [SITE + shot(p.id, "costas"), SITE + shot(p.id, "frente"), SITE + shot(p.id, "completo")],
         variesBy: ["https://schema.org/color", "https://schema.org/size"], hasVariant: variants },
