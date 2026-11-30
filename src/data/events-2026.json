@@ -5988,10 +5988,11 @@
         "Liu",
         "Adria",
         "Zaro",
-        "JP Valente"
+        "JP Valente",
+        "Mau Maioli"
       ],
       "source": "Agenda da intermediação da Brazilian Bayle (ingresso: https://feverup.com/m/706771).",
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-11-30",
       "photo": "/assets/djs/liu.webp"
     },
     {
@@ -6026,6 +6027,20 @@
       "checked_at": "2026-11-18"
     },
     {
+      "id": "d-edge-sao-paulo-2026-12-03",
+      "date": "2026-12-03",
+      "venue": "D-EDGE São Paulo",
+      "name": "Moving",
+      "lineup": [
+        "Fewer",
+        "Due",
+        "Sheldon",
+        "Haik"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/moving031226/).",
+      "checked_at": "2026-11-30"
+    },
+    {
       "id": "club-vibe-2026-12-04",
       "date": "2026-12-04",
       "venue": "Club Vibe",
@@ -6035,6 +6050,19 @@
       ],
       "source": "Agenda da intermediação da Brazilian Bayle (ingresso: https://www.blueticket.com.br/evento/42119/blazy-club-vibe).",
       "checked_at": "2026-11-18"
+    },
+    {
+      "id": "d-edge-sao-paulo-2026-12-04",
+      "date": "2026-12-04",
+      "venue": "D-EDGE São Paulo",
+      "name": "Freak Chic",
+      "lineup": [
+        "Laura Solar",
+        "Laidlaw",
+        "Julio Torres"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/freak041226/).",
+      "checked_at": "2026-11-30"
     },
     {
       "id": "surreal-park-2026-12-05",
@@ -6138,6 +6166,55 @@
       "photo": "/assets/djs/gggguerra.webp"
     },
     {
+      "id": "d-edge-sao-paulo-2026-12-05",
+      "date": "2026-12-05",
+      "venue": "D-EDGE São Paulo",
+      "name": "Nave",
+      "lineup": [
+        "Perote",
+        "Taroba",
+        "Hoffman",
+        "Eloy",
+        "Rodrigo S",
+        "Lion",
+        "Guss",
+        "Adria",
+        "Bibi Gertz",
+        "Mary Gripa",
+        "Marian Flow"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/nave051226/).",
+      "checked_at": "2026-11-30",
+      "photo": "/assets/djs/mary-gripa.webp"
+    },
+    {
+      "id": "d-edge-sao-paulo-2026-12-06",
+      "date": "2026-12-06",
+      "venue": "D-EDGE São Paulo",
+      "name": "Superafter",
+      "lineup": [
+        "Drunky Daniels",
+        "Melgazzo",
+        "Bervon"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/superafter061226/).",
+      "checked_at": "2026-11-30"
+    },
+    {
+      "id": "d-edge-sao-paulo-2026-12-10",
+      "date": "2026-12-10",
+      "venue": "D-EDGE São Paulo",
+      "name": "Moving",
+      "lineup": [
+        "Black Over",
+        "Choet",
+        "Vini Pistori",
+        "Victor Palanca"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/moving101226/).",
+      "checked_at": "2026-11-30"
+    },
+    {
       "id": "club-vibe-2026-12-11",
       "date": "2026-12-11",
       "venue": "Club Vibe",
@@ -6162,6 +6239,19 @@
       ],
       "source": "Tá Sendo, página do evento (link para a Ingresse); divulgação diz \"mais atrações em breve\" (https://tasendo.com.br/rio-de-janeiro/festas/d-edge-rio-apresenta-giu-sounds-cool).",
       "checked_at": "2026-11-23"
+    },
+    {
+      "id": "d-edge-sao-paulo-2026-12-11",
+      "date": "2026-12-11",
+      "venue": "D-EDGE São Paulo",
+      "name": "Freak Chic",
+      "lineup": [
+        "Jame C",
+        "Demi Requisimo",
+        "Ratier"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/freak111226/).",
+      "checked_at": "2026-11-30"
     },
     {
       "id": "terraza-2026-12-12",
@@ -6207,6 +6297,22 @@
       "checked_at": "2026-11-23"
     },
     {
+      "id": "d-edge-sao-paulo-2026-12-12",
+      "date": "2026-12-12",
+      "venue": "D-EDGE São Paulo",
+      "name": "Nave",
+      "lineup": [
+        "Flor",
+        "Malive",
+        "Afonso Caravaggio",
+        "Sergio Saffe",
+        "Do Santos",
+        "N.A.S.S.I"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/nave121226/).",
+      "checked_at": "2026-11-30"
+    },
+    {
       "id": "caos-2026-12-13",
       "date": "2026-12-13",
       "venue": "CAOS",
@@ -6236,6 +6342,20 @@
       "photo": "/assets/djs/dubdogz.webp"
     },
     {
+      "id": "d-edge-sao-paulo-2026-12-13",
+      "date": "2026-12-13",
+      "venue": "D-EDGE São Paulo",
+      "name": "Superafter",
+      "lineup": [
+        "Diogo Accioly",
+        "Iso",
+        "Anne Koch",
+        "Lucca"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/superafter131226/).",
+      "checked_at": "2026-11-30"
+    },
+    {
       "id": "club-vibe-2026-12-17",
       "date": "2026-12-17",
       "venue": "Club Vibe",
@@ -6250,6 +6370,20 @@
       "checked_at": "2026-11-23"
     },
     {
+      "id": "d-edge-sao-paulo-2026-12-17",
+      "date": "2026-12-17",
+      "venue": "D-EDGE São Paulo",
+      "name": "Moving",
+      "lineup": [
+        "Caran",
+        "Kova",
+        "Ceres",
+        "Sayba"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/moving171226/).",
+      "checked_at": "2026-11-30"
+    },
+    {
       "id": "club-vibe-2026-12-18",
       "date": "2026-12-18",
       "venue": "Club Vibe",
@@ -6262,6 +6396,21 @@
       ],
       "source": "Agenda da intermediação da Brazilian Bayle (ingresso: https://www.blueticket.com.br/evento/42129/fezzo-by-triv-a-ultima-do-ano-club-vibe).",
       "checked_at": "2026-11-23"
+    },
+    {
+      "id": "d-edge-sao-paulo-2026-12-18",
+      "date": "2026-12-18",
+      "venue": "D-EDGE São Paulo",
+      "name": "Freak Chic",
+      "lineup": [
+        "Miranda",
+        "Duarte",
+        "Pedroz",
+        "Ingrid",
+        "Macroon"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/freak181226/).",
+      "checked_at": "2026-11-30"
     },
     {
       "id": "terraza-2026-12-19",
@@ -6324,6 +6473,42 @@
       "photo": "/assets/djs/anna.webp"
     },
     {
+      "id": "d-edge-sao-paulo-2026-12-19",
+      "date": "2026-12-19",
+      "venue": "D-EDGE São Paulo",
+      "name": "Nave",
+      "lineup": [
+        "Teclas",
+        "Antrim",
+        "Untold Stories",
+        "Longo",
+        "Vini Puntel",
+        "White Sheep",
+        "Soni",
+        "The Russels",
+        "Lary Lima",
+        "Meszo",
+        "Loowl",
+        "Gabriel Costa"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/nave191226/).",
+      "checked_at": "2026-11-30",
+      "photo": "/assets/djs/lary-lima.webp"
+    },
+    {
+      "id": "d-edge-sao-paulo-2026-12-20",
+      "date": "2026-12-20",
+      "venue": "D-EDGE São Paulo",
+      "name": "Superafter",
+      "lineup": [
+        "Gian Granito",
+        "Henrique",
+        "Transvegana"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/superafter201226/).",
+      "checked_at": "2026-11-30"
+    },
+    {
       "id": "park-art-2026-12-24",
       "date": "2026-12-24",
       "venue": "Park Art",
@@ -6340,6 +6525,18 @@
       ],
       "source": "Agenda da intermediação da Brazilian Bayle (ingresso: https://www.ingressonacional.com.br/evento/35114/natal-magico).",
       "checked_at": "2026-11-18"
+    },
+    {
+      "id": "d-edge-sao-paulo-2026-12-25",
+      "date": "2026-12-25",
+      "venue": "D-EDGE São Paulo",
+      "name": "Freak Chic",
+      "lineup": [
+        "Mavik",
+        "Gabão"
+      ],
+      "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/freak251226/).",
+      "checked_at": "2026-11-30"
     },
     {
       "id": "greenvalley-2026-12-26",
@@ -6491,10 +6688,14 @@
       "venue": "Greenvalley",
       "name": "Vintage Culture (Arena Open)",
       "lineup": [
-        "Vintage Culture"
+        "Vintage Culture",
+        "Doozie",
+        "Echonomist",
+        "JACKSON",
+        "Meca"
       ],
       "source": "Planilha de line-ups enviada pela Brazilian Bayle (03/11/2026). Situação: Futuro — parcial. Fonte:  Obs.: Evento posterior à data de pesquisa",
-      "checked_at": "2026-11-03",
+      "checked_at": "2026-11-30",
       "photo": "/assets/djs/vintage-culture.webp"
     },
     {
@@ -6515,14 +6716,26 @@
       "venue": "Surreal Park",
       "name": "Réveillon Surreal",
       "lineup": [
+        "Renato Ratier",
         "CJ Jeff",
         "Philou",
         "Sweely",
         "Yamagucci",
-        "Zac"
+        "Zac",
+        "Gromma",
+        "Brume DJs",
+        "Cour T.",
+        "Discotecaio",
+        "Dix",
+        "Drunky Daniels",
+        "Jame C",
+        "Laura Solar",
+        "Mari Gripa",
+        "Solare",
+        "Waltervelt"
       ],
       "source": "Agenda informada pela Brazilian Bayle; participantes brasileiros pendentes de confirmação.",
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-11-30",
       "photo": "/assets/djs/zac.webp"
     },
     {
