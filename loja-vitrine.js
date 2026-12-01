@@ -38,7 +38,8 @@
   const readCart=()=>{try{const v=JSON.parse(localStorage.getItem(CART)||'[]');return Array.isArray(v)?v:[]}catch{return []}};
   const saveCart=items=>{try{localStorage.setItem(CART,JSON.stringify(items));return true}catch{return false}};
   const promos=(()=>{try{return JSON.parse(root.querySelector('[data-promos]')?.dataset.promos||'[]')}catch{return []}})();
-  const unit=id=>/cropped/.test(id)?3990:14990;
+  const prices=Object.fromEntries(cards.map(c=>[c.dataset.id,Number(c.dataset.price)||0]));
+  const unit=id=>prices[id]||(/cropped/.test(id)?3990:14990);
   const discount=n=>{let best=0;if(promos.includes('segunda-50'))best=Math.max(best,Math.floor(n/2)*7495);if(promos.includes('tres-por-349'))best=Math.max(best,Math.floor(n/3)*9980);return best};
 
   /* compra direto no card: escolhe o tamanho, Comprar põe na sacola (cor preta, a da foto) */
