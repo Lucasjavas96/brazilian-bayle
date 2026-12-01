@@ -117,9 +117,11 @@ Deno.serve(async req=>{
   }
   if(route==='status'){
    const order=await ownOrder(body);const [attempt]=await db('brb_shop_attempts?order_id=eq.'+order.id+'&order=created_at.desc&limit=1');
-   if(!attempt)return reply({status:order.status});
-   if(attempt.provider_id){const r=await mp('/'+encodeURIComponent(attempt.provider_id));if(r.ok)return reply(await reconcile(r.data,order,attempt));}
-   return reply(attempt.result||{status:attempt.status});
+   // resumo do pedido para a tela de pagamento (peças, produtos, desconto, frete e total)
+   const summary={items:order.items,subtotal_cents:order.subtotal_cents,discount_cents:order.discount_cents??0,shipping_cents:order.shipping_cents,total_cents:order.total_cents};
+   if(!attempt)return reply({...summary,status:order.status});
+   if(attempt.provider_id){const r=await mp('/'+encodeURIComponent(attempt.provider_id));if(r.ok)return reply({...summary,...await reconcile(r.data,order,attempt)});}
+   return reply({...summary,...(attempt.result||{status:attempt.status})});
   }
   return reply({error:'Recurso não encontrado.'},404);
  }catch(error){return reply({error:error instanceof InputError?error.message:'Não foi possível concluir. Tente novamente mais tarde.'},error instanceof InputError?error.status:503);}
