@@ -86,6 +86,16 @@
     "art": "Thay 06"
   },
   {
+    "id": "15-thay6-branca",
+    "slug": "camiseta-lost-in-the-groove-estampa-branca",
+    "name": "Lost in the Groove - Estampa branca",
+    "lede": "Camiseta oversized preta com estampa branca nas costas e assinatura dourada.",
+    "story": "Do P ao XG.",
+    "art": "Lost in the Groove em branco",
+    "noVideo": true,
+    "studioOnly": true
+  },
+  {
     "id": "16-thay9",
     "slug": "camiseta-thay9",
     "name": "I Want Your Soul",

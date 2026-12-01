@@ -4,16 +4,17 @@
 const PRICE_CENTS = 14990;
 const SIZES = ["P", "M", "G", "GG", "XG"];
 const COLORS = [["preta", "Preta", "#0b0b0b"], ["off-white", "Off-white", "#ece6d8"], ["cinza", "Grafite", "#373739"]];
+const colorsFor = p => p.id === "15-thay6-branca" ? COLORS.slice(0, 1) : COLORS;
 const MEASURES = [["P", "56,5", "72", "21"], ["M", "60", "77", "22"], ["G", "61", "77,5", "22,5"], ["GG", "65", "84", "23,5"], ["XG", "65,5", "88,5", "23,5"]];
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const money = c => "R$ " + (c / 100).toFixed(2).replace(".", ",");
-const shot = (id, kind) => id === "15-thay6" && kind === "costas" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v2.webp" : `/assets/shop/bayle/${id}-${kind}.webp`;
+const shot = (id, kind) => id === "15-thay6-branca" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca.webp" : id === "15-thay6" && kind === "costas" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v2.webp" : `/assets/shop/bayle/${id}-${kind}.webp`;
 const backPhoto = (id, color) => id === "15-thay6" && color === "cinza" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-grafite-branca-v2.webp" : color === "preta" ? shot(id, "costas") : `/assets/shop/bayle/${id}${color === "preta" ? "" : "-" + color}-costas.webp`;
 
 function schema(p, SITE, url) {
   const policy = { "@type": "MerchantReturnPolicy", "@id": `${SITE}/loja#devolucao`, applicableCountry: "BR", returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow", merchantReturnDays: 7, returnMethod: "https://schema.org/ReturnByMail" };
-  const variants = COLORS.flatMap(([color, label]) => SIZES.map(size => ({
+  const variants = colorsFor(p).flatMap(([color, label]) => SIZES.map(size => ({
     "@type": "Product",
     sku: `${p.id}-${color}-${size}`.toUpperCase(),
     name: `Camiseta Oversized ${p.name} · ${label} · ${size}`,
@@ -40,7 +41,7 @@ function schema(p, SITE, url) {
 
 function body(p, all) {
   const others = all.filter(o => o.id !== p.id);
-  const colorInputs = COLORS.map(([value, label, hex], i) =>
+  const colorInputs = colorsFor(p).map(([value, label, hex], i) =>
     `<label class="pdp-swatch"><input type="radio" name="color" value="${value}"${i ? "" : " checked"}><span style="--swatch:${hex}" aria-hidden="true"></span><b>${label}</b></label>`).join("");
   const sizeInputs = SIZES.map(s => `<label class="pdp-size"><input type="radio" name="size" value="${s}" required><span>${s}</span></label>`).join("");
   return `<header class="commerce-nav"><a href="/loja" class="commerce-brand"><img src="/assets/shop/bayle/papagaio-oficial.svg" alt="Brazilian Bayle" width="28" height="48"><span>BRAZILIAN <em>Bayle</em></span></a><div class="commerce-nav-links"><a href="/loja#catalogo">Coleção</a><button type="button" class="commerce-help" data-support-open aria-haspopup="dialog" aria-controls="supportDialog">Ajuda</button><a href="/sacola">Sacola (<span data-cart-count>0</span>)</a></div></header>
@@ -63,6 +64,7 @@ ${p.studioOnly ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.i
 <p class="pdp-lede">${esc(p.lede)}</p>
 <p class="pdp-price"><strong data-pdp-price>${money(PRICE_CENTS)}</strong><span>no Pix ou no cartão</span></p>
 <form id="pdpForm" class="pdp-form" novalidate>
+${p.id === "15-thay6" ? `<p><a class="bayle-details" href="/loja/camiseta-lost-in-the-groove-estampa-branca">Ver camiseta preta com estampa branca</a></p>` : ""}
 <fieldset class="pdp-colors"><legend>Cor: <output id="pdpColorName">Preta</output></legend><div>${colorInputs}</div></fieldset>
 <fieldset class="pdp-sizes" aria-describedby="pdpFit"><legend>Tamanho<a href="#medidas" class="pdp-guide-link">Tabela de medidas</a></legend><div>${sizeInputs}</div></fieldset>
 <p class="pdp-fit" id="pdpFit">Modelagem oversized: mais larga e mais comprida que a camiseta tradicional. No tamanho M, 60 cm de largura e 77 cm de comprimento.</p>
@@ -108,7 +110,7 @@ module.exports = function productPages(products, SITE) {
       meta: {
         path: `/loja/${p.slug}`, nav: "produto", funnel: true,
         title: `Camiseta Oversized ${p.name}`,
-        description: `Camiseta oversized ${p.name} da Brazilian Bayle, com estampa grande nas costas. Preta, off-white ou grafite, do P ao XG. ${money(PRICE_CENTS)}.`,
+        description: `Camiseta oversized ${p.name} da Brazilian Bayle, com estampa grande nas costas. ${colorsFor(p).length === 1 ? "Preta" : "Preta, off-white ou grafite"}, do P ao XG. ${money(PRICE_CENTS)}.`,
         ogImage: SITE + shot(p.id, "completo"), ogImageSize: [1536, 1024], ogImageAlt: `Camiseta ${p.name}, frente e costas`, ogType: "product",
         preload: `<link rel="preload" as="image" href="${shot(p.id, "costas")}" fetchpriority="high">`,
         jsonld: schema(p, SITE, url),

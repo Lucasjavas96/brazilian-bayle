@@ -5,7 +5,7 @@
  const CART='brb-cart-v1', ORDER='brb-checkout-order-v1', QUOTE='brb-quote-v1';
  const colors={preta:'Preta','off-white':'Off-white',cinza:'Grafite'};
  const croppedPhotos={'20-cropped-sorry':'sorry-i-only-date-djs','21-cropped-techno':'girls-just-wanna-have-techno','23-cropped-afterparty':'professional-afterparty-princess'};
- const variantPhoto=(id,color)=>id==='15-thay6'&&color==='cinza'?'/assets/shop/estudio-hotprint/lost-in-the-groove-grafite-branca-v2.webp':id==='15-thay6'&&color==='preta'?'/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v2.webp':croppedPhotos[id]?'/assets/shop/cropped/'+croppedPhotos[id]+'-'+color+(id==='21-cropped-techno'?'-v2':'')+'.webp':'/assets/shop/bayle/'+id+(color==='cinza'||color==='off-white'?'-'+color:(["11-thay5","12-thay8","14-thay3","15-thay6","16-thay9","17-thay1","18-thay2"].includes(id)?'-alpha-v2':''))+'-costas.webp'+(id==='08-grafite' && color==='off-white' ? '?v=grafite-ink-v3' : color!=='cinza' && ['03-vintage-culture','08-grafite','09-nem-bateu'].includes(id) ? '?v=mockups-v2' : '');
+ const variantPhoto=(id,color)=>id==="15-thay6-branca"?"/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca.webp":id==='15-thay6'&&color==='cinza'?'/assets/shop/estudio-hotprint/lost-in-the-groove-grafite-branca-v2.webp':id==='15-thay6'&&color==='preta'?'/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v2.webp':croppedPhotos[id]?'/assets/shop/cropped/'+croppedPhotos[id]+'-'+color+(id==='21-cropped-techno'?'-v2':'')+'.webp':'/assets/shop/bayle/'+id+(color==='cinza'||color==='off-white'?'-'+color:(["11-thay5","12-thay8","14-thay3","15-thay6","16-thay9","17-thay1","18-thay2"].includes(id)?'-alpha-v2':''))+'-costas.webp'+(id==='08-grafite' && color==='off-white' ? '?v=grafite-ink-v3' : color!=='cinza' && ['03-vintage-culture','08-grafite','09-nem-bateu'].includes(id) ? '?v=mockups-v2' : '');
  const money=value=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value/100);
  const el=id=>document.getElementById(id);
  /* Medidas da camiseta oversized (PR #11), exibidas na sacola e no checkout. */
@@ -61,7 +61,7 @@
    form.className='commerce-fields';
    form.dataset.variantIndex=String(index);
    for(const [name,label,values,selected] of [
-    ['color','Cor',Object.keys(colors),item.color??'preta'],['size','Tamanho',p.sizes,item.size],
+    ['color','Cor',item.id==='15-thay6-branca'?['preta']:Object.keys(colors),item.color??'preta'],['size','Tamanho',p.sizes,item.size],
    ]){
     const field=document.createElement('label'),select=document.createElement('select');
     field.textContent=label;select.name=name;
@@ -96,7 +96,8 @@
    if(color!=='preta') video?.pause();
   };
   const params=new URLSearchParams(location.search);
-  if(Object.hasOwn(colors,params.get('cor')))form.elements.color.value=params.get('cor');
+  const requestedColor=[...form.querySelectorAll('input[name=color]')].find(input=>input.value===params.get('cor'));
+  if(requestedColor)requestedColor.checked=true;
   if(['P','M','G','GG','XG'].includes(params.get('tamanho')))form.elements.size.value=params.get('tamanho');
   showColor();
   form.addEventListener('change',event=>{error.textContent='';if(event.target.name==='color'){showColor();el('pdpSlides').scrollTo({left:0,behavior:'smooth'});}syncUrl();});
