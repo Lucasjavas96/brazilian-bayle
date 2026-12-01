@@ -46,8 +46,8 @@ function schema(p, SITE, url) {
 }
 
 function body(p, all) {
-  const others = all.filter(o => o.id !== p.id);
-  const variants = p.variantGroup ? all.filter(o => o.variantGroup === p.variantGroup && o.id !== p.id) : [];
+  const others = all.filter(o => o.id !== p.id && !o.variantGroup);
+  const variants = p.variantGroup ? all.filter(o => o.variantGroup === p.variantGroup) : [];
   const primaryColor = colorsFor(p)[0][1];
   const colorInputs = colorsFor(p).map(([value, label, hex], i) =>
     `<label class="pdp-swatch"><input type="radio" name="color" value="${value}"${i ? "" : " checked"}><span style="--swatch:${hex}" aria-hidden="true"></span><b>${label}</b></label>`).join("");
@@ -73,8 +73,8 @@ ${p.studioOnly ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.i
 <p class="pdp-price"><strong data-pdp-price>${money(PRICE_CENTS)}</strong><span>no Pix ou no cartão</span></p>
 <form id="pdpForm" class="pdp-form" novalidate>
 ${p.id === "15-thay6" ? `<p><a class="bayle-details" href="/loja/camiseta-lost-in-the-groove-estampa-branca">Ver camiseta preta com estampa branca</a></p>` : ""}
-${variants.length ? `<nav class="pdp-variant-links" aria-label="Outras combinações da estampa"><span>Outras combinações</span><div>${variants.map(v => `<a href="/loja/${v.slug}">${esc(v.variantLabel)}</a>`).join("")}</div></nav>` : ""}
-<fieldset class="pdp-colors"><legend>Cor: <output id="pdpColorName">Preta</output></legend><div>${colorInputs}</div></fieldset>
+<fieldset class="pdp-colors"><legend>${variants.length ? "Camiseta / Estampa" : 'Cor: <output id="pdpColorName">' + esc(primaryColor) + '</output>'}</legend>
+${variants.length ? `<div class="pdp-variant-links">${variants.map(v => `<label><input type="radio" name="variant" value="${v.id}" data-color="${THAY8_VARIANTS[v.id].color}"${v.id === p.id ? " checked" : ""}> ${esc(v.variantLabel)}</label>`).join("")}</div>` : `<div>${colorInputs}</div>`}</fieldset>
 <fieldset class="pdp-sizes" aria-describedby="pdpFit"><legend>Tamanho<a href="#medidas" class="pdp-guide-link">Tabela de medidas</a></legend><div>${sizeInputs}</div></fieldset>
 <p class="pdp-fit" id="pdpFit">Modelagem oversized: mais larga e mais comprida que a camiseta tradicional. No tamanho M, 60 cm de largura e 77 cm de comprimento.</p>
 <p class="commerce-error" id="pdpError" role="alert"></p>
@@ -96,7 +96,7 @@ ${variants.length ? `<nav class="pdp-variant-links" aria-label="Outras combinaç
 </div>
 <div class="pdp-info">
 <section class="pdp-block" aria-labelledby="estampa"><h2 id="estampa">A estampa</h2><p>${esc(p.story)}</p></section>
-<section class="pdp-block" aria-labelledby="detalhes"><h2 id="detalhes">Detalhes da peça</h2><ul class="pdp-list"><li>Camiseta oversized, de ombro caído e corpo amplo</li><li>Estampa grande nas costas: ${esc(p.art)}</li><li>Papagaio verde da Brazilian Bayle no peito</li><li>Cor: ${colorsFor(p).map(([, label]) => esc(label)).join(", ")}</li><li>Tamanhos do P ao XG</li></ul></section>
+<section class="pdp-block" aria-labelledby="detalhes"><h2 id="detalhes">Detalhes da peça</h2><ul class="pdp-list"><li>Camiseta oversized, de ombro caído e corpo amplo</li><li>Estampa grande nas costas: ${esc(p.art)}</li><li>Papagaio verde da Brazilian Bayle no peito</li><li>Cor: ${variants.length ? "Preta, Off-white e Grafite" : colorsFor(p).map(([, label]) => esc(label)).join(", ")}</li><li>Tamanhos do P ao XG</li></ul></section>
 <section class="pdp-block" aria-labelledby="medidas-titulo" id="medidas"><h2 id="medidas-titulo">Tabela de medidas</h2><table class="pdp-table"><caption class="sr-only">Medidas da camiseta em centímetros</caption><thead><tr><th scope="col">Tamanho</th><th scope="col">Largura</th><th scope="col">Comprimento</th><th scope="col">Manga</th></tr></thead><tbody>${MEASURES.map(([s, w, l, m]) => `<tr><th scope="row">${s}</th><td>${w}</td><td>${l}</td><td>${m}</td></tr>`).join("")}</tbody></table><p class="pdp-note">Medidas da peça em centímetros. Para acertar, estenda uma camiseta sua sobre a mesa e compare a largura de axila a axila. Pode variar até 2 cm.</p></section>
 <section class="pdp-block" aria-labelledby="duvidas"><h2 id="duvidas">Dúvidas frequentes</h2>
 <details><summary>Qual tamanho escolher?</summary><p>A modelagem é oversized, então ela já veste larga. Compare a largura da tabela com uma camiseta que você gosta. Se quiser mais ajustada, escolha um tamanho abaixo do que você costuma usar.</p></details>
@@ -112,7 +112,8 @@ ${variants.length ? `<nav class="pdp-variant-links" aria-label="Outras combinaç
 }
 
 module.exports = function productPages(products, SITE) {
-  return products.map(p => {
+  return products.filter(p => !p.variantGroup || p.id === "12-thay8").map(p => {
+    if (p.variantGroup) p = {...p, name:"Thay 08", story:"See You on the Dance Floor em quatro combinações.", art:"See You on the Dance Floor"};
     const url = `${SITE}/loja/${p.slug}`;
     const availableColors = colorsFor(p).map(([, label]) => label).join(", ");
     return {
