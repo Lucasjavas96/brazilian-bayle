@@ -427,6 +427,9 @@ const css = fs.readFileSync(path.join(ROOT, "assets/fonts/fonts.css"), "utf8") +
 // CSS enxuto: fontes embutidas, sem comentários nem espaços sobrando
 fs.writeFileSync(path.join(OUT, "styles.css"), css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n"));
 for (const js of ["backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
+// promoções ligadas em src/data/vitrine.json valem também na sacola (commerce.js)
+{ const ativas = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/vitrine.json"), "utf8")).promocoes.filter(p => p.ativo).map(p => p.id);
+  const f = path.join(OUT, "commerce.js"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("/*PROMOS*/[]", JSON.stringify(ativas))); }
 fs.copyFileSync(path.join(ROOT, "moderacao.css"), path.join(OUT, "moderacao.css"));
 // Quiz Bailinho: página própria (sem o menu do site), gerada por _local/port-quiz.js
 fs.mkdirSync(path.join(OUT, "quiz"), { recursive: true });

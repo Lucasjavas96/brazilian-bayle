@@ -4114,3 +4114,7 @@ a.ticket-card:hover{border-color:#c9a45c88}
 .pdp h1,.pdp-block h2,.pdp-more h2{font-family:Syne,Arial,sans-serif;font-weight:800;letter-spacing:-.02em}
 .pdp-price strong{color:#FFD400}
 @media(max-width:760px){.commerce-brand .commerce-logo{height:36px}}
+.commerce-totals .commerce-discount{color:#3ddc6f}.commerce-totals .commerce-discount strong{color:#3ddc6f}
+.commerce-promo-hint{margin-top:12px;padding:10px 14px;border-radius:12px;background:#FFD400;color:#0a0a0a;font:700 13px/1.4 "Inter Tight",Arial,sans-serif}
+.commerce-promo-hint[hidden]{display:none}
+.commerce-totals p[hidden]{display:none}

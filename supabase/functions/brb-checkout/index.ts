@@ -86,7 +86,7 @@ Deno.serve(async req=>{
    const shipping=route==='quote' ? shippingOptions[0] :
     shippingOptions.find(option=>option.service===(body.shipping_service??null));
    if(!shipping)throw new InputError('Confira as opções de frete novamente.',409);
-   const priced={...cart,shipping_cents:shipping.shipping_cents,total_cents:cart.subtotal_cents+shipping.shipping_cents};
+   const priced={...cart,shipping_cents:shipping.shipping_cents,total_cents:cart.subtotal_cents-cart.discount_cents+shipping.shipping_cents};
    if(route==='quote')return reply({...priced,...shipping,shipping_options:shippingOptions,currency:'BRL'});
    if(body.shipping_cents!==shipping.shipping_cents)throw new InputError('O valor do frete mudou. Calcule novamente.',409);
    if(!UUID.test(body.request_id||'')||!/^[a-f0-9]{64}$/.test(body.order_secret||''))throw new InputError('Atualize a página para continuar.');

@@ -8,6 +8,17 @@
  const variantPhoto=(id,color)=>croppedPhotos[id]?'/assets/shop/cropped/'+croppedPhotos[id]+'-'+color+(id==='21-cropped-techno'?'-v2':'')+'.webp':'/assets/shop/bayle/'+id+(color==='cinza'||color==='off-white'?'-'+color:(["11-thay5","12-thay8","14-thay3","15-thay6","16-thay9","17-thay1","18-thay2"].includes(id)?'-alpha-v2':''))+'-costas.webp'+(id==='08-grafite' && color==='off-white' ? '?v=grafite-ink-v3' : color!=='cinza' && ['03-vintage-culture','08-grafite','09-nem-bateu'].includes(id) ? '?v=mockups-v2' : '');
  const money=value=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value/100);
  const el=id=>document.getElementById(id);
+ /* Promoções ligadas (o build preenche a lista a partir de src/data/vitrine.json, campo "ativo").
+    Valem só para oversized; a sacola aplica a que der mais desconto, sem somar.
+    A mesma conta precisa estar em supabase/functions/brb-checkout/core.ts (promoDiscount). */
+ const PROMOS=/*PROMOS*/[];
+ const promoFor=items=>{
+  const prices=[];for(const i of items){if(/cropped/.test(i.id))continue;const c=i.unit_cents||14990;for(let q=0;q<i.quantity;q++)prices.push(c);}
+  const n=prices.length,unit=prices[0]||14990,best={cents:0,label:'',n};
+  if(PROMOS.includes('segunda-50')){const c=Math.floor(n/2)*Math.round(unit/2);if(c>best.cents)Object.assign(best,{cents:c,label:'2ª camiseta com 50%'});}
+  if(PROMOS.includes('tres-por-349')){const c=Math.floor(n/3)*(3*unit-34990);if(c>best.cents)Object.assign(best,{cents:c,label:'3 por R$ 349,90'});}
+  return best;
+ };
  /* Medidas da camiseta oversized (PR #11), exibidas na sacola e no checkout. */
  function cartHasShirt(){try{return JSON.parse(localStorage.getItem(CART)||'[]').some(i=>!(i.id in croppedPhotos))}catch{return false}}
  function cartHasCropped(){try{return JSON.parse(localStorage.getItem(CART)||'[]').some(i=>i.id in croppedPhotos)}catch{return false}}
@@ -176,6 +187,16 @@
   };
   let quoted=null, options=[], revision=0, pendingOrder=null;
   const showFreight=()=>{deliveryForm.hidden=true;quoteForm.hidden=false;};
+  let promo={cents:0,label:'',n:0};
+  const showPromo=items=>{
+   promo=promoFor(items);
+   const row=el('cartDiscountRow'),hint=el('cartPromoHint');if(!row)return;
+   row.hidden=!promo.cents;el('cartDiscountLabel').textContent=promo.label;el('cartDiscount').textContent='− '+money(promo.cents);
+   const n=promo.n;let tip='';
+   if(n===2&&PROMOS.includes('tres-por-349'))tip='Coloque mais uma oversized e as 3 saem por R$ 349,90.';
+   else if(n===1&&PROMOS.includes('segunda-50'))tip='Coloque mais uma oversized e ela sai com 50% de desconto.';
+   hint.textContent=tip;hint.hidden=!tip;
+  };
   const resetQuote=()=>{
    revision++;quoted=null;options=[];shippingChoices.hidden=true;pendingOrder=null;showFreight();deliveryNext.hidden=true;quoteButton.hidden=false;
    el('quoteError').textContent='';el('deliveryError').textContent='';
@@ -193,6 +214,7 @@
    document.querySelector('.commerce-totals').hidden=!items.length;
    el('purchaseSteps').hidden=choosing || !items.length || !config || (!config.enabled && !config.deliveryAvailable);
    el('cartSubtotal').textContent=money(items.reduce((sum,item)=>sum+(products.find(product=>product.id===item.id)?.price_cents||0)*item.quantity,0));
+   showPromo(items);
    resetQuote();
   };
   openVariant();render();
@@ -333,7 +355,9 @@
    pendingOrder=null;
    el('cartSubtotal').textContent=money(quoted.subtotal_cents);
    el('cartShipping').textContent=shippingService.selectedOptions[0].textContent;
-   el('cartTotal').textContent=money(quoted.subtotal_cents+option.shipping_cents);
+   const off=Number.isInteger(quoted.discount_cents)?quoted.discount_cents:promo.cents;
+   el('cartDiscountRow').hidden=!off;el('cartDiscount').textContent='− '+money(off);
+   el('cartTotal').textContent=money(quoted.subtotal_cents-off+option.shipping_cents);
   }
   shippingService.addEventListener('change',()=>{if(quoted){selectShipping(quoted,quoted.postalCode);rememberQuote('freight');}});
   function openDelivery(focus=true){

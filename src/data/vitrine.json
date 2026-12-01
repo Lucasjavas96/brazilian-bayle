@@ -241,28 +241,28 @@
   "promocoes": [
     {
       "id": "segunda-50",
-      "ativo": false,
+      "ativo": true,
       "kicker": "Levou uma? Leva outra.",
       "grande": "50%",
       "linha": "na 2ª camiseta",
       "botao": "Montar meu par",
-      "nota": "Desconto aplicado na sacola · Pix ou cartão",
+      "nota": "Só nas oversized · desconto aplicado na sacola",
       "fotos": [
         "lost-in-the-groove-oversized-homem-preta",
-        "sorry-i-only-date-djs-cropped-mulher-preta"
+        "see-u-on-the-dance-floor-oversized-mulher-off-white"
       ]
     },
     {
       "id": "tres-por-349",
-      "ativo": false,
+      "ativo": true,
       "kicker": "A crew inteira de Bayle",
       "grande": "3 por",
       "linha": "R$ 349,90",
       "botao": "Escolher as 3",
-      "nota": "Sai R$ 116,63 cada · misture modelos e cores",
+      "nota": "Sai R$ 116,63 cada · só nas oversized, misture modelos e cores",
       "fotos": [
         "make-djs-mix-again-oversized-homem-preta",
-        "girls-just-wanna-have-techno-cropped-mulher-preta",
+        "the-last-romantic-oversized-homem-preta",
         "track-id-unknown-resound-system-oversized-homem-preta"
       ]
     },
