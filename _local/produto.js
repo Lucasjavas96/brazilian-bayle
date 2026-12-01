@@ -15,7 +15,7 @@ const MEASURES = [["P", "56,5", "72", "21"], ["M", "60", "77", "22"], ["G", "61"
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const money = c => "R$ " + (c / 100).toFixed(2).replace(".", ",");
-const shot = (id, kind) => THAY8_VARIANTS[id] ? `/assets/shop/estudio-hotprint/${THAY8_VARIANTS[id].image}` : id === "07-keep-following" && kind === "costas" ? "/assets/shop/estudio-hotprint/keep-following-preta-centralizada-v2.webp" : id === "15-thay6-branca" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca-v3.webp" : id === "15-thay6" && kind === "costas" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v3.webp" : `/assets/shop/bayle/${id}-${kind}.webp`;
+const shot = (id, kind) => id === "16-thay9" && kind === "costas" ? "/assets/shop/bayle/16-thay9-preta-costas-v3.webp" : THAY8_VARIANTS[id] ? `/assets/shop/estudio-hotprint/${THAY8_VARIANTS[id].image}` : id === "07-keep-following" && kind === "costas" ? "/assets/shop/estudio-hotprint/keep-following-preta-centralizada-v2.webp" : id === "15-thay6-branca" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca-v3.webp" : id === "15-thay6" && kind === "costas" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v3.webp" : `/assets/shop/bayle/${id}-${kind}.webp`;
 const backPhoto = (id, color) => id === "16-thay9" && color === "cinza" ? "/assets/shop/bayle/16-thay9-grafite-costas-v2.webp" : THAY8_VARIANTS[id] ? shot(id, "costas") : id === "15-thay6" && color === "off-white" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-off-white-preta-v3.webp" : id === "15-thay6" && color === "cinza" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-grafite-branca-v3.webp" : color === "preta" ? shot(id, "costas") : `/assets/shop/bayle/${id}${color === "preta" ? "" : "-" + color}-costas.webp`;
 
 function schema(p, SITE, url) {
@@ -66,9 +66,9 @@ function body(p, all) {
 <li class="pdp-slide pdp-slide-main"><img id="pdpBack" src="${shot(p.id, "costas")}" alt="Camiseta ${esc(p.name)} ${esc(primaryColor.toLowerCase())}, vista de costas: ${esc(p.art)}" width="768" height="1024" fetchpriority="high"></li>
 ${p.studioOnly ? "" : `<li class="pdp-slide"><img src="${shot(p.id, "frente")}" alt="Camiseta ${esc(p.name)} preta, vista de frente com o papagaio verde no peito" width="768" height="1024" loading="lazy"></li>`}
 ${p.noVideo ? "" : `<li class="pdp-slide"><video src="/assets/shop/bayle/andando/${p.id}-andando.mp4" poster="/assets/shop/bayle/andando/${p.id}-andando.webp" width="720" height="720" muted loop playsinline autoplay preload="none" aria-label="Vídeo da camiseta ${esc(p.name)} no corpo, girando"></video></li>`}
-${p.studioOnly || ["13-papagaio-neon","15-thay6"].includes(p.id) ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.id, "completo")}" alt="Camiseta ${esc(p.name)} preta, frente e costas lado a lado" width="1536" height="1024" loading="lazy"></li>`}
+${p.studioOnly || ["13-papagaio-neon","15-thay6","16-thay9"].includes(p.id) ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.id, "completo")}" alt="Camiseta ${esc(p.name)} preta, frente e costas lado a lado" width="1536" height="1024" loading="lazy"></li>`}
 </ul>
-<p class="pdp-dots" aria-hidden="true"><i></i>${p.studioOnly ? "" : ["13-papagaio-neon","15-thay6"].includes(p.id) ? "<i></i>" : "<i></i><i></i>"}${p.noVideo ? "" : "<i></i>"}</p>
+<p class="pdp-dots" aria-hidden="true"><i></i>${p.studioOnly ? "" : ["13-papagaio-neon","15-thay6","16-thay9"].includes(p.id) ? "<i></i>" : "<i></i><i></i>"}${p.noVideo ? "" : "<i></i>"}</p>
 <p class="pdp-mock">Mockup ilustrativo da cor selecionada.</p>
 </section>
 <section class="pdp-buy" aria-labelledby="pdpTitle">
