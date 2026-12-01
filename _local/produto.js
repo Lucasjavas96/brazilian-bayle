@@ -114,12 +114,13 @@ ${variants.length ? `<nav class="pdp-variant-links" aria-label="Outras combinaç
 module.exports = function productPages(products, SITE) {
   return products.map(p => {
     const url = `${SITE}/loja/${p.slug}`;
+    const availableColors = colorsFor(p).map(([, label]) => label).join(", ");
     return {
       rel: `loja/${p.slug}`,
       meta: {
         path: `/loja/${p.slug}`, nav: "produto", funnel: true,
         title: `Camiseta Oversized ${p.name}`,
-        description: `Camiseta oversized ${p.name} da Brazilian Bayle, com estampa grande nas costas. ${colorsFor(p).length === 1 ? "Preta" : "Preta, off-white ou grafite"}, do P ao XG. ${money(PRICE_CENTS)}.`,
+        description: `Camiseta oversized ${p.name} da Brazilian Bayle, com estampa grande nas costas. ${availableColors}, do P ao XG. ${money(PRICE_CENTS)}.`,
         ogImage: SITE + shot(p.id, "completo"), ogImageSize: [1536, 1024], ogImageAlt: `Camiseta ${p.name}, frente e costas`, ogType: "product",
         preload: `<link rel="preload" as="image" href="${shot(p.id, "costas")}" fetchpriority="high">`,
         jsonld: schema(p, SITE, url),
