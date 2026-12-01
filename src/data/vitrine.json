@@ -15,214 +15,18 @@
       "Sorry, I only date DJs"
     ]
   },
-  "_leia": "Vitrine da /loja e /loja-feminina. A ordem aqui é a ordem na loja. foto = início do arquivo em assets/shop/estudio-hotprint/ (o build completa com -<tipo>-<homem|mulher>-<cor>.webp). Promoções só aparecem com ativo: true.",
-  "produtos": [
-    {
-      "slug": "camiseta-make-djs-mix-again",
-      "nome": "Make DJs Mix Again",
-      "tipo": "oversized",
-      "foto": "make-djs-mix-again",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-thay6",
-      "nome": "Lost in the Groove",
-      "tipo": "oversized",
-      "foto": "lost-in-the-groove",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-thay5",
-      "nome": "Track ID: Unknown",
-      "tipo": "oversized",
-      "foto": "track-id-unknown-resound-system",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-thay8",
-      "nome": "See U on the Dance Floor",
-      "tipo": "oversized",
-      "foto": "see-u-on-the-dance-floor",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-thay2",
-      "nome": "The Last Romantic",
-      "tipo": "oversized",
-      "foto": "the-last-romantic",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-thay1",
-      "nome": "Sorry, I’m Nonverbal Right Now",
-      "tipo": "oversized",
-      "foto": "sorry-im-nonverbal-right-now",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-thay9",
-      "nome": "I Want Your Soul",
-      "tipo": "oversized",
-      "foto": "i-want-your-soul",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-546-im-yours",
-      "nome": "5:46 · I’m Yours",
-      "tipo": "oversized",
-      "foto": "546-im-yours",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-work-it-harder",
-      "nome": "Work It Harder",
-      "tipo": "oversized",
-      "foto": "work-it",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-que-festa-boa",
-      "nome": "Que Festa Boa",
-      "tipo": "oversized",
-      "foto": "que-festa-boa",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-keep-following-the-bayle",
-      "nome": "Keep Following the Bayle",
-      "tipo": "oversized",
-      "foto": "keep-following",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-papagaio-neon",
-      "nome": "Techno Addict",
-      "tipo": "oversized",
-      "foto": "techno-addict-papagaio-neon",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-grafite",
-      "nome": "Grafite",
-      "tipo": "oversized",
-      "foto": "grafite",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-nem-bateu",
-      "nome": "Nem Bateu",
-      "tipo": "oversized",
-      "foto": "nem-bateu",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-pica-pantera",
-      "nome": "Pica cor de rosa & Pantera cor de pau",
-      "tipo": "oversized",
-      "foto": "pica-pantera",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "camiseta-vintage-clube-john",
-      "nome": "Vintage Clube John",
-      "tipo": "oversized",
-      "foto": "vintage-clube-john",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90"
-    },
-    {
-      "slug": "cropped-sorry-i-only-date-djs",
-      "nome": "Sorry, I only date DJs",
-      "tipo": "cropped",
-      "foto": "sorry-i-only-date-djs",
-      "categorias": [
-        "feminino"
-      ],
-      "preco": "39,90"
-    },
-    {
-      "slug": "cropped-girls-just-wanna-have-techno",
-      "nome": "Girls just wanna have techno",
-      "tipo": "cropped",
-      "foto": "girls-just-wanna-have-techno",
-      "categorias": [
-        "feminino"
-      ],
-      "preco": "39,90"
-    },
-    {
-      "slug": "cropped-professional-afterparty-princess",
-      "nome": "Professional Afterparty Princess",
-      "tipo": "cropped",
-      "foto": "professional-afterparty-princess",
-      "categorias": [
-        "feminino"
-      ],
-      "preco": "39,90"
-    }
+  "video": {
+    "ativo": true,
+    "kicker": "Gravado na cabine",
+    "frase": "Do set ao after,",
+    "destaque": "de Bayle.",
+    "botao": "Escolher a minha",
+    "src": "/assets/hero-dj.mp4",
+    "poster": "/assets/hero-dj-poster-800.webp"
+  },
+  "faixa_fixa": [
+    "Pix ou cartão",
+    "Entrega pra todo o Brasil"
   ],
   "banners": [
     {
@@ -266,7 +70,8 @@
       "fotos": [
         "lost-in-the-groove-oversized-homem-preta",
         "see-u-on-the-dance-floor-oversized-mulher-off-white"
-      ]
+      ],
+      "curto": "2ª camiseta com 50%"
     },
     {
       "id": "tres-por-349",
@@ -280,7 +85,8 @@
         "make-djs-mix-again-oversized-homem-preta",
         "the-last-romantic-oversized-homem-preta",
         "track-id-unknown-resound-system-oversized-homem-preta"
-      ]
+      ],
+      "curto": "3 oversized por R$ 349,90"
     },
     {
       "id": "compre-2-leve-3",
@@ -293,7 +99,236 @@
       "nota": "A mais barata sai de graça na sacola",
       "fotos": [
         "see-u-on-the-dance-floor-oversized-homem-preta"
-      ]
+      ],
+      "curto": "Compre 2, leve 3"
     }
-  ]
+  ],
+  "produtos": [
+    {
+      "id": "02-make-djs-mix-again",
+      "slug": "camiseta-make-djs-mix-again",
+      "nome": "Make DJs Mix Again",
+      "tipo": "oversized",
+      "foto": "make-djs-mix-again",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "15-thay6",
+      "slug": "camiseta-thay6",
+      "nome": "Lost in the Groove",
+      "tipo": "oversized",
+      "foto": "lost-in-the-groove",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "11-thay5",
+      "slug": "camiseta-thay5",
+      "nome": "Track ID: Unknown",
+      "tipo": "oversized",
+      "foto": "track-id-unknown-resound-system",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "12-thay8",
+      "slug": "camiseta-thay8",
+      "nome": "See U on the Dance Floor",
+      "tipo": "oversized",
+      "foto": "see-u-on-the-dance-floor",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "18-thay2",
+      "slug": "camiseta-thay2",
+      "nome": "The Last Romantic",
+      "tipo": "oversized",
+      "foto": "the-last-romantic",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "17-thay1",
+      "slug": "camiseta-thay1",
+      "nome": "Sorry, I’m Nonverbal Right Now",
+      "tipo": "oversized",
+      "foto": "sorry-im-nonverbal-right-now",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "16-thay9",
+      "slug": "camiseta-thay9",
+      "nome": "I Want Your Soul",
+      "tipo": "oversized",
+      "foto": "i-want-your-soul",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "04-546-im-yours",
+      "slug": "camiseta-546-im-yours",
+      "nome": "5:46 · I’m Yours",
+      "tipo": "oversized",
+      "foto": "546-im-yours",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "01-work-it",
+      "slug": "camiseta-work-it-harder",
+      "nome": "Work It Harder",
+      "tipo": "oversized",
+      "foto": "work-it",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "05-que-festa-boa",
+      "slug": "camiseta-que-festa-boa",
+      "nome": "Que Festa Boa",
+      "tipo": "oversized",
+      "foto": "que-festa-boa",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "07-keep-following",
+      "slug": "camiseta-keep-following-the-bayle",
+      "nome": "Keep Following the Bayle",
+      "tipo": "oversized",
+      "foto": "keep-following",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "13-papagaio-neon",
+      "slug": "camiseta-papagaio-neon",
+      "nome": "Techno Addict",
+      "tipo": "oversized",
+      "foto": "techno-addict-papagaio-neon",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "08-grafite",
+      "slug": "camiseta-grafite",
+      "nome": "Grafite",
+      "tipo": "oversized",
+      "foto": "grafite",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "09-nem-bateu",
+      "slug": "camiseta-nem-bateu",
+      "nome": "Nem Bateu",
+      "tipo": "oversized",
+      "foto": "nem-bateu",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "19-pica-pantera",
+      "slug": "camiseta-pica-pantera",
+      "nome": "Pica cor de rosa & Pantera cor de pau",
+      "tipo": "oversized",
+      "foto": "pica-pantera",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "22-vintage-clube-john",
+      "slug": "camiseta-vintage-clube-john",
+      "nome": "Vintage Clube John",
+      "tipo": "oversized",
+      "foto": "vintage-clube-john",
+      "categorias": [
+        "masculino",
+        "feminino"
+      ],
+      "preco": "149,90"
+    },
+    {
+      "id": "20-cropped-sorry",
+      "slug": "cropped-sorry-i-only-date-djs",
+      "nome": "Sorry, I only date DJs",
+      "tipo": "cropped",
+      "foto": "sorry-i-only-date-djs",
+      "categorias": [
+        "feminino"
+      ],
+      "preco": "39,90"
+    },
+    {
+      "id": "21-cropped-techno",
+      "slug": "cropped-girls-just-wanna-have-techno",
+      "nome": "Girls just wanna have techno",
+      "tipo": "cropped",
+      "foto": "girls-just-wanna-have-techno",
+      "categorias": [
+        "feminino"
+      ],
+      "preco": "39,90"
+    },
+    {
+      "id": "23-cropped-afterparty",
+      "slug": "cropped-professional-afterparty-princess",
+      "nome": "Professional Afterparty Princess",
+      "tipo": "cropped",
+      "foto": "professional-afterparty-princess",
+      "categorias": [
+        "feminino"
+      ],
+      "preco": "39,90"
+    }
+  ],
+  "_leia": "Vitrine da /loja e /loja-feminina. A ordem aqui é a ordem na loja. foto = início do arquivo em assets/shop/estudio-hotprint/ (o build completa com -<tipo>-<homem|mulher>-<cor>.webp). Promoções só aparecem com ativo: true."
 }
