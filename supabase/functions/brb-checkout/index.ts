@@ -95,7 +95,7 @@ Deno.serve(async req=>{
    if(existing[0]){if(existing[0].secret_hash!==secret_hash)throw new InputError('Pedido inválido.',409);return reply({order_id:existing[0].id,total_cents:existing[0].total_cents,status:existing[0].status});}
    const ip=req.headers.get('x-forwarded-for')?.split(',')[0].trim()||'unknown';const ip_hash=await sha(ip+env('BRB_CHECKOUT_IP_SALT'));
    const recent=await db('brb_shop_orders?select=id&ip_hash=eq.'+ip_hash+'&created_at=gt.'+new Date(Date.now()-3600000).toISOString());if(recent.length>=10)throw new InputError('Aguarde antes de criar outro pedido.',429);
-   const [order]=await db('brb_shop_orders','POST',{id:body.request_id,secret_hash,customer,meta_browser_agent:body.meta_consent===true ? req.headers.get('user-agent')?.slice(0,500) : null,items:priced.lines,subtotal_cents:priced.subtotal_cents,shipping_cents:priced.shipping_cents,shipping_service:shipping.service,total_cents:priced.total_cents,mode:mode(),ip_hash});
+   const [order]=await db('brb_shop_orders','POST',{id:body.request_id,secret_hash,customer,meta_browser_agent:body.meta_consent===true ? req.headers.get('user-agent')?.slice(0,500) : null,items:priced.lines,subtotal_cents:priced.subtotal_cents,discount_cents:priced.discount_cents,shipping_cents:priced.shipping_cents,shipping_service:shipping.service,total_cents:priced.total_cents,mode:mode(),ip_hash});
    return reply({order_id:order.id,total_cents:order.total_cents,status:order.status},201);
   }
   if(route==='pay'){

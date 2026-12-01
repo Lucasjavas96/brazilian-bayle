@@ -405,7 +405,7 @@
   try{
    await configuration;const result=await request('status',order);state=result;
    if(config.mode==='production' && result.status!=='paid')window.brbShopMetric?.('InitiateCheckout',{},'checkout-'+order.order_id);
-   lines(el('paymentLines'),result.items||[]);el('paymentSubtotal').textContent=money(result.subtotal_cents);el('paymentShipping').textContent=money(result.shipping_cents);el('paymentTotal').textContent=money(result.total_cents);
+   lines(el('paymentLines'),result.items||[]);el('paymentSubtotal').textContent=money(result.subtotal_cents-(result.discount_cents||0));el('paymentShipping').textContent=money(result.shipping_cents);el('paymentTotal').textContent=money(result.total_cents);
    if(config.mode==='test')notice('Ambiente de teste Mercado Pago. Utilize somente cartões e compradores de teste.');
    if(!config.enabled){message('O pagamento está temporariamente indisponível.');return;}
    if(result.status==='paid'||result.status==='pending'){show(result);return;}
