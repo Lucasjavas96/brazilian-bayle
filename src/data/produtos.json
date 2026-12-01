@@ -153,7 +153,8 @@
     "noVideo": true,
     "lede": "Camiseta oversized da Brazilian Bayle, com estampa nas costas.",
     "story": "Disponível em preto, grafite e off-white, do P ao XG.",
-    "art": "Thay 01"
+    "art": "Thay 01",
+    "studioOnly": true
   },
   {
     "id": "18-thay2",
