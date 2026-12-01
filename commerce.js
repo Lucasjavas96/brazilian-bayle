@@ -89,11 +89,11 @@
   const form=el('pdpForm'),error=el('pdpError'),back=el('pdpBack');
   const buyButtons=[...form.querySelectorAll('button[type=submit]'),el('pdpBarBuy')];
   const selected=()=>({color:form.querySelector('[name=variant]:checked')?.dataset.color || form.elements.color?.value || 'preta',size:form.elements.size.value||''});
-  const syncUrl=()=>{const {color,size}=selected(),url=new URL(location.href);if(form.elements.variant){url.searchParams.set('variante',id);url.searchParams.delete('cor');}else url.searchParams.set('cor',color);size?url.searchParams.set('tamanho',size):url.searchParams.delete('tamanho');history.replaceState(history.state,'',url);};
+  const syncUrl=()=>{const {color,size}=selected(),url=new URL(location.href);if(form.elements.variant){url.searchParams.set('variante',form.elements.variant.value);url.searchParams.delete('cor');}else url.searchParams.set('cor',color);size?url.searchParams.set('tamanho',size):url.searchParams.delete('tamanho');history.replaceState(history.state,'',url);};
   const showColor=()=>{
    const {color}=selected();
    const variant=form.querySelector('[name=variant]:checked');
-   if(variant){id=variant.value;name='Thay 08 · '+variant.parentElement.textContent.trim();}
+   if(variant){id=variant.dataset.productId;name=(id.startsWith('15-thay6')?'Lost in the Groove':'Thay 08')+' · '+variant.parentElement.textContent.trim();}
    if(el('pdpColorName'))el('pdpColorName').value=colors[color];
    back.src=variantPhoto(id,color);
    back.alt='Camiseta '+name+' '+colors[color].toLowerCase()+', vista de costas';
@@ -103,7 +103,7 @@
   };
   const params=new URLSearchParams(location.search);
   const requestedColor=[...form.querySelectorAll('input[name=color]')].find(input=>input.value===params.get('cor'));
-  const requestedVariant=[...form.querySelectorAll('[name=variant]')].find(input=>input.value===params.get('variante'));
+  const requestedVariant=[...form.querySelectorAll('[name=variant]')].find(input=>input.value===params.get('variante') || (!params.has('variante') && input.dataset.color===params.get('cor')));
   if(requestedVariant)requestedVariant.checked=true;
   if(requestedColor)requestedColor.checked=true;
   if(['P','M','G','GG','XG'].includes(params.get('tamanho')))form.elements.size.value=params.get('tamanho');

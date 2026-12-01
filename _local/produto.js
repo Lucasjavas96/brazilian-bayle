@@ -46,8 +46,13 @@ function schema(p, SITE, url) {
 }
 
 function body(p, all) {
-  const others = all.filter(o => o.id !== p.id && !o.variantGroup);
-  const variants = p.variantGroup ? all.filter(o => o.variantGroup === p.variantGroup) : [];
+  const others = all.filter(o => o.id !== p.id && (!o.variantGroup || o.id === "12-thay8") && o.id !== "15-thay6-branca");
+  const variants = p.id === "15-thay6" ? [
+    {id:p.id, color:"preta", variantLabel:"Preta / Verde"},
+    {id:"15-thay6-branca", color:"preta", variantLabel:"Preta / Branca"},
+    {id:p.id, color:"off-white", variantLabel:"Off-white"},
+    {id:p.id, color:"cinza", variantLabel:"Grafite / Branca"},
+  ] : p.variantGroup ? all.filter(o => o.variantGroup === p.variantGroup) : [];
   const primaryColor = colorsFor(p)[0][1];
   const colorInputs = colorsFor(p).map(([value, label, hex], i) =>
     `<label class="pdp-swatch"><input type="radio" name="color" value="${value}"${i ? "" : " checked"}><span style="--swatch:${hex}" aria-hidden="true"></span><b>${label}</b></label>`).join("");
@@ -72,9 +77,8 @@ ${p.studioOnly || p.id === "13-papagaio-neon" ? "" : `<li class="pdp-slide pdp-s
 <p class="pdp-lede">${esc(p.lede)}</p>
 <p class="pdp-price"><strong data-pdp-price>${money(PRICE_CENTS)}</strong><span>no Pix ou no cartão</span></p>
 <form id="pdpForm" class="pdp-form" novalidate>
-${p.id === "15-thay6" ? `<p><a class="bayle-details" href="/loja/camiseta-lost-in-the-groove-estampa-branca">Ver camiseta preta com estampa branca</a></p>` : ""}
 <fieldset class="pdp-colors"><legend>${variants.length ? "Camiseta / Estampa" : 'Cor: <output id="pdpColorName">' + esc(primaryColor) + '</output>'}</legend>
-${variants.length ? `<div class="pdp-variant-links">${variants.map(v => `<label><input type="radio" name="variant" value="${v.id}" data-color="${THAY8_VARIANTS[v.id].color}"${v.id === p.id ? " checked" : ""}> ${esc(v.variantLabel)}</label>`).join("")}</div>` : `<div>${colorInputs}</div>`}</fieldset>
+${variants.length ? `<div class="pdp-variant-links">${variants.map(v => `<label><input type="radio" name="variant" value="${v.color && v.color !== "preta" ? v.id + "-" + v.color : v.id}" data-product-id="${v.id}" data-color="${v.color ?? THAY8_VARIANTS[v.id].color}"${v.id === p.id && (!v.color || v.color === "preta") ? " checked" : ""}> ${esc(v.variantLabel)}</label>`).join("")}</div>` : `<div>${colorInputs}</div>`}</fieldset>
 <fieldset class="pdp-sizes" aria-describedby="pdpFit"><legend>Tamanho<a href="#medidas" class="pdp-guide-link">Tabela de medidas</a></legend><div>${sizeInputs}</div></fieldset>
 <p class="pdp-fit" id="pdpFit">Modelagem oversized: mais larga e mais comprida que a camiseta tradicional. No tamanho M, 60 cm de largura e 77 cm de comprimento.</p>
 <p class="commerce-error" id="pdpError" role="alert"></p>
@@ -112,7 +116,7 @@ ${variants.length ? `<div class="pdp-variant-links">${variants.map(v => `<label>
 }
 
 module.exports = function productPages(products, SITE) {
-  return products.filter(p => !p.variantGroup || p.id === "12-thay8").map(p => {
+  return products.filter(p => (!p.variantGroup || p.id === "12-thay8") && p.id !== "15-thay6-branca").map(p => {
     if (p.variantGroup) p = {...p, name:"Thay 08", story:"See You on the Dance Floor em quatro combinações.", art:"See You on the Dance Floor"};
     const url = `${SITE}/loja/${p.slug}`;
     const availableColors = colorsFor(p).map(([, label]) => label).join(", ");
