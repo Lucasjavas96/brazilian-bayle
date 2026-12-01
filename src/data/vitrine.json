@@ -1,4 +1,20 @@
 {
+  "abertura": {
+    "ativo": true,
+    "kicker": "Preta · Off-white · Cinza",
+    "frase": "Pra quem fica até",
+    "destaque": "o fim.",
+    "botao": "Ver a coleção",
+    "foto": "see-u-on-the-dance-floor-oversized-mulher-off-white",
+    "faixa": [
+      "See u on the dance floor",
+      "Lost in the groove",
+      "Make DJs mix again",
+      "Track ID: Unknown",
+      "The last romantic",
+      "Sorry, I only date DJs"
+    ]
+  },
   "_leia": "Vitrine da /loja e /loja-feminina. A ordem aqui é a ordem na loja. foto = início do arquivo em assets/shop/estudio-hotprint/ (o build completa com -<tipo>-<homem|mulher>-<cor>.webp). Promoções só aparecem com ativo: true.",
   "produtos": [
     {
