@@ -59,22 +59,55 @@
     "noVideo": true
   },
   {
-    "id": "11-thay5",
-    "slug": "camiseta-thay5",
-    "name": "Track ID: Unknown",
-    "noVideo": true,
-    "lede": "Camiseta oversized com estampa nas costas.",
-    "story": "Track ID: Unknown sobre uma grade de ondas sonoras em verde, fechando com Resound System. Para quem passa o set inteiro tentando descobrir a música.",
-    "art": "grade de ondas sonoras verde com Track ID: Unknown"
-  },
-  {
     "id": "12-thay8",
     "slug": "camiseta-thay8",
-    "name": "See U on the Dance Floor",
+    "name": "See U on the Dance Floor · Preta / Verde",
+    "variantGroup": "thay8",
+    "variantLabel": "Preta / Verde",
+    "studioOnly": true,
     "noVideo": true,
     "lede": "Camiseta oversized com estampa nas costas.",
     "story": "See u on the dance floor em letras arredondadas verdes, com o papagaio no fim da frase. O convite de sempre para o próximo rolê.",
-    "art": "frase arredondada verde com papagaio"
+    "art": "See You on the Dance Floor em verde"
+  },
+  {
+    "id": "12-thay8-preta-branca",
+    "slug": "camiseta-thay8-preta-branca",
+    "name": "See U on the Dance Floor · Preta / Branca",
+    "variantGroup": "thay8",
+    "variantLabel": "Preta / Branca",
+    "fixedColor": "preta",
+    "studioOnly": true,
+    "noVideo": true,
+    "lede": "Camiseta oversized preta com estampa branca nas costas.",
+    "story": "See You on the Dance Floor em branco sobre camiseta preta.",
+    "art": "See You on the Dance Floor em branco"
+  },
+  {
+    "id": "12-thay8-off-white-preta",
+    "slug": "camiseta-thay8-off-white-preta",
+    "name": "See U on the Dance Floor · Off-white / Preta",
+    "variantGroup": "thay8",
+    "variantLabel": "Off-white / Preta",
+    "fixedColor": "off-white",
+    "studioOnly": true,
+    "noVideo": true,
+    "lede": "Camiseta oversized off-white com estampa preta nas costas.",
+    "story": "See You on the Dance Floor em preto sobre camiseta off-white.",
+    "art": "See You on the Dance Floor em preto"
+  },
+  {
+    "id": "12-thay8-grafite-branca",
+    "slug": "camiseta-thay8-grafite-branca",
+    "name": "See U on the Dance Floor · Grafite / Branca",
+    "variantGroup": "thay8",
+    "variantLabel": "Grafite / Branca",
+    "fixedColor": "cinza",
+    "studioOnly": true,
+    "noVideo": true,
+    "lede": "Camiseta oversized grafite com estampa branca nas costas.",
+    "story": "See You on the Dance Floor em branco sobre camiseta grafite.",
+    "art": "See You on the Dance Floor em branco"
   },
   {
     "id": "13-papagaio-neon",
@@ -82,7 +115,7 @@
     "name": "Techno Addict",
     "noVideo": true,
     "lede": "Camiseta oversized da Brazilian Bayle, com estampa nas costas.",
-    "story": "Disponível em preto, cinza e off-white, do P ao XG.",
+    "story": "Disponível em preto, grafite e off-white, do P ao XG.",
     "art": "Techno Addict"
   },
   {
@@ -93,6 +126,16 @@
     "lede": "Camiseta oversized com estampa nas costas.",
     "story": "Lost in the Groove em volta de um sol de ondas verdes, com keep the music playing till sunrise embaixo. Para quem só sai da pista quando amanhece.",
     "art": "sol de ondas verdes com Lost in the Groove"
+  },
+  {
+    "id": "15-thay6-branca",
+    "slug": "camiseta-lost-in-the-groove-estampa-branca",
+    "name": "Lost in the Groove - Estampa branca",
+    "lede": "Camiseta oversized preta com estampa branca nas costas e assinatura dourada.",
+    "story": "Do P ao XG.",
+    "art": "Lost in the Groove em branco",
+    "noVideo": true,
+    "studioOnly": true
   },
   {
     "id": "16-thay9",
@@ -110,7 +153,8 @@
     "noVideo": true,
     "lede": "Camiseta oversized com estampa nas costas.",
     "story": "Sorry, I’m nonverbal right now em letras brancas com uma flor ilustrada no meio. Para aquela hora do after em que ninguém mais fala.",
-    "art": "flor ilustrada com a frase Sorry, I’m nonverbal right now"
+    "art": "flor ilustrada com a frase Sorry, I’m nonverbal right now",
+    "studioOnly": true
   },
   {
     "id": "18-thay2",
@@ -127,8 +171,9 @@
     "name": "Pica cor de rosa & Pantera cor de pau",
     "noVideo": true,
     "lede": "Camiseta oversized Brazilian Bayle com estampa nas costas.",
-    "story": "Disponível em preto, cinza e off-white, do P ao XG.",
-    "art": "Personagens rosa e vermelho com óculos escuros e assinatura Bayle"
+    "story": "Disponível em preto, grafite e off-white, do P ao XG.",
+    "art": "Personagens rosa e vermelho com óculos escuros e assinatura Bayle",
+    "studioOnly": true
   },
   {
     "id": "22-vintage-clube-john",

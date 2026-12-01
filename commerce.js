@@ -3,9 +3,12 @@
  'use strict';
  const API='https://bereyocdqacudfvazdpa.supabase.co/functions/v1/brb-checkout';
  const CART='brb-cart-v1', ORDER='brb-checkout-order-v1', QUOTE='brb-quote-v1';
- const colors={preta:'Preta','off-white':'Off-white',cinza:'Cinza'};
+ const colors={preta:'Preta','off-white':'Off-white',cinza:'Grafite'};
  const croppedPhotos={'20-cropped-sorry':'sorry-i-only-date-djs','21-cropped-techno':'girls-just-wanna-have-techno','23-cropped-afterparty':'professional-afterparty-princess'};
- const variantPhoto=(id,color)=>croppedPhotos[id]?'/assets/shop/cropped/'+croppedPhotos[id]+'-'+color+(id==='21-cropped-techno'?'-v2':'')+'.webp':'/assets/shop/bayle/'+id+(color==='cinza'||color==='off-white'?'-'+color:(["11-thay5","12-thay8","14-thay3","15-thay6","16-thay9","17-thay1","18-thay2"].includes(id)?'-alpha-v2':''))+'-costas.webp'+(id==='08-grafite' && color==='off-white' ? '?v=grafite-ink-v3' : color!=='cinza' && ['03-vintage-culture','08-grafite','09-nem-bateu'].includes(id) ? '?v=mockups-v2' : '');
+ const thay8Photos={'12-thay8':'see-u-on-the-dance-floor-oversized-homem-preta.webp','12-thay8-preta-branca':'see-u-on-the-dance-floor-preta-estampa-branca.webp','12-thay8-off-white-preta':'see-u-on-the-dance-floor-off-white-estampa-preta.webp','12-thay8-grafite-branca':'see-u-on-the-dance-floor-grafite-estampa-branca-v2.webp'};
+ const fixedColors={'16-thay9-branca':'preta','12-thay8':'preta','12-thay8-preta-branca':'preta','12-thay8-off-white-preta':'off-white','12-thay8-grafite-branca':'cinza','15-thay6-branca':'preta'};
+ const variantPhoto=(id,color)=>id==='19-pica-pantera'?'/assets/shop/estudio-hotprint/pica-pantera-'+(color==='preta'?'oversized-homem-preta':color==='cinza'?'grafite-v2':'off-white-v2')+'.webp':id==='17-thay1'&&color==='cinza'?'/assets/shop/estudio-hotprint/nonverbal-grafite-v2.webp':id==='17-thay1'?'/assets/shop/estudio-hotprint/sorry-im-nonverbal-right-now-oversized-homem-'+color+'.webp':id==="16-thay9-branca"?"/assets/shop/bayle/16-thay9-preta-branca-v1.webp":id==='16-thay9'&&color==='preta'?'/assets/shop/bayle/16-thay9-preta-costas-v3.webp':id==='16-thay9'&&color==='cinza'?'/assets/shop/bayle/16-thay9-grafite-costas-v2.webp':id==='13-papagaio-neon'&&color!=='cinza'?'/assets/shop/bayle/13-papagaio-neon'+(color==='off-white'?'-off-white':'')+'-costas.webp?v=parrot-v2':id==='13-papagaio-neon'&&color==='cinza'?'/assets/shop/bayle/13-papagaio-neon-cinza-costas.webp?v=c22817592c':thay8Photos[id]?'/assets/shop/estudio-hotprint/'+thay8Photos[id]:id==="07-keep-following"&&color==="preta"?"/assets/shop/estudio-hotprint/keep-following-preta-centralizada-v2.webp":id==="15-thay6-branca"?"/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca-v3.webp":id==='15-thay6'&&color==='off-white'?'/assets/shop/estudio-hotprint/lost-in-the-groove-off-white-preta-v3.webp':id==='15-thay6'&&color==='cinza'?'/assets/shop/estudio-hotprint/lost-in-the-groove-grafite-branca-v3.webp':id==='15-thay6'&&color==='preta'?'/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v3.webp':croppedPhotos[id]?'/assets/shop/cropped/'+croppedPhotos[id]+'-'+color+'-v3'+'.webp':'/assets/shop/bayle/'+id+(color==='cinza'||color==='off-white'?'-'+color:(["11-thay5","12-thay8","14-thay3","15-thay6","16-thay9","17-thay1","18-thay2"].includes(id)?'-alpha-v2':''))+'-costas.webp'+(id==='08-grafite' && color==='off-white' ? '?v=grafite-ink-v3' : color!=='cinza' && ['03-vintage-culture','08-grafite','09-nem-bateu'].includes(id) ? '?v=mockups-v2' : '');
+ const colorsForProduct=id=>croppedPhotos[id]?['preta','off-white']:fixedColors[id]?[fixedColors[id]]:Object.keys(colors);
  const money=value=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value/100);
  const el=id=>document.getElementById(id);
  /* Promoções ligadas (o build preenche a lista a partir de src/data/vitrine.json, campo "ativo").
@@ -72,7 +75,7 @@
    form.className='commerce-fields';
    form.dataset.variantIndex=String(index);
    for(const [name,label,values,selected] of [
-    ['color','Cor',Object.keys(colors),item.color??'preta'],['size','Tamanho',p.sizes,item.size],
+    ['color','Cor',colorsForProduct(item.id),item.color??fixedColors[item.id]??'preta'],['size','Tamanho',p.sizes,item.size],
    ]){
     const field=document.createElement('label'),select=document.createElement('select');
     field.textContent=label;select.name=name;
@@ -93,13 +96,16 @@
  /* Página de produto (/loja/<slug>): cor, tamanho, compra, frete pelo CEP e barra fixa no celular. */
  const pdp=el('pdp');
  if(pdp){
-  const id=pdp.dataset.product,name=pdp.dataset.name,form=el('pdpForm'),error=el('pdpError'),back=el('pdpBack');
+  let id=pdp.dataset.product,name=pdp.dataset.name;
+  const form=el('pdpForm'),error=el('pdpError'),back=el('pdpBack');
   const buyButtons=[...form.querySelectorAll('button[type=submit]'),el('pdpBarBuy')];
-  const selected=()=>({color:form.elements.color.value||'preta',size:form.elements.size.value||''});
-  const syncUrl=()=>{const {color,size}=selected(),url=new URL(location.href);url.searchParams.set('cor',color);size?url.searchParams.set('tamanho',size):url.searchParams.delete('tamanho');history.replaceState(history.state,'',url);};
+  const selected=()=>({color:form.querySelector('[name=variant]:checked')?.dataset.color || form.elements.color?.value || 'preta',size:form.elements.size.value||''});
+  const syncUrl=()=>{const {color,size}=selected(),url=new URL(location.href);if(form.elements.variant){url.searchParams.set('variante',form.elements.variant.value);url.searchParams.delete('cor');}else url.searchParams.set('cor',color);size?url.searchParams.set('tamanho',size):url.searchParams.delete('tamanho');history.replaceState(history.state,'',url);};
   const showColor=()=>{
    const {color}=selected();
-   el('pdpColorName').value=colors[color];
+   const variant=form.querySelector('[name=variant]:checked');
+   if(variant){id=variant.dataset.productId;name=(id.startsWith('15-thay6')?'Lost in the Groove':id.startsWith('16-thay9')?'I Want Your Soul':'See U on the Dance Floor')+' · '+variant.parentElement.textContent.trim();}
+   if(el('pdpColorName'))el('pdpColorName').value=colors[color];
    back.src=variantPhoto(id,color);
    back.alt='Camiseta '+name+' '+colors[color].toLowerCase()+', vista de costas';
    pdp.dataset.galleryColor=color;
@@ -107,10 +113,13 @@
    if(color!=='preta') video?.pause();
   };
   const params=new URLSearchParams(location.search);
-  if(Object.hasOwn(colors,params.get('cor')))form.elements.color.value=params.get('cor');
+  const requestedColor=[...form.querySelectorAll('input[name=color]')].find(input=>input.value===params.get('cor'));
+  const requestedVariant=[...form.querySelectorAll('[name=variant]')].find(input=>input.value===params.get('variante') || (!params.has('variante') && input.dataset.color===params.get('cor')));
+  if(requestedVariant)requestedVariant.checked=true;
+  if(requestedColor)requestedColor.checked=true;
   if(['P','M','G','GG','XG'].includes(params.get('tamanho')))form.elements.size.value=params.get('tamanho');
   showColor();
-  form.addEventListener('change',event=>{error.textContent='';if(event.target.name==='color'){showColor();el('pdpSlides').scrollTo({left:0,behavior:'smooth'});}syncUrl();});
+  form.addEventListener('change',event=>{error.textContent='';if(['color','variant'].includes(event.target.name)){showColor();el('pdpSlides').scrollTo({left:0,behavior:'smooth'});}syncUrl();});
   const askSize=()=>{error.textContent='Escolha um tamanho para continuar.';const first=form.querySelector('input[name=size]');first.closest('fieldset').scrollIntoView({behavior:'smooth',block:'center'});first.focus({preventScroll:true});};
   form.addEventListener('submit',event=>{
    event.preventDefault();
@@ -178,6 +187,7 @@
    const p=products.find(product=>product.id===productId&&product.active!==false);
    if(!variantForm||!p){variantForm&&(variantForm.hidden=true);return;}
    selectedProduct=p;
+   variantForm.elements.color.replaceChildren(...colorsForProduct(p.id).map(color=>new Option(croppedPhotos[p.id]&&color==='off-white'?'Branca':colors[color],color)));
    el('variantName').textContent=p.name;
    const sizeSelect=variantForm.elements.size,current=sizeSelect.value;
    sizeSelect.replaceChildren(new Option('Selecione',''),...p.sizes.map(size=>new Option(size,size)));

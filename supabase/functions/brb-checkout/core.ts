@@ -8,8 +8,10 @@ export function priceCart(items: any[], products: any[], shipping: number) {
   const product = products.find(p => p.id === item.id);
   if (!product || !product.active || !Number.isSafeInteger(product.price_cents) || product.price_cents <= 0) throw new InputError('Esta peça ainda não está disponível para compra.', 409);
   if (!product.sizes.includes(item.size) || !Number.isInteger(item.quantity) || item.quantity < 1 || item.quantity > 5) throw new InputError('Tamanho ou quantidade inválidos.');
-  const color = item.color ?? 'preta';
-  if (!['preta','off-white','cinza'].includes(color)) throw new InputError('Cor inválida.');
+  const fixedColors: Record<string,string> = {'16-thay9-branca':'preta','12-thay8':'preta','12-thay8-preta-branca':'preta','12-thay8-off-white-preta':'off-white','12-thay8-grafite-branca':'cinza','15-thay6-branca':'preta'};
+  const color = item.color ?? fixedColors[product.id] ?? 'preta';
+  if (!['preta','off-white','cinza'].includes(color) || (fixedColors[product.id] && color !== fixedColors[product.id])) throw new InputError('Cor inválida.');
+  if (['20-cropped-sorry','21-cropped-techno','23-cropped-afterparty'].includes(product.id) && color === 'cinza') throw new InputError('Este cropped está disponível apenas em preto e branco.');
   const key = item.id + ':' + item.size + ':' + color; if (seen.has(key)) throw new InputError('Item repetido.'); seen.add(key);
   count += item.quantity; subtotal += product.price_cents * item.quantity;
   return {id: product.id, name: product.name, size: item.size, color, quantity: item.quantity, unit_cents: product.price_cents};

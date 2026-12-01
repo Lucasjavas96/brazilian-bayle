@@ -3,7 +3,12 @@
    <!--VITRINE_PRODUTOS--> e <!--VITRINE_LINEUP--> são trocados por este conteúdo no build. */
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const IMG = "/assets/shop/estudio-hotprint/";
-const photo = (p, who, color) => `${IMG}${p.foto}-${p.tipo}-${who}-${color}.webp`;
+const photo = (p, who, color) => {
+  const own = p.fotos?.[color];
+  return own && (who !== "mulher" || p.tipo === "cropped") ? `/assets/shop/${own}.webp` : `${IMG}${p.foto}-${p.tipo}-${who}-${color}.webp`;
+};
+const CORES = { preta: ["Preta", "#0b0b0b"], "off-white": ["Off-white", "#ece6d8"], cinza: ["Grafite", "#4a4a48"], branca: ["Branca", "#ffffff"] };
+const cores = p => p.cores || (p.tipo === "cropped" ? ["preta", "branca"] : ["preta", "off-white", "cinza"]);
 const TIPO = { oversized: "Camiseta oversized", cropped: "Cropped" };
 const SIZES = { oversized: ["P", "M", "G", "GG", "XG"], cropped: ["P", "M", "G", "GG"] };
 
@@ -48,7 +53,7 @@ function produtos(data) {
     const fem = p.categorias.includes("feminino") && p.tipo !== "cropped" ? ` data-fem="${photo(p, "mulher", "preta")}" data-fem-alt="${photo(p, "mulher", "off-white")}"` : "";
     const sizes = SIZES[p.tipo].map(s => `<button type="button" data-size="${s}" aria-pressed="false">${s}</button>`).join("");
     return `<article class="bbs-card" data-cat="${p.categorias.join(" ")} ${p.tipo}" data-id="${esc(p.id)}" data-tipo="${p.tipo}" data-price="${Number(String(p.preco).replace(",", ""))}" data-nome="${esc(p.nome)}" data-thumb="${photo(p, who, "preta")}"><a class="bbs-card-photo" href="/loja/${esc(p.slug)}"><img class="bbs-card-main" src="${photo(p, who, "preta")}" alt="${esc(p.nome)}, ${TIPO[p.tipo].toLowerCase()} preta, de costas" width="860" height="1142" loading="lazy"${fem}><img class="bbs-card-alt" src="${photo(p, who, "off-white")}" alt="" width="860" height="1142" loading="lazy"><span class="bbs-tag">${p.tipo === "cropped" ? "Cropped" : "Oversized"}</span></a>
-<div class="bbs-card-info"><h3><a href="/loja/${esc(p.slug)}">${esc(p.nome)}</a></h3><p class="bbs-card-type">${TIPO[p.tipo]}</p><div class="bbs-card-row"><p class="bbs-price">R$ ${esc(p.preco)}</p><p class="bbs-colors" aria-label="Cores: preta, off-white e cinza"><i style="--c:#0b0b0b"></i><i style="--c:#ece6d8"></i><i style="--c:#8a8a86"></i></p></div><div class="bbs-sizes" role="group" aria-label="Tamanho de ${esc(p.nome)}, cor preta">${sizes}</div><a class="bbs-buy" href="/loja/${esc(p.slug)}" aria-label="Comprar ${esc(p.nome)}">Comprar</a></div></article>`;
+<div class="bbs-card-info"><h3><a href="/loja/${esc(p.slug)}">${esc(p.nome)}</a></h3><p class="bbs-card-type">${TIPO[p.tipo]}</p><div class="bbs-card-row"><p class="bbs-price">R$ ${esc(p.preco)}</p><p class="bbs-colors" aria-label="Cores: ${cores(p).map(c => CORES[c][0].toLowerCase()).join(", ")}">${cores(p).map(c => `<i style="--c:${CORES[c][1]}"></i>`).join("")}</p></div><div class="bbs-sizes" role="group" aria-label="Tamanho de ${esc(p.nome)}, cor preta">${sizes}</div><a class="bbs-buy" href="/loja/${esc(p.slug)}" aria-label="Comprar ${esc(p.nome)}">Comprar</a></div></article>`;
   }).join("");
 }
 
