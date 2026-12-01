@@ -548,7 +548,7 @@ $$(".slides").forEach(box => {
 /* Entradas coordenadas: cada bloco e sua legenda seguem a ordem da seção. */
 (() => {
   if (reduced || document.body.classList.contains('page-conta') || document.body.classList.contains('is-funnel') || !('IntersectionObserver' in window)) return; // sacola e checkout: conteúdo de compra aparece já pronto
-  const headings = [...document.querySelectorAll('main h1, main h2, main h3, .foot-title')].filter(heading => !heading.closest('dialog'));
+  const headings = [...document.querySelectorAll('main h1, main h2, main h3, .foot-title')].filter(heading => !heading.closest('dialog, .bbs')); // loja: vitrine aparece pronta, sem animação palavra por palavra
   headings.forEach(heading => {
     const walker = document.createTreeWalker(heading, NodeFilter.SHOW_TEXT);
     const nodes = []; while (walker.nextNode()) nodes.push(walker.currentNode);
@@ -569,7 +569,7 @@ $$(".slides").forEach(box => {
   const blocks = '.event, .board-stage, .vote-card, .plan, .apply-form, .rev, .drop-form, .how li, .memory-arc, .club-identity, .shop-product';
   const selector = `${blocks}, main h1, main h2, main h3, main p, main figcaption, main .cta-row, main .btn, main .link-arrow, main .manifesto-link, .foot-title`;
   const items = [...document.querySelectorAll(selector)].filter(el =>
-    !el.closest('[aria-hidden="true"], .gal-stage, .gal-track, .vote-panel, dialog') &&
+    !el.closest('[aria-hidden="true"], .gal-stage, .gal-track, .vote-panel, dialog, .bbs') &&
     !el.parentElement.closest(blocks) &&
     !(el.matches('.btn') && el.closest('.cta-row'))
   );

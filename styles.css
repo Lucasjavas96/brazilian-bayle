@@ -4013,3 +4013,104 @@ a.ticket-card:hover{border-color:#c9a45c88}
 @media(max-width:1100px){.wk-grid.wk-n3{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){.wk-grid.wk-n3{grid-template-columns:1fr}}
 .wk-grid.wk-n3 .wk-body h3{font-size:clamp(22px,2.3vw,32px);overflow-wrap:anywhere;hyphens:auto}
+
+/* ===== Loja (vitrine nova, 12/2026): preto, amarelo e frase da camisa como flyer ===== */
+.page-loja .bbs{--k:#0a0a0a;--k2:#151515;--line:#2c2c2c;--y:#FFD400;--g:#009C3B;--p:#f6f4ef;--mute:#a3a09a;background:var(--k);color:var(--p);font-family:"Inter Tight",Arial,sans-serif;min-height:100vh}
+.bbs a{color:inherit;text-decoration:none}
+.bbs :focus-visible{outline:2px solid var(--y);outline-offset:3px}
+.bbs-nav{position:sticky;top:0;z-index:30;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:14px clamp(16px,3vw,40px);background:color-mix(in srgb,var(--k) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.bbs-logo img{height:48px;width:auto;display:block}
+.bbs-nav nav{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-weight:600;font-size:15px}
+.bbs-nav nav a,.bbs-nav .commerce-help{color:var(--p);background:none;border:0;font:inherit;cursor:pointer;padding:6px 0;border-bottom:2px solid transparent}
+.bbs-nav nav a[aria-current]{border-color:var(--y)}
+.bbs-nav nav a:hover,.bbs-nav .commerce-help:hover{color:var(--y)}
+.bbs-nav .bbs-bag{color:var(--y)}
+
+/* destaques */
+.bbs-hero{position:relative;margin:clamp(14px,2vw,24px) clamp(16px,3vw,40px) 0}
+.bbs-track{display:grid}
+.bbs-slide{grid-area:1/1;position:relative;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);height:clamp(460px,40vw,600px);overflow:hidden;border-radius:4px;background:var(--k2) radial-gradient(color-mix(in srgb,var(--y) 16%,transparent) 1.2px,transparent 1.3px) 0 0/7px 7px;opacity:0;visibility:hidden;transition:opacity .6s ease,visibility 0s .6s}
+.bbs-slide.is-on{opacity:1;visibility:visible;transition:opacity .6s ease}
+.bbs-slide-photo,.bbs-promo-photos{position:relative;grid-column:2;grid-row:1;overflow:hidden;isolation:isolate}
+.bbs-slide-photo img,.bbs-promo-photos img{width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:grayscale(1) contrast(1.35);display:block}
+.bbs-slide-photo::after,.bbs-promo-photos::after{content:"";position:absolute;inset:0;background:var(--y);mix-blend-mode:multiply;pointer-events:none}
+.bbs-slide-photo::before,.bbs-promo-photos::before{content:"";position:absolute;inset:0;z-index:1;background:radial-gradient(rgba(10,10,10,.42) 1.3px,transparent 1.5px) 0 0/6px 6px;pointer-events:none}
+.bbs-slide.is-on .bbs-slide-photo img{animation:bbs-zoom 7s ease-out both}
+@keyframes bbs-zoom{from{transform:scale(1.07)}to{transform:scale(1)}}
+.bbs-promo-photos{display:flex}.bbs-promo-photos img{flex:1;min-width:0}
+.bbs-slide-text{grid-column:1;grid-row:1;position:relative;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;gap:18px;padding:clamp(24px,3.4vw,48px)}
+.bbs-kicker{font:500 12px/1.4 "JetBrains Mono",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--y)}
+.bbs-phrase{display:grid;font:800 clamp(48px,5.6vw,92px)/.9 Syne,sans-serif;letter-spacing:-.03em;text-transform:uppercase;margin-bottom:auto;order:-1;text-wrap:balance}
+.bbs-phrase span{grid-area:1/1;position:relative}.bbs-phrase span+span{z-index:1}.bbs-phrase span:first-child{color:var(--g);transform:translate(.07em,.055em)}.bbs-phrase span+span{color:var(--y)}
+.bbs-big{font:800 clamp(72px,10vw,170px)/.85 Syne,sans-serif;letter-spacing:-.04em;color:var(--y);text-shadow:.04em .03em 0 var(--g);order:-1;margin-bottom:auto}
+.bbs-big small{display:block;margin-top:.25em;font-size:.3em;letter-spacing:0;color:var(--p);text-shadow:none;text-transform:uppercase}
+.bbs-btn,.bbs-buy{display:inline-flex;align-items:center;justify-content:center;background:var(--y);color:var(--k)!important;font:700 16px "Inter Tight",sans-serif;padding:16px 28px;border-radius:999px;box-shadow:5px 4px 0 var(--g);transition:transform .15s ease,box-shadow .15s ease;align-self:flex-start}
+.bbs-btn:hover,.bbs-buy:hover{transform:translate(2px,2px);box-shadow:3px 2px 0 var(--g)}
+.bbs-note{font:500 12px "JetBrains Mono",monospace;color:var(--mute);letter-spacing:.06em;text-transform:uppercase}
+.bbs-seal{position:absolute;z-index:3;right:28px;top:28px;width:140px;height:140px;border-radius:50%;background:var(--g);color:var(--y);display:grid;place-items:center;text-align:center;padding:18px;font:800 19px/1 Syne,sans-serif;text-transform:uppercase;transform:rotate(-10deg)}
+.bbs-dots{position:absolute;z-index:4;right:16px;bottom:16px;display:flex;gap:4px;padding:4px 8px;border-radius:999px;background:rgba(10,10,10,.72)}
+.bbs-dots button{width:30px;height:24px;border:0;background:none;cursor:pointer;padding:0;position:relative}
+.bbs-dots button::after{content:"";position:absolute;left:0;right:0;top:50%;height:4px;margin-top:-2px;background:color-mix(in srgb,var(--p) 40%,transparent)}
+.bbs-dots button[aria-current]::after{background:var(--y)}
+
+/* grade */
+.bbs-shop{padding:clamp(28px,4vw,48px) clamp(16px,3vw,40px) clamp(48px,6vw,80px);scroll-margin-top:80px}
+.bbs-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:24px}
+.bbs-tabs{display:flex;gap:10px;overflow-x:auto;scrollbar-width:none}
+.bbs-tabs button{flex:none;border:1px solid var(--line);background:none;color:var(--p);font:600 15px "Inter Tight",sans-serif;padding:11px 20px;border-radius:999px;cursor:pointer}
+.bbs-tabs button:hover{border-color:var(--y)}
+.bbs-tabs button[aria-pressed="true"]{background:var(--y);color:var(--k);border-color:var(--y)}
+.bbs-count{font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+.bbs-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(32px,4vw,52px) clamp(12px,1.8vw,24px)}
+.bbs-card[hidden]{display:none}
+.bbs-card-photo{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;border-radius:3px;background:#d9d1c7}
+.bbs-card-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .35s ease,transform .6s cubic-bezier(.22,.61,.36,1)}
+.bbs-card-alt{opacity:0}
+.bbs-card-photo:hover .bbs-card-alt,.bbs-card-photo:focus-visible .bbs-card-alt{opacity:1}
+.bbs-card-photo:hover img{transform:scale(1.035)}
+.bbs-tag{position:absolute;left:10px;top:10px;background:var(--k);color:var(--y);font:700 11px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;padding:6px 9px;border-radius:2px}
+.bbs-card{display:flex;flex-direction:column}.bbs-card-info{flex:1;padding-top:14px;display:flex;flex-direction:column;gap:4px}
+.bbs-card-info h3{font:700 18px/1.15 Syne,sans-serif;letter-spacing:-.01em}
+.bbs-card-info h3 a:hover{color:var(--y)}
+.bbs-card-type{font-size:14px;color:var(--mute)}
+.bbs-card-row{display:flex;justify-content:space-between;align-items:center;margin:6px 0 12px}
+.bbs-price{font-weight:700;font-size:17px;color:var(--y)}
+.bbs-colors{display:flex;gap:6px}.bbs-colors i{width:14px;height:14px;border-radius:50%;background:var(--c);border:1px solid #5a5a5a}
+.bbs-buy{margin-top:auto;align-self:stretch;padding:13px;font-size:15px;box-shadow:4px 3px 0 var(--g)}
+
+.bbs-trust{list-style:none;margin:0;padding:clamp(28px,4vw,44px) clamp(16px,3vw,40px);display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.bbs-trust li{font-size:14px;color:var(--mute);line-height:1.45}
+.bbs-trust b{display:block;color:var(--y);font:700 16px Syne,sans-serif;margin-bottom:4px}
+.page-loja .bbs .shop-newsletter{background:var(--k);color:var(--p);border:0}
+.page-loja .bbs .shop-newsletter h2{color:var(--p)}.page-loja .bbs .shop-newsletter h2 em{color:var(--y)}
+.page-loja .bbs .shop-newsletter p{color:var(--mute)}
+
+@media (max-width:1000px){.bbs-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.bbs-trust{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){
+  .bbs-logo img{height:38px}.bbs-nav nav{gap:14px;font-size:14px}.bbs-nav nav a:first-child{display:none}
+  .bbs-slide{grid-template-columns:1fr;height:min(140vw,600px)}
+  .bbs-slide-photo,.bbs-promo-photos{grid-column:1}
+  .bbs-slide-text{grid-column:1;justify-content:flex-end;gap:12px;padding:20px;background:linear-gradient(180deg,transparent 38%,rgba(10,10,10,.94) 72%)}
+  .bbs-phrase{order:0;margin:0;font-size:clamp(26px,8vw,34px);line-height:1;letter-spacing:-.01em}
+  .bbs-phrase span:first-child{display:none}.bbs-phrase span+span{color:var(--p)}
+  .bbs-big{order:0;margin:0;font-size:clamp(56px,20vw,84px)}.bbs-big small{font-size:.34em}
+  .bbs-note{display:none}.bbs-seal{width:96px;height:96px;font-size:13px;padding:10px;right:14px;top:14px}
+  .bbs-dots{top:14px;bottom:auto;right:14px}
+  .bbs-promo-photos img:not(:first-child){display:none}
+  .bbs-bar{flex-direction:column;align-items:stretch}.bbs-count{display:none}
+  .bbs-tabs{margin-inline:-16px;padding-inline:16px}.bbs-tabs button{padding:9px 15px;font-size:14px}
+  .bbs-grid{grid-template-columns:1fr 1fr;gap:28px 12px}
+  .bbs-card-info h3{font-size:15px}.bbs-card-type{font-size:12px}.bbs-price{font-size:15px}.bbs-colors i{width:11px;height:11px}
+  .bbs-buy{padding:11px;font-size:14px}
+  .bbs-trust{grid-template-columns:1fr 1fr;gap:18px}
+}
+@media (prefers-reduced-motion:reduce){.bbs-slide,.bbs-card-photo img{transition:none}.bbs-slide.is-on .bbs-slide-photo img{animation:none}}
+
+/* Página de produto, sacola e checkout no mesmo preto e amarelo da vitrine */
+:is(.page-produto,.page-loja) :is(.commerce-nav,.commerce-shell,.pdp){--gold:#FFD400;--paper:#0a0a0a}
+:is(.page-produto,.page-loja) .commerce-primary{border-radius:999px;background:#FFD400;border-color:#FFD400;color:#0a0a0a;font:700 16px "Inter Tight",Arial,sans-serif;box-shadow:5px 4px 0 #009C3B;transition:transform .15s ease,box-shadow .15s ease}
+:is(.page-produto,.page-loja) .commerce-primary:not(:disabled):hover{transform:translate(2px,2px);box-shadow:3px 2px 0 #009C3B}
+.commerce-brand .commerce-logo{height:44px;width:auto;display:block}
+.pdp h1,.pdp-block h2,.pdp-more h2{font-family:Syne,Arial,sans-serif;font-weight:800;letter-spacing:-.02em}
+.pdp-price strong{color:#FFD400}
+@media(max-width:760px){.commerce-brand .commerce-logo{height:36px}}
