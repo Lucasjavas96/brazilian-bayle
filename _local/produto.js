@@ -47,7 +47,12 @@ function schema(p, SITE, url) {
 
 function body(p, all) {
   const others = all.filter(o => o.id !== p.id && (!o.variantGroup || o.id === "12-thay8") && o.id !== "15-thay6-branca");
-  const variants = p.id === "15-thay6" ? [
+  const variants = p.id === "16-thay9" ? [
+    {id:p.id, color:"preta", variantLabel:"Preta / Verde"},
+    {id:"16-thay9-branca", color:"preta", variantLabel:"Preta / Branca"},
+    {id:p.id, color:"off-white", variantLabel:"Off-white"},
+    {id:p.id, color:"cinza", variantLabel:"Grafite"},
+  ] : p.id === "15-thay6" ? [
     {id:p.id, color:"preta", variantLabel:"Preta / Verde"},
     {id:"15-thay6-branca", color:"preta", variantLabel:"Preta / Branca"},
     {id:p.id, color:"off-white", variantLabel:"Off-white / Preta"},
