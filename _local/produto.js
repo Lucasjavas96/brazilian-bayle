@@ -4,13 +4,19 @@
 const PRICE_CENTS = 14990;
 const SIZES = ["P", "M", "G", "GG", "XG"];
 const COLORS = [["preta", "Preta", "#0b0b0b"], ["off-white", "Off-white", "#ece6d8"], ["cinza", "Grafite", "#373739"]];
-const colorsFor = p => p.id === "15-thay6-branca" ? COLORS.slice(0, 1) : COLORS;
+const THAY8_VARIANTS = {
+  "12-thay8": { color: "preta", image: "see-u-on-the-dance-floor-oversized-homem-preta.webp" },
+  "12-thay8-preta-branca": { color: "preta", image: "see-u-on-the-dance-floor-preta-estampa-branca.webp" },
+  "12-thay8-off-white-preta": { color: "off-white", image: "see-u-on-the-dance-floor-off-white-estampa-preta.webp" },
+  "12-thay8-grafite-branca": { color: "cinza", image: "see-u-on-the-dance-floor-grafite-estampa-branca.webp" },
+};
+const colorsFor = p => THAY8_VARIANTS[p.id] ? COLORS.filter(([value]) => value === THAY8_VARIANTS[p.id].color) : p.id === "15-thay6-branca" ? COLORS.slice(0, 1) : COLORS;
 const MEASURES = [["P", "56,5", "72", "21"], ["M", "60", "77", "22"], ["G", "61", "77,5", "22,5"], ["GG", "65", "84", "23,5"], ["XG", "65,5", "88,5", "23,5"]];
 
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const money = c => "R$ " + (c / 100).toFixed(2).replace(".", ",");
-const shot = (id, kind) => id === "07-keep-following" && kind === "costas" ? "/assets/shop/estudio-hotprint/keep-following-preta-centralizada-v2.webp" : id === "15-thay6-branca" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca.webp" : id === "15-thay6" && kind === "costas" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v2.webp" : `/assets/shop/bayle/${id}-${kind}.webp`;
-const backPhoto = (id, color) => id === "15-thay6" && color === "cinza" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-grafite-branca-v2.webp" : color === "preta" ? shot(id, "costas") : `/assets/shop/bayle/${id}${color === "preta" ? "" : "-" + color}-costas.webp`;
+const shot = (id, kind) => THAY8_VARIANTS[id] ? `/assets/shop/estudio-hotprint/${THAY8_VARIANTS[id].image}` : id === "07-keep-following" && kind === "costas" ? "/assets/shop/estudio-hotprint/keep-following-preta-centralizada-v2.webp" : id === "15-thay6-branca" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca.webp" : id === "15-thay6" && kind === "costas" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v2.webp" : `/assets/shop/bayle/${id}-${kind}.webp`;
+const backPhoto = (id, color) => THAY8_VARIANTS[id] ? shot(id, "costas") : id === "15-thay6" && color === "cinza" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-grafite-branca-v2.webp" : color === "preta" ? shot(id, "costas") : `/assets/shop/bayle/${id}${color === "preta" ? "" : "-" + color}-costas.webp`;
 
 function schema(p, SITE, url) {
   const policy = { "@type": "MerchantReturnPolicy", "@id": `${SITE}/loja#devolucao`, applicableCountry: "BR", returnPolicyCategory: "https://schema.org/MerchantReturnFiniteReturnWindow", merchantReturnDays: 7, returnMethod: "https://schema.org/ReturnByMail" };
@@ -41,6 +47,8 @@ function schema(p, SITE, url) {
 
 function body(p, all) {
   const others = all.filter(o => o.id !== p.id);
+  const variants = p.variantGroup ? all.filter(o => o.variantGroup === p.variantGroup && o.id !== p.id) : [];
+  const primaryColor = colorsFor(p)[0][1];
   const colorInputs = colorsFor(p).map(([value, label, hex], i) =>
     `<label class="pdp-swatch"><input type="radio" name="color" value="${value}"${i ? "" : " checked"}><span style="--swatch:${hex}" aria-hidden="true"></span><b>${label}</b></label>`).join("");
   const sizeInputs = SIZES.map(s => `<label class="pdp-size"><input type="radio" name="size" value="${s}" required><span>${s}</span></label>`).join("");
@@ -50,7 +58,7 @@ function body(p, all) {
 <div class="pdp-top">
 <section class="pdp-gallery" aria-label="Fotos da camiseta ${esc(p.name)}">
 <ul class="pdp-slides" id="pdpSlides">
-<li class="pdp-slide pdp-slide-main"><img id="pdpBack" src="${shot(p.id, "costas")}" alt="Camiseta ${esc(p.name)} preta, vista de costas: ${esc(p.art)}" width="768" height="1024" fetchpriority="high"></li>
+<li class="pdp-slide pdp-slide-main"><img id="pdpBack" src="${shot(p.id, "costas")}" alt="Camiseta ${esc(p.name)} ${esc(primaryColor.toLowerCase())}, vista de costas: ${esc(p.art)}" width="768" height="1024" fetchpriority="high"></li>
 ${p.studioOnly ? "" : `<li class="pdp-slide"><img src="${shot(p.id, "frente")}" alt="Camiseta ${esc(p.name)} preta, vista de frente com o papagaio verde no peito" width="768" height="1024" loading="lazy"></li>`}
 ${p.noVideo ? "" : `<li class="pdp-slide"><video src="/assets/shop/bayle/andando/${p.id}-andando.mp4" poster="/assets/shop/bayle/andando/${p.id}-andando.webp" width="720" height="720" muted loop playsinline autoplay preload="none" aria-label="Vídeo da camiseta ${esc(p.name)} no corpo, girando"></video></li>`}
 ${p.studioOnly ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.id, "completo")}" alt="Camiseta ${esc(p.name)} preta, frente e costas lado a lado" width="1536" height="1024" loading="lazy"></li>`}
@@ -65,6 +73,7 @@ ${p.studioOnly ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.i
 <p class="pdp-price"><strong data-pdp-price>${money(PRICE_CENTS)}</strong><span>no Pix ou no cartão</span></p>
 <form id="pdpForm" class="pdp-form" novalidate>
 ${p.id === "15-thay6" ? `<p><a class="bayle-details" href="/loja/camiseta-lost-in-the-groove-estampa-branca">Ver camiseta preta com estampa branca</a></p>` : ""}
+${variants.length ? `<nav class="pdp-variant-links" aria-label="Outras combinações da estampa"><span>Outras combinações</span><div>${variants.map(v => `<a href="/loja/${v.slug}">${esc(v.variantLabel)}</a>`).join("")}</div></nav>` : ""}
 <fieldset class="pdp-colors"><legend>Cor: <output id="pdpColorName">Preta</output></legend><div>${colorInputs}</div></fieldset>
 <fieldset class="pdp-sizes" aria-describedby="pdpFit"><legend>Tamanho<a href="#medidas" class="pdp-guide-link">Tabela de medidas</a></legend><div>${sizeInputs}</div></fieldset>
 <p class="pdp-fit" id="pdpFit">Modelagem oversized: mais larga e mais comprida que a camiseta tradicional. No tamanho M, 60 cm de largura e 77 cm de comprimento.</p>
@@ -87,7 +96,7 @@ ${p.id === "15-thay6" ? `<p><a class="bayle-details" href="/loja/camiseta-lost-i
 </div>
 <div class="pdp-info">
 <section class="pdp-block" aria-labelledby="estampa"><h2 id="estampa">A estampa</h2><p>${esc(p.story)}</p></section>
-<section class="pdp-block" aria-labelledby="detalhes"><h2 id="detalhes">Detalhes da peça</h2><ul class="pdp-list"><li>Camiseta oversized, de ombro caído e corpo amplo</li><li>Estampa grande nas costas: ${esc(p.art)}</li><li>Papagaio verde da Brazilian Bayle no peito</li><li>Cores: preta, off-white e grafite</li><li>Tamanhos do P ao XG</li></ul></section>
+<section class="pdp-block" aria-labelledby="detalhes"><h2 id="detalhes">Detalhes da peça</h2><ul class="pdp-list"><li>Camiseta oversized, de ombro caído e corpo amplo</li><li>Estampa grande nas costas: ${esc(p.art)}</li><li>Papagaio verde da Brazilian Bayle no peito</li><li>Cor: ${colorsFor(p).map(([, label]) => esc(label)).join(", ")}</li><li>Tamanhos do P ao XG</li></ul></section>
 <section class="pdp-block" aria-labelledby="medidas-titulo" id="medidas"><h2 id="medidas-titulo">Tabela de medidas</h2><table class="pdp-table"><caption class="sr-only">Medidas da camiseta em centímetros</caption><thead><tr><th scope="col">Tamanho</th><th scope="col">Largura</th><th scope="col">Comprimento</th><th scope="col">Manga</th></tr></thead><tbody>${MEASURES.map(([s, w, l, m]) => `<tr><th scope="row">${s}</th><td>${w}</td><td>${l}</td><td>${m}</td></tr>`).join("")}</tbody></table><p class="pdp-note">Medidas da peça em centímetros. Para acertar, estenda uma camiseta sua sobre a mesa e compare a largura de axila a axila. Pode variar até 2 cm.</p></section>
 <section class="pdp-block" aria-labelledby="duvidas"><h2 id="duvidas">Dúvidas frequentes</h2>
 <details><summary>Qual tamanho escolher?</summary><p>A modelagem é oversized, então ela já veste larga. Compare a largura da tabela com uma camiseta que você gosta. Se quiser mais ajustada, escolha um tamanho abaixo do que você costuma usar.</p></details>

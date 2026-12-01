@@ -61,11 +61,53 @@
   {
     "id": "12-thay8",
     "slug": "camiseta-thay8",
-    "name": "Thay 08",
+    "name": "Thay 08 · Preta / Verde",
+    "variantGroup": "thay8",
+    "variantLabel": "Preta / Verde",
+    "studioOnly": true,
     "noVideo": true,
     "lede": "Camiseta oversized da Brazilian Bayle, com estampa nas costas.",
-    "story": "Disponível em preto, grafite e off-white, do P ao XG.",
-    "art": "Thay 08"
+    "story": "See You on the Dance Floor em verde sobre camiseta preta.",
+    "art": "See You on the Dance Floor em verde"
+  },
+  {
+    "id": "12-thay8-preta-branca",
+    "slug": "camiseta-thay8-preta-branca",
+    "name": "Thay 08 · Preta / Branca",
+    "variantGroup": "thay8",
+    "variantLabel": "Preta / Branca",
+    "fixedColor": "preta",
+    "studioOnly": true,
+    "noVideo": true,
+    "lede": "Camiseta oversized preta com estampa branca nas costas.",
+    "story": "See You on the Dance Floor em branco sobre camiseta preta.",
+    "art": "See You on the Dance Floor em branco"
+  },
+  {
+    "id": "12-thay8-off-white-preta",
+    "slug": "camiseta-thay8-off-white-preta",
+    "name": "Thay 08 · Off-white / Preta",
+    "variantGroup": "thay8",
+    "variantLabel": "Off-white / Preta",
+    "fixedColor": "off-white",
+    "studioOnly": true,
+    "noVideo": true,
+    "lede": "Camiseta oversized off-white com estampa preta nas costas.",
+    "story": "See You on the Dance Floor em preto sobre camiseta off-white.",
+    "art": "See You on the Dance Floor em preto"
+  },
+  {
+    "id": "12-thay8-grafite-branca",
+    "slug": "camiseta-thay8-grafite-branca",
+    "name": "Thay 08 · Grafite / Branca",
+    "variantGroup": "thay8",
+    "variantLabel": "Grafite / Branca",
+    "fixedColor": "cinza",
+    "studioOnly": true,
+    "noVideo": true,
+    "lede": "Camiseta oversized grafite com estampa branca nas costas.",
+    "story": "See You on the Dance Floor em branco sobre camiseta grafite.",
+    "art": "See You on the Dance Floor em branco"
   },
   {
     "id": "13-papagaio-neon",
