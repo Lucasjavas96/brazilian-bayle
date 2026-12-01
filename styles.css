@@ -4201,7 +4201,7 @@ a.ticket-card:hover{border-color:#c9a45c88}
   .bbs-lineup-acts{font-size:clamp(20px,6.4vw,28px)}
 }
 
-@media (prefers-reduced-motion:reduce) and (max-width:700px){.bbs-offers-run>span>span,.bbs-offers-run>span>i{display:none}.bbs-offers-run>span{column-gap:0}.bbs-offers-run>span>b~b::before{content:"✦";color:var(--g);margin:0 10px}}
+@media (prefers-reduced-motion:reduce) and (max-width:700px){.bbs-offers-run>span>span,.bbs-offers-run>span>i{display:none}.bbs-offers-run>span{column-gap:0}.bbs-offers-run>span>b~b::before{content:"✦";color:var(--g);margin:0 10px}.bbs-offers-run{justify-content:flex-start;overflow-x:auto;scrollbar-width:none}.bbs-offers-run>span{flex-wrap:nowrap;white-space:nowrap}}
 @media (max-width:700px){.bbs-dots button[data-dot]{width:18px}}
 
 /* fotos dos banners de produto com a cor real da peça (Gab, 01/12: o duotone amarelo escondia o produto).
@@ -4258,8 +4258,9 @@ a.ticket-card:hover{border-color:#c9a45c88}
 @media (max-width:700px){
   .bbs-nav{padding-bottom:4px;row-gap:2px}
   .bbs-cat{font-size:13px}
-  .bbs-tiles{grid-template-columns:1fr 1fr}
-  .bbs-tile{min-height:190px}.bbs-tile-name{font-size:clamp(12px,3.6vw,15px)!important;letter-spacing:-.03em;overflow-wrap:anywhere}.bbs-tile{padding:14px}.bbs-tile-sub{font-size:10px}
-  .bbs-tile-soon{grid-column:1/-1;min-height:120px}
-  .bbs-tile-cta{font-size:12px;padding:8px 12px}
+  .bbs-tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding-top:10px}
+  .bbs-tile{min-height:104px;padding:10px;border-radius:6px;gap:2px}
+  .bbs-tile-name{font:800 14px/1 "Inter Tight",sans-serif!important;letter-spacing:.01em}
+  .bbs-tile-sub{font-size:9px;letter-spacing:.04em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bbs-tile-cta{display:none}
 }
