@@ -4270,3 +4270,11 @@ a.ticket-card:hover{border-color:#c9a45c88}
   .bbs-tile-cta{display:none}
 }
 .page-loja .outfit-shop .shop-product[data-name="techno addict"] .shop-photo .shop-photo-img{object-fit:cover;object-position:center}
+
+/* combinações da mesma estampa (See U, Lost, Soul): pílulas no lugar das bolinhas do navegador */
+.pdp-variant-links{display:flex;flex-wrap:wrap;gap:8px;border:0;padding:0;margin:6px 0 0}
+.pdp-variant-links label{position:relative;display:inline-flex;align-items:center;min-height:42px;padding:9px 16px;border:1px solid var(--line,#343434);border-radius:999px;font:600 14px "Inter Tight",sans-serif;cursor:pointer;transition:border-color .15s,background-color .15s,color .15s}
+.pdp-variant-links label:hover{border-color:var(--gold,#FFD400)}
+.pdp-variant-links input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
+.pdp-variant-links label:has(input:checked){background:var(--gold,#FFD400);border-color:var(--gold,#FFD400);color:#111}
+.pdp-variant-links label:has(input:focus-visible){outline:2px solid var(--gold,#FFD400);outline-offset:3px}

@@ -131,7 +131,7 @@
       "fotos": [
         "make-djs-mix-again-oversized-homem-preta",
         "the-last-romantic-oversized-homem-preta",
-        "i-want-your-soul-oversized-homem-preta"
+        "../bayle/13-papagaio-neon-costas"
       ],
       "curto": "3 oversized por R$ 349,90"
     },
@@ -177,7 +177,8 @@
       "fotos": {
         "preta": "estudio-hotprint/lost-in-the-groove-preta-verde-v3",
         "off-white": "estudio-hotprint/lost-in-the-groove-off-white-preta-v3"
-      }
+      },
+      "fem_nova": false
     },
     {
       "id": "12-thay8",
@@ -192,7 +193,8 @@
       "preco": "149,90",
       "fotos": {
         "off-white": "estudio-hotprint/see-u-on-the-dance-floor-off-white-estampa-preta"
-      }
+      },
+      "fem_nova": false
     },
     {
       "id": "18-thay2",
@@ -232,7 +234,8 @@
       "fotos": {
         "preta": "bayle/16-thay9-preta-costas-v3",
         "off-white": "bayle/16-thay9-grafite-costas-v2"
-      }
+      },
+      "fem_nova": false
     },
     {
       "id": "04-546-im-yours",
@@ -299,7 +302,8 @@
       "fotos": {
         "preta": "bayle/13-papagaio-neon-costas",
         "off-white": "bayle/13-papagaio-neon-off-white-costas"
-      }
+      },
+      "fem_nova": false
     },
     {
       "id": "08-grafite",
@@ -338,7 +342,8 @@
       "preco": "149,90",
       "fotos": {
         "off-white": "estudio-hotprint/pica-pantera-off-white-v2"
-      }
+      },
+      "fem_nova": false
     },
     {
       "id": "22-vintage-clube-john",
