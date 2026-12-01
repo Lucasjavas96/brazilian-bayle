@@ -8,7 +8,7 @@ const THAY8_VARIANTS = {
   "12-thay8": { color: "preta", image: "see-u-on-the-dance-floor-oversized-homem-preta.webp" },
   "12-thay8-preta-branca": { color: "preta", image: "see-u-on-the-dance-floor-preta-estampa-branca.webp" },
   "12-thay8-off-white-preta": { color: "off-white", image: "see-u-on-the-dance-floor-off-white-estampa-preta.webp" },
-  "12-thay8-grafite-branca": { color: "cinza", image: "see-u-on-the-dance-floor-grafite-estampa-branca.webp" },
+  "12-thay8-grafite-branca": { color: "cinza", image: "see-u-on-the-dance-floor-grafite-estampa-branca-v2.webp" },
 };
 const colorsFor = p => THAY8_VARIANTS[p.id] ? COLORS.filter(([value]) => value === THAY8_VARIANTS[p.id].color) : p.id === "15-thay6-branca" ? COLORS.slice(0, 1) : COLORS;
 const MEASURES = [["P", "56,5", "72", "21"], ["M", "60", "77", "22"], ["G", "61", "77,5", "22,5"], ["GG", "65", "84", "23,5"], ["XG", "65,5", "88,5", "23,5"]];
