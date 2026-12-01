@@ -85,13 +85,16 @@
  /* Página de produto (/loja/<slug>): cor, tamanho, compra, frete pelo CEP e barra fixa no celular. */
  const pdp=el('pdp');
  if(pdp){
-  const id=pdp.dataset.product,name=pdp.dataset.name,form=el('pdpForm'),error=el('pdpError'),back=el('pdpBack');
+  let id=pdp.dataset.product,name=pdp.dataset.name;
+  const form=el('pdpForm'),error=el('pdpError'),back=el('pdpBack');
   const buyButtons=[...form.querySelectorAll('button[type=submit]'),el('pdpBarBuy')];
-  const selected=()=>({color:form.elements.color.value||'preta',size:form.elements.size.value||''});
-  const syncUrl=()=>{const {color,size}=selected(),url=new URL(location.href);url.searchParams.set('cor',color);size?url.searchParams.set('tamanho',size):url.searchParams.delete('tamanho');history.replaceState(history.state,'',url);};
+  const selected=()=>({color:form.querySelector('[name=variant]:checked')?.dataset.color || form.elements.color?.value || 'preta',size:form.elements.size.value||''});
+  const syncUrl=()=>{const {color,size}=selected(),url=new URL(location.href);if(form.elements.variant){url.searchParams.set('variante',id);url.searchParams.delete('cor');}else url.searchParams.set('cor',color);size?url.searchParams.set('tamanho',size):url.searchParams.delete('tamanho');history.replaceState(history.state,'',url);};
   const showColor=()=>{
    const {color}=selected();
-   el('pdpColorName').value=colors[color];
+   const variant=form.querySelector('[name=variant]:checked');
+   if(variant){id=variant.value;name='Thay 08 · '+variant.parentElement.textContent.trim();}
+   if(el('pdpColorName'))el('pdpColorName').value=colors[color];
    back.src=variantPhoto(id,color);
    back.alt='Camiseta '+name+' '+colors[color].toLowerCase()+', vista de costas';
    pdp.dataset.galleryColor=color;
@@ -100,10 +103,12 @@
   };
   const params=new URLSearchParams(location.search);
   const requestedColor=[...form.querySelectorAll('input[name=color]')].find(input=>input.value===params.get('cor'));
+  const requestedVariant=[...form.querySelectorAll('[name=variant]')].find(input=>input.value===params.get('variante'));
+  if(requestedVariant)requestedVariant.checked=true;
   if(requestedColor)requestedColor.checked=true;
   if(['P','M','G','GG','XG'].includes(params.get('tamanho')))form.elements.size.value=params.get('tamanho');
   showColor();
-  form.addEventListener('change',event=>{error.textContent='';if(event.target.name==='color'){showColor();el('pdpSlides').scrollTo({left:0,behavior:'smooth'});}syncUrl();});
+  form.addEventListener('change',event=>{error.textContent='';if(['color','variant'].includes(event.target.name)){showColor();el('pdpSlides').scrollTo({left:0,behavior:'smooth'});}syncUrl();});
   const askSize=()=>{error.textContent='Escolha um tamanho para continuar.';const first=form.querySelector('input[name=size]');first.closest('fieldset').scrollIntoView({behavior:'smooth',block:'center'});first.focus({preventScroll:true});};
   form.addEventListener('submit',event=>{
    event.preventDefault();
