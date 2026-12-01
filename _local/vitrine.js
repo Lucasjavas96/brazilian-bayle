@@ -58,7 +58,36 @@ function lineup(data) {
   return `<section class="bbs-lineup" aria-labelledby="lineup-title"><p class="bbs-kicker">Line-up da pista</p><h2 id="lineup-title" class="bbs-lineup-title">Escolha pela <em>frase.</em></h2><ol class="bbs-lineup-acts">${acts}</ol><img class="bbs-lineup-peek" alt="" width="860" height="1142" hidden></section>`;
 }
 
+/* quantas peças entram num filtro como "feminino-oversized" (todas as palavras precisam bater) */
+const conta = (data, ver) => data.produtos.filter(p => ver.split("-").every(t => [...p.categorias, p.tipo].includes(t))).length;
+const verHref = ver => `/loja?ver=${encodeURIComponent(ver)}#vitrine`;
+
+/* menu do topo: Masculino / Feminino / Acessórios, cada um com as linhas que já têm foto */
+function menu(data) {
+  const cats = data.menu.map((c, i) => {
+    const slug = c.nome.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+    const itens = c.itens.map(it => `<li><a href="${verHref(it.ver)}" data-ver="${esc(it.ver)}"><img src="${IMG}${esc(it.foto)}.webp" alt="" width="860" height="1142" loading="lazy"><span>${esc(it.nome)}<small>${conta(data, it.ver)} peças</small></span></a></li>`).join("");
+    const todos = c.itens.length ? `<a class="bbs-menu-all" href="${verHref(slug)}" data-ver="${slug}">Ver tudo de ${esc(c.nome)} →</a>` : "";
+    const breve = c.em_breve && c.em_breve.length ? `<p class="bbs-menu-soon"><b>Em breve</b> ${c.em_breve.map(esc).join(" · ")}</p>` : "";
+    const vazio = c.itens.length ? "" : `<p class="bbs-menu-empty">Ainda não chegou. <a href="#dropForm">Avise-me no lançamento</a></p>`;
+    return `<li><button type="button" class="bbs-cat" aria-expanded="false" aria-controls="menu-${slug}">${esc(c.nome)}<i aria-hidden="true">▾</i></button><div class="bbs-menu-panel" id="menu-${slug}" hidden><ul class="bbs-menu-items">${itens}</ul>${vazio}${todos}${breve}</div></li>`;
+  }).join("");
+  return `<nav class="bbs-cats" aria-label="Categorias"><ul>${cats}</ul></nav>`;
+}
+
+/* banners de categoria logo abaixo do carrossel */
+function categorias(data) {
+  const tiles = data.menu.map(c => {
+    const slug = c.nome.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
+    if (!c.itens.length) return `<a class="bbs-tile bbs-tile-soon" href="#dropForm"><span class="bbs-tile-name">${esc(c.nome)}</span><span class="bbs-tile-sub">Em breve: ${c.em_breve.map(esc).join(", ").toLowerCase()}</span><span class="bbs-tile-cta">Avise-me</span></a>`;
+    return `<a class="bbs-tile" href="${verHref(slug)}" data-ver="${slug}"><img src="${IMG}${esc(c.foto)}.webp" alt="" width="860" height="1142" loading="lazy"><span class="bbs-tile-name">${esc(c.nome)}</span><span class="bbs-tile-sub">${c.itens.map(it => esc(it.nome)).join(" · ")}</span><span class="bbs-tile-cta">Ver ${conta(data, slug)} peças</span></a>`;
+  }).join("");
+  return `<section class="bbs-tiles" aria-label="Comprar por categoria">${tiles}</section>`;
+}
+
 module.exports = (body, data) => body
+  .replace("<!--VITRINE_MENU-->", () => menu(data))
+  .replace("<!--VITRINE_CATEGORIAS-->", () => categorias(data))
   .replace("<!--VITRINE_BANNERS-->", () => banners(data))
   .replace("<!--VITRINE_PRODUTOS-->", () => produtos(data))
   .replace("<!--VITRINE_LINEUP-->", () => lineup(data))

@@ -4087,7 +4087,7 @@ a.ticket-card:hover{border-color:#c9a45c88}
 
 @media (max-width:1000px){.bbs-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.bbs-trust{grid-template-columns:1fr 1fr}}
 @media (max-width:700px){
-  .bbs-logo img{height:38px}.bbs-nav nav{gap:14px;font-size:14px}.bbs-nav nav a:first-child{display:none}
+  .bbs-logo img{height:38px}.bbs-nav nav{gap:14px;font-size:14px}
   .bbs-slide{grid-template-columns:1fr;height:min(140vw,600px)}
   .bbs-slide-photo,.bbs-promo-photos{grid-column:1}
   .bbs-slide-text{grid-column:1;justify-content:flex-end;gap:12px;padding:20px;background:linear-gradient(180deg,transparent 38%,rgba(10,10,10,.94) 72%)}
@@ -4210,3 +4210,56 @@ a.ticket-card:hover{border-color:#c9a45c88}
 .bbs-slide-produto .bbs-slide-photo::after,.bbs-slide-produto .bbs-slide-photo::before{display:none}
 .bbs-slide-produto .bbs-slide-photo{box-shadow:inset 6px 0 0 var(--y)}
 @media (max-width:700px){.bbs-slide-produto .bbs-slide-photo{box-shadow:none}}
+
+/* menu de categorias no topo (Masculino / Feminino / Acessórios) e banners de categoria */
+.bbs-nav{flex-wrap:wrap}
+.bbs-cats{flex:1;display:flex;justify-content:center}
+.bbs-cats>ul{list-style:none;margin:0;padding:0;display:flex;gap:clamp(18px,3vw,40px)}
+.bbs-cats>ul>li{position:relative}
+.bbs-cat{background:none;border:0;border-radius:0;box-shadow:none;outline-offset:4px;color:var(--p);font:700 15px "Inter Tight",sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:10px 0;cursor:pointer;border-bottom:2px solid transparent}
+.bbs-cat::after,.bbs-cat::before{display:none!important}.bbs-cat i{font-style:normal;font-size:.8em;margin-left:6px;display:inline-block;transition:transform .2s}.bbs-cat[aria-expanded="true"] i{transform:rotate(180deg)}
+.bbs-cat:hover,.bbs-cat[aria-expanded="true"]{color:var(--y);border-color:var(--y)}
+.bbs-menu-panel{position:absolute;top:calc(100% + 12px);left:50%;transform:translateX(-50%);min-width:300px;padding:18px;background:#111;border:1px solid color-mix(in srgb,var(--y) 40%,transparent);border-radius:16px;box-shadow:0 24px 60px rgba(0,0,0,.6);z-index:40}
+.bbs-menu-panel::before{content:"";position:absolute;left:0;right:0;top:-14px;height:14px}
+.bbs-menu-items{list-style:none;margin:0;padding:0;display:flex;gap:12px}
+.bbs-menu-items a{display:block;width:150px;color:var(--p);text-decoration:none}
+.bbs-menu-items img{width:150px;height:190px;object-fit:cover;object-position:center 20%;border-radius:10px;display:block;transition:transform .2s}
+.bbs-menu-items a:hover img{transform:translateY(-3px)}
+.bbs-menu-items span{display:flex;justify-content:space-between;align-items:baseline;margin-top:8px;font:700 15px "Inter Tight",sans-serif}
+.bbs-menu-items small{font:500 11px "JetBrains Mono",monospace;color:var(--mute)}
+.bbs-menu-items a:hover span{color:var(--y)}
+.bbs-menu-all{display:block;margin-top:14px;color:var(--y);font:700 14px "Inter Tight",sans-serif;text-decoration:none}
+.bbs-menu-soon{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font:500 12px "JetBrains Mono",monospace;color:var(--mute);letter-spacing:.04em}
+.bbs-menu-soon b{color:var(--g);margin-right:6px;text-transform:uppercase}
+.bbs-menu-empty{font:600 15px "Inter Tight",sans-serif;color:var(--p)}.bbs-menu-empty a{color:var(--y)}
+.bbs-tools{display:flex;align-items:center;gap:clamp(14px,2.4vw,30px);font-weight:600;font-size:15px}
+.bbs-tools a,.bbs-tools .commerce-help{color:var(--p);background:none;border:0;font:inherit;cursor:pointer;padding:6px 0}
+.bbs-tools .bbs-bag{color:var(--y)}.bbs-tools .commerce-help:hover{color:var(--y)}
+
+.bbs-tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,18px);padding:clamp(14px,2vw,24px) clamp(16px,3vw,40px) 0}
+.bbs-tile{position:relative;display:flex;flex-direction:column;justify-content:flex-end;gap:4px;min-height:clamp(180px,18vw,260px);padding:clamp(16px,2vw,24px);border-radius:6px;overflow:hidden;text-decoration:none;color:var(--p);background:#151515;isolation:isolate}
+.bbs-tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%;z-index:-2;transition:transform .5s ease}
+.bbs-tile::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 30%,rgba(10,10,10,.82) 62%,rgba(10,10,10,.96))}
+.bbs-tile:hover img{transform:scale(1.04)}
+.bbs-tile-name{font:800 clamp(20px,2vw,30px)/1 Syne,sans-serif;text-transform:uppercase;letter-spacing:-.02em}
+.bbs-tile-sub{font:500 12px "JetBrains Mono",monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--y)}
+.bbs-tile-cta{margin-top:10px;align-self:flex-start;background:var(--y);color:var(--k);font:700 14px "Inter Tight",sans-serif;padding:10px 16px;border-radius:999px;box-shadow:3px 3px 0 var(--g)}
+.bbs-tile-soon{background:var(--g) radial-gradient(color-mix(in srgb,var(--y) 30%,transparent) 1.2px,transparent 1.3px) 0 0/8px 8px}
+.bbs-tile-soon::before{display:none}.bbs-tile-soon .bbs-tile-sub{color:var(--p)}
+
+@media (max-width:900px){
+  .bbs-cats{order:3;flex-basis:100%;justify-content:flex-start;margin:0 -4px}
+  .bbs-cats>ul{gap:22px}
+  .bbs-cats>ul>li{position:static}
+  .bbs-menu-panel{left:0;right:0;transform:none;top:100%;border-radius:0 0 16px 16px;min-width:0;max-height:calc(100vh - 120px);overflow:auto}
+  .bbs-menu-items{overflow-x:auto}
+  .bbs-menu-items a,.bbs-menu-items img{width:140px}.bbs-menu-items img{height:176px}
+}
+@media (max-width:700px){
+  .bbs-nav{padding-bottom:4px;row-gap:2px}
+  .bbs-cat{font-size:13px}
+  .bbs-tiles{grid-template-columns:1fr 1fr}
+  .bbs-tile{min-height:190px}.bbs-tile-name{font-size:clamp(12px,3.6vw,15px)!important;letter-spacing:-.03em;overflow-wrap:anywhere}.bbs-tile{padding:14px}.bbs-tile-sub{font-size:10px}
+  .bbs-tile-soon{grid-column:1/-1;min-height:120px}
+  .bbs-tile-cta{font-size:12px;padding:8px 12px}
+}

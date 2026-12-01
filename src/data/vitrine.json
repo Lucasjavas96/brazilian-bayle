@@ -1,4 +1,51 @@
 {
+  "menu": [
+    {
+      "nome": "Masculino",
+      "foto": "make-djs-mix-again-oversized-homem-preta",
+      "itens": [
+        {
+          "nome": "Oversized",
+          "ver": "masculino-oversized",
+          "foto": "track-id-unknown-resound-system-oversized-homem-preta"
+        }
+      ],
+      "em_breve": [
+        "Camisetas",
+        "Regatas"
+      ]
+    },
+    {
+      "nome": "Feminino",
+      "foto": "see-u-on-the-dance-floor-oversized-mulher-off-white",
+      "itens": [
+        {
+          "nome": "Oversized",
+          "ver": "feminino-oversized",
+          "foto": "lost-in-the-groove-oversized-mulher-preta"
+        },
+        {
+          "nome": "Cropped",
+          "ver": "cropped",
+          "foto": "sorry-i-only-date-djs-cropped-mulher-preta"
+        }
+      ],
+      "em_breve": [
+        "Biquínis",
+        "Camisetas"
+      ]
+    },
+    {
+      "nome": "Acessórios",
+      "foto": "",
+      "itens": [],
+      "em_breve": [
+        "Bonés",
+        "Óculos",
+        "Leques"
+      ]
+    }
+  ],
   "abertura": {
     "ativo": true,
     "kicker": "Preta · Off-white · Cinza",

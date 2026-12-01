@@ -26,12 +26,26 @@
 
   /* filtro */
   const cards=[...root.querySelectorAll('.bbs-card')],tabs=[...root.querySelectorAll('.bbs-tabs button')],count=root.querySelector('[data-count]');
-  const apply=f=>{let n=0;cards.forEach(c=>{const on=f==='todas'||c.dataset.cat.split(' ').includes(f);c.hidden=!on;if(on)n++;
+  const apply=f=>{let n=0;const want=f.split('-');cards.forEach(c=>{const have=c.dataset.cat.split(' ');const on=f==='todas'||want.every(t=>have.includes(t));c.hidden=!on;if(on)n++;
       const img=c.querySelector('.bbs-card-main'),alt=c.querySelector('.bbs-card-alt');
-      if(img.dataset.fem){img.dataset.homem??=img.src;alt.dataset.homem??=alt.src;const fem=f==='feminino';img.src=fem?img.dataset.fem:img.dataset.homem;alt.src=fem?img.dataset.femAlt:alt.dataset.homem}});
-    tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f)));if(count)count.textContent=n;root.dataset.filter=f};
+      if(img.dataset.fem){img.dataset.homem??=img.src;alt.dataset.homem??=alt.src;const fem=want.includes('feminino');img.src=fem?img.dataset.fem:img.dataset.homem;alt.src=fem?img.dataset.femAlt:alt.dataset.homem}});
+    tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f||(!tabs.some(t=>t.dataset.f===f)&&b.dataset.f===want[0]))));if(count)count.textContent=n;root.dataset.filter=f};
   tabs.forEach(b=>b.addEventListener('click',()=>{apply(b.dataset.f);const u=new URL(location);b.dataset.f==='todas'?u.searchParams.delete('ver'):u.searchParams.set('ver',b.dataset.f);history.replaceState(null,'',u)}));
   apply(new URLSearchParams(location.search).get('ver')||root.dataset.filter||'todas');
+
+  /* menu do topo: abre um painel por categoria; na /loja, os links filtram sem recarregar */
+  const catBtns=[...document.querySelectorAll('.bbs-cat')];
+  const closeAll=except=>catBtns.forEach(b=>{if(b===except)return;b.setAttribute('aria-expanded','false');document.getElementById(b.getAttribute('aria-controls')).hidden=true});
+  catBtns.forEach(b=>{const panel=document.getElementById(b.getAttribute('aria-controls'));
+    b.addEventListener('click',()=>{if(Date.now()-(+b.dataset.hoverAt||0)<700)return;const open=b.getAttribute('aria-expanded')!=='true';closeAll(b);b.setAttribute('aria-expanded',String(open));panel.hidden=!open});
+    if(matchMedia('(hover:hover) and (pointer:fine)').matches){const li=b.parentElement;let tm;
+      li.addEventListener('pointerenter',()=>{clearTimeout(tm);if(b.getAttribute('aria-expanded')!=='true')b.dataset.hoverAt=Date.now();closeAll(b);b.setAttribute('aria-expanded','true');panel.hidden=false});
+      li.addEventListener('pointerleave',()=>{tm=setTimeout(()=>{b.setAttribute('aria-expanded','false');panel.hidden=true},180)})}});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'){const open=catBtns.find(b=>b.getAttribute('aria-expanded')==='true');closeAll();open?.focus()}});
+  document.addEventListener('click',e=>{if(!e.target.closest('.bbs-cats'))closeAll()});
+  const onLoja=location.pathname.replace(/\/$/,'')==='/loja';
+  document.querySelectorAll('a[data-ver]').forEach(a=>a.addEventListener('click',e=>{if(!onLoja)return;e.preventDefault();closeAll();const f=a.dataset.ver;apply(f);
+    const u=new URL(location);u.searchParams.set('ver',f);u.hash='';history.replaceState(null,'',u);root.querySelector('#vitrine')?.scrollIntoView({behavior:reduce?'auto':'smooth'})}));
 
   /* sacola (mesmo formato do commerce.js) */
   const CART='brb-cart-v1';
