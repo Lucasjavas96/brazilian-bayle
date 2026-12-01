@@ -4203,3 +4203,10 @@ a.ticket-card:hover{border-color:#c9a45c88}
 
 @media (prefers-reduced-motion:reduce) and (max-width:700px){.bbs-offers-run>span>span,.bbs-offers-run>span>i{display:none}.bbs-offers-run>span{column-gap:0}.bbs-offers-run>span>b~b::before{content:"✦";color:var(--g);margin:0 10px}}
 @media (max-width:700px){.bbs-dots button[data-dot]{width:18px}}
+
+/* fotos dos banners de produto com a cor real da peça (Gab, 01/12: o duotone amarelo escondia o produto).
+   As promos continuam em amarelo. */
+.bbs-slide-produto .bbs-slide-photo img{filter:none;position:relative;z-index:-1}
+.bbs-slide-produto .bbs-slide-photo::after,.bbs-slide-produto .bbs-slide-photo::before{display:none}
+.bbs-slide-produto .bbs-slide-photo{box-shadow:inset 6px 0 0 var(--y)}
+@media (max-width:700px){.bbs-slide-produto .bbs-slide-photo{box-shadow:none}}
