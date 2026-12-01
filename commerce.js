@@ -5,7 +5,10 @@
  const CART='brb-cart-v1', ORDER='brb-checkout-order-v1', QUOTE='brb-quote-v1';
  const colors={preta:'Preta','off-white':'Off-white',cinza:'Grafite'};
  const croppedPhotos={'20-cropped-sorry':'sorry-i-only-date-djs','21-cropped-techno':'girls-just-wanna-have-techno','23-cropped-afterparty':'professional-afterparty-princess'};
- const variantPhoto=(id,color)=>id==="07-keep-following"&&color==="preta"?"/assets/shop/estudio-hotprint/keep-following-preta-centralizada-v2.webp":id==="15-thay6-branca"?"/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca.webp":id==='15-thay6'&&color==='cinza'?'/assets/shop/estudio-hotprint/lost-in-the-groove-grafite-branca-v2.webp':id==='15-thay6'&&color==='preta'?'/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v2.webp':croppedPhotos[id]?'/assets/shop/cropped/'+croppedPhotos[id]+'-'+color+(id==='21-cropped-techno'?'-v2':'')+'.webp':'/assets/shop/bayle/'+id+(color==='cinza'||color==='off-white'?'-'+color:(["11-thay5","12-thay8","14-thay3","15-thay6","16-thay9","17-thay1","18-thay2"].includes(id)?'-alpha-v2':''))+'-costas.webp'+(id==='08-grafite' && color==='off-white' ? '?v=grafite-ink-v3' : color!=='cinza' && ['03-vintage-culture','08-grafite','09-nem-bateu'].includes(id) ? '?v=mockups-v2' : '');
+ const thay8Photos={'12-thay8':'see-u-on-the-dance-floor-oversized-homem-preta.webp','12-thay8-preta-branca':'see-u-on-the-dance-floor-preta-estampa-branca.webp','12-thay8-off-white-preta':'see-u-on-the-dance-floor-off-white-estampa-preta.webp','12-thay8-grafite-branca':'see-u-on-the-dance-floor-grafite-estampa-branca.webp'};
+ const fixedColors={'12-thay8':'preta','12-thay8-preta-branca':'preta','12-thay8-off-white-preta':'off-white','12-thay8-grafite-branca':'cinza','15-thay6-branca':'preta'};
+ const variantPhoto=(id,color)=>thay8Photos[id]?'/assets/shop/estudio-hotprint/'+thay8Photos[id]:id==="07-keep-following"&&color==="preta"?"/assets/shop/estudio-hotprint/keep-following-preta-centralizada-v2.webp":id==="15-thay6-branca"?"/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca.webp":id==='15-thay6'&&color==='cinza'?'/assets/shop/estudio-hotprint/lost-in-the-groove-grafite-branca-v2.webp':id==='15-thay6'&&color==='preta'?'/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v2.webp':croppedPhotos[id]?'/assets/shop/cropped/'+croppedPhotos[id]+'-'+color+(id==='21-cropped-techno'?'-v2':'')+'.webp':'/assets/shop/bayle/'+id+(color==='cinza'||color==='off-white'?'-'+color:(["11-thay5","12-thay8","14-thay3","15-thay6","16-thay9","17-thay1","18-thay2"].includes(id)?'-alpha-v2':''))+'-costas.webp'+(id==='08-grafite' && color==='off-white' ? '?v=grafite-ink-v3' : color!=='cinza' && ['03-vintage-culture','08-grafite','09-nem-bateu'].includes(id) ? '?v=mockups-v2' : '');
+ const colorsForProduct=id=>fixedColors[id]?[fixedColors[id]]:Object.keys(colors);
  const money=value=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value/100);
  const el=id=>document.getElementById(id);
  /* Medidas da camiseta oversized (PR #11), exibidas na sacola e no checkout. */
@@ -61,7 +64,7 @@
    form.className='commerce-fields';
    form.dataset.variantIndex=String(index);
    for(const [name,label,values,selected] of [
-    ['color','Cor',item.id==='15-thay6-branca'?['preta']:Object.keys(colors),item.color??'preta'],['size','Tamanho',p.sizes,item.size],
+    ['color','Cor',colorsForProduct(item.id),item.color??fixedColors[item.id]??'preta'],['size','Tamanho',p.sizes,item.size],
    ]){
     const field=document.createElement('label'),select=document.createElement('select');
     field.textContent=label;select.name=name;

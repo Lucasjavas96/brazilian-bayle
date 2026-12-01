@@ -3423,6 +3423,11 @@ fieldset.commerce-fields legend+*{clear:both}
 .pdp-swatch b{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .pdp-swatch input:checked+span{outline-color:var(--gold)}
 .pdp-swatch input:focus-visible+span{outline-color:var(--ink)}
+.pdp-variant-links{margin:18px 0 4px;padding:14px 0;border-top:1px solid var(--line,#343434);border-bottom:1px solid var(--line,#343434)}
+.pdp-variant-links>span{display:block;margin-bottom:10px;color:var(--ink-soft);font-size:13px}
+.pdp-variant-links>div{display:flex;flex-wrap:wrap;gap:8px}
+.pdp-variant-links a{display:inline-flex;align-items:center;min-height:38px;padding:8px 13px;border:1px solid var(--gold);border-radius:999px;color:var(--ink);font-size:12px;text-decoration:none;transition:background-color .2s,border-color .2s,color .2s}
+.pdp-variant-links a:hover,.pdp-variant-links a:focus-visible{background:var(--gold);color:#111;border-color:var(--gold)}
 .pdp-sizes>div{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
 .pdp-size{position:relative}
 .pdp-size span{display:flex;align-items:center;justify-content:center;min-height:48px;border:1px solid var(--line);font:600 15px Syne,Arial,sans-serif;transition:border-color .15s,background-color .15s,color .15s}
