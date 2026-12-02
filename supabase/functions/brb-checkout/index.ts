@@ -2,7 +2,7 @@ import {reportPurchase} from './meta.ts';
 import {melhorEnvioConfig,quoteMelhorEnvio} from './melhor-envio.ts';
 import {InputError,UUID,priceCart,customerData,mpPayload,publicOrder,sha,validSignature} from './core.ts';
 const env=(key:string)=>Deno.env.get(key)||'';
-const origins=new Set(['https://brazilianbayle.com.br','https://www.brazilianbayle.com.br','https://brazilian-bayle.vercel.app']);
+const origins=new Set(['https://brazilianbayle.com.br','https://www.brazilianbayle.com.br','https://loja.brazilianbayle.com.br','https://brazilian-bayle.vercel.app']);
 const mode=()=>env('BRB_MP_MODE')==='production'?'production':'test';
 const token=()=>env(mode()==='test'?'BRB_MP_TEST_ACCESS_TOKEN':'BRB_MP_ACCESS_TOKEN');
 const publicKey=()=>env(mode()==='test'?'BRB_MP_TEST_PUBLIC_KEY':'BRB_MP_PUBLIC_KEY');
