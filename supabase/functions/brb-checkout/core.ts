@@ -17,7 +17,19 @@ export function priceCart(items: any[], products: any[], shipping: number) {
   return {id: product.id, name: product.name, size: item.size, color, quantity: item.quantity, unit_cents: product.price_cents};
  });
  if (count > 10 || subtotal > 1000000) throw new InputError('Limite da sacola excedido.');
- return {lines, subtotal_cents: subtotal, shipping_cents: cents(shipping), total_cents: subtotal + cents(shipping)};
+ const discount = promoDiscount(lines);
+ return {lines, subtotal_cents: subtotal, discount_cents: discount, shipping_cents: cents(shipping), total_cents: subtotal - discount + cents(shipping)};
+}
+/* Promoções da loja: só oversized, vale a que der mais desconto, sem somar.
+   Manter igual a promoFor em commerce.js e ao campo "ativo" de src/data/vitrine.json. */
+export const ACTIVE_PROMOS = ['segunda-50', 'tres-por-349'];
+export function promoDiscount(lines: {id: string, quantity: number, unit_cents: number}[], active = ACTIVE_PROMOS): number {
+ const prices: number[] = [];
+ for (const l of lines) if (!/cropped/.test(l.id)) for (let q = 0; q < l.quantity; q++) prices.push(l.unit_cents);
+ const n = prices.length, unit = prices[0] ?? 0; let best = 0;
+ if (active.includes('segunda-50')) best = Math.max(best, Math.floor(n / 2) * Math.round(unit / 2));
+ if (active.includes('tres-por-349')) best = Math.max(best, Math.floor(n / 3) * Math.max(0, 3 * unit - 34990));
+ return best;
 }
 export function customerData(value: any) {
  const text = (key: string, min: number, max: number) => { const v = String(value?.[key] || '').trim(); if (v.length < min || v.length > max || /[<>\r\n]/.test(v)) throw new InputError('Revise os dados de entrega.'); return v; };

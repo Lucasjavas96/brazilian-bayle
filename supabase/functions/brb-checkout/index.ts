@@ -86,7 +86,7 @@ Deno.serve(async req=>{
    const shipping=route==='quote' ? shippingOptions[0] :
     shippingOptions.find(option=>option.service===(body.shipping_service??null));
    if(!shipping)throw new InputError('Confira as opções de frete novamente.',409);
-   const priced={...cart,shipping_cents:shipping.shipping_cents,total_cents:cart.subtotal_cents+shipping.shipping_cents};
+   const priced={...cart,shipping_cents:shipping.shipping_cents,total_cents:cart.subtotal_cents-cart.discount_cents+shipping.shipping_cents};
    if(route==='quote')return reply({...priced,...shipping,shipping_options:shippingOptions,currency:'BRL'});
    if(body.shipping_cents!==shipping.shipping_cents)throw new InputError('O valor do frete mudou. Calcule novamente.',409);
    if(!UUID.test(body.request_id||'')||!/^[a-f0-9]{64}$/.test(body.order_secret||''))throw new InputError('Atualize a página para continuar.');
@@ -95,7 +95,7 @@ Deno.serve(async req=>{
    if(existing[0]){if(existing[0].secret_hash!==secret_hash)throw new InputError('Pedido inválido.',409);return reply({order_id:existing[0].id,total_cents:existing[0].total_cents,status:existing[0].status});}
    const ip=req.headers.get('x-forwarded-for')?.split(',')[0].trim()||'unknown';const ip_hash=await sha(ip+env('BRB_CHECKOUT_IP_SALT'));
    const recent=await db('brb_shop_orders?select=id&ip_hash=eq.'+ip_hash+'&created_at=gt.'+new Date(Date.now()-3600000).toISOString());if(recent.length>=10)throw new InputError('Aguarde antes de criar outro pedido.',429);
-   const [order]=await db('brb_shop_orders','POST',{id:body.request_id,secret_hash,customer,meta_browser_agent:body.meta_consent===true ? req.headers.get('user-agent')?.slice(0,500) : null,items:priced.lines,subtotal_cents:priced.subtotal_cents,shipping_cents:priced.shipping_cents,shipping_service:shipping.service,total_cents:priced.total_cents,mode:mode(),ip_hash});
+   const [order]=await db('brb_shop_orders','POST',{id:body.request_id,secret_hash,customer,meta_browser_agent:body.meta_consent===true ? req.headers.get('user-agent')?.slice(0,500) : null,items:priced.lines,subtotal_cents:priced.subtotal_cents,discount_cents:priced.discount_cents,shipping_cents:priced.shipping_cents,shipping_service:shipping.service,total_cents:priced.total_cents,mode:mode(),ip_hash});
    return reply({order_id:order.id,total_cents:order.total_cents,status:order.status},201);
   }
   if(route==='pay'){
@@ -117,9 +117,11 @@ Deno.serve(async req=>{
   }
   if(route==='status'){
    const order=await ownOrder(body);const [attempt]=await db('brb_shop_attempts?order_id=eq.'+order.id+'&order=created_at.desc&limit=1');
-   if(!attempt)return reply({status:order.status});
-   if(attempt.provider_id){const r=await mp('/'+encodeURIComponent(attempt.provider_id));if(r.ok)return reply(await reconcile(r.data,order,attempt));}
-   return reply(attempt.result||{status:attempt.status});
+   // resumo do pedido para a tela de pagamento (peças, produtos, desconto, frete e total)
+   const summary={items:order.items,subtotal_cents:order.subtotal_cents,discount_cents:order.discount_cents??0,shipping_cents:order.shipping_cents,total_cents:order.total_cents};
+   if(!attempt)return reply({...summary,status:order.status});
+   if(attempt.provider_id){const r=await mp('/'+encodeURIComponent(attempt.provider_id));if(r.ok)return reply({...summary,...await reconcile(r.data,order,attempt)});}
+   return reply({...summary,...(attempt.result||{status:attempt.status})});
   }
   return reply({error:'Recurso não encontrado.'},404);
  }catch(error){return reply({error:error instanceof InputError?error.message:'Não foi possível concluir. Tente novamente mais tarde.'},error instanceof InputError?error.status:503);}
