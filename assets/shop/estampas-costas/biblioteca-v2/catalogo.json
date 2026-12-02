@@ -3,8 +3,45 @@
     "key": "work-it",
     "name": "Work It Harder",
     "product": "/loja/camiseta-work-it-harder",
-    "note": "Preta e grafite: letras brancas. Off-white: letras pretas. O capacete e o B de BETTER ainda exigem correção fiel ao mockup aprovado. Downloads suspensos para evitar uso da matriz incorreta.",
-    "variants": []
+    "note": "",
+    "variants": [
+      {
+        "label": "Letras brancas e capacete discreto",
+        "use": "Camiseta preta e grafite",
+        "reconstructed": true,
+        "pixels": [
+          971,
+          1620
+        ],
+        "sha256": "a6f90cba6777122f8065e0a56a25fe363f1f37f6bd32a17ee4144cd6d0a05e91",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/work-it-01-a6f90cba67.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/work-it-01-a6f90cba67.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/work-it-01-a6f90cba67.webp",
+        "bytes": 973780
+      },
+      {
+        "label": "Letras pretas e capacete discreto",
+        "use": "Camiseta off-white",
+        "reconstructed": true,
+        "pixels": [
+          971,
+          1620
+        ],
+        "sha256": "c66f7f2c95139c22cb269ad0048d6b41f77dbb7e7b83db9e4279220f4d905885",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/work-it-02-c66f7f2c95.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/work-it-02-c66f7f2c95.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/work-it-02-c66f7f2c95.webp",
+        "bytes": 825921
+      }
+    ]
   },
   {
     "key": "make-djs",
@@ -26,7 +63,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/make-djs-01-309c21a75a.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/make-djs-01-309c21a75a.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/make-djs-01-309c21a75a.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/make-djs-01-309c21a75a.webp",
         "bytes": 1904598
       },
@@ -44,7 +81,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/make-djs-02-e906a69d4f.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/make-djs-02-e906a69d4f.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/make-djs-02-e906a69d4f.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/make-djs-02-e906a69d4f.webp",
         "bytes": 1872110
       }
@@ -70,7 +107,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/546-01-36b089ef81.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/546-01-36b089ef81.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/546-01-36b089ef81.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/546-01-36b089ef81.webp",
         "bytes": 1168661
       },
@@ -88,7 +125,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/546-02-c5bc54aa9f.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/546-02-c5bc54aa9f.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/546-02-c5bc54aa9f.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/546-02-c5bc54aa9f.webp",
         "bytes": 996753
       }
@@ -114,7 +151,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/que-festa-01-e69de95637.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/que-festa-01-e69de95637.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/que-festa-01-e69de95637.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/que-festa-01-e69de95637.webp",
         "bytes": 3892105
       },
@@ -132,7 +169,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/que-festa-02-f70a35c3a2.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/que-festa-02-f70a35c3a2.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/que-festa-02-f70a35c3a2.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/que-festa-02-f70a35c3a2.webp",
         "bytes": 3620571
       }
@@ -158,7 +195,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/keep-following-01-40ef685a3f.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/keep-following-01-40ef685a3f.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/keep-following-01-40ef685a3f.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/keep-following-01-40ef685a3f.webp",
         "bytes": 4441665
       },
@@ -176,7 +213,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/keep-following-02-794aeb4ce6.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/keep-following-02-794aeb4ce6.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/keep-following-02-794aeb4ce6.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/keep-following-02-794aeb4ce6.webp",
         "bytes": 4142757
       }
@@ -202,7 +239,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/grafite-01-5037a3b271.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/grafite-01-5037a3b271.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/grafite-01-5037a3b271.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/grafite-01-5037a3b271.webp",
         "bytes": 665478
       },
@@ -220,7 +257,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/grafite-02-10029601cb.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/grafite-02-10029601cb.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/grafite-02-10029601cb.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/grafite-02-10029601cb.webp",
         "bytes": 404268
       }
@@ -246,7 +283,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-01-bcb990c250.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-01-bcb990c250.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-01-bcb990c250.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-01-bcb990c250.webp",
         "bytes": 894881
       },
@@ -264,7 +301,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-02-2a86ac33bc.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-02-2a86ac33bc.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-02-2a86ac33bc.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-02-2a86ac33bc.webp",
         "bytes": 865782
       }
@@ -290,7 +327,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/see-u-01-707cbe58e8.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/see-u-01-707cbe58e8.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/see-u-01-707cbe58e8.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/see-u-01-707cbe58e8.webp",
         "bytes": 844412
       },
@@ -308,7 +345,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/see-u-02-eb4791e471.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/see-u-02-eb4791e471.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/see-u-02-eb4791e471.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/see-u-02-eb4791e471.webp",
         "bytes": 761130
       },
@@ -326,7 +363,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/see-u-03-251edd4bac.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/see-u-03-251edd4bac.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/see-u-03-251edd4bac.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/see-u-03-251edd4bac.webp",
         "bytes": 442007
       }
@@ -352,7 +389,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/techno-01-c8791a729b.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/techno-01-c8791a729b.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/techno-01-c8791a729b.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/techno-01-c8791a729b.webp",
         "bytes": 1533135
       }
@@ -378,7 +415,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/lost-01-c626966d3a.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/lost-01-c626966d3a.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/lost-01-c626966d3a.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/lost-01-c626966d3a.webp",
         "bytes": 1157473
       },
@@ -396,7 +433,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/lost-02-c8a1beac54.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/lost-02-c8a1beac54.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/lost-02-c8a1beac54.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/lost-02-c8a1beac54.webp",
         "bytes": 1350325
       },
@@ -414,7 +451,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/lost-03-a16205da78.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/lost-03-a16205da78.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/lost-03-a16205da78.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/lost-03-a16205da78.webp",
         "bytes": 694383
       }
@@ -440,7 +477,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/soul-01-bfb2ef05ae.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/soul-01-bfb2ef05ae.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/soul-01-bfb2ef05ae.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/soul-01-bfb2ef05ae.webp",
         "bytes": 1281099
       },
@@ -458,7 +495,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/soul-02-c8cec73ab2.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/soul-02-c8cec73ab2.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/soul-02-c8cec73ab2.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/soul-02-c8cec73ab2.webp",
         "bytes": 1215980
       },
@@ -476,7 +513,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/soul-03-290cd120a3.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/soul-03-290cd120a3.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/soul-03-290cd120a3.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/soul-03-290cd120a3.webp",
         "bytes": 779223
       }
@@ -502,7 +539,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-01-9fc51668c6.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/nonverbal-01-9fc51668c6.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/nonverbal-01-9fc51668c6.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-01-9fc51668c6.webp",
         "bytes": 6928738
       },
@@ -520,7 +557,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-02-04ff6667f9.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/nonverbal-02-04ff6667f9.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/nonverbal-02-04ff6667f9.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-02-04ff6667f9.webp",
         "bytes": 3080186
       },
@@ -538,7 +575,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-03-233c7e9772.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/nonverbal-03-233c7e9772.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/nonverbal-03-233c7e9772.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-03-233c7e9772.webp",
         "bytes": 2937619
       }
@@ -564,7 +601,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-01-5cb34d6e4f.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/last-romantic-01-5cb34d6e4f.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/last-romantic-01-5cb34d6e4f.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-01-5cb34d6e4f.webp",
         "bytes": 5610705
       },
@@ -582,7 +619,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-02-a4bcead3c0.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/last-romantic-02-a4bcead3c0.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/last-romantic-02-a4bcead3c0.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-02-a4bcead3c0.webp",
         "bytes": 2451359
       },
@@ -600,7 +637,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-03-7fe5c2d3a3.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/last-romantic-03-7fe5c2d3a3.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/last-romantic-03-7fe5c2d3a3.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-03-7fe5c2d3a3.webp",
         "bytes": 2348946
       }
@@ -610,43 +647,43 @@
     "key": "pica-pantera",
     "name": "Pica cor-de-rosa & Pantera cor-de-pau",
     "product": "/loja/camiseta-pica-pantera",
-    "note": "",
+    "note": "A mudança de cor fica nas letras superiores. Camisetas e óculos dos personagens permanecem pretos; a ilustração mantém rosa, vermelho, amarelo e dourado.",
     "variants": [
       {
         "label": "Título branco e personagens coloridos",
         "use": "Camiseta preta e grafite",
-        "reconstructed": false,
+        "reconstructed": true,
         "pixels": [
-          1080,
-          1920
+          941,
+          1672
         ],
-        "sha256": "c79292d68b951fd0adc8d3e56d876b0e49e95c3155d4214f79501682bc621e58",
+        "sha256": "2c3b1bd422c6bde88415edb165edbe277ade7db203f30638d317f8466567490e",
         "alpha": [
           0,
           255
         ],
-        "download": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-01-c79292d68b.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-01-c79292d68b.zip",
-        "preview": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-01-c79292d68b.webp",
-        "bytes": 947463
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-01-2c3b1bd422.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-01-2c3b1bd422.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-01-2c3b1bd422.webp",
+        "bytes": 1238985
       },
       {
         "label": "Título preto e personagens coloridos",
         "use": "Camiseta off-white",
-        "reconstructed": false,
+        "reconstructed": true,
         "pixels": [
-          1080,
-          1920
+          941,
+          1671
         ],
-        "sha256": "b0320dbf6c38caac58899969f396e88f990b1544b9cfe744caf2ed21ce454524",
+        "sha256": "70441812dc93324cce8b0ec897b9edf116e74815c6189058d127ec35b00d5d65",
         "alpha": [
           0,
           255
         ],
-        "download": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-02-b0320dbf6c.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-02-b0320dbf6c.zip",
-        "preview": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-02-b0320dbf6c.webp",
-        "bytes": 971136
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-02-70441812dc.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-02-70441812dc.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-02-70441812dc.webp",
+        "bytes": 1124114
       }
     ]
   },
@@ -654,7 +691,7 @@
     "key": "vintage-john",
     "name": "Vintage Clube John",
     "product": "/loja/camiseta-vintage-clube-john",
-    "note": "Não foi localizada uma matriz isolada correspondente às demais cores deste produto. A variante antiga de Vintage Culture usa outro desenho e não foi incluída.",
+    "note": "",
     "variants": [
       {
         "label": "Arte ilustrada e título claro",
@@ -670,9 +707,27 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/vintage-john-01-ae6637c8f1.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/vintage-john-01-ae6637c8f1.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/vintage-john-01-ae6637c8f1.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/vintage-john-01-ae6637c8f1.webp",
         "bytes": 6390763
+      },
+      {
+        "label": "Título escuro e ilustração preservada",
+        "use": "Camiseta off-white e grafite",
+        "reconstructed": true,
+        "pixels": [
+          971,
+          1620
+        ],
+        "sha256": "4e6831d4de80aaa87170e10eae94d8f602eb3943df941b4f373299ae4aa58168",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/vintage-john-02-4e6831d4de.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/vintage-john-02-4e6831d4de.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/vintage-john-02-4e6831d4de.webp",
+        "bytes": 1456470
       }
     ]
   },
@@ -696,7 +751,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-01-839bab0076.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-01-839bab0076.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-01-839bab0076.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-01-839bab0076.webp",
         "bytes": 2237367
       },
@@ -714,7 +769,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-02-06744b30e0.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-02-06744b30e0.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-02-06744b30e0.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-02-06744b30e0.webp",
         "bytes": 4571875
       },
@@ -732,7 +787,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-03-e48183cf10.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-03-e48183cf10.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-03-e48183cf10.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-03-e48183cf10.webp",
         "bytes": 2124228
       }
@@ -758,7 +813,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-01-7da0a89914.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-01-7da0a89914.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-01-7da0a89914.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-01-7da0a89914.webp",
         "bytes": 2904338
       },
@@ -776,7 +831,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-02-22f2db1b6f.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-02-22f2db1b6f.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-02-22f2db1b6f.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-02-22f2db1b6f.webp",
         "bytes": 1531199
       },
@@ -794,7 +849,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-03-540829b147.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-03-540829b147.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-03-540829b147.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-03-540829b147.webp",
         "bytes": 1447673
       }
@@ -820,7 +875,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-01-aa8f812c71.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-01-aa8f812c71.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-01-aa8f812c71.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-01-aa8f812c71.webp",
         "bytes": 1443300
       },
@@ -838,7 +893,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-02-3dc523d209.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-02-3dc523d209.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-02-3dc523d209.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-02-3dc523d209.webp",
         "bytes": 1388599
       },
@@ -856,7 +911,7 @@
           255
         ],
         "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-03-06cb90a5c1.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/ed6e942ffdbac97b6de5f4ece6c69ebec4596d09/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-03-06cb90a5c1.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-03-06cb90a5c1.zip",
         "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-03-06cb90a5c1.webp",
         "bytes": 2277107
       }
