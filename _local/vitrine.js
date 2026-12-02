@@ -3,9 +3,17 @@
    <!--VITRINE_PRODUTOS--> e <!--VITRINE_LINEUP--> são trocados por este conteúdo no build. */
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const IMG = "/assets/shop/estudio-hotprint/";
+/* Versão leve (600 px) de cada foto, em assets/shop/sm/; gerada por scripts/fotos-pequenas.py.
+   Se a versão leve ainda não existir, usa a foto original. */
+const fs = require("fs"), path = require("path");
+const ROOT = path.join(__dirname, "..");
+const sm = url => {
+  const leve = path.posix.normalize(url.replace("/assets/shop/", "/assets/shop/sm/"));
+  return fs.existsSync(path.join(ROOT, leve)) ? leve : url;
+};
 const photo = (p, who, color) => {
   const own = p.fotos?.[color];
-  return own && (who !== "mulher" || p.tipo === "cropped") ? `/assets/shop/${own}.webp` : `${IMG}${p.foto}-${p.tipo}-${who}-${color}.webp`;
+  return sm(own && (who !== "mulher" || p.tipo === "cropped") ? `/assets/shop/${own}.webp` : `${IMG}${p.foto}-${p.tipo}-${who}-${color}.webp`);
 };
 const CORES = { preta: ["Preta", "#0b0b0b"], "off-white": ["Off-white", "#ece6d8"], cinza: ["Grafite", "#4a4a48"], branca: ["Branca", "#ffffff"] };
 const cores = p => p.cores || (p.tipo === "cropped" ? ["preta", "branca"] : ["preta", "off-white", "cinza"]);
@@ -36,7 +44,7 @@ function banners(data) {
 <button type="button" class="bbs-video-toggle" aria-pressed="false"><span class="sr-only">Tocar o vídeo</span></button></div>
 <div class="bbs-slide-text"><p class="bbs-kicker">${esc(v.kicker)}</p><h2 class="bbs-faixa-title">${esc(v.frase)} <em>${esc(v.destaque)}</em></h2><a class="bbs-btn" href="#vitrine">${esc(v.botao)}</a></div></article>`);
   data.promocoes.filter(p => p.ativo).forEach(p => slides.push(`<article class="bbs-slide bbs-slide-promo" aria-roledescription="slide" aria-label="${slides.length + 1} de BANNER_TOTAL">
-<div class="bbs-promo-photos">${p.fotos.map(f => `<img src="${IMG}${esc(f)}.webp" alt="" width="860" height="1142" loading="lazy">`).join("")}</div>${p.selo ? `<p class="bbs-seal">${esc(p.selo)}</p>` : ""}
+<div class="bbs-promo-photos">${p.fotos.map(f => `<img src="${sm(`${IMG}${f}.webp`)}" alt="" width="860" height="1142" loading="lazy">`).join("")}</div>${p.selo ? `<p class="bbs-seal">${esc(p.selo)}</p>` : ""}
 <div class="bbs-slide-text"><p class="bbs-kicker">${esc(p.kicker)}</p><h2 class="bbs-big">${esc(p.grande)}${p.linha ? `<small>${esc(p.linha)}</small>` : ""}</h2><a class="bbs-btn" href="#vitrine">${esc(p.botao)}</a><p class="bbs-note">${esc(p.nota)}</p></div></article>`));
   data.banners.forEach(b => slides.push(`<article class="bbs-slide bbs-slide-produto" aria-roledescription="slide" aria-label="${slides.length + 1} de BANNER_TOTAL">
 <a class="bbs-slide-photo" href="/loja/${esc(b.slug)}" tabindex="-1" aria-hidden="true"><img src="${IMG}${esc(b.foto)}.webp" alt="" width="860" height="1142"${slides.length ? ' loading="lazy"' : ' fetchpriority="high"'}></a>
@@ -71,7 +79,7 @@ const verHref = ver => `/loja?ver=${encodeURIComponent(ver)}#vitrine`;
 function menu(data) {
   const cats = data.menu.map((c, i) => {
     const slug = c.nome.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
-    const itens = c.itens.map(it => `<li><a href="${verHref(it.ver)}" data-ver="${esc(it.ver)}"><img src="${IMG}${esc(it.foto)}.webp" alt="" width="860" height="1142" loading="lazy"><span>${esc(it.nome)}<small>${conta(data, it.ver)} peças</small></span></a></li>`).join("");
+    const itens = c.itens.map(it => `<li><a href="${verHref(it.ver)}" data-ver="${esc(it.ver)}"><img src="${sm(`${IMG}${it.foto}.webp`)}" alt="" width="860" height="1142" loading="lazy"><span>${esc(it.nome)}<small>${conta(data, it.ver)} peças</small></span></a></li>`).join("");
     const todos = c.itens.length ? `<a class="bbs-menu-all" href="${verHref(slug)}" data-ver="${slug}">Ver tudo de ${esc(c.nome)} →</a>` : "";
     const breve = c.em_breve && c.em_breve.length ? `<p class="bbs-menu-soon"><b>Em breve</b> ${c.em_breve.map(esc).join(" · ")}</p>` : "";
     const vazio = c.itens.length ? "" : `<p class="bbs-menu-empty">Ainda não chegou. <a href="#dropForm">Avise-me no lançamento</a></p>`;
@@ -85,7 +93,7 @@ function categorias(data) {
   const tiles = data.menu.map(c => {
     const slug = c.nome.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase();
     if (!c.itens.length) return `<a class="bbs-tile bbs-tile-soon" href="#dropForm"><span class="bbs-tile-name">${esc(c.nome)}</span><span class="bbs-tile-sub">Em breve: ${c.em_breve.map(esc).join(", ").toLowerCase()}</span><span class="bbs-tile-cta">Avise-me</span></a>`;
-    return `<a class="bbs-tile" href="${verHref(slug)}" data-ver="${slug}"><img src="${IMG}${esc(c.foto)}.webp" alt="" width="860" height="1142" loading="lazy"><span class="bbs-tile-name">${esc(c.nome)}</span><span class="bbs-tile-sub">${c.itens.map(it => esc(it.nome)).join(" · ")}</span><span class="bbs-tile-cta">Ver ${conta(data, slug)} peças</span></a>`;
+    return `<a class="bbs-tile" href="${verHref(slug)}" data-ver="${slug}"><img src="${sm(`${IMG}${c.foto}.webp`)}" alt="" width="860" height="1142" loading="lazy"><span class="bbs-tile-name">${esc(c.nome)}</span><span class="bbs-tile-sub">${c.itens.map(it => esc(it.nome)).join(" · ")}</span><span class="bbs-tile-cta">Ver ${conta(data, slug)} peças</span></a>`;
   }).join("");
   return `<section class="bbs-tiles" aria-label="Comprar por categoria">${tiles}</section>`;
 }

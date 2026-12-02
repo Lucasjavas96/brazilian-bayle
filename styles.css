@@ -4304,3 +4304,31 @@ a.ticket-card:hover{border-color:#c9a45c88}
 .print-library>a,.print-product{display:inline-block;padding-block:12px;margin-block:-12px}
 .print-download{min-height:44px;display:inline-flex;align-items:center;font-size:12px}
 .print-meta{font-size:12px}
+
+/* Varredura 01/12: alvos de toque de 44 px na loja (tamanhos, Comprar, setas, pontinhos, menu, abas, sacola) */
+.bbs-cat,.bbs-tools a,.bbs-tools .commerce-help{min-height:44px;display:inline-flex;align-items:center}
+.bbs-tabs button{min-height:44px}
+.bbs-buy{min-height:46px}
+.bbs-sizes button{height:44px}
+.bbs-arrow{width:44px!important;height:44px!important}
+.bbs-dots{padding:0 6px;gap:0}
+.bbs-dots button[data-dot]{height:44px;width:24px}
+.bbs-dots button[data-dot]::after{left:3px;right:3px}
+.bbs-lineup a,.bbs-menu-all{display:inline-block;padding-block:8px}
+@media (max-width:700px){
+  .bbs-sizes{gap:3px}.bbs-sizes button{height:44px;border-radius:8px}
+  .bbs-buy{min-height:46px;padding:12px}
+  .bbs-dots button[data-dot]{width:20px}
+  .bbs-tabs button{padding:11px 16px}
+}
+/* 404: o bloco ocupava só a largura do conteúdo dentro do flex e espremia o texto no celular */
+.page-404>.wrap{width:100%;flex:1 1 auto}
+.page-404 .cta-row{flex-wrap:wrap}
+
+/* Varredura 01/12: produto, sacola e checkout com as cores da vitrine (amarelo #FFD400, verde, linhas neutras) no lugar do dourado antigo */
+:is(.page-produto,.page-loja) :is(.commerce-nav,.commerce-shell,.pdp,.pdp-info,.pdp-more,.pdp-bar),
+:is(.page-produto,.page-loja) .commerce-nav{--paper:#0a0a0a;--ink:#f6f4ef;--ink-soft:#a3a09a;--gold:#FFD400;--line:#2c2c2c}
+.page-produto .content{background:#0a0a0a}
+:is(.page-produto,.page-loja) .commerce-nav{border-bottom-color:#2c2c2c}
+:is(.page-produto,.page-loja) :is(.pdp-block,.pdp-faq details,.pdp-table td,.pdp-table th,.commerce-card,.commerce-line,.pdp-freight,.pdp-trust li){border-color:#2c2c2c}
+.bbs-logo{min-height:44px;display:inline-flex;align-items:center}
