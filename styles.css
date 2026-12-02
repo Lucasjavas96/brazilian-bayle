@@ -4302,7 +4302,6 @@ a.ticket-card:hover{border-color:#c9a45c88}
 .wk-lineup a{display:inline-block;padding-block:12px;margin-block:-12px}
 .mm-open{min-height:44px}
 .print-library>a,.print-product{display:inline-block;padding-block:12px;margin-block:-12px}
-.print-download{min-height:44px;display:inline-flex;align-items:center;font-size:12px}
 .print-meta{font-size:12px}
 
 /* Varredura 01/12: alvos de toque de 44 px na loja (tamanhos, Comprar, setas, pontinhos, menu, abas, sacola) */
@@ -4401,3 +4400,18 @@ a.ticket-card:hover{border-color:#c9a45c88}
 :is(.page-loja,.page-produto) .foot .btn.btn-y{background-color:#FFD400!important;border-color:#FFD400!important;color:#0a0a0a!important}
 :is(.page-loja,.page-produto) .foot .btn.btn-ghost{border-color:#3a3a3a;color:#f6f4ef}
 :is(.page-loja,.page-produto) .foot .btn.btn-ghost:hover{border-color:#FFD400;color:#FFD400}
+
+/* Item 5 (02/12): piso de 11px no que é decorativo e 12px no que se lê */
+.pc-st,.pc-brand,.pc-brand *{font-size:max(11px,3.2cqw)}
+.pc-brand{letter-spacing:.04em}
+.hero-credit,.hero .hero-copy .eyebrow,.mbar-account{font-size:12px}
+.page-loja .bbs-tile-sub{font-size:12px;white-space:normal;text-overflow:clip}
+/* banner da /loja entre 701 e 1100px: foto à direita, texto à esquerda, sem cobrir a estampa */
+@media (min-width:701px) and (max-width:1100px){
+  .bbs-slide-faixa{height:520px}
+  .bbs-faixa-photo{width:60%;justify-self:end;object-position:center 30%}
+  .bbs-slide-faixa::after{background:linear-gradient(90deg,var(--k) 40%,rgba(10,10,10,.6) 48%,transparent 62%)}
+  .bbs-slide-faixa .bbs-slide-text{width:46%;padding:28px 0 32px 28px}
+  .bbs-faixa-title{font-size:clamp(30px,4.4vw,38px)}
+  .bbs-tile-name{font-size:clamp(18px,2.3vw,21px)}
+}

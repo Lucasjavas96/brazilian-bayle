@@ -30,3 +30,6 @@ __pycache__/
 
 # relatórios locais do impeccable
 .impeccable/
+
+# Arquivos de impressão das estampas: privados, ficam fora do repo (pasta BRB/estampas-zip-privado)
+assets/shop/estampas-costas/**/*.zip
