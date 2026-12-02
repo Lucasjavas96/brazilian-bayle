@@ -4,9 +4,16 @@ RewriteEngine On
 RewriteRule ^(?:supabase|scripts|tests|src|_local|\.git)(?:/|$) - [F,L]
 RewriteCond %{HTTP_HOST} ^www\.brazilianbayle\.com\.br$ [NC]
 RewriteRule ^ https://brazilianbayle.com.br%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^loja\.brazilianbayle\.com\.br$ [NC]
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://loja.brazilianbayle.com.br%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} !^loja\.brazilianbayle\.com\.br$ [NC]
 RewriteCond %{HTTPS} !=on
 RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://brazilianbayle.com.br%{REQUEST_URI} [R=301,L]
+RewriteCond %{HTTP_HOST} ^loja\.brazilianbayle\.com\.br$ [NC]
+RewriteRule ^$ loja.html [L]
 RewriteRule ^loja/camiseta-thay8-preta-branca/?$ /loja/camiseta-thay8?variante=12-thay8-preta-branca [R=302,L]
 RewriteRule ^loja/camiseta-thay8-off-white-preta/?$ /loja/camiseta-thay8?variante=12-thay8-off-white-preta [R=302,L]
 RewriteRule ^loja/camiseta-thay8-grafite-branca/?$ /loja/camiseta-thay8?variante=12-thay8-grafite-branca [R=302,L]
