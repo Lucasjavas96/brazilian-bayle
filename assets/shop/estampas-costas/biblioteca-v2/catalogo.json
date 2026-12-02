@@ -13,15 +13,15 @@
           971,
           1620
         ],
-        "sha256": "a6f90cba6777122f8065e0a56a25fe363f1f37f6bd32a17ee4144cd6d0a05e91",
+        "sha256": "bceb7e7c3d545848d4ade42648411237d00e64f30d7677c300d8b6b611175bdb",
         "alpha": [
           0,
           255
         ],
-        "download": "/assets/shop/estampas-costas/biblioteca-v2/work-it-01-a6f90cba67.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/work-it-01-a6f90cba67.zip",
-        "preview": "/assets/shop/estampas-costas/biblioteca-v2/work-it-01-a6f90cba67.webp",
-        "bytes": 973780
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/work-it-01-bceb7e7c3d.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/work-it-01-bceb7e7c3d.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/work-it-01-bceb7e7c3d.webp",
+        "bytes": 1127266
       },
       {
         "label": "Letras pretas e capacete discreto",
@@ -31,15 +31,15 @@
           971,
           1620
         ],
-        "sha256": "c66f7f2c95139c22cb269ad0048d6b41f77dbb7e7b83db9e4279220f4d905885",
+        "sha256": "f92246b6329a5bcadbbf0bc871d7fb54df4372befc37357557adb1b83b6f3559",
         "alpha": [
           0,
           255
         ],
-        "download": "/assets/shop/estampas-costas/biblioteca-v2/work-it-02-c66f7f2c95.zip",
-        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/work-it-02-c66f7f2c95.zip",
-        "preview": "/assets/shop/estampas-costas/biblioteca-v2/work-it-02-c66f7f2c95.webp",
-        "bytes": 825921
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/work-it-02-f92246b632.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/work-it-02-f92246b632.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/work-it-02-f92246b632.webp",
+        "bytes": 915413
       }
     ]
   },
