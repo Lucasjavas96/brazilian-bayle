@@ -4332,3 +4332,24 @@ a.ticket-card:hover{border-color:#c9a45c88}
 :is(.page-produto,.page-loja) .commerce-nav{border-bottom-color:#2c2c2c}
 :is(.page-produto,.page-loja) :is(.pdp-block,.pdp-faq details,.pdp-table td,.pdp-table th,.commerce-card,.commerce-line,.pdp-freight,.pdp-trust li){border-color:#2c2c2c}
 .bbs-logo{min-height:44px;display:inline-flex;align-items:center}
+
+/* Loja · refinamento /impeccable (02/12): o amarelo cheio do "Comprar" passa a significar "pronto pra sacola" */
+.bbs-card .bbs-buy{background:transparent;color:var(--y)!important;border:1.5px solid var(--y);box-shadow:none;transition:background-color .22s cubic-bezier(.16,1,.3,1),color .22s cubic-bezier(.16,1,.3,1),box-shadow .22s cubic-bezier(.16,1,.3,1),transform .12s ease-out}
+.bbs-card .bbs-buy:hover{background:color-mix(in srgb,var(--y) 14%,transparent);transform:none;box-shadow:none}
+.bbs-card.has-size .bbs-buy{background:var(--y);color:var(--k)!important;box-shadow:4px 3px 0 var(--g)}
+.bbs-card.has-size .bbs-buy:hover{transform:translate(2px,2px);box-shadow:2px 1px 0 var(--g)}
+.bbs-card.is-added .bbs-buy{background:var(--g);border-color:var(--g);color:var(--p)!important;box-shadow:4px 3px 0 var(--y)}
+@media (prefers-reduced-motion:reduce){.bbs-card .bbs-buy{transition:none}}
+/* superfícies do navegador no tom da loja */
+:is(.page-loja,.page-produto){accent-color:var(--y);caret-color:var(--y);scrollbar-color:#3b3a35 #0a0a0a}
+:is(.page-loja,.page-produto) ::selection{background:var(--y);color:#0a0a0a}
+/* sacola: a tabela de medidas fica recolhida, os itens e o total vêm primeiro */
+.commerce-size-guide summary{list-style:none;justify-content:space-between;gap:12px}.commerce-size-guide summary::-webkit-details-marker{display:none}
+.commerce-size-guide summary::after{content:"";width:8px;height:8px;margin-right:4px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .25s cubic-bezier(.16,1,.3,1)}
+.commerce-size-guide[open] summary::after{transform:translateY(2px) rotate(-135deg)}
+/* produto com uma foto só: a coluna da galeria abraça a foto e o conjunto fica centrado (antes sobrava meia coluna vazia) */
+@media (min-width:900px){
+  .pdp-top:has(.pdp-slides>li:only-child){grid-template-columns:minmax(0,min(560px,calc((100svh - 150px)*.75))) minmax(340px,500px);justify-content:center}
+  .pdp-slides:has(>li:only-child){grid-template-columns:1fr}
+  .pdp-gallery{position:sticky;top:24px}
+}
