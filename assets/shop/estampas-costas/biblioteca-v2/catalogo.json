@@ -1,0 +1,920 @@
+[
+  {
+    "key": "work-it",
+    "name": "Work It Harder",
+    "product": "/loja/camiseta-work-it-harder",
+    "note": "",
+    "variants": [
+      {
+        "label": "Letras brancas e capacete discreto",
+        "use": "Camiseta preta e grafite",
+        "reconstructed": true,
+        "pixels": [
+          971,
+          1620
+        ],
+        "sha256": "a6f90cba6777122f8065e0a56a25fe363f1f37f6bd32a17ee4144cd6d0a05e91",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/work-it-01-a6f90cba67.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/work-it-01-a6f90cba67.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/work-it-01-a6f90cba67.webp",
+        "bytes": 973780
+      },
+      {
+        "label": "Letras pretas e capacete discreto",
+        "use": "Camiseta off-white",
+        "reconstructed": true,
+        "pixels": [
+          971,
+          1620
+        ],
+        "sha256": "c66f7f2c95139c22cb269ad0048d6b41f77dbb7e7b83db9e4279220f4d905885",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/work-it-02-c66f7f2c95.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/work-it-02-c66f7f2c95.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/work-it-02-c66f7f2c95.webp",
+        "bytes": 825921
+      }
+    ]
+  },
+  {
+    "key": "make-djs",
+    "name": "Make DJs Mix Again",
+    "product": "/loja/camiseta-make-djs-mix-again",
+    "note": "",
+    "variants": [
+      {
+        "label": "Letras brancas e amarelas",
+        "use": "Camiseta preta e grafite",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "309c21a75ac2a15f6e7c8273685c38c725c5af77ff6b600a18227e86e452d8d5",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/make-djs-01-309c21a75a.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/make-djs-01-309c21a75a.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/make-djs-01-309c21a75a.webp",
+        "bytes": 1904598
+      },
+      {
+        "label": "Letras pretas e amarelas",
+        "use": "Camiseta off-white",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "e906a69d4f698989a96d02a2c1d5de208bb2a05f0fc42b799faca66e4f6451e8",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/make-djs-02-e906a69d4f.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/make-djs-02-e906a69d4f.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/make-djs-02-e906a69d4f.webp",
+        "bytes": 1872110
+      }
+    ]
+  },
+  {
+    "key": "546",
+    "name": "5:46 · I’m Yours",
+    "product": "/loja/camiseta-546-im-yours",
+    "note": "",
+    "variants": [
+      {
+        "label": "Letras claras e horário dourado",
+        "use": "Camiseta preta e grafite",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "36b089ef8150d25821262faede6d817dd34d1c85154a90b8cf8a0851f2ca9143",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/546-01-36b089ef81.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/546-01-36b089ef81.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/546-01-36b089ef81.webp",
+        "bytes": 1168661
+      },
+      {
+        "label": "Letras pretas e horário dourado",
+        "use": "Camiseta off-white",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "c5bc54aa9f0acadc09dd2bdf51457b30174d89bf0a8ee7c56f788f856052c4f3",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/546-02-c5bc54aa9f.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/546-02-c5bc54aa9f.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/546-02-c5bc54aa9f.webp",
+        "bytes": 996753
+      }
+    ]
+  },
+  {
+    "key": "que-festa",
+    "name": "Que Festa Boa",
+    "product": "/loja/camiseta-que-festa-boa",
+    "note": "",
+    "variants": [
+      {
+        "label": "Frase branca e monograma dourado",
+        "use": "Camiseta preta e grafite",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "e69de95637e6b0b0114e47aea9f58801f1f6b8b6961709dd7ee62e1c342c879f",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/que-festa-01-e69de95637.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/que-festa-01-e69de95637.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/que-festa-01-e69de95637.webp",
+        "bytes": 3892105
+      },
+      {
+        "label": "Frase preta e monograma dourado",
+        "use": "Camiseta off-white",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "f70a35c3a20c22064fec8e96188e8b550491568b44ddeab26d5b59f2bb572a9f",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/que-festa-02-f70a35c3a2.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/que-festa-02-f70a35c3a2.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/que-festa-02-f70a35c3a2.webp",
+        "bytes": 3620571
+      }
+    ]
+  },
+  {
+    "key": "keep-following",
+    "name": "Keep Following the Bayle",
+    "product": "/loja/camiseta-keep-following-the-bayle",
+    "note": "",
+    "variants": [
+      {
+        "label": "Letras brancas e Bayle dourado",
+        "use": "Camiseta preta e grafite",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "40ef685a3f6aa9a36ee9b639560a19adb5b46a86869ec7e7de7337811a7c2a10",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/keep-following-01-40ef685a3f.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/keep-following-01-40ef685a3f.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/keep-following-01-40ef685a3f.webp",
+        "bytes": 4441665
+      },
+      {
+        "label": "Letras pretas e Bayle dourado",
+        "use": "Camiseta off-white",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "794aeb4ce60e986e7c06cbfadfff3f31ea1426756a3a01b0492d72b989b31a82",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/keep-following-02-794aeb4ce6.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/keep-following-02-794aeb4ce6.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/keep-following-02-794aeb4ce6.webp",
+        "bytes": 4142757
+      }
+    ]
+  },
+  {
+    "key": "grafite",
+    "name": "Grafite · Amor e amizade",
+    "product": "/loja/camiseta-grafite",
+    "note": "",
+    "variants": [
+      {
+        "label": "Letras brancas e assinatura amarela",
+        "use": "Camiseta preta e grafite",
+        "reconstructed": true,
+        "pixels": [
+          941,
+          1672
+        ],
+        "sha256": "5037a3b27118ead9242aa1778f18afa84daeb3ae536d3f8aaa7bd859c57a9ed4",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/grafite-01-5037a3b271.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/grafite-01-5037a3b271.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/grafite-01-5037a3b271.webp",
+        "bytes": 665478
+      },
+      {
+        "label": "Letras pretas e assinatura dourada",
+        "use": "Camiseta off-white",
+        "reconstructed": false,
+        "pixels": [
+          941,
+          1672
+        ],
+        "sha256": "10029601cb5fc3cdd249b612a9a6b38a422aaa9b89c9649a72b648eea319b764",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/grafite-02-10029601cb.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/grafite-02-10029601cb.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/grafite-02-10029601cb.webp",
+        "bytes": 404268
+      }
+    ]
+  },
+  {
+    "key": "nem-bateu",
+    "name": "Nem Bateu",
+    "product": "/loja/camiseta-nem-bateu",
+    "note": "",
+    "variants": [
+      {
+        "label": "Degradê neon",
+        "use": "Camiseta preta",
+        "reconstructed": true,
+        "pixels": [
+          941,
+          1672
+        ],
+        "sha256": "bcb990c250467014c59ea10ae28dbb373c39f177f5cbb1a0c27cea38286890c4",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-01-bcb990c250.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-01-bcb990c250.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-01-bcb990c250.webp",
+        "bytes": 894881
+      },
+      {
+        "label": "Degradê e contornos escuros",
+        "use": "Variante do acervo para off-white e grafite",
+        "reconstructed": false,
+        "pixels": [
+          1075,
+          1463
+        ],
+        "sha256": "2a86ac33bc9299a27077c896eed3d6369311e580e09843ac37c72454a11b9eb7",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-02-2a86ac33bc.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-02-2a86ac33bc.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/nem-bateu-02-2a86ac33bc.webp",
+        "bytes": 865782
+      }
+    ]
+  },
+  {
+    "key": "see-u",
+    "name": "See U on the Dance Floor",
+    "product": "/loja/camiseta-thay8",
+    "note": "",
+    "variants": [
+      {
+        "label": "Estampa verde",
+        "use": "Camiseta preta / verde",
+        "reconstructed": true,
+        "pixels": [
+          1254,
+          1254
+        ],
+        "sha256": "707cbe58e8e70ba8e47bce12f74f1d8cf9a0592fb495de078365cd0ecbda70bd",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/see-u-01-707cbe58e8.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/see-u-01-707cbe58e8.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/see-u-01-707cbe58e8.webp",
+        "bytes": 844412
+      },
+      {
+        "label": "Estampa branca",
+        "use": "Camiseta preta / branca e grafite / branca",
+        "reconstructed": true,
+        "pixels": [
+          1254,
+          1254
+        ],
+        "sha256": "eb4791e4710a6d9e41242d26cac29e79ce420a9f74eab574c64eebc5282da9bb",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/see-u-02-eb4791e471.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/see-u-02-eb4791e471.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/see-u-02-eb4791e471.webp",
+        "bytes": 761130
+      },
+      {
+        "label": "Estampa preta",
+        "use": "Camiseta off-white / preta",
+        "reconstructed": true,
+        "pixels": [
+          1254,
+          1254
+        ],
+        "sha256": "251edd4bac6c51469f508986cd452d32bb954b2472fd1eadeffde0111efd7156",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/see-u-03-251edd4bac.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/see-u-03-251edd4bac.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/see-u-03-251edd4bac.webp",
+        "bytes": 442007
+      }
+    ]
+  },
+  {
+    "key": "techno",
+    "name": "Techno Addict · Papagaio neon",
+    "product": "/loja/camiseta-papagaio-neon",
+    "note": "",
+    "variants": [
+      {
+        "label": "Papagaio verde e letras amarelas",
+        "use": "Mesma arte colorida nas três cores de camiseta",
+        "reconstructed": false,
+        "pixels": [
+          941,
+          1671
+        ],
+        "sha256": "c8791a729b76762ac61ded1a761a25c0f5b6add8aaef4643328722ab2a348359",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/techno-01-c8791a729b.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/techno-01-c8791a729b.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/techno-01-c8791a729b.webp",
+        "bytes": 1533135
+      }
+    ]
+  },
+  {
+    "key": "lost",
+    "name": "Lost in the Groove",
+    "product": "/loja/camiseta-thay6",
+    "note": "",
+    "variants": [
+      {
+        "label": "Verde e assinatura dourada",
+        "use": "Camiseta preta / verde",
+        "reconstructed": true,
+        "pixels": [
+          1141,
+          1378
+        ],
+        "sha256": "c626966d3a7c14a80d33d85c273d31624c6db8e5883179379f017385634ea496",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/lost-01-c626966d3a.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/lost-01-c626966d3a.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/lost-01-c626966d3a.webp",
+        "bytes": 1157473
+      },
+      {
+        "label": "Branca e assinatura dourada",
+        "use": "Camiseta preta / branca e grafite / branca",
+        "reconstructed": true,
+        "pixels": [
+          941,
+          1672
+        ],
+        "sha256": "c8a1beac54a4f35079a9db25375d50d027681c51d356d259dcc9ac89edc42e1e",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/lost-02-c8a1beac54.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/lost-02-c8a1beac54.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/lost-02-c8a1beac54.webp",
+        "bytes": 1350325
+      },
+      {
+        "label": "Preta e assinatura dourada",
+        "use": "Camiseta off-white / preta",
+        "reconstructed": true,
+        "pixels": [
+          1183,
+          1329
+        ],
+        "sha256": "a16205da7859ad7e32d8bbf17f4404c44a828b8a9bb410e5bea93d5d391caac7",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/lost-03-a16205da78.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/lost-03-a16205da78.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/lost-03-a16205da78.webp",
+        "bytes": 694383
+      }
+    ]
+  },
+  {
+    "key": "soul",
+    "name": "I Want Your Soul",
+    "product": "/loja/camiseta-thay9",
+    "note": "As versões isoladas foram reconstruídas da referência. Conferir detalhes do olho e a assinatura antes da produção.",
+    "variants": [
+      {
+        "label": "Verde e assinatura dourada",
+        "use": "Camiseta preta / verde e grafite",
+        "reconstructed": true,
+        "pixels": [
+          1086,
+          1448
+        ],
+        "sha256": "bfb2ef05aef10c8eba4dea9ec852aaf21092daee51f1478137ba7279e941c698",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/soul-01-bfb2ef05ae.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/soul-01-bfb2ef05ae.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/soul-01-bfb2ef05ae.webp",
+        "bytes": 1281099
+      },
+      {
+        "label": "Branca e assinatura dourada",
+        "use": "Camiseta preta / branca",
+        "reconstructed": true,
+        "pixels": [
+          1086,
+          1448
+        ],
+        "sha256": "c8cec73ab2c95cf1e6cae2fc8e0dc8f633e83575a3573d5b75864381d345a8ca",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/soul-02-c8cec73ab2.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/soul-02-c8cec73ab2.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/soul-02-c8cec73ab2.webp",
+        "bytes": 1215980
+      },
+      {
+        "label": "Preta e assinatura dourada",
+        "use": "Variante de contraste para camiseta clara",
+        "reconstructed": true,
+        "pixels": [
+          1086,
+          1448
+        ],
+        "sha256": "290cd120a35e81f45844fcb6fbbed7514d229399b248fe71db568be63fa2215e",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/soul-03-290cd120a3.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/soul-03-290cd120a3.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/soul-03-290cd120a3.webp",
+        "bytes": 779223
+      }
+    ]
+  },
+  {
+    "key": "nonverbal",
+    "name": "Sorry, I’m Nonverbal Right Now",
+    "product": "/loja/camiseta-thay1",
+    "note": "",
+    "variants": [
+      {
+        "label": "Estampa verde",
+        "use": "Variante verde do acervo",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "9fc51668c6f3df0a10959021934600b86f2715d51ea0159027b9dc3ce453f937",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-01-9fc51668c6.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/nonverbal-01-9fc51668c6.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-01-9fc51668c6.webp",
+        "bytes": 6928738
+      },
+      {
+        "label": "Estampa branca",
+        "use": "Camiseta preta e grafite",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "04ff6667f97c831d3ea09ba0907a398a26fda852a39321f568d8e24782afd9e0",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-02-04ff6667f9.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/nonverbal-02-04ff6667f9.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-02-04ff6667f9.webp",
+        "bytes": 3080186
+      },
+      {
+        "label": "Estampa preta",
+        "use": "Camiseta off-white",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "233c7e9772ddc1505dd6186e1bd3757aeee4dfc16c6603da730c7789352a519e",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-03-233c7e9772.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/nonverbal-03-233c7e9772.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/nonverbal-03-233c7e9772.webp",
+        "bytes": 2937619
+      }
+    ]
+  },
+  {
+    "key": "last-romantic",
+    "name": "The Last Romantic",
+    "product": "/loja/camiseta-thay2",
+    "note": "",
+    "variants": [
+      {
+        "label": "Verde e assinatura dourada",
+        "use": "Camiseta preta / verde",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "5cb34d6e4f3f0fc158ffe4394bde95b20c6f423eed9073b74f5975f3120cc73b",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-01-5cb34d6e4f.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/last-romantic-01-5cb34d6e4f.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-01-5cb34d6e4f.webp",
+        "bytes": 5610705
+      },
+      {
+        "label": "Branca e assinatura dourada",
+        "use": "Camiseta preta / branca e grafite",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "a4bcead3c0cf18c2b979a4579b02f37ddcd0ace21be8f4fd8f863e950f4cb050",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-02-a4bcead3c0.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/last-romantic-02-a4bcead3c0.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-02-a4bcead3c0.webp",
+        "bytes": 2451359
+      },
+      {
+        "label": "Preta e assinatura dourada",
+        "use": "Camiseta off-white",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "7fe5c2d3a32af89d8af2e4cbd17e2de39820926980dc93bb45b6d3148037316e",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-03-7fe5c2d3a3.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/last-romantic-03-7fe5c2d3a3.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/last-romantic-03-7fe5c2d3a3.webp",
+        "bytes": 2348946
+      }
+    ]
+  },
+  {
+    "key": "pica-pantera",
+    "name": "Pica cor-de-rosa & Pantera cor-de-pau",
+    "product": "/loja/camiseta-pica-pantera",
+    "note": "A mudança de cor fica nas letras superiores. Camisetas e óculos dos personagens permanecem pretos; a ilustração mantém rosa, vermelho, amarelo e dourado.",
+    "variants": [
+      {
+        "label": "Título branco e personagens coloridos",
+        "use": "Camiseta preta e grafite",
+        "reconstructed": true,
+        "pixels": [
+          941,
+          1672
+        ],
+        "sha256": "2c3b1bd422c6bde88415edb165edbe277ade7db203f30638d317f8466567490e",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-01-2c3b1bd422.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-01-2c3b1bd422.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-01-2c3b1bd422.webp",
+        "bytes": 1238985
+      },
+      {
+        "label": "Título preto e personagens coloridos",
+        "use": "Camiseta off-white",
+        "reconstructed": true,
+        "pixels": [
+          941,
+          1671
+        ],
+        "sha256": "70441812dc93324cce8b0ec897b9edf116e74815c6189058d127ec35b00d5d65",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-02-70441812dc.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-02-70441812dc.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/pica-pantera-02-70441812dc.webp",
+        "bytes": 1124114
+      }
+    ]
+  },
+  {
+    "key": "vintage-john",
+    "name": "Vintage Clube John",
+    "product": "/loja/camiseta-vintage-clube-john",
+    "note": "",
+    "variants": [
+      {
+        "label": "Arte ilustrada e título claro",
+        "use": "Camiseta preta",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "ae6637c8f17e07ccffa01aa17f97fbe5f6757db61fca59aa2e1a9cf57779e370",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/vintage-john-01-ae6637c8f1.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/vintage-john-01-ae6637c8f1.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/vintage-john-01-ae6637c8f1.webp",
+        "bytes": 6390763
+      },
+      {
+        "label": "Título escuro e ilustração preservada",
+        "use": "Camiseta off-white e grafite",
+        "reconstructed": true,
+        "pixels": [
+          971,
+          1620
+        ],
+        "sha256": "4e6831d4de80aaa87170e10eae94d8f602eb3943df941b4f373299ae4aa58168",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/vintage-john-02-4e6831d4de.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/vintage-john-02-4e6831d4de.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/vintage-john-02-4e6831d4de.webp",
+        "bytes": 1456470
+      }
+    ]
+  },
+  {
+    "key": "cropped-sorry",
+    "name": "Sorry, I Only Date DJs · Cropped",
+    "product": "/loja/cropped-sorry-i-only-date-djs",
+    "note": "",
+    "variants": [
+      {
+        "label": "Arte branca",
+        "use": "Cropped preto",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "839bab00764cf80a8cf12f21da5021a24817f0c7cf1188308ebbbe7d36755b04",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-01-839bab0076.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-01-839bab0076.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-01-839bab0076.webp",
+        "bytes": 2237367
+      },
+      {
+        "label": "Verde e creme",
+        "use": "Cropped branco",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "06744b30e03b9ff28d3d5e56492df4c426ce6c830c6f0a4790a245641db3b567",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-02-06744b30e0.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-02-06744b30e0.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-02-06744b30e0.webp",
+        "bytes": 4571875
+      },
+      {
+        "label": "Arte preta",
+        "use": "Variante alternativa do acervo",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "e48183cf106b0e17bac81457f9f877f7c8e3b8f5c21bf148098826d8ef79c11e",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-03-e48183cf10.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-03-e48183cf10.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-sorry-03-e48183cf10.webp",
+        "bytes": 2124228
+      }
+    ]
+  },
+  {
+    "key": "cropped-techno",
+    "name": "Girls Just Wanna Have Techno · Cropped",
+    "product": "/loja/cropped-girls-just-wanna-have-techno",
+    "note": "",
+    "variants": [
+      {
+        "label": "Verde e preto",
+        "use": "Arte colorida dos mockups preto e branco",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "7da0a8991476c584facecc7286202cbe57b6ab2a766ff6452b9741045284bf2c",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-01-7da0a89914.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-01-7da0a89914.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-01-7da0a89914.webp",
+        "bytes": 2904338
+      },
+      {
+        "label": "Arte branca",
+        "use": "Variante alternativa do acervo",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "22f2db1b6f2d59705eff986a9f513afb929893f271e2424a52a20454b90f25f6",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-02-22f2db1b6f.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-02-22f2db1b6f.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-02-22f2db1b6f.webp",
+        "bytes": 1531199
+      },
+      {
+        "label": "Arte preta",
+        "use": "Variante alternativa do acervo",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "540829b147cabdf14cf0190954176090ec531508067a828d5e20da6d8e8df90c",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-03-540829b147.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-03-540829b147.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-techno-03-540829b147.webp",
+        "bytes": 1447673
+      }
+    ]
+  },
+  {
+    "key": "cropped-princess",
+    "name": "Professional Afterparty Princess · Cropped",
+    "product": "/loja/cropped-professional-afterparty-princess",
+    "note": "",
+    "variants": [
+      {
+        "label": "Branca e assinatura dourada",
+        "use": "Cropped preto",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "aa8f812c71bc60caffc198fc91b1114d2873f505b0107f64eab04ee9082b28b1",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-01-aa8f812c71.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-01-aa8f812c71.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-01-aa8f812c71.webp",
+        "bytes": 1443300
+      },
+      {
+        "label": "Preta e assinatura dourada",
+        "use": "Cropped branco",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "3dc523d20957a92edce0272d07d35e9a6e36c5d66b7596252647d69571af9148",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-02-3dc523d209.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-02-3dc523d209.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-02-3dc523d209.webp",
+        "bytes": 1388599
+      },
+      {
+        "label": "Verde e assinatura dourada",
+        "use": "Variante alternativa do acervo",
+        "reconstructed": false,
+        "pixels": [
+          3543,
+          5906
+        ],
+        "sha256": "06cb90a5c11b5651945ea2d6524543907d643ddaebb912086745cbce31e785da",
+        "alpha": [
+          0,
+          255
+        ],
+        "download": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-03-06cb90a5c1.zip",
+        "downloadMirror": "https://raw.githubusercontent.com/Lucasjavas96/brazilian-bayle/refs/heads/main/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-03-06cb90a5c1.zip",
+        "preview": "/assets/shop/estampas-costas/biblioteca-v2/cropped-princess-03-06cb90a5c1.webp",
+        "bytes": 2277107
+      }
+    ]
+  }
+]
