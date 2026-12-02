@@ -4353,3 +4353,51 @@ a.ticket-card:hover{border-color:#c9a45c88}
   .pdp-slides:has(>li:only-child){grid-template-columns:1fr}
   .pdp-gallery{position:sticky;top:24px}
 }
+
+
+/* ===== Refino 2 da loja (02/12): line-up, alinhamento dos cards, Acessórios, próximo drop e rodapé ===== */
+/* a miniatura do line-up só aparece quando tem foto (antes ficava uma moldura vazia sobre o título) */
+.bbs-lineup-peek[hidden],.bbs-lineup-peek:not([src]){display:none}
+
+/* cards: preço, tamanhos e botão na mesma altura em toda a fileira, mesmo quando o nome quebra em duas linhas */
+.bbs-card-info h3{text-wrap:balance}
+.bbs-card-row{margin-top:auto;padding-top:6px}.bbs-buy{margin-top:0}
+
+/* Acessórios ainda não tem peça: bloco escuro e honesto em vez do verde mais forte da página */
+.bbs-tile-soon{background:#121412 radial-gradient(color-mix(in srgb,var(--g) 38%,transparent) 1.1px,transparent 1.2px) 0 0/9px 9px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--g) 45%,transparent);cursor:default}
+.bbs-tile-soon .bbs-tile-name{color:color-mix(in srgb,var(--p) 78%,transparent)}
+.bbs-tile-soon .bbs-tile-sub{color:var(--g)}
+
+/* line-up: sem rótulo acima do título; no celular as frases correm em linha, como no desktop */
+.bbs-lineup .bbs-kicker{display:none}
+.bbs-lineup-title{margin-top:0}
+@media (max-width:700px){
+  .bbs-lineup-acts{font-size:17px;line-height:1.25;gap:.15em .4em}
+  .bbs-lineup-title{font-size:clamp(34px,11vw,46px)}
+}
+
+/* próximo drop: formulário no mesmo acabamento da loja (antes: rótulos mono amarelos e bordas douradas) */
+.page-loja .shop-newsletter{align-items:start;padding-block:clamp(48px,6vw,80px);border-top:1px solid var(--line)}
+.page-loja .shop-newsletter>div>p,.page-loja .shop-newsletter>div>p:last-child{color:var(--mute);font-size:16px;line-height:1.5;max-width:46ch;margin-top:14px}
+.page-loja .shop-newsletter .drop-form{background:#111!important;border:1px solid var(--line)!important;border-radius:16px!important;padding:clamp(20px,3vw,32px)!important;display:grid;gap:18px}
+.page-loja .shop-newsletter .drop-form>.mono{display:none}
+.page-loja .shop-newsletter .drop-form .field{margin:0;border:0;padding:0}
+.page-loja .shop-newsletter .drop-form .field>label,.page-loja .shop-newsletter .drop-form .field>legend{display:block;margin-bottom:8px;color:var(--p);font:600 14px/1.3 "Inter Tight",sans-serif;letter-spacing:0;text-transform:none}
+.page-loja .shop-newsletter .drop-form .opt{color:var(--mute);font-weight:500}
+.page-loja .shop-newsletter .drop-form input:not([type=checkbox]),.page-loja .shop-newsletter .drop-form select{width:100%;min-height:50px;padding:0 14px;background:#0a0a0a;color:var(--p);border:1px solid #3a3a3a;border-radius:10px;font:500 16px "Inter Tight",sans-serif}
+.page-loja .shop-newsletter .drop-form input:not([type=checkbox]):focus,.page-loja .shop-newsletter .drop-form select:focus{border-color:var(--y);box-shadow:0 0 0 3px color-mix(in srgb,var(--y) 25%,transparent);outline:0}
+.page-loja .shop-newsletter .drop-form select option{background:#0a0a0a;color:var(--p)}
+.page-loja .shop-newsletter .drop-form .pick{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px}
+.page-loja .shop-newsletter .drop-form .pick label,.page-loja .shop-newsletter .drop-form .check{display:flex;align-items:center;gap:10px;min-height:44px;color:var(--p);font:500 15px/1.35 "Inter Tight",sans-serif;cursor:pointer}
+.page-loja .shop-newsletter .drop-form .check{align-items:flex-start;padding-top:10px;min-height:0}
+.page-loja .shop-newsletter .drop-form .check a{color:var(--y);text-underline-offset:3px}
+.page-loja .shop-newsletter .drop-form input[type=checkbox]{width:20px;height:20px;flex:none;margin:0;accent-color:var(--y)}
+.page-loja .shop-newsletter .drop-form .ferr{color:#ff8a7a;font-size:13px;margin:6px 0 0}
+.page-loja .shop-newsletter .drop-form .btn.btn-y{min-height:52px;margin-top:4px;background:var(--y)!important;border-color:var(--y)!important;color:var(--k)!important;font:700 16px "Inter Tight",sans-serif;letter-spacing:0;text-transform:none;box-shadow:4px 3px 0 var(--g)!important}
+.page-loja .shop-newsletter .drop-form .btn.btn-y:hover{transform:translate(2px,2px);box-shadow:2px 1px 0 var(--g)!important}
+
+/* rodapé dentro da loja, produto, sacola e checkout: amarelo da vitrine no lugar do dourado */
+:is(.page-loja,.page-produto) :is(.foot .foot-title em,.shop-newsletter .display em){color:#FFD400;background:none;-webkit-text-fill-color:#FFD400}
+:is(.page-loja,.page-produto) .foot .btn.btn-y{background-color:#FFD400!important;border-color:#FFD400!important;color:#0a0a0a!important}
+:is(.page-loja,.page-produto) .foot .btn.btn-ghost{border-color:#3a3a3a;color:#f6f4ef}
+:is(.page-loja,.page-produto) .foot .btn.btn-ghost:hover{border-color:#FFD400;color:#FFD400}
