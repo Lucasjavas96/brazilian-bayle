@@ -11,16 +11,27 @@
  const colorsForProduct=id=>croppedPhotos[id]?['preta','off-white']:fixedColors[id]?[fixedColors[id]]:Object.keys(colors);
  const money=value=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value/100);
  const el=id=>document.getElementById(id);
+ /* Promoções ligadas (o build preenche a lista a partir de src/data/vitrine.json, campo "ativo").
+    Valem só para oversized; a sacola aplica a que der mais desconto, sem somar.
+    A mesma conta precisa estar em supabase/functions/brb-checkout/core.ts (promoDiscount). */
+ const PROMOS=["segunda-50","tres-por-349"];
+ const promoFor=items=>{
+  const prices=[];for(const i of items){if(/cropped/.test(i.id))continue;const c=i.unit_cents||14990;for(let q=0;q<i.quantity;q++)prices.push(c);}
+  const n=prices.length,unit=prices[0]||14990,best={cents:0,label:'',n};
+  if(PROMOS.includes('segunda-50')){const c=Math.floor(n/2)*Math.round(unit/2);if(c>best.cents)Object.assign(best,{cents:c,label:'2ª camiseta com 50%'});}
+  if(PROMOS.includes('tres-por-349')){const c=Math.floor(n/3)*(3*unit-34990);if(c>best.cents)Object.assign(best,{cents:c,label:'3 por R$ 349,90'});}
+  return best;
+ };
  /* Medidas da camiseta oversized (PR #11), exibidas na sacola e no checkout. */
  function cartHasShirt(){try{return JSON.parse(localStorage.getItem(CART)||'[]').some(i=>!(i.id in croppedPhotos))}catch{return false}}
  function cartHasCropped(){try{return JSON.parse(localStorage.getItem(CART)||'[]').some(i=>i.id in croppedPhotos)}catch{return false}}
  const sizeGuide=document.querySelector('[data-size-guide]');
  if(sizeGuide && cartHasCropped()){
-  const guide=document.createElement("details");guide.className="commerce-size-guide";guide.open=true;guide.innerHTML="<summary>Tabela de medidas · Cropped</summary><table class=\"pdp-table\"><caption>Medidas do Cropped Streetwear em centímetros</caption><thead><tr><th scope=\"col\">Tamanho</th><th scope=\"col\">Largura</th><th scope=\"col\">Comprimento</th><th scope=\"col\">Manga</th></tr></thead><tbody><tr><th scope=\"row\">P</th><td>55</td><td>36,5</td><td>15,5</td></tr><tr><th scope=\"row\">M</th><td>59</td><td>38,5</td><td>16</td></tr><tr><th scope=\"row\">G</th><td>61,5</td><td>42,5</td><td>17</td></tr><tr><th scope=\"row\">GG</th><td>62</td><td>44,5</td><td>18</td></tr></tbody></table><p class=\"pdp-note\">Compare com uma peça sua estendida sobre uma mesa. A largura é medida de um lado ao outro, não a circunferência.</p><p class=\"pdp-note\">Fonte: <a href=\"https://hotprinti.com.br/produtos/\" target=\"_blank\" rel=\"noopener\">HotPrinti · Cropped Streetwear</a>.</p>";sizeGuide.append(guide);
+  const guide=document.createElement("details");guide.className="commerce-size-guide";guide.innerHTML="<summary>Tabela de medidas · Cropped</summary><table class=\"pdp-table\"><caption>Medidas do Cropped Streetwear em centímetros</caption><thead><tr><th scope=\"col\">Tamanho</th><th scope=\"col\">Largura</th><th scope=\"col\">Comprimento</th><th scope=\"col\">Manga</th></tr></thead><tbody><tr><th scope=\"row\">P</th><td>55</td><td>36,5</td><td>15,5</td></tr><tr><th scope=\"row\">M</th><td>59</td><td>38,5</td><td>16</td></tr><tr><th scope=\"row\">G</th><td>61,5</td><td>42,5</td><td>17</td></tr><tr><th scope=\"row\">GG</th><td>62</td><td>44,5</td><td>18</td></tr></tbody></table><p class=\"pdp-note\">Compare com uma peça sua estendida sobre uma mesa. A largura é medida de um lado ao outro, não a circunferência.</p><p class=\"pdp-note\">Fonte: <a href=\"https://hotprinti.com.br/produtos/\" target=\"_blank\" rel=\"noopener\">HotPrinti · Cropped Streetwear</a>.</p>";sizeGuide.append(guide);
  }
- if(sizeGuide && (!cartHasCropped() || cartHasShirt())){
+ if(sizeGuide && cartHasShirt()){
   const measurements=[['P','56,5','72','21'],['M','60','77','22'],['G','61','77,5','22,5'],['GG','65','84','23,5'],['XG','65,5','88,5','23,5']];
-  sizeGuide.insertAdjacentHTML('beforeend',`<details class="commerce-size-guide" open><summary>Tabela de medidas</summary><table><caption class="sr-only">Medidas da camiseta em centímetros</caption><thead><tr><th scope="col">Tamanho</th><th scope="col">Largura</th><th scope="col">Comprimento</th><th scope="col">Manga</th></tr></thead><tbody>${measurements.map(([size,width,length,sleeve])=>`<tr><th scope="row">${size}</th><td>${width}</td><td>${length}</td><td>${sleeve}</td></tr>`).join('')}</tbody></table><p>Medidas da peça em cm. Compare com uma camiseta sua estendida sobre uma mesa. Pode variar até 2 cm.</p></details>`);
+  sizeGuide.insertAdjacentHTML('beforeend',`<details class="commerce-size-guide"><summary>Tabela de medidas</summary><table><caption class="sr-only">Medidas da camiseta em centímetros</caption><thead><tr><th scope="col">Tamanho</th><th scope="col">Largura</th><th scope="col">Comprimento</th><th scope="col">Manga</th></tr></thead><tbody>${measurements.map(([size,width,length,sleeve])=>`<tr><th scope="row">${size}</th><td>${width}</td><td>${length}</td><td>${sleeve}</td></tr>`).join('')}</tbody></table><p>Medidas da peça em cm. Compare com uma camiseta sua estendida sobre uma mesa. Pode variar até 2 cm.</p></details>`);
  }
  const escape=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const read=key=>{try{return JSON.parse(localStorage.getItem(key)||'[]')}catch{return []}};
@@ -55,7 +66,7 @@
  let config,products=ids.map((id,i)=>({id,name:fallbackNames[i],price_cents:14990,sizes:['P','M','G','GG','XG'],active:true}));
  const configuration=request('config').then(value=>{config={...value,enabled:value.enabled && (!isPublicStore || value.mode==="production")};products=value.products;return config;});
  // Handle rejected configuration even on the shop, where the bag remains usable offline.
- configuration.catch(()=>notice('Não foi possível consultar a disponibilidade. Tente novamente em instantes.'));
+ configuration.catch(()=>notice('Não conseguimos confirmar o estoque agora. Sua sacola continua salva: confira de novo em instantes antes de finalizar.'));
  function lines(container,items,controls=false,allowVariantEdit=true){container.replaceChildren();for(const [index,item] of items.entries()){
   const p=products.find(p=>p.id===item.id);if(!p)continue;const div=document.createElement('div');div.className='commerce-line';
   div.innerHTML=`<img src="${escape(variantPhoto(item.id,item.color))}" alt="${escape(p.name)} · ${escape(colors[item.color]||'Preta')} · costas"><div><h3>${escape(p.name)}</h3><p>${escape(colors[item.color]||'Preta')} · ${escape(item.size)} · ${item.quantity} ${item.quantity===1?'unidade':'unidades'}</p><p>${money((item.unit_cents||p.price_cents)*item.quantity)}</p>${controls?`<div class="commerce-line-controls"><button type="button" data-minus="${index}" aria-label="Diminuir quantidade de ${escape(p.name)}, ${escape(colors[item.color]||'Preta').toLowerCase()}, tamanho ${escape(item.size)}">−</button><span aria-live="polite">${item.quantity}</span><button type="button" data-plus="${index}" aria-label="Aumentar quantidade de ${escape(p.name)}, ${escape(colors[item.color]||'Preta').toLowerCase()}, tamanho ${escape(item.size)}"${item.quantity>=5?' disabled title="Máximo de 5 por peça"':''}>+</button><button type="button" class="remove" data-remove="${index}" aria-label="Remover ${escape(p.name)}, ${escape(colors[item.color]||'Preta').toLowerCase()}, tamanho ${escape(item.size)}, da sacola">Remover</button></div>`:''}</div>`;
@@ -93,7 +104,7 @@
   const showColor=()=>{
    const {color}=selected();
    const variant=form.querySelector('[name=variant]:checked');
-   if(variant){id=variant.dataset.productId;name=(id.startsWith('15-thay6')?'Lost in the Groove':id.startsWith('16-thay9')?'I Want Your Soul':'Thay 08')+' · '+variant.parentElement.textContent.trim();}
+   if(variant){id=variant.dataset.productId;name=(id.startsWith('15-thay6')?'Lost in the Groove':id.startsWith('16-thay9')?'I Want Your Soul':'See U on the Dance Floor')+' · '+variant.parentElement.textContent.trim();}
    if(el('pdpColorName'))el('pdpColorName').value=colors[color];
    back.src=variantPhoto(id,color);
    back.alt='Camiseta '+name+' '+colors[color].toLowerCase()+', vista de costas';
@@ -186,6 +197,16 @@
   };
   let quoted=null, options=[], revision=0, pendingOrder=null;
   const showFreight=()=>{deliveryForm.hidden=true;quoteForm.hidden=false;};
+  let promo={cents:0,label:'',n:0};
+  const showPromo=items=>{
+   promo=promoFor(items);
+   const row=el('cartDiscountRow'),hint=el('cartPromoHint');if(!row)return;
+   row.hidden=!promo.cents;el('cartDiscountLabel').textContent=promo.label;el('cartDiscount').textContent='− '+money(promo.cents);
+   const n=promo.n;let tip='';
+   if(n===2&&PROMOS.includes('tres-por-349'))tip='Coloque mais uma oversized e as 3 saem por R$ 349,90.';
+   else if(n===1&&PROMOS.includes('segunda-50'))tip='Coloque mais uma oversized e ela sai com 50% de desconto.';
+   hint.textContent=tip;hint.hidden=!tip;
+  };
   const resetQuote=()=>{
    revision++;quoted=null;options=[];shippingChoices.hidden=true;pendingOrder=null;showFreight();deliveryNext.hidden=true;quoteButton.hidden=false;
    el('quoteError').textContent='';el('deliveryError').textContent='';
@@ -203,6 +224,7 @@
    document.querySelector('.commerce-totals').hidden=!items.length;
    el('purchaseSteps').hidden=choosing || !items.length || !config || (!config.enabled && !config.deliveryAvailable);
    el('cartSubtotal').textContent=money(items.reduce((sum,item)=>sum+(products.find(product=>product.id===item.id)?.price_cents||0)*item.quantity,0));
+   showPromo(items);
    resetQuote();
   };
   openVariant();render();
@@ -343,7 +365,9 @@
    pendingOrder=null;
    el('cartSubtotal').textContent=money(quoted.subtotal_cents);
    el('cartShipping').textContent=shippingService.selectedOptions[0].textContent;
-   el('cartTotal').textContent=money(quoted.subtotal_cents+option.shipping_cents);
+   const off=Number.isInteger(quoted.discount_cents)?quoted.discount_cents:promo.cents;
+   el('cartDiscountRow').hidden=!off;el('cartDiscount').textContent='− '+money(off);
+   el('cartTotal').textContent=money(quoted.subtotal_cents-off+option.shipping_cents);
   }
   shippingService.addEventListener('change',()=>{if(quoted){selectShipping(quoted,quoted.postalCode);rememberQuote('freight');}});
   function openDelivery(focus=true){
@@ -391,7 +415,7 @@
   try{
    await configuration;const result=await request('status',order);state=result;
    if(config.mode==='production' && result.status!=='paid')window.brbShopMetric?.('InitiateCheckout',{},'checkout-'+order.order_id);
-   lines(el('paymentLines'),result.items||[]);el('paymentSubtotal').textContent=money(result.subtotal_cents);el('paymentShipping').textContent=money(result.shipping_cents);el('paymentTotal').textContent=money(result.total_cents);
+   lines(el('paymentLines'),result.items||[]);el('paymentSubtotal').textContent=money(result.subtotal_cents-(result.discount_cents||0));el('paymentShipping').textContent=money(result.shipping_cents);el('paymentTotal').textContent=money(result.total_cents);
    if(config.mode==='test')notice('Ambiente de teste Mercado Pago. Utilize somente cartões e compradores de teste.');
    if(!config.enabled){message('O pagamento está temporariamente indisponível.');return;}
    if(result.status==='paid'||result.status==='pending'){show(result);return;}
