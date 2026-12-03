@@ -11,9 +11,25 @@ const sm = url => {
   const leve = path.posix.normalize(url.replace("/assets/shop/", "/assets/shop/sm/"));
   return fs.existsSync(path.join(ROOT, leve)) ? leve : url;
 };
+/* "fotos_quem" diz quem veste as fotos próprias da peça (padrão: homem; cropped: mulher).
+   Foto própria só entra quando o modelo bate com o filtro; senão, a foto do estúdio desse modelo. */
 const photo = (p, who, color) => {
   const own = p.fotos?.[color];
-  return sm(own && (who !== "mulher" || p.tipo === "cropped") ? `/assets/shop/${own}.webp` : `${IMG}${p.foto}-${p.tipo}-${who}-${color}.webp`);
+  const ownWho = p.fotos_quem || (p.tipo === "cropped" ? "mulher" : "homem");
+  return sm(own && ownWho === who ? `/assets/shop/${own}.webp` : `${IMG}${p.foto}-${p.tipo}-${who}-${color}.webp`);
+};
+/* Na /loja-feminina o banner usa a mesma peça vestida pela modelo, quando a foto existe. */
+let FEM = false, PRODUTOS = [];
+const bannerFoto = f => {
+  if (!FEM) return f;
+  const troca = f.replace("-oversized-homem-", "-oversized-mulher-");
+  if (troca !== f) return fs.existsSync(path.join(ROOT, "assets/shop/estudio-hotprint", troca + ".webp")) ? troca : f;
+  for (const p of PRODUTOS) for (const [cor, own] of Object.entries(p.fotos || {})) {
+    if (path.posix.normalize("estudio-hotprint/" + f) !== own || (p.fotos_quem || (p.tipo === "cropped" ? "mulher" : "homem")) === "mulher") continue;
+    const nome = `${p.foto}-${p.tipo}-mulher-${cor}`;
+    if (fs.existsSync(path.join(ROOT, "assets/shop/estudio-hotprint", nome + ".webp"))) return nome;
+  }
+  return f;
 };
 const CORES = { preta: ["Preta", "#0b0b0b"], "off-white": ["Off-white", "#ece6d8"], cinza: ["Grafite", "#4a4a48"], branca: ["Branca", "#ffffff"] };
 const cores = p => p.cores || (p.tipo === "cropped" ? ["preta", "branca"] : ["preta", "off-white", "cinza"]);
@@ -34,7 +50,7 @@ function banners(data) {
   if (a && a.ativo) {
     const tape = a.faixa.map(f => `<span>${esc(f)}</span><i>✦</i>`).join("");
     slides.push(`<article class="bbs-slide bbs-slide-faixa" aria-roledescription="slide" aria-label="1 de BANNER_TOTAL">
-<img class="bbs-faixa-photo" src="${IMG}${esc(a.foto)}.webp" alt="" width="860" height="1142" fetchpriority="high">
+<img class="bbs-faixa-photo" src="${IMG}${esc(bannerFoto(a.foto))}.webp" alt="" width="860" height="1142" fetchpriority="high">
 <div class="bbs-faixa-tape" aria-hidden="true"><div>${tape}${tape}</div></div>
 <div class="bbs-slide-text"><p class="bbs-kicker">${esc(a.kicker)}</p><h2 class="bbs-faixa-title">${esc(a.frase)} <em>${esc(a.destaque)}</em></h2><a class="bbs-btn" href="#vitrine">${esc(a.botao)}</a></div></article>`);
   }
@@ -44,10 +60,10 @@ function banners(data) {
 <button type="button" class="bbs-video-toggle" aria-pressed="false"><span class="sr-only">Tocar o vídeo</span></button></div>
 <div class="bbs-slide-text"><p class="bbs-kicker">${esc(v.kicker)}</p><h2 class="bbs-faixa-title">${esc(v.frase)} <em>${esc(v.destaque)}</em></h2><a class="bbs-btn" href="#vitrine">${esc(v.botao)}</a></div></article>`);
   data.promocoes.filter(p => p.ativo).forEach(p => slides.push(`<article class="bbs-slide bbs-slide-promo" aria-roledescription="slide" aria-label="${slides.length + 1} de BANNER_TOTAL">
-<div class="bbs-promo-photos">${p.fotos.map(f => `<img src="${sm(`${IMG}${f}.webp`)}" alt="" width="860" height="1142" loading="lazy">`).join("")}</div>${p.selo ? `<p class="bbs-seal">${esc(p.selo)}</p>` : ""}
+<div class="bbs-promo-photos">${p.fotos.map(f => `<img src="${sm(`${IMG}${bannerFoto(f)}.webp`)}" alt="" width="860" height="1142" loading="lazy">`).join("")}</div>${p.selo ? `<p class="bbs-seal">${esc(p.selo)}</p>` : ""}
 <div class="bbs-slide-text"><p class="bbs-kicker">${esc(p.kicker)}</p><h2 class="bbs-big">${esc(p.grande)}${p.linha ? `<small>${esc(p.linha)}</small>` : ""}</h2><a class="bbs-btn" href="#vitrine">${esc(p.botao)}</a><p class="bbs-note">${esc(p.nota)}</p></div></article>`));
   data.banners.forEach(b => slides.push(`<article class="bbs-slide bbs-slide-produto" aria-roledescription="slide" aria-label="${slides.length + 1} de BANNER_TOTAL">
-<a class="bbs-slide-photo" href="/loja/${esc(b.slug)}" tabindex="-1" aria-hidden="true"><img src="${IMG}${esc(b.foto)}.webp" alt="" width="860" height="1142"${slides.length ? ' loading="lazy"' : ' fetchpriority="high"'}></a>
+<a class="bbs-slide-photo" href="/loja/${esc(b.slug)}" tabindex="-1" aria-hidden="true"><img src="${IMG}${esc(bannerFoto(b.foto))}.webp" alt="" width="860" height="1142"${slides.length ? ' loading="lazy"' : ' fetchpriority="high"'}></a>
 <div class="bbs-slide-text"><p class="bbs-kicker">${esc(b.sub)}</p><p class="bbs-phrase" aria-hidden="true"><span>${esc(b.frase)}</span><span>${esc(b.frase)}</span></p><h2 class="sr-only">${esc(b.frase)}</h2><a class="bbs-btn" href="/loja/${esc(b.slug)}">${esc(b.botao)}</a></div></article>`));
   slides[0] = slides[0].replace('class="bbs-slide ', 'class="bbs-slide is-on ');
   const total = slides.length;
@@ -58,7 +74,7 @@ ${total > 1 ? `<div class="bbs-dots" role="group" aria-label="Escolher destaque"
 function produtos(data) {
   return data.produtos.map(p => {
     const who = p.tipo === "cropped" ? "mulher" : "homem";
-    const fem = p.categorias.includes("feminino") && p.tipo !== "cropped" && p.fem_nova !== false ? ` data-fem="${photo(p, "mulher", "preta")}" data-fem-alt="${photo(p, "mulher", "off-white")}"` : "";
+    const fem = p.categorias.includes("feminino") && p.tipo !== "cropped" ? ` data-fem="${photo(p, "mulher", "preta")}" data-fem-alt="${photo(p, "mulher", "off-white")}"` : "";
     const sizes = SIZES[p.tipo].map(s => `<button type="button" data-size="${s}" aria-pressed="false">${s}</button>`).join("");
     return `<article class="bbs-card" data-cat="${p.categorias.join(" ")} ${p.tipo}" data-id="${esc(p.id)}" data-tipo="${p.tipo}" data-price="${Number(String(p.preco).replace(",", ""))}" data-nome="${esc(p.nome)}" data-thumb="${photo(p, who, "preta")}"><a class="bbs-card-photo" href="/loja/${esc(p.slug)}"><img class="bbs-card-main" src="${photo(p, who, "preta")}" alt="${esc(p.nome)}, ${TIPO[p.tipo].toLowerCase()} preta, de costas" width="860" height="1142" loading="lazy"${fem}><img class="bbs-card-alt" src="${photo(p, who, "off-white")}" alt="" width="860" height="1142" loading="lazy">${p.tipo === "cropped" ? `<span class="bbs-tag">Cropped</span>` : ""}</a>
 <div class="bbs-card-info"><h3><a href="/loja/${esc(p.slug)}">${esc(p.nome)}</a></h3><p class="bbs-card-type">${TIPO[p.tipo]}</p><div class="bbs-card-row"><p class="bbs-price">R$ ${esc(p.preco)}</p><p class="bbs-colors" aria-label="Cores: ${cores(p).map(c => CORES[c][0].toLowerCase()).join(", ")}">${cores(p).map(c => `<i style="--c:${CORES[c][1]}"></i>`).join("")}</p></div><div class="bbs-sizes" role="group" aria-label="Tamanho de ${esc(p.nome)}, cor preta">${sizes}</div><a class="bbs-buy" href="/loja/${esc(p.slug)}" aria-label="Comprar ${esc(p.nome)}">Comprar</a></div></article>`;
@@ -98,7 +114,7 @@ function categorias(data) {
   return `<section class="bbs-tiles" aria-label="Comprar por categoria">${tiles}</section>`;
 }
 
-module.exports = (body, data) => body
+module.exports = (body, data) => (FEM = body.includes('data-filter="feminino"'), PRODUTOS = data.produtos, body)
   .replace("<!--VITRINE_MENU-->", () => menu(data))
   .replace("<!--VITRINE_CATEGORIAS-->", () => categorias(data))
   .replace("<!--VITRINE_BANNERS-->", () => banners(data))

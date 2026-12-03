@@ -4415,3 +4415,6 @@ a.ticket-card:hover{border-color:#c9a45c88}
   .bbs-faixa-title{font-size:clamp(30px,4.4vw,38px)}
   .bbs-tile-name{font-size:clamp(18px,2.3vw,21px)}
 }
+/* banner da /loja com a cor real das fotos, sem o duotone amarelo (03/12) */
+.bbs-slide-photo img,.bbs-promo-photos img{filter:none}
+.bbs-slide-photo::after,.bbs-promo-photos::after{display:none}

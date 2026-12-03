@@ -231,6 +231,7 @@
         "feminino"
       ],
       "preco": "149,90",
+      "fotos_quem": "mulher",
       "fotos": {
         "preta": "bayle/16-thay9-preta-costas-v3",
         "off-white": "bayle/16-thay9-grafite-costas-v2"
@@ -284,6 +285,7 @@
         "feminino"
       ],
       "preco": "149,90",
+      "fotos_quem": "mulher",
       "fotos": {
         "preta": "estudio-hotprint/keep-following-preta-centralizada-v2"
       }
