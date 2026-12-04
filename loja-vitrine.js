@@ -28,7 +28,8 @@
   const cards=[...root.querySelectorAll('.bbs-card')],tabs=[...root.querySelectorAll('.bbs-tabs button')],count=root.querySelector('[data-count]');
   const apply=f=>{let n=0;const want=f.split('-');cards.forEach(c=>{const have=c.dataset.cat.split(' ');const on=f==='todas'||want.every(t=>have.includes(t));c.hidden=!on;if(on)n++;
       const img=c.querySelector('.bbs-card-main'),alt=c.querySelector('.bbs-card-alt');
-      if(img.dataset.fem){img.dataset.homem??=img.src;alt.dataset.homem??=alt.src;const fem=want.includes('feminino');img.src=fem?img.dataset.fem:img.dataset.homem;alt.src=fem?img.dataset.femAlt:alt.dataset.homem}});
+      /* a foto com modelo (hover) troca para a modelo no filtro Feminino; a foto da peça não muda */
+      if(alt.dataset.fem){alt.dataset.homem??=alt.src;alt.src=want.includes('feminino')?alt.dataset.fem:alt.dataset.homem}});
     tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f||(!tabs.some(t=>t.dataset.f===f)&&b.dataset.f===want[0]))));if(count)count.textContent=n;root.dataset.filter=f};
   tabs.forEach(b=>b.addEventListener('click',()=>{apply(b.dataset.f);const u=new URL(location);b.dataset.f==='todas'?u.searchParams.delete('ver'):u.searchParams.set('ver',b.dataset.f);history.replaceState(null,'',u)}));
   apply(new URLSearchParams(location.search).get('ver')||root.dataset.filter||'todas');

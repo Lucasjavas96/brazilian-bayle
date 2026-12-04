@@ -4418,3 +4418,20 @@ a.ticket-card:hover{border-color:#c9a45c88}
 /* banner da /loja com a cor real das fotos, sem o duotone amarelo (03/12) */
 .bbs-slide-photo img,.bbs-promo-photos img{filter:none}
 .bbs-slide-photo::after,.bbs-promo-photos::after{display:none}
+
+/* card limpo (04/12): foto da peça, nome, preço e cores; tamanhos e Comprar só no hover/foco do desktop */
+.bbs-card-photo{background:#e2ded6}
+.bbs-card-alt{object-position:center 22%}
+.bbs-card .bbs-sizes,.bbs-card .bbs-buy{display:none}
+@media (hover:hover) and (pointer:fine) and (min-width:701px){
+  .bbs-card{position:relative;container-type:inline-size}
+  .bbs-card .bbs-sizes,.bbs-card .bbs-buy{display:flex;position:absolute;z-index:2;left:10px;right:10px;margin:0;opacity:0;transform:translateY(6px);transition:opacity .2s cubic-bezier(.16,1,.3,1),transform .2s cubic-bezier(.16,1,.3,1)}
+  .bbs-card .bbs-sizes{top:calc(133.333cqw - 112px)}
+  .bbs-card .bbs-sizes button{background:rgba(10,10,10,.86);border-color:rgba(255,255,255,.18)}
+  .bbs-card .bbs-sizes button[aria-pressed="true"]{background:var(--p);color:var(--k)}
+  .bbs-card .bbs-buy{display:inline-flex;top:calc(133.333cqw - 62px);min-height:46px}
+  .bbs-card .bbs-buy:not(.bbs-card.has-size .bbs-buy):not(.bbs-card.is-added .bbs-buy){background:rgba(10,10,10,.86)}
+  .bbs-card:hover .bbs-sizes,.bbs-card:hover .bbs-buy,.bbs-card:focus-within .bbs-sizes,.bbs-card:focus-within .bbs-buy,.bbs-card.has-size .bbs-sizes,.bbs-card.has-size .bbs-buy,.bbs-card.is-added .bbs-buy{opacity:1;transform:none}
+  .bbs-card:hover .bbs-card-alt,.bbs-card:focus-within .bbs-card-alt{opacity:1}
+}
+@media (prefers-reduced-motion:reduce){.bbs-card .bbs-sizes,.bbs-card .bbs-buy{transition:none;transform:none}}
