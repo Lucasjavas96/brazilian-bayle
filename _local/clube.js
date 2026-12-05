@@ -7,9 +7,10 @@ const MESES = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julh
 const MES3 = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
 const DIA3 = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
 
-module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, fotoDJ, hoje, temFesta = () => true }) {
+module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, fotoDJ, hoje, temFesta = () => true, nomeDJ = () => null }) {
   // festa sem página própria ainda: o cartão leva à lista da intermediação e o arquivo fica sem link
-  const hf = f => temFesta(f.id) ? `/intermediacao/${f.id}` : "/intermediacao";
+  const pid = f => [f.id, f.outroId].find(i => i && temFesta(i));
+  const hf = f => pid(f) ? `/intermediacao/${pid(f)}` : "/intermediacao";
   const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
   const at = d => new Date(d + "T12:00:00Z");
   const br = d => `${d.slice(8)}/${d.slice(5, 7)}`;
@@ -17,7 +18,9 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
   const img = (nome, alt, extra = "", sizes = "(min-width:1024px) 50vw, 100vw") =>
     `<img src="/assets/clubes/${nome}-1600.webp" srcset="/assets/clubes/${nome}-800.webp 800w, /assets/clubes/${nome}-1600.webp 1600w" sizes="${sizes}" alt="${esc(alt)}" decoding="async"${extra}>`;
   // DJ citado: link para o DJ Index quando o verbete existe, texto simples quando não
-  const dj = n => { const s = slugify(n); return temDJ(s) ? `<a class="cl-djlink" href="/djindex/${s}">${esc(n)}</a>` : esc(n); };
+  // apelidos de line-up que apontam para o verbete certo (ex.: "Ratier" → Renato Ratier)
+  const apelidos = Object.assign({}, ...paginas.map(p => p.apelidos || {}));
+  const dj = n => { const s = slugify(apelidos[n] || n); return temDJ(s) ? `<a class="cl-djlink" href="/djindex/${s}">${esc(n)}</a>` : esc(n); };
   const texto = t => esc(t).replace(/\[\[([^\]]+)\]\]/g, (_, n) => dj(n.replace(/&amp;/g, "&")));
 
   const out = [];
@@ -28,14 +31,19 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
     // festas do clube: arquivo + agenda, unidas pelo id (a agenda manda em foto, ingresso e tag)
     const porId = new Map();
     for (const e of events) if (c.venues.includes(e.venue) && e.lineup && e.lineup.length) porId.set(e.id, { ...e });
-    for (const f of temp.festas || []) if (f.club === c.temperaturaClub) porId.set(f.id, { ...(porId.get(f.id) || {}), ...f });
+    for (const f of temp.festas || []) if (f.club === c.temperaturaClub) {
+      // mesma festa com id diferente nos dois arquivos (ex.: surreal-park-… e surreal-…): casa pela data, vale o id da agenda
+      let base = porId.get(f.id);
+      if (!base) { const k = [...porId.keys()].find(k => porId.get(k).date === f.date && !(temp.festas || []).some(t => t.id === k)); if (k) { base = { ...porId.get(k), outroId: k }; porId.delete(k); } }
+      porId.set(f.id, { ...(base || {}), ...f });
+    }
     const festas = [...porId.values()].map(f => ({ ...f, lineup: [...new Set(f.lineup || [])] })).filter(f => f.lineup.length).sort((a, b) => a.date.localeCompare(b.date));
     const proximas = festas.filter(f => f.date >= hoje);
     const passadas = festas.filter(f => f.date < hoje && f.date >= "2026-01-01").reverse();
 
     // quem mais tocou (todas as festas do arquivo e da agenda)
     const conta = new Map();
-    for (const f of festas) for (const n of f.lineup) { const s = slugify(n); const o = conta.get(s) || { n, k: 0 }; o.k++; conta.set(s, o); }
+    for (const f of festas) for (const n of f.lineup) { const s = slugify(apelidos[n] || n); const o = conta.get(s) || { n: nomeDJ(s) || apelidos[n] || n, k: 0 }; o.k++; conta.set(s, o); }
     const top = [...conta.entries()].filter(([s, o]) => o.k > 1 && temDJ(s)).sort((a, b) => b[1].k - a[1].k || a[1].n.localeCompare(b[1].n)).slice(0, 8);
 
     const chips = f => `<ul class="cl-chips">${f.lineup.slice(0, 8).map(n => `<li>${dj(n)}</li>`).join("")}${f.lineup.length > 8 ? `<li class="cl-mais">+${f.lineup.length - 8}</li>` : ""}</ul>`;
@@ -51,12 +59,15 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
       </article>`;
     const meses = [];
     for (const f of passadas) { const m = +f.date.slice(5, 7) - 1; if (!meses.length || meses[meses.length - 1].m !== m) meses.push({ m, l: [] }); meses[meses.length - 1].l.push(f); }
-    const linhaArq = f => temFesta(f.id) ? `<li class="cl-arow"><a class="cl-adate mono" href="/intermediacao/${f.id}">${br(f.date)}</a><div><h3><a href="/intermediacao/${f.id}">${esc(f.name)}</a></h3><p>${f.lineup.map(dj).join(" · ")}</p></div><a class="cl-ago mono" href="/intermediacao/${f.id}">Como foi →</a></li>`
+    const linhaArq = f => pid(f) ? `<li class="cl-arow"><a class="cl-adate mono" href="${hf(f)}">${br(f.date)}</a><div><h3><a href="${hf(f)}">${esc(f.name)}</a></h3><p>${f.lineup.map(dj).join(" · ")}</p></div><a class="cl-ago mono" href="${hf(f)}">Como foi →</a></li>`
       : `<li class="cl-arow"><span class="cl-adate mono">${br(f.date)}</span><div><h3>${esc(f.name)}</h3><p>${f.lineup.map(dj).join(" · ")}</p></div></li>`;
 
-    const anos = Object.entries(c.djmag);
-    const ranking = `<ol class="cl-rank" aria-label="Posição no Top 100 Clubs da DJ Mag, ano a ano">${anos.map(([a, p]) =>
-      `<li class="cl-r p${p}" style="--h:${p === 1 ? 100 : p === 2 ? 72 : 48}%"><span class="cl-rpos">${p}º</span><span class="cl-rbar" aria-hidden="true"></span><span class="cl-ry mono">${a.slice(2)}</span><span class="sr-only">${a}: ${p}º lugar</span></li>`).join("")}</ol>`;
+    const anos = Object.entries(c.djmag || {});
+    // só pódio (Green Valley): degraus fixos; fora do pódio: quanto melhor a posição, mais alta a barra
+    const podio = anos.every(([, p]) => p <= 3);
+    const altura = p => podio ? [100, 72, 48][p - 1] : Math.max(8, 101 - p);
+    const ranking = `<ol class="cl-rank" style="--n:${anos.length}" aria-label="Posição no Top 100 Clubs da DJ Mag, ano a ano">${anos.map(([a, p]) =>
+      `<li class="cl-r p${p}${!podio && p === Math.min(...anos.map(([, q]) => q)) ? " melhor" : ""}" style="--h:${altura(p)}%"><span class="cl-rpos">${p}º</span><span class="cl-rbar" aria-hidden="true"></span><span class="cl-ry mono">${a.slice(2)}</span><span class="sr-only">${a}: ${p}º lugar</span></li>`).join("")}</ol>`;
 
     const historia = c.historia.map((h, i) => `<li class="cl-ti${h.foto ? " has-foto" : ""}">
         <p class="cl-tano">${esc(h.ano)}</p>
@@ -74,14 +85,14 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
       path: url, nav: "clubes", ogType: "website",
       title: `${c.nome}: história, fotos e festas de ${c.cidade.split("/")[0]}`,
       description: desc,
-      ogImage: `${SITE}/assets/clubes/${pasta}${c.hero}-1600.webp`, ogImageSize: [1600, 1067], ogImageAlt: c.galeria.find(g => g[0] === c.hero)?.[1] || c.nome,
+      ogImage: `${SITE}/assets/clubes/${pasta}${c.hero}-1600.webp`, ogImageSize: c.heroTam || [1600, 1067], ogImageAlt: c.galeria.find(g => g[0] === c.hero)?.[1] || c.nome,
       preload: `<link rel="preload" as="image" href="/assets/clubes/${pasta}${c.hero}-1600.webp" imagesrcset="/assets/clubes/${pasta}${c.hero}-800.webp 800w, /assets/clubes/${pasta}${c.hero}-1600.webp 1600w" imagesizes="100vw">`,
       jsonld: [{
         "@context": "https://schema.org", "@type": "NightClub",
         name: c.nome, alternateName: c.grafias, url: SITE + url, description: desc,
         image: c.galeria.slice(0, 4).map(g => `${SITE}/assets/clubes/${pasta}${g[0]}-1600.webp`),
         address: { "@type": "PostalAddress", addressLocality: c.cidade.split("/")[0], addressRegion: c.cidade.split("/")[1], addressCountry: "BR" },
-        foundingDate: "2007-11-17", sameAs: [c.site],
+        foundingDate: c.fundacao, sameAs: [c.site, c.instagram].filter(Boolean),
         event: proximas.slice(0, 10).map(f => ({ "@type": "Event", name: f.name, startDate: f.date, url: SITE + hf(f), eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode", eventStatus: "https://schema.org/EventScheduled", location: { "@type": "Place", name: f.venue === "Arena Open" ? "Arena Open" : c.nome, address: { "@type": "PostalAddress", addressLocality: c.cidade.split("/")[0], addressRegion: c.cidade.split("/")[1], addressCountry: "BR" } }, performer: f.lineup.map(n => ({ "@type": "Person", name: n })) })),
       }, {
         "@context": "https://schema.org", "@type": "BreadcrumbList",
@@ -111,7 +122,7 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
 
   ${proximas.length ? `<section class="sec dark cl-sec" id="agenda" aria-labelledby="h-agenda">
     <div class="wrap">
-      <div class="cl-head"><p class="mono y">Temporada ${esc(c.grafias[0])} Summer</p><h2 class="display" id="h-agenda">Próximas <em>festas</em></h2>
+      <div class="cl-head"><p class="mono y">${esc(c.agendaKicker || "Agenda")}</p><h2 class="display" id="h-agenda">Próximas <em>festas</em></h2>
       <p class="dim">${proximas.length} festa${proximas.length > 1 ? "s" : ""} anunciada${proximas.length > 1 ? "s" : ""}. Toque no DJ para conhecer o artista no DJ Index, ou na festa para ver o line-up completo e comprar ou vender ingresso pela intermediação.</p></div>
       <div class="cl-fgrid">${proximas.map(card).join("")}</div>
     </div>
@@ -119,19 +130,19 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
 
   <section class="sec dark cl-sec cl-hist" id="historia" aria-labelledby="h-hist">
     <div class="wrap">
-      <div class="cl-head"><p class="mono y">De 2007 até hoje</p><h2 class="display" id="h-hist">A <em>história</em></h2></div>
+      <div class="cl-head"><p class="mono y">De ${esc(c.historia[0].ano)} até hoje</p><h2 class="display" id="h-hist">A <em>história</em></h2></div>
       <ol class="cl-tl">${historia}</ol>
     </div>
   </section>
 
-  <section class="sec dark cl-sec cl-djmag" aria-labelledby="h-rank">
+  ${anos.length ? `<section class="sec dark cl-sec cl-djmag" aria-labelledby="h-rank">
     <div class="wrap">
-      <div class="cl-head"><p class="mono y">DJ Mag Top 100 Clubs</p><h2 class="display" id="h-rank">${Object.values(c.djmag).filter(p => p === 1).length} vezes o <em>melhor do mundo</em></h2>
-      <p class="dim">Posição no ranking mundial de clubes, ano a ano. Desde 2011, a ${esc(c.nome)} nunca saiu do pódio.</p></div>
+      <div class="cl-head"><p class="mono y">DJ Mag Top 100 Clubs</p><h2 class="display" id="h-rank">${c.djmagTitulo}</h2>
+      <p class="dim">${esc(c.djmagTexto)}</p></div>
       ${ranking}
       <p class="cl-nota mono">${esc(c.djmagFonte)}</p>
     </div>
-  </section>
+  </section>` : ""}
 
   <section class="sec dark cl-sec" aria-labelledby="h-gal">
     <div class="wrap">
@@ -163,7 +174,7 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
   <section class="sec dark cl-sec cl-fim" aria-labelledby="h-onde">
     <div class="wrap cl-onde">
       <div><p class="mono y">Onde fica</p><h2 class="display" id="h-onde">${esc(c.cidade.split("/")[0])}, <em>${esc(c.cidade.split("/")[1])}</em></h2>
-      <p class="dim">A pista fica em Camboriú, vizinha de Balneário Camboriú, no litoral norte de Santa Catarina.</p>
+      <p class="dim">${esc(c.ondeTexto)}</p>
       <div class="cl-hero-cta"><a class="btn btn-y" href="${esc(c.mapa)}" target="_blank" rel="noopener">Ver no mapa ↗</a><a class="btn btn-line-light" href="${esc(c.site)}" target="_blank" rel="noopener nofollow">Site oficial ↗</a></div></div>
       <div class="cl-fontes"><h3 class="mono">Fontes</h3><ul>${c.fontes.map(([t, u]) => `<li><a href="${esc(u)}" target="_blank" rel="noopener nofollow">${esc(t)}</a></li>`).join("")}</ul></div>
     </div>

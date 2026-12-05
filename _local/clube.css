@@ -69,14 +69,15 @@
 .cl-tcard:hover .cl-tfoto img{transform:scale(1.04)}
 
 /* DJ Mag: posição ano a ano */
-.cl-rank{list-style:none;display:grid;grid-template-columns:repeat(16,1fr);gap:clamp(4px,.8vw,10px);align-items:end;height:clamp(200px,26vw,300px);padding:0 0 4px;border-bottom:1px solid rgba(255,255,255,.18)}
+.cl-rank{list-style:none;display:grid;grid-template-columns:repeat(var(--n,16),1fr);max-width:calc(var(--n,16) * 96px);gap:clamp(4px,.8vw,10px);align-items:end;height:clamp(200px,26vw,300px);padding:0 0 4px;border-bottom:1px solid rgba(255,255,255,.18)}
 .cl-r{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px;position:relative}
 .cl-rbar{width:100%;height:var(--h);border-radius:10px 10px 3px 3px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08));transform-origin:bottom;animation:clBar .9s cubic-bezier(.2,.7,.2,1) both}
 .cl-r.p1 .cl-rbar{background:linear-gradient(180deg,var(--y),#c69712);box-shadow:0 0 28px rgba(255,212,0,.35)}
 .cl-r.p2 .cl-rbar{background:linear-gradient(180deg,#e9eef0,#8f989c)}
 .cl-r.p3 .cl-rbar{background:linear-gradient(180deg,#e0a46a,#8a5a2f)}
 .cl-rpos{font-family:'Syne','Syne Fallback',sans-serif;font-weight:800;font-size:clamp(12px,1.4vw,18px)}
-.cl-r.p1 .cl-rpos{color:var(--y)}
+.cl-r.p1 .cl-rpos,.cl-r.melhor .cl-rpos{color:var(--y)}
+.cl-r.melhor .cl-rbar{background:linear-gradient(180deg,var(--y),#c69712);box-shadow:0 0 28px rgba(255,212,0,.35)}
 .cl-ry{position:absolute;bottom:-26px;font-size:10px;letter-spacing:.06em;color:rgba(255,255,255,.6)}
 .cl-djmag .cl-nota{margin-top:40px}
 @keyframes clBar{from{transform:scaleY(0)}to{transform:scaleY(1)}}
@@ -163,7 +164,7 @@
   .cl-ti{grid-template-columns:1fr;padding-left:26px}
   .cl-tano{text-align:left;padding:0 0 8px}
   .cl-tano::after{left:-26px;right:auto;top:4px}
-  .cl-rank{grid-template-columns:repeat(8,1fr);height:auto;row-gap:44px;border-bottom:0}
+  .cl-rank{grid-template-columns:repeat(min(var(--n,16),8),1fr);height:auto;row-gap:44px;border-bottom:0}
   .cl-r{height:150px}
   .cl-arow{grid-template-columns:56px 1fr}
   .cl-ago{grid-column:2}

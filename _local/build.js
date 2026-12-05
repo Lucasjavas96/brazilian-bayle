@@ -452,7 +452,7 @@ fs.rmSync(path.join(OUT, "clubes"), { recursive: true, force: true });
   const hoje = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
   const fotoDJ = s => DJ_PHOTOS[s]?.thumb || (fs.existsSync(path.join(ROOT, "assets/djs/thumbs", s + ".webp")) ? "assets/djs/thumbs/" + s + ".webp" : null);
   const css = `<style>${fs.readFileSync(path.join(__dirname, "clube.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n")}</style>`;
-  for (const pg of require("./clube.js")({ paginas, temp: readJson("temperatura.json"), events: readJson("events-2026.json").events, SITE, slugify, temDJ: s => djSlugs.has(s), fotoDJ, hoje, temFesta: id => fs.existsSync(path.join(OUT, "intermediacao", id + ".html")) }))
+  for (const pg of require("./clube.js")({ paginas, temp: readJson("temperatura.json"), events: readJson("events-2026.json").events, SITE, slugify, temDJ: s => djSlugs.has(s), fotoDJ, hoje, nomeDJ: s => DJLIST.find(d => slugify(d.nome) === s)?.nome, temFesta: id => fs.existsSync(path.join(OUT, "intermediacao", id + ".html")) }))
     writePage(pg.rel, pg.meta, css + pg.body + '<script src="/clubes.js" defer></script>', ["src/data/clubes-paginas", "src/data/temperatura.json", "src/data/events-2026.json", "_local/clube.js", "_local/clube.css"]);
   fs.copyFileSync(path.join(ROOT, "clubes.js"), path.join(OUT, "clubes.js"));
 }
