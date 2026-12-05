@@ -144,14 +144,15 @@ radial-gradient(ellipse 70% 60% at 15% 100%,rgba(0,156,59,.45),transparent 70%)}
 .cl-tfoto{grid-column:2;grid-row:1/span 2;margin:0;border-radius:14px;overflow:hidden;aspect-ratio:3/2}
 .cl-tfoto img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
 .cl-tcard:hover .cl-tfoto img{transform:scale(1.04)}
-.cl-rank{list-style:none;display:grid;grid-template-columns:repeat(16,1fr);gap:clamp(4px,.8vw,10px);align-items:end;height:clamp(200px,26vw,300px);padding:0 0 4px;border-bottom:1px solid rgba(255,255,255,.18)}
+.cl-rank{list-style:none;display:grid;grid-template-columns:repeat(var(--n,16),1fr);max-width:calc(var(--n,16) * 96px);gap:clamp(4px,.8vw,10px);align-items:end;height:clamp(200px,26vw,300px);padding:0 0 4px;border-bottom:1px solid rgba(255,255,255,.18)}
 .cl-r{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:8px;position:relative}
 .cl-rbar{width:100%;height:var(--h);border-radius:10px 10px 3px 3px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,.08));transform-origin:bottom;animation:clBar .9s cubic-bezier(.2,.7,.2,1) both}
 .cl-r.p1 .cl-rbar{background:linear-gradient(180deg,var(--y),#c69712);box-shadow:0 0 28px rgba(255,212,0,.35)}
 .cl-r.p2 .cl-rbar{background:linear-gradient(180deg,#e9eef0,#8f989c)}
 .cl-r.p3 .cl-rbar{background:linear-gradient(180deg,#e0a46a,#8a5a2f)}
 .cl-rpos{font-family:'Syne','Syne Fallback',sans-serif;font-weight:800;font-size:clamp(12px,1.4vw,18px)}
-.cl-r.p1 .cl-rpos{color:var(--y)}
+.cl-r.p1 .cl-rpos,.cl-r.melhor .cl-rpos{color:var(--y)}
+.cl-r.melhor .cl-rbar{background:linear-gradient(180deg,var(--y),#c69712);box-shadow:0 0 28px rgba(255,212,0,.35)}
 .cl-ry{position:absolute;bottom:-26px;font-size:10px;letter-spacing:.06em;color:rgba(255,255,255,.6)}
 .cl-djmag .cl-nota{margin-top:40px}
 @keyframes clBar{from{transform:scaleY(0)}to{transform:scaleY(1)}}
@@ -225,7 +226,7 @@ radial-gradient(ellipse 70% 60% at 15% 100%,rgba(0,156,59,.45),transparent 70%)}
 .cl-ti{grid-template-columns:1fr;padding-left:26px}
 .cl-tano{text-align:left;padding:0 0 8px}
 .cl-tano::after{left:-26px;right:auto;top:4px}
-.cl-rank{grid-template-columns:repeat(8,1fr);height:auto;row-gap:44px;border-bottom:0}
+.cl-rank{grid-template-columns:repeat(min(var(--n,16),8),1fr);height:auto;row-gap:44px;border-bottom:0}
 .cl-r{height:150px}
 .cl-arow{grid-template-columns:56px 1fr}
 .cl-ago{grid-column:2}
@@ -239,7 +240,9 @@ radial-gradient(ellipse 70% 60% at 15% 100%,rgba(0,156,59,.45),transparent 70%)}
     <p class="lead dim">A história de cada clube, as fotos, as festas do ano com o line-up e a agenda da próxima temporada.</p>
     <ul class="cl-idx-grid"><li><a href="/clubes/green-valley">
       <figure><img src="/assets/clubes/green-valley/gv-mata-noite-1600.webp" srcset="/assets/clubes/green-valley/gv-mata-noite-800.webp 800w, /assets/clubes/green-valley/gv-mata-noite-1600.webp 1600w" sizes="(min-width:1024px) 40vw, 100vw" alt="" decoding="async" loading="lazy"></figure>
-      <div><p class="mono y">Camboriú/SC</p><h2 class="display">Green Valley</h2><p class="dim">Nasceu em 2007 como uma pista no meio da Mata Atlântica e virou o clube brasileiro mais premiado do mundo: cinco vezes eleito o número 1 pela DJ Mag.</p><p class="mono">12 festas em 2026 · 11 anunciadas</p></div></a></li></ul>
+      <div><p class="mono y">Camboriú/SC</p><h2 class="display">Green Valley</h2><p class="dim">Nasceu em 2007 como uma pista no meio da Mata Atlântica e virou o clube brasileiro mais premiado do mundo: cinco vezes eleito o número 1 pela DJ Mag.</p><p class="mono">12 festas em 2026 · 11 anunciadas</p></div></a></li><li><a href="/clubes/surreal-park">
+      <figure><img src="/assets/clubes/surreal-park/sr-ritual-palco-globo-1600.webp" srcset="/assets/clubes/surreal-park/sr-ritual-palco-globo-800.webp 800w, /assets/clubes/surreal-park/sr-ritual-palco-globo-1600.webp 1600w" sizes="(min-width:1024px) 40vw, 100vw" alt="" decoding="async" loading="lazy"></figure>
+      <div><p class="mono y">Camboriú/SC</p><h2 class="display">Surreal Park</h2><p class="dim">Criado por Renato Ratier, do D-EDGE, abriu no fim de 2021 numa área rural de Camboriú. Em quatro anos, foi do 79º ao 10º lugar entre os melhores clubes do mundo.</p><p class="mono">13 festas em 2026 · 4 anunciadas</p></div></a></li></ul>
   </div>
 </section><script src="/clubes.js" defer></script>
   </main>
