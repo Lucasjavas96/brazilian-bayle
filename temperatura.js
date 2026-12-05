@@ -19,8 +19,10 @@
 
 
   // nome do DJ com verbete vira link para o DJ Index
-  const PEDIA = new Set(window.BRB_PEDIA || []);
-  const slug = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  // BRB_DJPAGE: todo DJ com página no DJ Index (curitibanos inclusos); BRB_DJALIAS: grafia do line-up -> verbete
+  const PEDIA = new Set(window.BRB_DJPAGE || window.BRB_PEDIA || []), ALIAS = window.BRB_DJALIAS || {};
+  const slug0 = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const slug = s => ALIAS[slug0(s)] || slug0(s);
   const dj = n => PEDIA.has(slug(n)) ? `<a href="/djindex/${slug(n)}">${esc(n)}</a>` : esc(n);
 
   function row(f) {
