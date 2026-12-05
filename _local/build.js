@@ -439,6 +439,8 @@ fs.copyFileSync(path.join(ROOT, "moderacao.css"), path.join(OUT, "moderacao.css"
 fs.mkdirSync(path.join(OUT, "quiz"), { recursive: true });
 for (const f of ["index.html", "quiz.css", "quiz.js", "trilha1.json", "extra.css", "extra.js"]) fs.copyFileSync(path.join(ROOT, "quiz-src", f), path.join(OUT, "quiz", f));
 fs.copyFileSync(path.join(ROOT, "assets", "favicon.ico"), path.join(OUT, "favicon.ico"));
+// validação do Google Search Console (propriedade https://brazilianbayle.com.br/): não remover
+fs.writeFileSync(path.join(OUT, "googleca34e42dc6a5d378.html"), "google-site-verification: googleca34e42dc6a5d378.html");
 fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
