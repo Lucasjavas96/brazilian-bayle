@@ -16,6 +16,7 @@ const NAV = [
   ["conta", "/conta", "Login / Cadastro"],
   ["ranking", "/ranking", "Avaliação dos DJs"],
   ["temperatura", "/intermediacao", "Intermediação de ingressos"],
+  ["clubes", "/clubes", "Clubes do Brasil"],
   ["spotted", "/spotted", "Spotted Bayle"],
   ["after", "/after", "Onde é o after?"],
   ["album", "/album", "Bayle All Stars Album"],
@@ -424,6 +425,22 @@ const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/
   </div>
 </article>`, ["src/data/djpedia.json", "src/data/dj-photos.json"]);
   }
+}
+
+/* ---------- Clubes do Brasil: /clubes e uma página por clube (/clubes/<slug>), montadas em _local/clube.js ----------
+   Conteúdo em src/data/clubes-paginas/*.json; fotos em assets/clubes/<slug>/; estilo em _local/clube.css (vai embutido
+   na página) e galeria ampliada em clubes.js. */
+fs.rmSync(path.join(OUT, "clubes"), { recursive: true, force: true });
+{
+  const dir = path.join(ROOT, "src/data/clubes-paginas");
+  const paginas = fs.readdirSync(dir).filter(f => f.endsWith(".json")).sort().map(f => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
+  const djSlugs = new Set(DJLIST.map(d => slugify(d.nome)));
+  const hoje = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
+  const fotoDJ = s => DJ_PHOTOS[s]?.thumb || (fs.existsSync(path.join(ROOT, "assets/djs/thumbs", s + ".webp")) ? "assets/djs/thumbs/" + s + ".webp" : null);
+  const css = `<style>${fs.readFileSync(path.join(__dirname, "clube.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n")}</style>`;
+  for (const pg of require("./clube.js")({ paginas, temp: readJson("temperatura.json"), events: readJson("events-2026.json").events, SITE, slugify, temDJ: s => djSlugs.has(s), fotoDJ, hoje, temFesta: id => fs.existsSync(path.join(OUT, "intermediacao", id + ".html")) }))
+    writePage(pg.rel, pg.meta, css + pg.body + '<script src="/clubes.js" defer></script>', ["src/data/clubes-paginas", "src/data/temperatura.json", "src/data/events-2026.json", "_local/clube.js", "_local/clube.css"]);
+  fs.copyFileSync(path.join(ROOT, "clubes.js"), path.join(OUT, "clubes.js"));
 }
 
 copyDir(path.join(ROOT, "assets"), path.join(OUT, "assets"));
