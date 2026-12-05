@@ -56,7 +56,7 @@ function layout(meta, body) {
   if (meta.nav === 'moderacao') return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moderação · Brazilian Bayle</title><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#1c2430"><link rel="icon" href="/assets/favicon-32.png"><link rel="stylesheet" href="/moderacao.css">${CLARITY_TAG}</head><body>${body.trim()}<script src="/assets/vendor/supabase-2.49.8.js"></script><script src="/backend-config.js"></script><script src="/backend.js"></script><script src="/events-2026.js"></script><script src="/moderation.js"></script></body></html>`;
   if (meta.nav === 'links') return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Links oficiais · Brazilian Bayle</title><meta name="description" content="${esc(meta.description)}"><link rel="canonical" href="${SITE}/links"><meta name="theme-color" content="#080908"><meta property="og:type" content="website"><meta property="og:title" content="Brazilian Bayle · Links oficiais"><meta property="og:description" content="${esc(meta.description)}"><meta property="og:url" content="${SITE}/links"><meta property="og:image" content="${SITE}/assets/og-brazilian-v3.jpg"><link rel="icon" href="/assets/favicon-32.png"><link rel="preload" href="/assets/fonts/syne-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/hero-dj-poster-800.webp" as="image"><link rel="stylesheet" href="/styles.css">${CLARITY_TAG}</head><body class="page-links"><a class="skip" href="#conteudo">Pular para os links</a>${body.trim()}<script src="/media-guard.js" defer></script></body></html>`;
   const url = SITE + (meta.path === "/" ? "/" : meta.path);
-  const title = meta.path === "/" ? meta.title : `${meta.title} · Brazilian Bayle`;
+  const title = meta.path === "/" || meta.title.endsWith("Brazilian Bayle") ? meta.title : `${meta.title} · Brazilian Bayle`;
   const jsonld = [ORG, WEBSITE, ...(meta.jsonld || [])].map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n");
   const navLinks = NAV.map(([k, href, label, only], i) =>
     `<li${only ? " hidden data-owner-only" : ""}><a href="${href}"${meta.nav === k ? ' aria-current="page"' : ""}><span class="mono">${String(i + 1).padStart(2, "0")}</span>${label}${only ? ' <span class="owner-badge" data-owner-badge hidden></span>' : ""}</a></li>`).join("\n        ");
@@ -235,6 +235,10 @@ for (const f of fs.readdirSync(OUT)) if (f.endsWith(".html")) fs.rmSync(path.joi
 
 const pages = fs.readdirSync(path.join(ROOT, "src/pages")).filter(f => f.endsWith(".html"));
 const urls = [];
+// lastmod do sitemap: data do último commit dos arquivos de onde a página sai (mudança só de layout não conta)
+const { execSync } = require("child_process");
+const lastmod = {}, gitDates = {};
+const gitDate = files => gitDates[files.join("|")] ??= (() => { try { return execSync(`git log -1 --format=%cs -- ${files.map(x => JSON.stringify(x)).join(" ")}`, { cwd: ROOT, encoding: "utf8" }).trim(); } catch { return ""; } })();
 for (const f of pages) {
   const raw = fs.readFileSync(path.join(ROOT, "src/pages", f), "utf8");
   const m = raw.match(/^<!--meta\s*([\s\S]*?)-->/);
@@ -250,7 +254,7 @@ for (const f of pages) {
   const out = path.join(OUT, `${name}.html`); // /ranking → ranking.html (cleanUrls no vercel.json)
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, html);
-  if (!meta.noindex) urls.push(meta.path);
+  if (!meta.noindex) { urls.push(meta.path); lastmod[meta.path] = gitDate([`src/pages/${f}`]); }
 }
 
 /* ---------- DJ Pédia: índice A–Z e um verbete por DJ (dados em src/data) ----------
@@ -285,16 +289,16 @@ function rankingOrder() {
     return seed.SEED.map(d => ({ n: d.name, nota: seed.CRIT.reduce((a, [k]) => a + d.sums[k] / d.w, 0) })).sort((a, b) => b.nota - a.nota).map(d => d.n);
   } catch { return readJson("djs.json").map(d => d.nome) } // sem o app.js, cai na ordem do djs.json
 }
-const writePage = (rel, meta, body) => {
+const writePage = (rel, meta, body, sources = []) => {
   const out = path.join(OUT, rel + ".html");
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, optimize(layout(meta, body)));
-  if (!meta.noindex) urls.push(meta.path);
+  if (!meta.noindex) { urls.push(meta.path); if (sources.length) lastmod[meta.path] = gitDate(sources); }
 };
 /* ---------- Loja: uma página por camiseta (/loja/<slug>) ---------- */
 fs.rmSync(path.join(OUT, "loja"), { recursive: true, force: true });
-for (const pg of require("./produto.js")(readJson("produtos.json"), SITE)) writePage(pg.rel, pg.meta, pg.body);
-for (const pg of require("./cropped.js")(readJson("croppeds.json"), SITE)) writePage(pg.rel, pg.meta, pg.body);
+for (const pg of require("./produto.js")(readJson("produtos.json"), SITE)) writePage(pg.rel, pg.meta, pg.body, ["src/data/produtos.json", "_local/produto.js"]);
+for (const pg of require("./cropped.js")(readJson("croppeds.json"), SITE)) writePage(pg.rel, pg.meta, pg.body, ["src/data/croppeds.json", "_local/cropped.js"]);
 const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/${s}.${x}`).find(f => fs.existsSync(path.join(ROOT, f)));
 {
   fs.rmSync(path.join(OUT, "djindex"), { recursive: true, force: true });
@@ -362,7 +366,7 @@ const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/
     </div>
     <p class="example-note mono">Os textos são enviados pela Brazilian Bayle, reunidos de todas as fontes públicas.</p>
   </div>
-</section>`);
+</section>`, ["src/data/djs.json", "src/data/curitiba.json", "src/data/album-pedia.json", "src/data/pedia-extra.json", "src/data/djpedia.json"]);
 
   const list = arr => (arr || []).filter(Boolean);
   for (const d of sorted) {
@@ -418,7 +422,7 @@ const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/
       </div>
     </div>
   </div>
-</article>`);
+</article>`, ["src/data/djpedia.json", "src/data/dj-photos.json"]);
   }
 }
 
@@ -438,7 +442,7 @@ fs.copyFileSync(path.join(ROOT, "assets", "favicon.ico"), path.join(OUT, "favico
 fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${SITE}${u}</loc></url>`).join("\n")}
+${urls.map(u => `  <url><loc>${SITE}${u}</loc>${lastmod[u] ? `<lastmod>${lastmod[u]}</lastmod>` : ""}</url>`).join("\n")}
 </urlset>
 `);
 fs.writeFileSync(path.join(OUT, "llms.txt"), `# Brazilian Bayle
