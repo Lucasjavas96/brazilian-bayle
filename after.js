@@ -114,9 +114,16 @@
   const login = txt => `<div class="af-auth"><p class="mono gold">Sua conta Brazilian Bayle</p><p>${txt}</p><a class="btn btn-y" href="/conta?next=/after">Entrar</a> <a class="btn btn-ghost" href="/conta?mode=signup&next=/after">Criar conta</a></div>`;
   function toast(m) { const t = document.createElement("div"); t.className = "af-toast"; t.setAttribute("role", "status"); t.textContent = m; document.body.appendChild(t); setTimeout(() => t.remove(), 2800); }
 
+  // anúncio aberto com a data (dd/mm do campo hora) de mais de um dia atrás sai da vitrine sozinho; o dono ainda vê em Meus anúncios
+  function vencido(a) {
+    const d = /(\d{2})\/(\d{2})/.exec(a.hora || ""); if (!d) return false;
+    const criado = new Date(a.created_at || Date.now()), mes = +d[2] - 1;
+    const ano = criado.getFullYear() + (mes < criado.getMonth() - 6 ? 1 : 0);
+    return Date.now() > new Date(ano, mes, +d[1] + 1, 12).getTime();
+  }
   function filtered() {
     const q = S.q.trim().toLowerCase();
-    return S.afters.filter(a => a.status === "aberto" || (a.status === "encerrado" && a.notas.length))
+    return S.afters.filter(a => (a.status === "aberto" && !vencido(a)) || (a.status === "encerrado" && a.notas.length))
       .filter(a => !S.bairro || a.bairro === S.bairro)
       .filter(a => ({ todos: true, gratis: !pago(a), pagos: pago(a), livre: a.modo === "livre", aprovacao: a.modo === "aprovacao" })[S.filtro])
       .filter(a => !q || [a.nome, a.festa, a.bairro, a.host].join(" ").toLowerCase().includes(q))
@@ -156,7 +163,7 @@
   }
   function listBlock(l) {
     return (l.length ? `<div class="af-grid">${l.map(cardHTML).join("")}</div>`
-      : `<div class="af-emptybox"><p class="af-empty">${S.afters.some(a => a.status === "aberto") ? "Nada com esse filtro. Tenta outro bairro." : "Nenhum after no ar agora. Quando a galera abrir a casa, aparece aqui."}</p><button type="button" class="btn btn-y" data-anunciar>Anuncie seu after</button></div>`);
+      : `<div class="af-emptybox"><p class="af-empty">${S.afters.some(a => a.status === "aberto" && !vencido(a)) ? "Nada com esse filtro. Tenta outro bairro." : "Nenhum after no ar agora. Quando a galera abrir a casa, aparece aqui."}</p><button type="button" class="btn btn-y" data-anunciar>Anuncie seu after</button></div>`);
   }
 
   function reservasHTML() {

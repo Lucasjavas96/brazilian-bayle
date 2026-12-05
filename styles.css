@@ -4415,3 +4415,7 @@ a.ticket-card:hover{border-color:#c9a45c88}
   .bbs-faixa-title{font-size:clamp(30px,4.4vw,38px)}
   .bbs-tile-name{font-size:clamp(18px,2.3vw,21px)}
 }
+
+/* foto de DJ que faltava: papagaio da marca inteiro, sem corte (app.js troca a imagem no erro 404) */
+img.sem-foto{object-fit:contain!important;object-position:50% 50%!important;background:#161616;padding:6%}
+.next-card[hidden]{display:none}
