@@ -16,7 +16,9 @@ const CASAS = {
   "El Fortin": ["El Fortin", "Porto Belo/SC"], "Parque Villa-Lobos": ["Parque Villa-Lobos", "São Paulo/SP"], "Fly 51": ["Fly 51", "Porto Alegre/RS"],
 };
 
-module.exports = function festas({ temp, events, SITE, slugify, temDJ, fotoDJ, hoje }) {
+module.exports = function festas({ temp, events, SITE, slugify: slug0, temDJ, fotoDJ, hoje, alias = {} }) {
+  // grafia do line-up que é o mesmo DJ de outro verbete (Ratier = Renato Ratier): src/data/dj-alias.json
+  const slugify = n => alias[slug0(n)] || slug0(n);
   const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
   const at = d => new Date(d + "T12:00:00Z");
   const br = d => `${d.slice(8)}/${d.slice(5, 7)}/${d.slice(0, 4)}`;
