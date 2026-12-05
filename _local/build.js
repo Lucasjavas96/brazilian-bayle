@@ -429,11 +429,14 @@ const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/
 
 /* ---------- Intermediação: uma página por festa (/intermediacao/<id>), montada em _local/festa.js ---------- */
 fs.rmSync(path.join(OUT, "intermediacao"), { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+let FESTA_ALIAS = {}; // id da agenda -> id da página, quando a mesma festa tem dois ids
 {
   const djSlugs = new Set(DJLIST.map(d => slugify(d.nome)));
   const hoje = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
   const fotoDJ = s => DJ_PHOTOS[s]?.thumb || (fs.existsSync(path.join(ROOT, "assets/djs/thumbs", s + ".webp")) ? "assets/djs/thumbs/" + s + ".webp" : null);
-  for (const pg of require("./festa.js")({ temp: readJson("temperatura.json"), events: readJson("events-2026.json").events, SITE, slugify, temDJ: s => djSlugs.has(s), fotoDJ, hoje }))
+  const paginas = require("./festa.js")({ temp: readJson("temperatura.json"), events: readJson("events-2026.json").events, SITE, slugify, temDJ: s => djSlugs.has(s), fotoDJ, hoje });
+  FESTA_ALIAS = paginas.aliases;
+  for (const pg of paginas)
     writePage(pg.rel, pg.meta, pg.body, ["src/data/temperatura.json", "src/data/events-2026.json", "_local/festa.js"]);
 }
 
@@ -502,7 +505,7 @@ Instagram: ${IG}
 const BR_RE = /Brasil|, (São Paulo|Rio de Janeiro|Minas Gerais|Goiás|Paraná|Santa Catarina|Mato Grosso|Bahia|Pernambuco|Ceará|Rio Grande|Distrito)|^(São Paulo|Rio de Janeiro|Minas Gerais|Goiás|Santa Catarina|Rio Grande do Sul)|^Florian|Goiânia|Curitiba|Brasília/;
 const isBrazilian = d => { const s = slugify(d.nome), p = PROFILES[s] || {}; if (d.curitiba) return true; if (d.extra) return d.pais === "Brasil" || d.br === true || d.pais === "A confirmar"; if (d.album) return d.album.paisNome === "Brasil"; if (s === "cloonee") return false; return BR_RE.test(p.origem || "") || (!p.origem && /brasileir/i.test(p.resumo || "")); };
 const DJNAMES = (() => { const m = fs.readFileSync(path.join(ROOT, "app.js"), "utf8").match(/const DJS = \[[\s\S]*?\]\];/); if (!m) return []; const v = {}; new Function("v", m[0].replace("const DJS", "v.d") + ";")(v); return (v.d || []).map(d => d[0]); })();
-fs.writeFileSync(path.join(OUT,"events-2026.js"),"window.BRB_DJNAMES="+JSON.stringify(DJNAMES)+";window.BRB_BR="+JSON.stringify([...new Set(DJLIST.filter(isBrazilian).map(d=>slugify(d.nome)))])+";window.BRB_PEDIA="+JSON.stringify([...new Set(DJLIST.filter(d=>!d.curitiba).map(d=>slugify(d.nome)))])+";window.BRB_EVENTS="+JSON.stringify(readJson("events-2026.json").events)+";window.BRB_CLUBS="+JSON.stringify(readJson("clubes.json").clubes)+";window.BRB_TEMP="+JSON.stringify((({ clubs, festas }) => ({ clubs, festas }))(readJson("temperatura.json")))+";");
+fs.writeFileSync(path.join(OUT,"events-2026.js"),"window.BRB_DJNAMES="+JSON.stringify(DJNAMES)+";window.BRB_BR="+JSON.stringify([...new Set(DJLIST.filter(isBrazilian).map(d=>slugify(d.nome)))])+";window.BRB_PEDIA="+JSON.stringify([...new Set(DJLIST.filter(d=>!d.curitiba).map(d=>slugify(d.nome)))])+";window.BRB_EVENTS="+JSON.stringify(readJson("events-2026.json").events)+";window.BRB_CLUBS="+JSON.stringify(readJson("clubes.json").clubes)+";window.BRB_TEMP="+JSON.stringify((({ clubs, festas }) => ({ clubs, festas: festas.map(f => FESTA_ALIAS[f.id] ? { ...f, pagina: FESTA_ALIAS[f.id] } : f) }))(readJson("temperatura.json")))+";");
 // Content hashes prevent old CSS and card scripts being mixed after a deploy.
 const crypto = require('crypto');
 const versioned = ['styles.css','meta-shop.js','commerce.js','card-effects.js','app.js','support.js','session-menu.js','points-badge.js','account.js','management.js','backend.js','spotted.js','album.js','after.js','djedit.js','djindex.js','moderation.js','temperatura.js','ingressos.js','events-2026.js','after-motion.js'].map(file => [file, crypto.createHash('sha256').update(fs.readFileSync(path.join(OUT,file))).digest('hex').slice(0,12)]);
@@ -542,6 +545,7 @@ RewriteRule ^loja/camiseta-thay8-grafite-branca/?$ /loja/camiseta-thay8?variante
 RewriteRule ^loja/camiseta-lost-in-the-groove-estampa-branca/?$ /loja/camiseta-thay6?variante=15-thay6-branca [R=302,L]
 RewriteRule ^temperatura/?$ /intermediacao [R=301,L]
 RewriteRule ^spotted/?$ /ranking#votar [R=301,NE,L]
+${Object.entries(FESTA_ALIAS).map(([de, para]) => `RewriteRule ^intermediacao/${de}/?$ /intermediacao/${para} [R=301,L]`).join(String.fromCharCode(10))}
 RewriteRule ^djpedia/?$ /djindex [R=301,L]
 RewriteRule ^djpedia/(.+)$ /djindex/$1 [R=301,L]
 RewriteRule ^loja/camiseta-(?:vintage-culture|techno-addict|thay3)/?$ /loja [R=301,L]

@@ -28,7 +28,18 @@ module.exports = function festas({ temp, events, SITE, slugify, temDJ, fotoDJ, h
   const avaliaveis = new Set(events.map(e => e.id));
   const porId = new Map();
   for (const e of events) if (e.lineup && e.lineup.length) porId.set(e.id, { ...e });
-  for (const f of temp.festas || []) porId.set(f.id, { ...(porId.get(f.id) || {}), ...f });
+  // a agenda às vezes usa outro id para a mesma festa (surreal-<data> x surreal-park-<data>): casa pela data e pela casa,
+  // e o endereço fica com o id do arquivo, que é o dos votos, resenhas e fotos e não some depois da data.
+  // O id da agenda segue nos botões de ingresso (tid) e vira redirecionamento 301 (aliases).
+  const aliases = {};
+  for (const f of temp.festas || []) {
+    let key = f.id;
+    if (!porId.has(key)) {
+      const par = events.find(e => e.date === f.date && e.venue === f.venue && porId.has(e.id) && !porId.get(e.id).tid);
+      if (par) { key = par.id; aliases[f.id] = par.id; }
+    }
+    porId.set(key, { ...(porId.get(key) || {}), ...f, id: key, tid: f.id });
+  }
   const todas = [...porId.values()].map(f => {
     const casa = CASAS[f.venue] || [f.venue, f.cidade || ""];
     return { ...f, casa: casa[0], cidade: f.cidade || casa[1], lineup: [...new Set(f.lineup || [])] };
@@ -37,7 +48,7 @@ module.exports = function festas({ temp, events, SITE, slugify, temDJ, fotoDJ, h
   const titulo = f => f.name.toLowerCase() === f.casa.toLowerCase() || f.name.includes(f.casa) ? f.name : `${f.name} ${em(f.casa)}`;
   const em = casa => (["Pedreira Paulo Leminski", "Laroc", "Arena Open"].includes(casa) ? "na " : "no ") + casa;
 
-  return todas.map(f => {
+  const paginas = todas.map(f => {
     const passou = f.date < hoje, url = `/intermediacao/${f.id}`;
     const [cidade, estado] = (f.cidade || "").split("/");
     const nomes = f.lineup;
@@ -76,8 +87,8 @@ module.exports = function festas({ temp, events, SITE, slugify, temDJ, fotoDJ, h
     };
     const acoes = passou ? "" : `
     <div class="fs-buy" id="tpAgenda">
-      <button type="button" class="tp-ver" data-ver="${esc(f.id)}">Comprar ingresso</button>
-      <button type="button" class="tp-p2p" data-p2p="${esc(f.id)}"><span>Vender ingresso</span></button>
+      <button type="button" class="tp-ver" data-ver="${esc(f.tid || f.id)}">Comprar ingresso</button>
+      <button type="button" class="tp-p2p" data-p2p="${esc(f.tid || f.id)}"><span>Vender ingresso</span></button>
       ${f.ticket ? `<a class="fs-oficial mono" href="${esc(f.ticket)}" target="_blank" rel="noopener nofollow">Site oficial de ingressos ↗</a>` : ""}
     </div>
     <p class="fs-garantia dim">Na intermediação, o suporte da Brazilian Bayle acompanha a troca: o vendedor só recebe depois que o ingresso chega em você.</p>`;
@@ -131,4 +142,5 @@ module.exports = function festas({ temp, events, SITE, slugify, temDJ, fotoDJ, h
 </article>`;
     return { rel: `intermediacao/${f.id}`, meta, body };
   });
+  return Object.assign(paginas, { aliases });
 };
