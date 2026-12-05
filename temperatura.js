@@ -18,12 +18,17 @@
   const say = m => (typeof toast === "function" ? toast(m) : alert(m));
 
 
+  // nome do DJ com verbete vira link para o DJ Index
+  const PEDIA = new Set(window.BRB_PEDIA || []);
+  const slug = s => s.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const dj = n => PEDIA.has(slug(n)) ? `<a href="/djindex/${slug(n)}">${esc(n)}</a>` : esc(n);
+
   function row(f) {
     const d = dt(f.date), past = f.date < today;
     return `<article class="tp-row"><div class="tp-row-date"><b>${String(d.getDate()).padStart(2, "0")}</b><span>${MES[d.getMonth()]} · ${DIA[d.getDay()]}</span></div>
       <div class="tp-row-main">${f.photo ? `<img class="tp-row-av" src="${esc(f.photo)}" alt="" loading="lazy" width="62" height="62">` : `<span class="tp-row-av tp-row-ini" aria-hidden="true">${esc(f.name.slice(0, 1))}</span>`}
-      <p class="tp-kick">${esc(f.tag || f.venue + " · " + f.cidade)}</p><h3>${esc(f.name)}</h3>
-      <p>${f.lineup.slice(0, 12).map(esc).join(" · ")}${f.lineup.length > 12 ? ` · e mais ${f.lineup.length - 12} atrações` : ""}${f.partial ? ` · <em>mais atrações a anunciar</em>` : ""}</p></div>
+      <p class="tp-kick">${esc(f.tag || f.venue + " · " + f.cidade)}</p><h3><a class="tp-row-link" href="/intermediacao/${esc(f.id)}">${esc(f.name)}</a></h3>
+      <p class="tp-lineup">${f.lineup.slice(0, 12).map(dj).join(" · ")}${f.lineup.length > 12 ? ` · e mais ${f.lineup.length - 12} atrações` : ""}${f.partial ? ` · <em>mais atrações a anunciar</em>` : ""}</p></div>
       ${past ? `<p class="tp-closed mono">Festa encerrada</p>` : `<div class="tp-act"><button type="button" class="tp-p2p" data-p2p="${esc(f.id)}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2.2a2.8 2.8 0 0 0 0 5.6V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2.2a2.8 2.8 0 0 0 0-5.6V7Zm10 1.2h1.6v1.6H13V8.2Zm0 3h1.6v1.6H13v-1.6Zm0 3h1.6v1.6H13v-1.6Z"/></svg><span>Vender ingresso</span></button><button type="button" class="tp-ver" data-ver="${esc(f.id)}" >Comprar ingresso</button></div>`}</article>`;
   }
 

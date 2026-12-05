@@ -17,7 +17,6 @@ const NAV = [
   ["ranking", "/ranking", "Avaliação dos DJs"],
   ["temperatura", "/intermediacao", "Intermediação de ingressos"],
   ["clubes", "/clubes", "Clubes do Brasil"],
-  ["spotted", "/spotted", "Spotted Bayle"],
   ["after", "/after", "Onde é o after?"],
   ["album", "/album", "Bayle All Stars Album"],
   ["clube", "/clube", "BB Network"],
@@ -60,7 +59,7 @@ function layout(meta, body) {
   const title = meta.path === "/" || meta.title.endsWith("Brazilian Bayle") ? meta.title : `${meta.title} · Brazilian Bayle`;
   const jsonld = [ORG, WEBSITE, ...(meta.jsonld || [])].map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n");
   const navLinks = NAV.map(([k, href, label, only], i) =>
-    `<li${only ? " hidden data-owner-only" : ""}><a href="${href}"${meta.nav === k ? ' aria-current="page"' : ""}><span class="mono">${String(i + 1).padStart(2, "0")}</span>${label}${only ? ' <span class="owner-badge" data-owner-badge hidden></span>' : ""}</a></li>`).join("\n        ");
+    `<li${only ? " hidden data-owner-only" : ""}><a href="${href}"${meta.nav === k || (k === "temperatura" && meta.nav === "festa") ? ' aria-current="page"' : ""}><span class="mono">${String(i + 1).padStart(2, "0")}</span>${label}${only ? ' <span class="owner-badge" data-owner-badge hidden></span>' : ""}</a></li>`).join("\n        ");
 
   return `<!doctype html>
 <html lang="pt-BR">
@@ -108,7 +107,7 @@ ${CLARITY_TAG}</head>
   <p class="mbar-tag"><b><img class="mbar-wordmark" src="/assets/logo-menu-b6-240.webp" alt="Brazilian Bayle" width="115" height="54"></b></p>
   <div class="mbar-access">
   <a href="/" class="mbar-logo" aria-label="Brazilian Bayle, início"><img src="/assets/papagaio-logo.png?v=2" alt="" width="79" height="180"></a>
-  <div class="account-nav"><a class="mbar-account" id="headerLogin" href="/conta">Entrar/Cadastrar</a><button type="button" class="header-user" id="headerUser" aria-expanded="false" aria-controls="headerAccountMenu" hidden><span id="headerNickname"></span><span aria-hidden="true">⌄</span></button><div class="header-account-menu" id="headerAccountMenu" hidden><a href="/conta">Configurações da conta</a><a href="/album">Meu álbum</a><a href="/spotted">Spotted</a><a href="/moderacao" data-owner-only hidden>👑 Moderação <span class="owner-badge" data-owner-badge hidden></span></a><button type="button" id="headerSignOut">Sair da conta</button><p id="headerAccountStatus" role="status"></p></div></div>
+  <div class="account-nav"><a class="mbar-account" id="headerLogin" href="/conta">Entrar/Cadastrar</a><button type="button" class="header-user" id="headerUser" aria-expanded="false" aria-controls="headerAccountMenu" hidden><span id="headerNickname"></span><span aria-hidden="true">⌄</span></button><div class="header-account-menu" id="headerAccountMenu" hidden><a href="/conta">Configurações da conta</a><a href="/album">Meu álbum</a><a href="/moderacao" data-owner-only hidden>👑 Moderação <span class="owner-badge" data-owner-badge hidden></span></a><button type="button" id="headerSignOut">Sair da conta</button><p id="headerAccountStatus" role="status"></p></div></div>
   </div>
 </div>
 
@@ -202,6 +201,7 @@ ${meta.nav === "after" ? '<script src="/assets/vendor/leaflet-1.9.4/leaflet.js" 
 ${meta.nav === "album" ? '<script src="/album.js" defer></script>' : ""}
 ${meta.nav === "manifesto" ? '<script src="/manifesto.js" defer></script>' : ""}
 ${meta.nav === "temperatura" ? '<script src="/temperatura.js" defer></script><script src="/ingressos.js" defer></script>' : ""}
+${meta.nav === "festa" ? '<script src="/ingressos.js" defer></script><script src="/festa.js" defer></script>' : ""}
 </body>
 </html>
 `;
@@ -427,6 +427,16 @@ const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/
   }
 }
 
+/* ---------- Intermediação: uma página por festa (/intermediacao/<id>), montada em _local/festa.js ---------- */
+fs.rmSync(path.join(OUT, "intermediacao"), { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+{
+  const djSlugs = new Set(DJLIST.map(d => slugify(d.nome)));
+  const hoje = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
+  const fotoDJ = s => DJ_PHOTOS[s]?.thumb || (fs.existsSync(path.join(ROOT, "assets/djs/thumbs", s + ".webp")) ? "assets/djs/thumbs/" + s + ".webp" : null);
+  for (const pg of require("./festa.js")({ temp: readJson("temperatura.json"), events: readJson("events-2026.json").events, SITE, slugify, temDJ: s => djSlugs.has(s), fotoDJ, hoje }))
+    writePage(pg.rel, pg.meta, pg.body, ["src/data/temperatura.json", "src/data/events-2026.json", "_local/festa.js"]);
+}
+
 /* ---------- Clubes do Brasil: /clubes e uma página por clube (/clubes/<slug>), montadas em _local/clube.js ----------
    Conteúdo em src/data/clubes-paginas/*.json; fotos em assets/clubes/<slug>/; estilo em _local/clube.css (vai embutido
    na página) e galeria ampliada em clubes.js. */
@@ -447,7 +457,7 @@ copyDir(path.join(ROOT, "assets"), path.join(OUT, "assets"));
 const css = fs.readFileSync(path.join(ROOT, "assets/fonts/fonts.css"), "utf8") + fs.readFileSync(path.join(ROOT, "styles.css"), "utf8");
 // CSS enxuto: fontes embutidas, sem comentários nem espaços sobrando
 fs.writeFileSync(path.join(OUT, "styles.css"), css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n"));
-for (const js of ["backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
+for (const js of ["backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "festa.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
 // promoções ligadas em src/data/vitrine.json valem também na sacola (commerce.js)
 { const ativas = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/vitrine.json"), "utf8")).promocoes.filter(p => p.ativo).map(p => p.id);
   const f = path.join(OUT, "commerce.js"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("/*PROMOS*/[]", JSON.stringify(ativas))); }
@@ -477,7 +487,6 @@ Instagram: ${IG}
 - [Avaliação dos DJs](${SITE}/ranking): nota da pista aos DJs, festa a festa, por clube.
 - [DJ Index](${SITE}/djindex): enciclopédia dos principais DJs do Brasil e do mundo, por gênero, com origem e trajetória.
 - [Agenda](${SITE}/agenda): próximos encontros da comunidade, incluindo a Brazilian Bayle, a Festa (05/12/2026).
-- [Spotted Bayle](${SITE}/spotted): registros e comentários da pista nas festas.
 - [Onde é o after?](${SITE}/after): como a comunidade encontra o after de cada festa.
 - [Bayle All Stars Album](${SITE}/album): álbum de figurinhas dos DJs.
 - [BB Network](${SITE}/clube): rede de clubes e casas parceiras.
@@ -532,6 +541,7 @@ RewriteRule ^loja/camiseta-thay8-off-white-preta/?$ /loja/camiseta-thay8?variant
 RewriteRule ^loja/camiseta-thay8-grafite-branca/?$ /loja/camiseta-thay8?variante=12-thay8-grafite-branca [R=302,L]
 RewriteRule ^loja/camiseta-lost-in-the-groove-estampa-branca/?$ /loja/camiseta-thay6?variante=15-thay6-branca [R=302,L]
 RewriteRule ^temperatura/?$ /intermediacao [R=301,L]
+RewriteRule ^spotted/?$ /ranking#votar [R=301,NE,L]
 RewriteRule ^djpedia/?$ /djindex [R=301,L]
 RewriteRule ^djpedia/(.+)$ /djindex/$1 [R=301,L]
 RewriteRule ^loja/camiseta-(?:vintage-culture|techno-addict|thay3)/?$ /loja [R=301,L]

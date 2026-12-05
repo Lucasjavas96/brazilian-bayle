@@ -289,7 +289,7 @@ renderPodium();
   const groups = [
     [party.closest('.field')],
     [lineup.closest('fieldset')],
-    [$('#vSliders').closest('fieldset'), $('#vComment').closest('.field')],
+    [$('#vSliders').closest('fieldset'), $('#vComment').closest('.field'), $('#vPhotoField')],
     [$('#voteIdentity'), $('#vConsent').closest('label'), $('#eConsent'), $('.vote-actions', form)]
   ];
   const titles = ['Em qual clube e festa você esteve?', 'Quem você quer avaliar?', 'Como foi o set?', 'Confira e registre sua avaliação'];
@@ -338,6 +338,22 @@ renderPodium();
     CRIT.forEach(([key], index) => $('#row_' + key).hidden = index !== criterion);
     noteProgress.textContent = `Critério ${criterion + 1} de 4`;
     $('#vComment').closest('.field').hidden = criterion !== 3;
+    $('#vPhotoField').hidden = criterion !== 3;
+  };
+  // foto opcional da festa (o antigo Spotted, agora dentro da avaliação): reduz para 1080px em webp antes de enviar
+  let photo = '';
+  const clearPhoto = () => { photo = ''; $('#vPhoto').value = ''; $('#vPhotoPrev').hidden = true; err('ePhoto', ''); };
+  $('#vPhotoDel').onclick = clearPhoto;
+  $('#vPhoto').onchange = async () => {
+    const f = $('#vPhoto').files[0]; err('ePhoto', ''); if (!f) return clearPhoto();
+    if (!/^image\/(jpeg|png|webp)$/.test(f.type)) { clearPhoto(); return err('ePhoto', 'Use uma foto JPG, PNG ou WEBP.'); }
+    if (f.size > 12e6) { clearPhoto(); return err('ePhoto', 'A foto passa de 12 MB. Escolha outra.'); }
+    try {
+      const img = await createImageBitmap(f), s = Math.min(1, 1080 / Math.max(img.width, img.height));
+      const c = document.createElement('canvas'); c.width = Math.round(img.width * s); c.height = Math.round(img.height * s);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); photo = c.toDataURL('image/webp', .72);
+      $('img', $('#vPhotoPrev')).src = photo; $('#vPhotoPrev').hidden = false;
+    } catch { clearPhoto(); err('ePhoto', 'Não foi possível abrir essa foto. Tente outra.'); }
   };
   const showStep = (index, focus = true) => {
     step = index; panels.forEach((panel, i) => panel.hidden = i !== step);
@@ -383,16 +399,30 @@ renderPodium();
     } catch (error) {
       say('err', 'Não foi possível registrar: ' + error.message);
       return;
-    } finally { btn.classList.remove('loading'); btn.removeAttribute('aria-busy'); btn.disabled = false; }
-    say('ok', '<b>Avaliação recebida.</b> Ela já entrou no cálculo do ranking.');
+    } finally { if (!photo) { btn.classList.remove('loading'); btn.removeAttribute('aria-busy'); btn.disabled = false; } }
+    // foto opcional: vira post (o gatilho dá os 5 giros) e é ligada à festa para aparecer em /intermediacao/<id>
+    const festa = PARTIES.find(p => p.id === party.value), comment = $('#vComment').value.trim();
+    let fotoMsg = '';
+    if (photo) {
+      try {
+        const post = await BRB.rpc('post_create', { title: (dj + ' · ' + (festa?.label.split(' · ').pop() || 'Festa')).slice(0, 80), party: (festa?.label || party.value).slice(0, 120), text: comment.slice(0, 500), img: photo, anon: $('#vPhotoAnon').checked });
+        await BRB.partyPost(post.id, party.value);
+        fotoMsg = ' Sua foto entrou em "Fotos da pista" na página da festa e valeu <b>+5 giros</b> no álbum.';
+        clearPhoto(); window.dispatchEvent(new Event('brb-points-changed'));
+      } catch (error) {
+        fotoMsg = ' A foto não foi enviada: ' + String(error.message).replace(/</g, '&lt;') + ' Tente de novo em instantes.';
+      } finally { btn.classList.remove('loading'); btn.removeAttribute('aria-busy'); btn.disabled = false; }
+    }
+    say('ok', '<b>Avaliação recebida.</b> Ela já entrou no cálculo do ranking.' + fotoMsg);
     toast('Avaliação enviada com sucesso.');
     await refreshOfficialRanking();
     $("#vComment").value = "";
     const follow = document.createElement('div'); follow.className = 'vote-followup';
     const another = document.createElement('button'); another.type = 'button'; another.className = 'btn btn-line-light'; another.textContent = 'Avaliar outro DJ';
-    another.onclick = () => { dj = null; touched.clear(); criterion = 0; renderLineup(); updateAvg(); $$('.fader', form).forEach(f => f.reset()); showStep(0); };
+    another.onclick = () => { dj = null; touched.clear(); criterion = 0; clearPhoto(); renderLineup(); updateAvg(); $$('.fader', form).forEach(f => f.reset()); showStep(0); };
     const rankingLink = document.createElement('a'); rankingLink.href = '#t-rank'; rankingLink.textContent = 'Voltar ao ranking'; rankingLink.className = 'link-arrow';
-    follow.append(another, rankingLink); $('#voteMsg').append(follow);
+    const festaLink = document.createElement('a'); festaLink.href = '/intermediacao/' + encodeURIComponent(party.value); festaLink.textContent = 'Ver a página da festa'; festaLink.className = 'link-arrow';
+    follow.append(another, festaLink, rankingLink); $('#voteMsg').append(follow);
   };
 })();
 
@@ -840,7 +870,7 @@ refreshOfficialRanking();
   const latest = ([venue, days]) => all.filter(e => e.venue === venue && e.date >= ago(days)).sort((a, b) => b.date.localeCompare(a.date) || b.lineup.length - a.lineup.length)[0];
   const where = e => PLACE[e.venue] || [e.venue, ""];
   const dj = n => hasPedia(n) ? `<a href="/djindex/${slug(n)}">${esc(n)}</a>` : esc(n);
-  const acts = e => `<div class="wk-actions"><a class="btn btn-y" href="/ranking?festa=${esc(e.id)}#votar">Avaliar o line-up</a><a class="btn btn-silver" href="/spotted">Publicar Spotted</a></div>`;
+  const acts = e => `<div class="wk-actions"><a class="btn btn-y" href="/ranking?festa=${esc(e.id)}#votar">Avaliar o line-up</a><a class="btn btn-silver" href="/intermediacao/${esc(e.id)}">Ver a festa</a></div>`;
   const title = n => { const m = String(n).match(/^(.+?)( · | \+ | & )(.+)$/); return m ? `${esc(m[1])}${esc(m[2])}<em>${esc(m[3])}</em>` : esc(n); };
   const fmt = d => `${d.slice(8)}/${d.slice(5, 7)}`;
   const dates = list => { const ds = [...new Set(list.map(e => e.date))].sort().map(fmt); return ds.length > 1 ? ds.slice(0, -1).join(", ") + " e " + ds[ds.length - 1] : ds[0] || ""; };
