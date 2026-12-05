@@ -68,6 +68,12 @@
       if (error) throw new Error(error.message || 'Não foi possível registrar o acerto.');
       return data;
     },
+    // foto postada na avaliação: liga o post (Spotted) à festa, para ele aparecer na página /intermediacao/<id>
+    async partyPost(postId, partyId) {
+      const { data, error } = await client.rpc('brb_post_party', { post_id: postId, party_id: partyId });
+      if (error) throw new Error(error.message || 'Não foi possível ligar a foto à festa.');
+      return data;
+    },
     async reviews(dj) {
       const { data, error } = await client.rpc('brb_reviews', { dj_name: dj });
       if (error) throw new Error(error.message || 'Não foi possível carregar as resenhas.');

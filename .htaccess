@@ -19,6 +19,7 @@ RewriteRule ^loja/camiseta-thay8-off-white-preta/?$ /loja/camiseta-thay8?variant
 RewriteRule ^loja/camiseta-thay8-grafite-branca/?$ /loja/camiseta-thay8?variante=12-thay8-grafite-branca [R=302,L]
 RewriteRule ^loja/camiseta-lost-in-the-groove-estampa-branca/?$ /loja/camiseta-thay6?variante=15-thay6-branca [R=302,L]
 RewriteRule ^temperatura/?$ /intermediacao [R=301,L]
+RewriteRule ^spotted/?$ /ranking#votar [R=301,NE,L]
 RewriteRule ^djpedia/?$ /djindex [R=301,L]
 RewriteRule ^djpedia/(.+)$ /djindex/$1 [R=301,L]
 RewriteRule ^loja/camiseta-(?:vintage-culture|techno-addict|thay3)/?$ /loja [R=301,L]
