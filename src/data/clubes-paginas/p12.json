@@ -1,0 +1,69 @@
+{
+  "slug": "p12",
+  "nome": "P12",
+  "grafias": ["P12 Jurerê", "Parador 12", "P12 Parador Internacional"],
+  "cidade": "Florianópolis/SC",
+  "venues": ["P12"],
+  "temperaturaClub": "p12",
+  "site": "https://www.parador12.com.br/",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=P12+Parador+Internacional+Jurer%C3%AA+Florian%C3%B3polis",
+  "fundacao": "2007",
+  "ondeTexto": "O P12 fica em Jurerê Internacional, no norte da Ilha de Santa Catarina, de frente para o mar. O endereço oficial é a Servidão J. Cardoso Oliveira.",
+  "kicker": "Jurerê Internacional, Florianópolis · desde 2007",
+  "lede": "Um beach club de frente para o mar, com piscina de dia e shows à noite. Abriu em Jurerê Internacional entre 2007 e 2008 e vira o ano com o Réveillon Spettacolo.",
+  "descricao": "P12, em Jurerê Internacional, Florianópolis/SC: a história do beach club do Grupo Novo Brasil, fotos, a temporada de verão 2026/27 com 20 festas anunciadas e o Réveillon Spettacolo 2027.",
+  "hero": "p12-piscina-dia",
+  "heroTam": [1600, 1067],
+  "agendaKicker": "Verão 2026/27",
+  "stats": [
+    ["2007", "ano de abertura, segundo a casa"],
+    ["19", "anos de operação na temporada 2026/27"],
+    ["R$ 15 mi", "maior investimento da história da casa, em 2025/26"],
+    ["40+", "atrações no verão 2026/27"]
+  ],
+  "historia": [
+    { "ano": "2007", "titulo": "Um beach club em Jurerê", "foto": "p12-deck-panoramico",
+      "texto": "O Grupo Novo Brasil inaugura o P12 em Jurerê Internacional, de frente para o mar, com a proposta de um beach club de padrão internacional. A casa conta 2007 como o ano de abertura, e uma parte da imprensa fala em 2008, com a inauguração na noite de Réveillon." },
+    { "ano": "2009", "titulo": "Reconhecimento lá fora",
+      "texto": "Segundo a casa, em janeiro de 2009 o jornal The New York Times publicou uma matéria sobre Florianópolis e chamou o P12 de “The Place to Be”." },
+    { "ano": "2020", "titulo": "O modelo vira rede",
+      "texto": "Em setembro, o grupo anuncia o P12 Guarapari, no Espírito Santo, que abre em janeiro de 2022. O P12 de Jurerê segue como a casa original da marca." },
+    { "ano": "2021", "titulo": "Verão com 26 datas",
+      "texto": "A temporada 2021/22 vai de 26 de dezembro a 1º de março, com [[Alok]], [[Vintage Culture]] e [[Kolombo]] entre as atrações. O Réveillon Spettacolo tem open bar, atrações circenses e fogos exclusivos." },
+    { "ano": "2022", "titulo": "Quinze anos e o Pátio P12", "foto": "p12-lounge-piscina",
+      "texto": "A casa celebra 15 anos e ganha o Pátio P12, um food hall para quem passa o dia inteiro, com pool parties diárias das 12h às 19h." },
+    { "ano": "2025", "titulo": "Dezoito anos e R$ 15 milhões", "foto": "p12-pista-confete",
+      "texto": "A temporada 2025/26 recebe o maior investimento da história da casa, de R$ 15 milhões. O aniversário de 18 anos, em 3 de janeiro de 2026, tem [[Martin Garrix]], e o verão traz [[Alok]], [[Dubdogz]], [[Vintage Culture]], [[Hernán Cattáneo]], [[Black Coffee]] e [[Mochakk]]." },
+    { "ano": "2026", "titulo": "Mais de 40 atrações",
+      "texto": "O verão 2026/27 tem mais de 40 atrações. O Réveillon Spettacolo 2027 é com [[Mochakk]], e a temporada segue com [[Vintage Culture]], [[Alok]], [[Joris Voorn]], [[Hernán Cattáneo]], [[Sébastien Léger]], [[Alesso]] e [[Bob Sinclar]]." }
+  ],
+  "casa": [
+    ["Beira-mar de verdade", "Piscina, deck, bangalôs e camarotes de frente para o mar, com dez bares e restaurante."],
+    ["Dia e noite", "Day use com comida e bebida durante o dia e shows ao anoitecer."],
+    ["Pátio P12", "Food hall criado na temporada 2022/23, com hambúrguer, pizza, poke, temaki e sorvete."],
+    ["Spettacolo", "A festa de Réveillon da casa, com line-up de música eletrônica, atrações de palco e fogos."]
+  ],
+  "galeria": [
+    ["p12-piscina-dia", "Piscina azul do P12 de dia, com a bandeira do Brasil e fileiras de guarda-sóis ao fundo", "largo"],
+    ["p12-palco-noite", "Palco principal à noite, com feixes de luz laranja e azul sobre a plateia", ""],
+    ["p12-deck-escultura", "Deck com camarotes de cortinas brancas e a escultura de uma corneta com o escudo do P12, à beira da piscina", ""],
+    ["p12-pista-noite", "Pista lotada sob a cobertura branca, com laser azul e fumaça no palco", "largo"],
+    ["p12-deck-panoramico", "Deck de madeira com espreguiçadeiras e almofadas vermelhas ao redor da piscina, com as tendas brancas ao fundo", ""],
+    ["p12-lasers", "Show de lasers verdes sobre a pista e o palco, com o logo P12 em letras luminosas", ""],
+    ["p12-camarotes", "Fileira de camarotes com cortinas brancas e almofadas verdes sob palmeiras", ""],
+    ["p12-pista-confete", "Explosão de confete dourado e fumaça diante do palco, com a pista cheia", "largo"],
+    ["p12-lounge-piscina", "Lounge com sofás brancos e almofadas verdes, com a piscina e as tendas brancas ao fundo", ""],
+    ["p12-deck-mar", "Deck com jacuzzis, guarda-sóis e bandeiras, com o mar de Jurerê ao fundo", ""],
+    ["p12-entrada", "Pórtico de entrada com o coração vermelho gigante e o escudo do P12 Parador Internacional", ""]
+  ],
+  "fotosCredito": "Fotos: divulgação P12 (parador12.com.br).",
+  "fontes": [
+    ["Site oficial do P12: sobre", "https://www.parador12.com.br/sobre-o-p12"],
+    ["Tudo Aqui SC: aniversário de 18 anos do P12 (dez/2025)", "https://tudoaquisc.com.br/entretenimento/aniversario-de-18-anos-do-p12-chega-com-investimento-milionario-e-atracoes-ineditas/"],
+    ["Tudo Aqui SC: P12 lança a temporada 2026/27", "https://tudoaquisc.com.br/publicitario/p12-lanca-temporada-2027/"],
+    ["NSC Total: Grupo Novo Brasil anuncia mais um P12 (set/2020)", "https://www.nsctotal.com.br/colunistas/leo-coelho/grupo-novo-brasil-anuncia-a-abertura-de-mais-um-p12-no-brasil"],
+    ["Wonderland In Rave: P12 se prepara para um verão histórico (dez/2021)", "https://wonderlandinrave.com/p12-em-jurere-se-prepara-para-verao-historico/"],
+    ["LuxuryFloripa: P12 Parador Internacional", "https://www.luxuryfloripa.com/117-rc-P12.html"],
+    ["Techno Airlines: P12 Florianópolis", "https://www.technoairlines.com/club/p12-florianopolis"]
+  ]
+}
