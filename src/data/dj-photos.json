@@ -1881,5 +1881,26 @@
     "source": "Divulgação",
     "width": 720,
     "height": 720
+  },
+  "kiko-franco": {
+    "path": "assets/djs/kiko-franco.webp",
+    "thumb": "assets/djs/thumbs/kiko-franco.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "marta-supernova": {
+    "path": "assets/djs/marta-supernova.webp",
+    "thumb": "assets/djs/thumbs/marta-supernova.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "axwell": {
+    "path": "assets/djs/axwell.webp",
+    "thumb": "assets/djs/thumbs/axwell.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }
