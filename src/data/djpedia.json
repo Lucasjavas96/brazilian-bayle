@@ -28609,19 +28609,24 @@
     "origem": "São Paulo, São Paulo",
     "pais_nome": "Brasil",
     "estilos": [
-      "Techno"
+      "Techno",
+      "Hard techno"
     ],
     "ativo_desde": "1992",
-    "resumo": "Veterano do techno paulistano, conhecido pela técnica de mixar três ou quatro faixas ao mesmo tempo com scratches. Foi eleito melhor DJ do Brasil pela revista DJ Sound e já tocou em mais de 30 países.",
+    "resumo": "DJ Murphy é veterano do techno paulistano, em atividade desde 1992 e conhecido pela técnica de mixar três ou quatro faixas ao mesmo tempo, com scratches. Foi eleito melhor DJ do Brasil pela revista DJ Sound e já tocou em mais de 30 países.",
     "historia": [
       "DJ Murphy é o nome artístico de Marcos, DJ de São Paulo. Começou a discotecar em 1992, com influências do acid house e do hip-hop, e no ano seguinte passou a tocar house, hardcore e jungle em festas da periferia paulistana. Ainda no começo dos anos 1990 decidiu se dedicar só ao techno, gênero ao qual ficou ligado desde então.",
-      "Seu estilo é marcado pela técnica: os sets misturam três e até quatro faixas ao mesmo tempo, com scratches, o que o tornou uma referência entre os DJs de techno do país. Segundo o perfil do Amsterdam Dance Event, foi eleito pela revista DJ Sound o melhor DJ do Brasil em 2006, pela segunda vez, e já se apresentou em mais de 30 países. Sua biografia na InfoConcert cita ainda passagens por festivais europeus como Nature One e Monegros.",
-      "Segue ativo nos principais clubes do país. Em 2025 tocou no Superafter do D-EDGE São Paulo, e em 2026 esteve na Nave do mesmo clube (14 de novembro), em noite própria no Club Vibe (7 de novembro) e no Connection Festival do Surreal Park, em Camboriú (5 de dezembro). Fecha o ano no Réveillon do D-EDGE São Paulo, em line-up encabeçado por Indira Paganotto, ao lado de Adnan Sharif, Anderson Noise e BAPP."
+      "Seu estilo é marcado pela técnica: os sets misturam três e até quatro faixas ao mesmo tempo, com scratches no meio da apresentação, o que o tornou uma referência entre os DJs de techno do país. Segundo o perfil do Amsterdam Dance Event, foi eleito pela revista DJ Sound o melhor DJ do Brasil em 2006, pela segunda vez, e já se apresentou em mais de 30 países. A Magnetic Mag o descreve como uma lenda das cabines brasileiras e cita festivais como Awakenings, Lov.e e Manga Rosa, além de apresentações em Berlim. A InfoConcert lembra passagens por Nature One e Monegros.",
+      "Como produtor, o catálogo no Deezer mostra lançamentos pelo Dolma Records, com parcerias como DOLBY D e SPURI, pelo Hotstage Records e, desde 2004, pelo Definition Records, onde há faixas creditadas a Deckmonsters, Christian Fischer e DJ Murphy. Em 2026 saíram \"Reach\", pelo Hotstage (11 de março), e \"Where Is Your Love\", pelo Jamawap (18 de outubro). A Magnetic Mag registra ainda um remix para uma faixa de Anderson Noise no EP \"Eyelevation\", de estreia dele na Kaligo Records.",
+      "Segue ativo nos principais clubes do país. Em 2025 tocou no Superafter do D-EDGE São Paulo, e em 2026 esteve na Nave do mesmo clube (14 de novembro), em noite própria no Club Vibe (7 de novembro) e no Connection Festival, Surreal Park, em Camboriú (5 de dezembro), no Palco Raw Room. Fecha o ano no Réveillon do D-EDGE São Paulo, em line-up encabeçado por Indira Paganotto, ao lado de Adnan Sharif, Anderson Noise e BAPP."
     ],
     "marcos": [
       "1992: começa a discotecar em São Paulo",
+      "1993: passa a tocar house, hardcore e jungle em festas da periferia paulistana",
       "2006: eleito melhor DJ do Brasil pela revista DJ Sound, pela segunda vez",
-      "2026: toca no Club Vibe, na Nave do D-EDGE SP, no Connection Festival do Surreal Park e no Réveillon do D-EDGE SP"
+      "2025: toca no Superafter do D-EDGE São Paulo",
+      "2026: toca no Club Vibe, na Nave do D-EDGE SP e no Connection Festival, Surreal Park",
+      "2026: Réveillon do D-EDGE São Paulo"
     ],
     "fontes": [
       {
@@ -28631,6 +28636,18 @@
       {
         "titulo": "InfoConcert: DJ Murphy (Marcos Murphy), biografia",
         "url": "https://www.infoconcert.com/artiste/dj-murphy-marcos-murphy-64436/concerts/presentation"
+      },
+      {
+        "titulo": "Magnetic Mag: matéria sobre DJ Murphy e Anderson Noise",
+        "url": "https://magneticmag.com/?p=39787"
+      },
+      {
+        "titulo": "Deezer: DJ Murphy",
+        "url": "https://www.deezer.com/artist/181246"
+      },
+      {
+        "titulo": "Viberate: DJ Murphy",
+        "url": "https://www.viberate.com/artist/dj-murphy"
       },
       {
         "titulo": "Visite São Paulo: Superafter D-EDGE SP pres. DJ Murphy, Supershock, Daniel Cortopassi (2025)",
@@ -28651,7 +28668,26 @@
       {
         "titulo": "Ingresse: Réveillon D-EDGE SP 2026/2027",
         "url": "https://www.ingresse.com/d-edge-sp-reveillon-2026-2027/"
+      },
+      {
+        "titulo": "Connection Festival: line-up oficial",
+        "url": "https://www.connectionfestival.com.br"
       }
+    ],
+    "gravadoras": [
+      "Dolma Records",
+      "Hotstage Records",
+      "Definition Records",
+      "Kaligo Records",
+      "Ame Records"
+    ],
+    "faixas_marcantes": [
+      "Strike (2023)",
+      "Vision, com Atze Ton (2020)",
+      "Scream Art, com DOLBY D (2018)",
+      "Compressor, com DJ Mandraks (2023)",
+      "Reach (2026)",
+      "Where Is Your Love (2026)"
     ]
   },
   {
@@ -32187,29 +32223,38 @@
       "Toolroom",
       "Sony Music",
       "Bunny Tiger",
+      "Superfett Records",
+      "House Mag Records",
       "DOC",
       "Lady of the House",
       "Tune City"
     ],
-    "resumo": "DJ, cantora, produtora e compositora brasileira que canta ao vivo as próprias faixas nos sets. Tem parcerias com Alok, Tim Baresko e Gui Boratto e já tocou no Rock in Rio e no Lollapalooza.",
+    "resumo": "Barja é DJ, cantora, produtora e compositora brasileira de tech house e house que canta ao vivo as próprias faixas nos sets. Tem lançamentos com Alok, Tim Baresko e Gui Boratto, passou pelo Toolroom e pela Sony Music e tocou no Lollapalooza Brasil em 2022.",
     "historia": [
-      "Barja é uma DJ, vocalista, produtora e compositora brasileira. Segundo a biografia do Beatport, é música desde a infância e passou mais de uma década cantando numa banda de black music e rock antes de chegar à música eletrônica, quando começou a compor com o produtor Gabe e, em seguida, com Alok.",
-      "O primeiro lançamento com Alok, pela Universal Music, a levou a descobrir a paixão pela discotecagem. Depois vieram parcerias com Volkoder, remixes oficiais de Vintage Culture e Tim Baresko e lançamentos por Toolroom, Sony Music e Bunny Tiger. Com Tim Baresko lançou ainda \"Eita\" e \"Eu Decidi\", esta com Chicks Luv Us, e com Gui Boratto, \"Pieces I've Found\", pelo DOC, em 2025.",
-      "O som mistura batidas techy, linhas de baixo fortes, groove e melodia, e nos sets ela canta ao vivo as próprias criações. A biografia lista apresentações ao lado de Meduza, Claptone, ARTBAT, Charlotte de Witte e Stephan Bodzin, em festivais como Rock in Rio e Ame Laroc Festival e em clubes como Laroc, Ame Club e Privilège, e a escalação para o Lollapalooza de 2022.",
-      "Em 2026 lançou \"Solution\", pelo Lady of the House, e \"The Real\", pelo Tune City. Está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "Barja é uma DJ, vocalista, produtora e compositora brasileira que canta ao vivo as próprias faixas durante os sets. Segundo as biografias do Beatport e do Gotobeat, é música desde a infância e passou mais de uma década cantando numa banda de black music e rock antes de migrar para a música eletrônica.",
+      "A virada veio pela composição: Barja começou a escrever com o produtor Gabe e, em seguida, com Alok. O primeiro lançamento feito com Alok, pela Universal Music, a levou a descobrir a paixão pela discotecagem. O catálogo no Deezer registra lançamentos desde 2015, com \"Have Fun\", em parceria com Dazzo, pelo House Mag Records.",
+      "Nos anos seguintes vieram colaborações e selos de peso: \"I Want U\", com Volkoder, pelo Toolroom (2018), \"Dark Eyes\", com Ricardo Farhat e eCost, pela Sony Music (2019), \"Goodness\", com Tim Baresko, pelo Superfett Records (2021), e \"Eita\", também com Tim Baresko (2022). A biografia cita ainda remixes oficiais de Vintage Culture e Tim Baresko e lançamentos pelo Bunny Tiger.",
+      "O som mistura batidas techy, linhas de baixo fortes, groove e melodia, e a biografia menciona também trip hop, indie e música experimental. Ela já esteve em line-ups ao lado de Meduza, Claptone, ARTBAT, Charlotte de Witte e Stephan Bodzin, em festivais como Rock in Rio e Ame Laroc Festival e em clubes como Laroc, Ame Club e Privilège. Em 25 de março de 2022 tocou no Lollapalooza Brasil, no Palco Perry's by Doritos, às 13h30, segundo a programação divulgada.",
+      "Em 2025 lançou \"Pieces I've Found\", com Gui Boratto, pelo DOC (5 de setembro). Em 2026 vieram \"Solution\", pelo Lady of the House (1º de maio), e \"The Real\", pelo Tune City (14 de agosto). Barja está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "faixas_marcantes": [
-      "My Walk, com Nicolau Marinho (2018)",
-      "Eita, com Tim Baresko (2022)",
-      "Eu Decidi, com Tim Baresko e Chicks Luv Us (2024)",
-      "Pieces I've Found, com Gui Boratto (2025)",
-      "Solution (2026)"
+      "I Want U (com Volkoder) (2018)",
+      "My Walk (com Nicolau Marinho) (2018)",
+      "Goodness (com Tim Baresko) (2021)",
+      "Eita (com Tim Baresko) (2022)",
+      "Eu Decidi (com Tim Baresko e Chicks Luv Us) (2024)",
+      "Pieces I've Found (com Gui Boratto) (2025)",
+      "Solution (2026)",
+      "The Real (2026)"
     ],
     "marcos": [
-      "Primeiro lançamento com Alok pela Universal Music",
-      "2022: escalada para o Lollapalooza Brasil",
-      "2025: lança \"Pieces I've Found\" com Gui Boratto",
-      "2026: Connection Festival no Surreal Park"
+      "2015: \"Have Fun\", com Dazzo, pelo House Mag Records",
+      "2018: \"I Want U\", com Volkoder, pelo Toolroom",
+      "2019: \"Dark Eyes\" pela Sony Music",
+      "2022: toca no Lollapalooza Brasil, Palco Perry's by Doritos",
+      "2025: lança \"Pieces I've Found\" com Gui Boratto pelo DOC",
+      "2026: lança \"Solution\" e \"The Real\"",
+      "2026: Connection Festival, Surreal Park"
     ],
     "fontes": [
       {
@@ -32217,10 +32262,24 @@
         "url": "https://www.beatport.com/artist/barja/454542"
       },
       {
-        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "Gotobeat: Barja",
+        "url": "https://gotobeat.com/artist/barja"
+      },
+      {
+        "titulo": "Deezer: Barja",
+        "url": "https://www.deezer.com/artist/6989377"
+      },
+      {
+        "titulo": "ABC do ABC: Lollapalooza Brasil divulga horários dos shows e a divisão das atrações por palcos",
+        "url": "https://abcdoabc.com.br/lollapalooza-brasil-divulga-horarios-dos-shows-e-a-divisao-das-atracoes-por-palcos/"
+      },
+      {
+        "titulo": "Connection Festival: line-up oficial",
+        "url": "https://www.connectionfestival.com.br"
       }
-    ]
+    ],
+    "origem": "Brasil",
+    "ativo_desde": "2015"
   },
   {
     "slug": "bry-ortega",
@@ -32228,36 +32287,58 @@
     "origem": "Curitiba, Paraná",
     "pais_nome": "Brasil",
     "estilos": [
-      "Techno"
+      "Techno",
+      "Live PA"
     ],
     "gravadoras": [
       "Drumcode",
       "Filth on Acid",
       "Kurai Records",
-      "CCTN5 Records"
+      "CCTN5 Records",
+      "Aftertraxx Records",
+      "Hotstage Records"
     ],
-    "resumo": "Baterista, produtor e DJ curitibano de techno, conhecido pelo live em que leva a bateria para o palco. Já saiu pelo Drumcode e pelo Filth on Acid.",
+    "resumo": "Bry Ortega é músico, produtor e baterista de Curitiba que se dedica ao techno em formato live. Artista oficial da Roland Brasil, tem lançamentos por Drumcode, Filth on Acid, Kurai Records e CCTN5 Records, segundo o catálogo público.",
     "historia": [
-      "Bry Ortega é um músico, produtor e baterista de Curitiba, segundo o perfil no SoundCloud. A biografia do Beatport conta que ele toca desde os 13 anos e acumula passagens por bandas de rock e turnês pelo mundo antes de chegar ao techno, onde se destaca pelo live, um dos mais marcantes do gênero segundo o texto, e pelos grooves de bateria das produções. No Beatport, o catálogo de techno inclui \"Bunker\" (2020), \"Vallium\" (2022), \"Discover 9\", lançada em 2023 na coletânea A-Sides Vol. 12 do Drumcode, participação na série Stamp Collection do Filth on Acid e \"Moda Funk\", com Alex Stein, de 2024, além do The Secret EP, de 2025, e \"Reset Images\", de 2026. Está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "Bry Ortega é um músico, produtor e baterista de Curitiba (PR). A biografia no SoundCloud conta que ele é formado em música e começou a carreira profissional em turnês pelo país com bandas de rock. Depois descobriu a música eletrônica e se especializou como produtor, com a intenção de se apresentar apenas em formato Live PA.",
+      "O texto destaca que o live dele, feito com muita técnica, passa da percussão aos vários equipamentos que o acompanham, sob a assinatura da Roland Brasil, da qual é artista oficial. A biografia do Beatport acrescenta que ele toca desde os 13 anos e acumula passagens por bandas de rock e turnês pelo mundo, e aponta os grooves de bateria como marca das produções.",
+      "O catálogo no Deezer registra lançamentos de house desde 2013, por selos como So Track Boa e Hotfingers, e a migração para o techno nos anos seguintes, com \"Dopamine\", com Art of Soul, pelo Aftertraxx Records (2023), e \"Vallium\", pelo Hotstage Records. No Beatport, o catálogo de techno inclui \"Bunker\", \"Discover 9\", lançada em 2023 na coletânea A-Sides Vol. 12 do Drumcode, e uma participação na série Stamp Collection do Filth on Acid.",
+      "Em 2024 saiu \"Moda Funk\", com Alex Stein. Em 2025 veio o The Secret EP, pela Kurai Records (15 de agosto), e em 2026 \"Reset Images\", pela CCTN5 Records (30 de outubro). Bry Ortega está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "faixas_marcantes": [
+      "Bunker",
+      "Vallium",
+      "Dopamine (com Art of Soul) (2023)",
       "Discover 9 (2023)",
-      "Moda Funk, com Alex Stein (2024)",
-      "The Secret (2025)"
+      "Moda Funk (com Alex Stein) (2024)",
+      "The Secret (2025)",
+      "Reset Images (2026)"
     ],
     "fontes": [
-      {
-        "titulo": "Beatport: Bry Ortega",
-        "url": "https://www.beatport.com/artist/bry-ortega/347732"
-      },
       {
         "titulo": "SoundCloud: Bry Ortega",
         "url": "https://soundcloud.com/bry_ortega"
       },
       {
-        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "Beatport: Bry Ortega",
+        "url": "https://www.beatport.com/artist/bry-ortega/347732"
+      },
+      {
+        "titulo": "Deezer: Bry Ortega",
+        "url": "https://www.deezer.com/artist/4986191"
+      },
+      {
+        "titulo": "Connection Festival: line-up oficial",
+        "url": "https://www.connectionfestival.com.br"
       }
+    ],
+    "ativo_desde": "2013",
+    "marcos": [
+      "2013: primeiros lançamentos registrados, de house, com \"So Close To You\" pelo South B Records",
+      "2023: \"Dopamine\" pelo Aftertraxx Records e \"Discover 9\" na coletânea A-Sides Vol. 12 do Drumcode",
+      "2025: lança o The Secret EP pela Kurai Records",
+      "2026: lança \"Reset Images\" pela CCTN5 Records",
+      "2026: Connection Festival, Surreal Park"
     ]
   },
   {
@@ -32266,9 +32347,10 @@
     "estilos": [
       "Tech house"
     ],
-    "resumo": "DJ escalado para o Connection Festival do Surreal Park, em Camboriú (SC).",
+    "resumo": "Lucas Norole é DJ escalado para o Palco Raw Room do Connection Festival, no Surreal Park, em Camboriú (SC). Um perfil homônimo no SoundCloud indica Florianópolis como base.",
     "historia": [
-      "Lucas Norole está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026. Um perfil com o mesmo nome no SoundCloud indica Florianópolis como base."
+      "Lucas Norole está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026. A página oficial do festival o lista no Palco Raw Room, ao lado de nomes como Anderson Noise, Barja, Bry Ortega, Murphy e Pranksters.",
+      "Um perfil com o mesmo nome no SoundCloud, com poucas faixas publicadas, indica Florianópolis (SC) como cidade. Não foram encontradas biografia, lançamentos por selos ou histórico de festas em fontes públicas, por isso este verbete se limita ao que está confirmado."
     ],
     "fontes": [
       {
@@ -32276,10 +32358,11 @@
         "url": "https://soundcloud.com/lucasnorole"
       },
       {
-        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "Connection Festival: line-up oficial",
+        "url": "https://www.connectionfestival.com.br"
       }
-    ]
+    ],
+    "origem": "Florianópolis, Santa Catarina"
   },
   {
     "slug": "pranksters",
@@ -32290,14 +32373,16 @@
       "Hard techno"
     ],
     "gravadoras": [
-      "SX LABEL",
-      "Mushadelic Records",
       "Purple Haze Records",
+      "Mushadelic Records",
+      "SX LABEL",
       "Hardmonics Records"
     ],
-    "resumo": "Dupla brasileira que vai do psytrance ao hard techno, entre 140 e 200 BPM, com visual mascarado e humor sombrio.",
+    "resumo": "Pranksters é uma dupla brasileira que mistura vertentes do psytrance e do hard techno, entre 140 e 200 BPM, com visual mascarado e humor sombrio. Tem lançamentos por Purple Haze Records, Mushadelic Records, SX LABEL e Hardmonics Records.",
     "historia": [
-      "Pranksters é uma dupla brasileira que mistura vertentes do psytrance e do hard techno, de 140 a 200 BPM, com climas sombrios e bem-humorados, segundo a biografia do Beatport. O visual misterioso e sarcástico faz parte do projeto e surpreende o público tanto quanto o som. O catálogo começa em 2018, com \"Mantra\", pelo Purple Haze Records, de Henrique Camacho, e segue com \"Don't Look\", pelo Mushadelic Records, de Ale Vaz, \"Rave All Night\" e \"Prank Suey\", pelo SX LABEL, de Chapeleiro, e \"I Wanna See\", de 2026, pelo Hardmonics Records. Está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "Pranksters é uma dupla brasileira que mistura vertentes do psytrance e do hard techno, de 140 a 200 BPM, com climas sombrios e bem-humorados, segundo a biografia do Beatport. O visual misterioso e sarcástico faz parte do projeto e, de acordo com o texto, surpreende o público tanto quanto o som.",
+      "O catálogo público começa em 2018, com \"Mantra\", pelo Purple Haze Records, de Henrique Camacho. Em 2023 veio \"Don't Look\", pelo Mushadelic Records, de Ale Vaz, e nos anos seguintes a dupla passou a lançar também por conta própria, com \"Rainbow Water\" (2024) e \"Indian Vibes\" (2025), segundo o Deezer.",
+      "A fase mais recente passa pelo SX LABEL, de Chapeleiro, com \"Rave All Night\" (dezembro de 2025) e \"Prank Suey\" (maio de 2026), e pelo Hardmonics Records, com \"I Wanna See\" (outubro de 2026). Pranksters está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, no Palco Raw Room."
     ],
     "fontes": [
       {
@@ -32305,9 +32390,29 @@
         "url": "https://www.beatport.com/artist/pranksters/708680"
       },
       {
-        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "Deezer: Pranksters",
+        "url": "https://www.deezer.com/artist/275069"
+      },
+      {
+        "titulo": "Connection Festival: line-up oficial",
+        "url": "https://www.connectionfestival.com.br"
       }
+    ],
+    "origem": "Brasil",
+    "ativo_desde": "2018",
+    "faixas_marcantes": [
+      "Mantra (2018)",
+      "Don't Look (2023)",
+      "Rave All Night (2025)",
+      "Prank Suey (2026)",
+      "I Wanna See (2026)"
+    ],
+    "marcos": [
+      "2018: \"Mantra\" pelo Purple Haze Records",
+      "2023: \"Don't Look\" pelo Mushadelic Records",
+      "2025: \"Rave All Night\" pelo SX LABEL",
+      "2026: \"I Wanna See\" pelo Hardmonics Records",
+      "2026: Connection Festival, Surreal Park"
     ]
   },
   {
@@ -32317,34 +32422,66 @@
     "pais_nome": "Brasil",
     "estilos": [
       "Tech house",
-      "Minimal / Deep Tech",
+      "Afro house",
+      "Bass house",
       "House"
     ],
     "gravadoras": [
-      "Strict Recordings",
-      "NVDRZ",
-      "Flashmob Records",
       "iM Electronica",
+      "Sugar Loaf Recordings",
+      "Witty Tunes",
+      "If You Dance You Know",
+      "Leonidas Records",
+      "Flashmob Records",
+      "NVDRZ",
       "Baikonur Recordings",
-      "Leonidas Records"
+      "Strict Recordings"
     ],
-    "resumo": "DJ e produtor curitibano de tech house, com lançamentos recentes por Strict Recordings, ao lado de Louie Cut, e Flashmob Records.",
+    "resumo": "Castelani é DJ e produtor de tech house de Curitiba, com lançamentos por iM Electronica, Sugar Loaf Recordings, NVDRZ e, em 2026, Strict Recordings, ao lado de Louie Cut. Está no Palco Church do Connection Festival.",
     "historia": [
-      "Castelani é um DJ e produtor de tech house de Curitiba, segundo o perfil no SoundCloud. No Beatport, o catálogo inclui \"Tiferos\", com Torha (2023), \"Balança\", com De Qualite e Guiba 011 (2025), e uma sequência de lançamentos em 2026: \"This Is The Sound\" e \"Drop It\", com Ramonis Campelo, \"Problems For Love\", pelo Leonidas Records, \"Music\", com Zaren, pelo Flashmob Records, \"Power\", pelo iM Electronica, \"De Cria\" e \"Telefone\", com Gauss (BR), pelo NVDRZ, e \"Novinha\", com o português Louie Cut, pelo Strict Recordings. Está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "Castelani é um DJ e produtor de tech house, e o perfil no SoundCloud indica Curitiba (PR) como cidade. O Volumo lista no gênero também afro house e bass house. O catálogo no Deezer começa em janeiro de 2021, com \"Deep End\", com Dimmi Kalil, pelo iM Electronica, selo ao qual ele voltaria várias vezes.",
+      "Em 2023 vieram \"Tiferos\" e \"Jumpin\", pelo Sugar Loaf Recordings, e \"1,2,3,4\", com Black Poodle Music e JG (BR), pelo Humble House Records. Nos anos seguintes entraram no catálogo selos como Witty Tunes, com \"Agua De Bandido\", com Gauss (BR), em 2024, e If You Dance You Know, com \"Perkussie\", com Ramonis Campelo, em 2025. \"Balança\", com De Qualite e Guiba 011, aparece entre as faixas em destaque do Volumo.",
+      "2026 foi o ano de maior fôlego: \"This Is The Sound\", com Ramonis Campelo (março), \"Problems For Love\", com De Qualite e Lodz (BR), pelo Leonidas Records (abril), \"Power\", pelo iM Electronica (setembro), e \"De Cria\", com Gauss (BR) e Ricohard, pelo NVDRZ (outubro). No Beatport constam ainda \"Music\", com Zaren, pelo Flashmob Records, e \"Telefone\", com Gauss.",
+      "No fim do ano saíram \"Party Nonstopin\", pelo Baikonur Recordings (30 de outubro), e \"Novinha\", com Louie Cut, pelo Strict Recordings (28 de novembro). Castelani está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, no Palco Church."
     ],
     "fontes": [
-      {
-        "titulo": "Beatport: Castelani",
-        "url": "https://www.beatport.com/artist/castelani/870169"
-      },
       {
         "titulo": "SoundCloud: Castelani",
         "url": "https://soundcloud.com/castelani_dj"
       },
       {
-        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "Volumo: Castelani",
+        "url": "https://volumo.com/artist/197209-castelani"
+      },
+      {
+        "titulo": "Deezer: Castelani",
+        "url": "https://www.deezer.com/artist/4825758"
+      },
+      {
+        "titulo": "Beatport: Castelani",
+        "url": "https://www.beatport.com/artist/castelani/870169"
+      },
+      {
+        "titulo": "Connection Festival: line-up oficial",
+        "url": "https://www.connectionfestival.com.br"
       }
+    ],
+    "ativo_desde": "2021",
+    "faixas_marcantes": [
+      "Tiferos (2023)",
+      "Agua De Bandido (com Gauss (BR)) (2024)",
+      "Balança (com De Qualite e Guiba 011) (2025)",
+      "Problems For Love (com De Qualite e Lodz (BR)) (2026)",
+      "De Cria (com Gauss (BR) e Ricohard) (2026)",
+      "Novinha (com Louie Cut) (2026)"
+    ],
+    "marcos": [
+      "2021: \"Deep End\", com Dimmi Kalil, pelo iM Electronica",
+      "2023: \"Tiferos\" e \"Jumpin\" pelo Sugar Loaf Recordings",
+      "2026: \"Problems For Love\" pelo Leonidas Records",
+      "2026: \"De Cria\" pelo NVDRZ",
+      "2026: \"Novinha\", com Louie Cut, pelo Strict Recordings",
+      "2026: Connection Festival, Surreal Park"
     ]
   },
   {
@@ -32360,11 +32497,15 @@
       "LowFreQ Records",
       "Muzenga Records",
       "Lemon Luna",
-      "Complex Textures"
+      "NoblexGaia",
+      "G-Mafia Records"
     ],
-    "resumo": "DJ e produtor brasileiro de tech house, de estilo descontraído e voltado para a pista, com faixas que também cruzam com o funk.",
+    "resumo": "D.Ribeiro é DJ e produtor brasileiro de tech house e bass house, de estilo descontraído e voltado para a pista. Lança por LowFreQ Records, Lemon Luna, Muzenga Records e SAM BUSINESS e toca no Palco Church do Connection Festival.",
     "historia": [
-      "D.Ribeiro é um DJ e produtor brasileiro que, segundo a biografia do Beatport, tem gosto eclético e define o próprio estilo como \"cool\": relaxado, animado e voltado para a pista, com forte influência do tech house. O catálogo mistura tech house e bass house, como \"Everything Is Easy\" e \"Control\", com TAI Digital, \"Marola\", com Sam Shelby e Luicid, e \"My Moves\", com Evoxx e Lukão Noriller, pelo LowFreQ Records, com faixas em diálogo com o funk, como \"Saquarema\", \"Tu Tem Noção\", com MC GW, e \"Colocada\", pelo SAM BUSINESS. Está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "D.Ribeiro é um DJ e produtor brasileiro que, segundo a biografia do Beatport, tem gosto eclético e define o próprio estilo como \"cool\": relaxado, animado e voltado para a pista, com forte influência do tech house. O catálogo no Deezer começa em 2019, com \"Hey\", com Dazzo, pelo Muzenga Records, e tem em 2021 \"Dirty South\", também pelo Muzenga.",
+      "A partir de 2023 e 2024 o ritmo de lançamentos cresce, com colaborações pelo LowFreQ Records, como \"Madmasana\", com Ankker (2023), \"I Guess Somebody\" (2024) e \"A Meta Sordadinho\", com Éverson Zóio e luicid (2024). Em 2025 saíram \"Everything Is Easy\", com TAI Digital, pelo LowFreQ, \"Control\", também com TAI Digital, pelo Lemon Luna, e \"Marola\", com Sam Shelby e luicid, pelo Muzenga Records.",
+      "O catálogo cruza o tech house e o bass house com a música popular brasileira de pista, em faixas como \"Tu Tem Noção\", com MC GW, lançada pelo SAM BUSINESS em maio de 2026, e \"Colocada\". Em 2026 saiu também \"My Moves\", com Evoxx e Lukão Noriller, pelo LowFreQ Records (6 de março), e vários lançamentos pelo selo NoblexGaia.",
+      "D.Ribeiro está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, no Palco Church. Não foram encontradas entrevistas, matérias de imprensa ou histórico de festas nas fontes públicas consultadas, por isso o verbete se apoia nos catálogos de lançamentos."
     ],
     "fontes": [
       {
@@ -32372,9 +32513,29 @@
         "url": "https://www.beatport.com/artist/d-ribeiro/768051"
       },
       {
-        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "Deezer: D.Ribeiro",
+        "url": "https://www.deezer.com/artist/64587522"
+      },
+      {
+        "titulo": "Connection Festival: line-up oficial",
+        "url": "https://www.connectionfestival.com.br"
       }
+    ],
+    "origem": "Brasil",
+    "ativo_desde": "2019",
+    "faixas_marcantes": [
+      "Dirty South (2021)",
+      "Everything Is Easy (com TAI Digital) (2025)",
+      "Control (com TAI Digital) (2025)",
+      "Marola (com Sam Shelby e luicid) (2025)",
+      "My Moves (com Evoxx e Lukão Noriller) (2026)",
+      "Tu Tem Noção (com MC GW) (2026)"
+    ],
+    "marcos": [
+      "2019: \"Hey\", com Dazzo, pelo Muzenga Records",
+      "2025: \"Everything Is Easy\" e \"Control\", com TAI Digital",
+      "2026: \"My Moves\" pelo LowFreQ Records e \"Tu Tem Noção\" pelo SAM BUSINESS",
+      "2026: Connection Festival, Surreal Park"
     ]
   },
   {
@@ -32383,11 +32544,16 @@
     "estilos": [
       "Tech house"
     ],
-    "resumo": "DJ escalado para o Connection Festival do Surreal Park, em Camboriú (SC).",
+    "resumo": "Dayan é DJ escalado para o Palco Church do Connection Festival, no Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026.",
     "historia": [
-      "Dayan está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026, festival de vários palcos com nomes do tech house, como Dubdogz e Zaark, e do psytrance, como Chapeleiro e Vini Vici."
+      "Dayan está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026. A página oficial do festival o lista no Palco Church, ao lado de nomes como Evvy, Castelani, D.Ribeiro e Nando. O festival tem cinco palcos e 51 artistas, de nomes do tech house, como Dubdogz e Zaark, ao psytrance, como Chapeleiro e Vini Vici.",
+      "Não foram encontradas biografia, lançamentos ou histórico de festas atribuíveis a este DJ em fontes públicas. O nome é comum e há outros artistas homônimos, inclusive de outros países, por isso nenhuma informação foi atribuída sem confirmação."
     ],
     "fontes": [
+      {
+        "titulo": "Connection Festival: line-up oficial",
+        "url": "https://www.connectionfestival.com.br"
+      },
       {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
@@ -32405,9 +32571,11 @@
       "Rootech Records",
       "Disco Groove Rec"
     ],
-    "resumo": "DJ e produtor de tech house com faixas pelo Rootech Records, uma delas com Nando (BR), que também está no Connection Festival.",
+    "resumo": "Evvy é DJ e produtor de tech house e house com faixas pelo Rootech Records, uma delas com Nando (BR), que também está no Connection Festival. Toca no Palco Church, no Surreal Park.",
     "historia": [
-      "Evvy está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026. No Beatport, um artista com o mesmo nome lançou \"Use To Going\" e \"Come Back\" pelo Disco Groove Rec em 2024 e, em 2026, \"Oh, The Night\", com Let Hitz, e \"Don't Let It Dance\", com Nando (BR), ambas pelo Rootech Records. A parceria com Nando, também escalado para o Connection, reforça que se trata do mesmo artista."
+      "Evvy está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, no Palco Church, o mesmo de Nando, de Castelani e de D.Ribeiro, segundo a página oficial do festival.",
+      "O catálogo atribuído ao artista nas plataformas inclui \"Use To Going\", pelo Disco Groove Rec (17 de maio de 2024), e, em 2026, \"Oh, The Night\", com Let Hitz (30 de janeiro), e \"Don't Let It Dance\", com Nando (BR) (3 de abril), ambas pelo Rootech Records. A parceria com Nando, também escalado para o Connection, sustenta a associação entre esse catálogo e o nome do line-up.",
+      "Evvy é um nome com homônimos na música, e o catálogo do Deezer mistura lançamentos mais antigos que não puderam ser atribuídos a este artista. Por isso, só entram aqui os lançamentos ligados ao Rootech Records e ao Disco Groove Rec. Não foram encontradas biografia, cidade de origem ou histórico de festas em fontes públicas."
     ],
     "fontes": [
       {
@@ -32415,9 +32583,25 @@
         "url": "https://www.beatport.com/artist/evvy/1197786"
       },
       {
-        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "Deezer: EVVY",
+        "url": "https://www.deezer.com/artist/5854053"
+      },
+      {
+        "titulo": "Connection Festival: line-up oficial",
+        "url": "https://www.connectionfestival.com.br"
       }
+    ],
+    "ativo_desde": "2024",
+    "faixas_marcantes": [
+      "Use To Going (2024)",
+      "Oh, The Night (com Let Hitz) (2026)",
+      "Don't Let It Dance (com Nando (BR)) (2026)"
+    ],
+    "marcos": [
+      "2024: \"Use To Going\" pelo Disco Groove Rec",
+      "2026: \"Oh, The Night\", com Let Hitz, pelo Rootech Records",
+      "2026: \"Don't Let It Dance\", com Nando (BR), pelo Rootech Records",
+      "2026: Connection Festival, Surreal Park"
     ]
   },
   {
@@ -32426,18 +32610,23 @@
     "estilos": [
       "Tech house"
     ],
-    "resumo": "DJ escalada para o Connection Festival do Surreal Park, em Camboriú (SC).",
+    "resumo": "Flávia Souza está no line-up do Connection Festival, Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026. Não foi possível confirmar em fonte pública a biografia da artista escalada.",
     "historia": [
-      "Flávia Souza está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026. No Beatport, uma artista com o mesmo nome lançou \"The Power of The Touch\" em 2025 pelo OMNES Records."
+      "Flávia Souza está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC). O festival é uma edição da Connection, marca de festas de Curitiba (PR), em comemoração aos 15 anos, com 5 palcos e 51 artistas, segundo a página oficial.",
+      "No Beatport e no Deezer consta uma artista de mesmo nome com a faixa \"The Power Of The Touch\", lançada em abril de 2025 pelo OMNES Records. Como o nome é comum e os perfis de streaming reúnem outras artistas homônimas de gêneros diferentes, não foi possível confirmar que se trata da mesma pessoa escalada no festival."
     ],
     "fontes": [
       {
-        "titulo": "Beatport: Flávia Souza",
-        "url": "https://www.beatport.com/artist/flavia-souza/1301084"
+        "titulo": "Connection in Surreal Park (site oficial)",
+        "url": "https://connectionfestival.com.br"
       },
       {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+      },
+      {
+        "titulo": "Beatport: Flávia Souza",
+        "url": "https://www.beatport.com/artist/flavia-souza/1301084"
       }
     ]
   },
@@ -32450,14 +32639,24 @@
     ],
     "gravadoras": [
       "Materialism",
-      "HUB Records",
-      "Safe Underground",
       "Distortion",
-      "Mood Child"
+      "Safe Underground",
+      "Witty Tunes",
+      "Subliminal Senses",
+      "MudPie Records",
+      "Mood Child",
+      "HUB Records",
+      "G-Mafia Records",
+      "Muzenga Records",
+      "Dead Rabbits Records",
+      "Green Deep Collective"
     ],
-    "resumo": "DJ e produtor brasileiro de tech house, com faixas pelo Materialism, pelo HUB Records e pelo Safe Underground.",
+    "resumo": "Hot Sync é o projeto de DJ e produtor de tech house do catarinense Murilo Bastos, de Blumenau (SC), com lançamentos por selos como Materialism, Distortion, Safe Underground e Witty Tunes. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026.",
     "historia": [
-      "Hot Sync é um DJ e produtor brasileiro de tech house, segundo o perfil do Beatport. O catálogo inclui \"Money Tree\" e participação na coletânea flying to ibiza (2024), \"Skunk 80s\", pelo Materialism, faixa na coletânea Habibi Moods, do Mood Child, \"Believe Yourself\", e, em 2026, \"Garden Of Lovely\" e \"River Channel\", pelo Distortion, e \"Train Ride\", pelo Safe Underground. Está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "Hot Sync é o nome artístico de Murilo Bastos, DJ e produtor brasileiro de tech house que, segundo o perfil dele no SoundCloud, é de Blumenau, em Santa Catarina. O mesmo perfil lista, como casas de seus lançamentos, selos como Mood Child, Safe Music, Distortion, Witty Tunes e Material Series. No Beatport, ele aparece como produtor de tech house.",
+      "O catálogo digital de Hot Sync no Deezer remonta a 2018, com \"Get Down\", feita com Dantee, pelo G-Mafia Records, e passa por \"Shake On Night\" (Muzenga Records, 2019), \"Like That\" (Dead Rabbits Records, 2020) e \"For You\", com Green Deep (Green Deep Collective, 2021). Em 2022 vem \"Jack The Candy\", pelo O Problema é GRAVE, e em 2023 \"Bomba\", pelo Subliminal Senses, e \"Indian Dance\", com Hartley, pelo MudPie Records.",
+      "Em 2024, o produtor lançou \"Whego Flow\" e \"Australian Dream\" pelo Witty Tunes, \"Skunk 80s\" e \"Luv Song\" pelo Materialism e \"Noronha Drums\". O Beatport também registra a faixa \"Money Tree\", a participação na coletânea flying to ibiza (2024), uma faixa na coletânea Habibi Moods, do Mood Child, e \"Believe Yourself\".",
+      "Em 2026 saíram \"Garden Of Lovely\" e \"River Channel\", pelo Distortion, em 25 de setembro, e \"Train Ride\", pelo Safe Underground, em 13 de novembro. Hot Sync está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC), edição que a Connection, marca de festas de Curitiba (PR), realiza em comemoração aos 15 anos."
     ],
     "fontes": [
       {
@@ -32469,9 +32668,34 @@
         "url": "https://soundcloud.com/hotsyncmusic"
       },
       {
-        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "Deezer: Hot Sync",
+        "url": "https://www.deezer.com/artist/14824935"
+      },
+      {
+        "titulo": "Connection in Surreal Park (site oficial)",
+        "url": "https://connectionfestival.com.br"
       }
+    ],
+    "origem": "Blumenau, Santa Catarina",
+    "nome_civil": "Murilo Bastos",
+    "ativo_desde": "2018",
+    "faixas_marcantes": [
+      "Skunk 80s (2024)",
+      "Whego Flow (2024)",
+      "Australian Dream (2024)",
+      "Bomba (2023)",
+      "Indian Dance (com Hartley, 2023)",
+      "Garden Of Lovely (2026)",
+      "Train Ride (2026)"
+    ],
+    "marcos": [
+      "2018: \"Get Down\", com Dantee, sai pelo G-Mafia Records (catálogo no Deezer)",
+      "2019: \"Shake On Night\" sai pelo Muzenga Records",
+      "2023: \"Bomba\" sai pelo Subliminal Senses",
+      "2024: \"Skunk 80s\" sai pelo Materialism",
+      "2026: \"Garden Of Lovely\" e \"River Channel\" saem pelo Distortion",
+      "2026: \"Train Ride\" sai pelo Safe Underground",
+      "2026: entra no line-up do Connection Festival, Surreal Park, em 5 de dezembro"
     ]
   },
   {
@@ -32480,11 +32704,15 @@
     "estilos": [
       "Tech house"
     ],
-    "resumo": "DJ escalada para o Connection Festival do Surreal Park, em Camboriú (SC).",
+    "resumo": "Margot está no line-up do Connection Festival, Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026. Não foi encontrada fonte pública confirmada sobre a artista.",
     "historia": [
-      "Margot está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026, festival de vários palcos com nomes do tech house, como Dubdogz e Zaark, e do psytrance, como Chapeleiro e Vini Vici."
+      "Margot está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC). O evento é produzido pela Connection, marca de festas de Curitiba (PR), e comemora os 15 anos da marca em 12 horas de programação, com 5 palcos e 51 artistas, segundo a página oficial. No cartaz estão nomes como Dubdogz, Zaark, Chapeleiro e Vini Vici."
     ],
     "fontes": [
+      {
+        "titulo": "Connection in Surreal Park (site oficial)",
+        "url": "https://connectionfestival.com.br"
+      },
       {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
@@ -32494,13 +32722,17 @@
   {
     "slug": "nando",
     "nome": "Nando",
-    "resumo": "DJ escalado para o Connection Festival, edição do festival curitibano Connection realizada no Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026.",
+    "resumo": "Nando está no line-up do Connection Festival, Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026. Não foi encontrada fonte pública confirmada sobre o artista.",
     "historia": [
-      "Nando aparece no line-up do Connection Festival in Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC). O evento é produzido pela Connection, marca de festas de Curitiba (PR), e reuniu nomes como Vini Vici, Anderson Noise, BLANCAh e Dubdogz. Nando figura no bloco de artistas que inclui Castelani, D.Ribeiro, Dayan, Evvy, Flávia Souza, Hot Sync, Margot, Pytt Gardin, Quint-Eme, Tarii, Trey Mykail e Zamp."
+      "Nando está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC). O evento é produzido pela Connection, marca de festas de Curitiba (PR), e comemora os 15 anos da marca em 12 horas de programação, com 5 palcos e 51 artistas, segundo a página oficial. No cartaz estão nomes como Vini Vici, Anderson Noise, Blancah e Dubdogz."
     ],
     "fontes": [
       {
-        "titulo": "Ingresso Nacional: Connection Festival In Surreal Park (05/12/2026)",
+        "titulo": "Connection in Surreal Park (site oficial)",
+        "url": "https://connectionfestival.com.br"
+      },
+      {
+        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
       }
     ]
@@ -32509,11 +32741,11 @@
     "slug": "pytt-gardin",
     "nome": "Pytt Gardin",
     "estilos": [
-      "Tech House",
+      "Tech house",
       "Minimal / Deep Tech",
-      "Deep House"
+      "Deep house"
     ],
-    "ativo_desde": "2022",
+    "ativo_desde": "2021",
     "gravadoras": [
       "VMRecords",
       "After Room Records",
@@ -32521,53 +32753,110 @@
       "Up Club Records",
       "Freshtunes",
       "DataTech",
-      "Muzenga Records"
+      "Muzenga Records",
+      "Hot Bullet"
     ],
-    "resumo": "DJ e produtor de tech house com lançamentos desde 2022 em selos como VMRecords, After Room Records e Up Club Records. Está no line-up do Connection Festival no Surreal Park, em dezembro de 2026.",
+    "resumo": "Pytt Gardin é DJ e produtor paulistano de tech house, com lançamentos desde 2021 por selos como Up Club Records, Lemon Juice Records, After Room Records e VMRecords. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026.",
     "historia": [
-      "Pytt Gardin lança faixas desde 2022, a maioria de tech house, segundo o catálogo do Beatport: \"The Villain\", com Alex Senna e Denza, saiu pela Up Club Records em 2022; \"País Tropical\" saiu pela Freshtunes no mesmo ano; o EP com \"Hypnotic\", \"Bhabi\" e \"RAW\" saiu pela Lemon Juice Records; e \"Berimbau\" e \"Funk It !\" saíram pela After Room Records em 2023. Pela VMRecords lançou \"Ciganeira\", \"Elements\" (com Van Mather), \"Party Banger\" e \"Mighty Mushrooms\". Em 5 de dezembro de 2026 aparece no line-up do Connection Festival in Surreal Park, em Camboriú (SC)."
+      "Pytt Gardin é DJ e produtor de São Paulo. Segundo o perfil dele no SoundCloud, são mais de 15 anos de experiência no mercado musical, com apresentações por todo o país e influências que vão do rock e do hip hop ao garage. A música que lança hoje é majoritariamente tech house, segundo o catálogo do Beatport.",
+      "Os primeiros lançamentos do catálogo digital, no Deezer, são de 2021 e 2022: \"Scratch\" (2021), \"Begin\" (janeiro de 2022), \"Break and Drop\", com Carlos Colleen, pelo Muzenga Records, \"In This Room\", pelo DataTech, \"Vita Pazza\", com Hot Bullet, e \"País Tropical\". \"The Villain\", com Alex Senna e Denza, saiu em julho de 2022 pela Up Club Records.",
+      "Em outubro de 2022 o EP com \"Hypnotic\", \"Bhabi\" e \"RAW\" saiu pela Lemon Juice Records, e em maio de 2023 o EP The Pressure, com \"Berimbau\" e \"Funk It !\", saiu pela After Room Records. Pela VMRecords, o Beatport registra \"Ciganeira\", \"Elements\" (com Van Mather), \"Party Banger\" e \"Mighty Mushrooms\". No SoundCloud, o perfil traz ainda remixes de faixas brasileiras, como as de Costa Gold e Rei Lacoste.",
+      "Pytt Gardin está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC), edição que a Connection, marca de festas de Curitiba (PR), realiza em comemoração aos 15 anos."
     ],
     "faixas_marcantes": [
-      "The Villain, com Alex Senna e Denza (2022)",
+      "The Villain (com Alex Senna e Denza, 2022)",
       "País Tropical (2022)",
+      "Hypnotic (2022)",
       "Berimbau (2023)",
-      "Mighty Mushrooms (2023)"
+      "Elements (com Van Mather)",
+      "Mighty Mushrooms"
     ],
     "fontes": [
+      {
+        "titulo": "SoundCloud: Pytt Gardin",
+        "url": "https://soundcloud.com/pyttgardin"
+      },
       {
         "titulo": "Beatport: Pytt Gardin (faixas)",
         "url": "https://www.beatport.com/artist/pytt-gardin/1031413/tracks"
       },
       {
-        "titulo": "Ingresso Nacional: Connection Festival In Surreal Park (05/12/2026)",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "Deezer: Pytt Gardin",
+        "url": "https://www.deezer.com/artist/138191772"
+      },
+      {
+        "titulo": "Connection in Surreal Park (site oficial)",
+        "url": "https://connectionfestival.com.br"
       }
-    ]
+    ],
+    "origem": "São Paulo, SP",
+    "marcos": [
+      "2021: lança \"Scratch\" (catálogo no Deezer)",
+      "2022: \"Break and Drop\", com Carlos Colleen, sai pelo Muzenga Records",
+      "2022: \"The Villain\", com Alex Senna e Denza, sai pela Up Club Records",
+      "2022: EP \"Hypnotic\" sai pela Lemon Juice Records",
+      "2023: EP The Pressure, com \"Berimbau\" e \"Funk It !\", sai pela After Room Records",
+      "2026: entra no line-up do Connection Festival, Surreal Park, em 5 de dezembro"
+    ],
+    "referencias_musicais": [
+      "Rock",
+      "Hip hop",
+      "Garage"
+    ],
+    "foto": {
+      "credito": "Avatar do perfil oficial de Pytt Gardin, via SoundCloud",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/pyttgardin"
+    }
   },
   {
     "slug": "quint-eme",
     "nome": "Quint-Eme",
-    "resumo": "Artista escalado para o Connection Festival, edição do festival curitibano Connection no Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026.",
+    "resumo": "Quint-Eme é a dupla de DJs catarinenses formada por Larissa Quint e Mariana Mariann, que unem os projetos solo LÁQUINT e DOUBLE-M. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026.",
     "historia": [
-      "Quint-Eme aparece no line-up do Connection Festival in Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC). O evento é produzido pela Connection, marca de festas de Curitiba (PR), e teve no cartaz nomes como Vini Vici, Anderson Noise, BLANCAh e Dubdogz."
+      "Quint-Eme é um projeto formado pelas artistas catarinenses Larissa Quint e Mariana Mariann, que reúne a identidade dos projetos solo de cada uma: LÁQUINT, de Larissa, e DOUBLE-M, de Mariana. Segundo o perfil da dupla no SoundCloud, a amizade é de longa data, os estilos são complementares e os sets valorizam a presença feminina na música eletrônica.",
+      "Mariana começou a carreira em 2019 e Larissa em 2022. O repertório mistura referências atuais e clássicas, conforme a descrição da própria dupla, que cita passagens por casas de Santa Catarina como Surreal Park, Terraza, Stage Music Park, Dhun Club e Santa Club.",
+      "O mesmo perfil informa que, em maio de 2026, a Quint-Eme venceu o DJ Contest organizado pela House Mag e pela Sekreta Brazil e abriu a comemoração dos 100 anos da ponte Hercílio Luz, em Florianópolis. A informação é da própria dupla e não foi localizada em imprensa independente.",
+      "Quint-Eme está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC), edição que a Connection, marca de festas de Curitiba (PR), realiza em comemoração aos 15 anos."
     ],
     "fontes": [
       {
-        "titulo": "Ingresso Nacional: Connection Festival In Surreal Park (05/12/2026)",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "SoundCloud: Quint-Eme",
+        "url": "https://soundcloud.com/quinteme"
+      },
+      {
+        "titulo": "Connection in Surreal Park (site oficial)",
+        "url": "https://connectionfestival.com.br"
       }
-    ]
+    ],
+    "origem": "Santa Catarina, Brasil",
+    "ativo_desde": "2019",
+    "marcos": [
+      "2019: Mariana Mariann (DOUBLE-M) inicia a carreira de DJ, segundo o perfil da dupla",
+      "2022: Larissa Quint (LÁQUINT) inicia a carreira de DJ, segundo o perfil da dupla",
+      "2026: vence, segundo a dupla, o DJ Contest da House Mag e da Sekreta Brazil",
+      "2026: entra no line-up do Connection Festival, Surreal Park, em 5 de dezembro"
+    ],
+    "foto": {
+      "credito": "Avatar do perfil oficial de Quint-Eme, via SoundCloud",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/quinteme"
+    }
   },
   {
     "slug": "tarii",
     "nome": "Tarii",
-    "resumo": "Artista escalado para o Connection Festival, edição do festival curitibano Connection no Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026.",
+    "resumo": "Tarii está no line-up do Connection Festival, Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026. Não foi encontrada fonte pública confirmada sobre o artista.",
     "historia": [
-      "Tarii aparece no line-up do Connection Festival in Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC). O evento é produzido pela Connection, marca de festas de Curitiba (PR), e teve no cartaz nomes como Vini Vici, Anderson Noise, BLANCAh e Dubdogz."
+      "Tarii está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC). O evento é produzido pela Connection, marca de festas de Curitiba (PR), e comemora os 15 anos da marca em 12 horas de programação, com 5 palcos e 51 artistas, segundo a página oficial. No cartaz estão nomes como Vini Vici, Anderson Noise, Blancah e Dubdogz."
     ],
     "fontes": [
       {
-        "titulo": "Ingresso Nacional: Connection Festival In Surreal Park (05/12/2026)",
+        "titulo": "Connection in Surreal Park (site oficial)",
+        "url": "https://connectionfestival.com.br"
+      },
+      {
+        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
       }
     ]
@@ -32576,39 +32865,60 @@
     "slug": "trey-mykail",
     "nome": "Trey Mykail",
     "estilos": [
-      "Psytrance"
+      "Tech house"
     ],
     "gravadoras": [
       "SX Label"
     ],
-    "resumo": "Produtor de psytrance com lançamento pela SX Label em 2025, escalado para o Connection Festival no Surreal Park, em dezembro de 2026.",
+    "resumo": "Trey Mykail é DJ e produtor da cena eletrônica de Curitiba (PR), de tech house com muita percussão, e assina a faixa \"3Down\", com TK9, pela SX Label em 2025. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026.",
     "historia": [
-      "Trey Mykail tem no Beatport a faixa \"3Down\", parceria com TK9 lançada pela SX Label em outubro de 2025 e classificada como psytrance. Em 5 de dezembro de 2026 aparece no line-up do Connection Festival in Surreal Park, em Camboriú (SC), festival que teve no cartaz nomes do trance como Vini Vici, Chapeleiro e Vermont."
+      "Trey Mykail é DJ e produtor de Curitiba, no Paraná. O perfil dele no SoundCloud o descreve como um dos pilares da cena eletrônica da cidade, ligado à criação de eventos e a uma rede de parcerias, e define o som como uma linha de tech house com percussão envolvente e grooves marcados.",
+      "Ainda segundo o próprio perfil, ele já dividiu o palco com nomes como Illusionize, Ann Club, Format B, Teenage Mutants, Alex Stein, Sharam Jey, Robert Babicz, Nightfunk, Lolou Players, Almanac, Chapeleiro, Claudinho Brasil e Viot. A lista é autodeclarada e não foi confirmada por fonte independente.",
+      "No Beatport, o nome aparece em \"3Down\", parceria com o produtor TK9 lançada pela SX Label em outubro de 2025. A classificação anterior do verbete como psytrance não se sustenta nas fontes abertas, que o situam no tech house.",
+      "Trey Mykail está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC), edição que a Connection, marca de festas de Curitiba (PR), realiza em comemoração aos 15 anos."
     ],
     "faixas_marcantes": [
       "3Down, com TK9 (2025)"
     ],
     "fontes": [
       {
+        "titulo": "SoundCloud: Trey Mykail",
+        "url": "https://soundcloud.com/treymykail"
+      },
+      {
         "titulo": "Beatport: Trey Mykail (faixas)",
         "url": "https://www.beatport.com/artist/trey-mykail/1443075/tracks"
       },
       {
-        "titulo": "Ingresso Nacional: Connection Festival In Surreal Park (05/12/2026)",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
+        "titulo": "Connection in Surreal Park (site oficial)",
+        "url": "https://connectionfestival.com.br"
       }
-    ]
+    ],
+    "origem": "Curitiba, Paraná",
+    "marcos": [
+      "2025: lança \"3Down\", com TK9, pela SX Label",
+      "2026: entra no line-up do Connection Festival, Surreal Park, em 5 de dezembro"
+    ],
+    "foto": {
+      "credito": "Avatar do perfil oficial de Trey Mykail, via SoundCloud",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/treymykail"
+    }
   },
   {
     "slug": "zamp",
     "nome": "Zamp",
-    "resumo": "Artista escalado para o Connection Festival, edição do festival curitibano Connection no Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026.",
+    "resumo": "Zamp está no line-up do Connection Festival, Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026. Não foi encontrada fonte pública confirmada sobre o artista.",
     "historia": [
-      "Zamp aparece no line-up do Connection Festival in Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC). O evento é produzido pela Connection, marca de festas de Curitiba (PR), e teve no cartaz nomes como Vini Vici, Anderson Noise, BLANCAh e Dubdogz."
+      "Zamp está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026, em Camboriú (SC). O evento é produzido pela Connection, marca de festas de Curitiba (PR), e comemora os 15 anos da marca em 12 horas de programação, com 5 palcos e 51 artistas, segundo a página oficial. No cartaz estão nomes como Vini Vici, Anderson Noise, Blancah e Dubdogz."
     ],
     "fontes": [
       {
-        "titulo": "Ingresso Nacional: Connection Festival In Surreal Park (05/12/2026)",
+        "titulo": "Connection in Surreal Park (site oficial)",
+        "url": "https://connectionfestival.com.br"
+      },
+      {
+        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
       }
     ]

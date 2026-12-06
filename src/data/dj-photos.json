@@ -1783,5 +1783,26 @@
     "source": "Divulgação",
     "width": 720,
     "height": 720
+  },
+  "pytt-gardin": {
+    "path": "assets/djs/pytt-gardin.webp",
+    "thumb": "assets/djs/thumbs/pytt-gardin.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "trey-mykail": {
+    "path": "assets/djs/trey-mykail.webp",
+    "thumb": "assets/djs/thumbs/trey-mykail.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "quint-eme": {
+    "path": "assets/djs/quint-eme.webp",
+    "thumb": "assets/djs/thumbs/quint-eme.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }
