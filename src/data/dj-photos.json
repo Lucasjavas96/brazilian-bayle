@@ -1930,5 +1930,61 @@
     "source": "Divulgação",
     "width": 720,
     "height": 720
+  },
+  "magda": {
+    "path": "assets/djs/magda.webp",
+    "thumb": "assets/djs/thumbs/magda.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "magri": {
+    "path": "assets/djs/magri.webp",
+    "thumb": "assets/djs/thumbs/magri.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "mai-lawson": {
+    "path": "assets/djs/mai-lawson.webp",
+    "thumb": "assets/djs/thumbs/mai-lawson.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "mau-lopes": {
+    "path": "assets/djs/mau-lopes.webp",
+    "thumb": "assets/djs/thumbs/mau-lopes.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "thariel": {
+    "path": "assets/djs/thariel.webp",
+    "thumb": "assets/djs/thumbs/thariel.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "whomadewho": {
+    "path": "assets/djs/whomadewho.webp",
+    "thumb": "assets/djs/thumbs/whomadewho.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "adana-twins": {
+    "path": "assets/djs/adana-twins.webp",
+    "thumb": "assets/djs/thumbs/adana-twins.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "alex-gaudino": {
+    "path": "assets/djs/alex-gaudino.webp",
+    "thumb": "assets/djs/thumbs/alex-gaudino.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }

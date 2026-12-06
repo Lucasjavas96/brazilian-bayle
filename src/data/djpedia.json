@@ -38357,5 +38357,1048 @@
         "url": "https://ra.co/events/2463504"
       }
     ]
+  },
+  {
+    "slug": "lysia",
+    "nome": "Lysia",
+    "resumo": "Lysia é DJ e produtora brasileira de house, com passagens por electro, breakbeat e balearic. Aparece em festas do D-EDGE Rio ligadas ao selo Banana Gold.",
+    "origem": "Brasil",
+    "ativo_desde": "2022",
+    "estilos": [
+      "House",
+      "Electro",
+      "Breakbeat",
+      "Balearic"
+    ],
+    "historia": [
+      "Lysia é uma DJ e produtora brasileira cuja base é o house, segundo a descrição do seu perfil na plataforma Shotgun. A partir daí, o som dela circula de forma natural por electro, breakbeat, balearic e outras influências.",
+      "O primeiro evento dela listado no Shotgun é de 2022. No D-EDGE Rio, clube carioca de música eletrônica, ela entrou no line-up do Banana Gold Showcase, em 7 de março de 2026, ao lado de Bernardo Campos, Beno e Perpettuo.",
+      "Em 30 de abril de 2026, voltou ao clube na festa em colaboração entre Banana Gold, Cocada e Aureum, com Retromigration, Rara Djs, Beno e Bruce Leroys. A Banana Gold é uma gravadora independente de música eletrônica do Rio de Janeiro, segundo a página dela no Bandcamp."
+    ],
+    "marcos": [
+      "2022: primeiro evento listado no Shotgun",
+      "2026: Banana Gold Showcase no D-EDGE Rio (7 de março)",
+      "2026: festa Banana Gold, Cocada e Aureum no D-EDGE Rio (30 de abril)"
+    ],
+    "fontes": [
+      {
+        "titulo": "Lysia no Shotgun",
+        "url": "https://shotgun.live/en/artists/djlysia"
+      },
+      {
+        "titulo": "Banana Gold Records no Bandcamp",
+        "url": "https://bananagoldrecords.bandcamp.com"
+      }
+    ]
+  },
+  {
+    "slug": "m4rkz",
+    "nome": "M4RKZ",
+    "resumo": "M4RKZ está no line-up de festas do D-EDGE São Paulo e do CAOS em novembro de 2026.",
+    "origem": "A confirmar",
+    "historia": [
+      "M4RKZ está no line-up da festa Moving, no D-EDGE São Paulo, em 12 de novembro de 2026, ao lado de Tim Baresko e Sheldon. Também consta na programação da festa Fatsync, no CAOS, em 6 de novembro de 2026. Ainda não encontramos fonte pública confiável com mais informações sobre a carreira."
+    ],
+    "fontes": [
+      {
+        "titulo": "Moving D-EDGE SP pres. Tim Baresko, M4RKZ, Sheldon (Techno Airlines)",
+        "url": "https://www.technoairlines.com/event/moving-d-edge-sp-pres-tim-baresko-fr-m4rkz-sheldon-d-edge-2026-11-12"
+      }
+    ]
+  },
+  {
+    "slug": "magda",
+    "nome": "Magda",
+    "resumo": "Magda é DJ e produtora de techno minimalista, nascida na Polônia, criada em Detroit e radicada em Berlim desde 2003. Ligada à Minus e cofundadora do selo Items & Things, esteve em novembro de 2026 no D-EDGE Rio e no Club Vibe.",
+    "origem": "Polônia",
+    "nome_civil": "Magdalena Chojnacka",
+    "ativo_desde": "1996",
+    "estilos": [
+      "Minimal techno",
+      "Techno"
+    ],
+    "historia": [
+      "Magda, nome artístico de Magdalena Chojnacka, nasceu na Polônia e cresceu em Detroit, cidade considerada o berço do techno. Começou a tocar em 1996 e ficou conhecida pelo minimal techno e por um som que ela mesma já chamou de ghoul funk, sombrio e cheio de groove.",
+      "Foi notada por Richie Hawtin, que a convidou para abrir seus shows, e passou a trabalhar com a Minus, selo dele, em produções e remixes. Depois de Detroit, morou em Nova York e, em 2003, mudou-se para Berlim. Também cofundou o selo de techno Items & Things.",
+      "Na discografia aparecem o EP Stop, lançado em dezembro de 2005, o mix-CD She's A Dancing Machine, de 2006, o single From the Fallen Page, de 2010, e a mixagem Balance 027, de 2015.",
+      "Em novembro de 2026, o nome Magda consta no line-up da festa Tulipa & Trommel, no D-EDGE Rio, em 13 de novembro, com tINI, Vivi Seixas, Aninha e Tati Pimont, e na Trommel by All Means, no Club Vibe, em 19 de novembro."
+    ],
+    "gravadoras": [
+      "Minus",
+      "Items & Things"
+    ],
+    "faixas_marcantes": [
+      "Stop (EP)",
+      "She's A Dancing Machine (mix-CD)",
+      "From the Fallen Page",
+      "Balance 027 (mixagem)"
+    ],
+    "marcos": [
+      "1996: começa a tocar",
+      "2003: muda de Nova York para Berlim",
+      "2005: lança o EP Stop",
+      "2006: lança o mix-CD She's A Dancing Machine",
+      "2010: lança From the Fallen Page",
+      "2015: mixa o Balance 027"
+    ],
+    "fontes": [
+      {
+        "titulo": "Dj Magda gigs, The Standard talks techno (LA Weekly)",
+        "url": "https://www.laweekly.com/dj-magda-gigs-the-standard-talks-techno/"
+      },
+      {
+        "titulo": "Magda na Deezer (discografia)",
+        "url": "https://www.deezer.com/artist/91433"
+      }
+    ],
+    "foto": {
+      "credito": "Deezer (imagem do artista)",
+      "licenca": "Divulgação",
+      "pagina": "https://www.deezer.com/artist/91433"
+    }
+  },
+  {
+    "slug": "magri",
+    "nome": "Magri",
+    "resumo": "Magri é DJ e professor carioca com mais de 30 anos de experiência e fundador do curso Great DJs. É presença frequente nas noites Locals e Great DJs do D-EDGE Rio.",
+    "origem": "Rio de Janeiro, Brasil",
+    "estilos": [
+      "House",
+      "Techno"
+    ],
+    "historia": [
+      "Magri é DJ e professor com mais de 30 anos de experiência, segundo a bio do seu perfil no SoundCloud. Fundador do curso Great DJs, é descrito como referência técnica no Brasil e mentor de uma geração que movimenta a cena alternativa do Rio de Janeiro.",
+      "O D-EDGE Rio aparece entre os clubes onde ele mais toca, segundo o perfil dele no Resident Advisor. Ele esteve nas noites Locals do clube em 25 de outubro de 2025 e em 28 de março de 2026, esta com Alexiz BcX, Balahaus, Cent, Meskita e Sô Lyma.",
+      "Em 20 de junho de 2026, integrou o line-up da noite Great DJs, também no D-EDGE Rio, com Balahaus, Benny, Day9, Dezan, Gustavo Tata e Juh Tabet."
+    ],
+    "marcos": [
+      "2025: noite Locals no D-EDGE Rio (25 de outubro)",
+      "2026: noite Locals no D-EDGE Rio (28 de março)",
+      "2026: noite Great DJs no D-EDGE Rio (20 de junho)"
+    ],
+    "fontes": [
+      {
+        "titulo": "Magri no SoundCloud",
+        "url": "https://soundcloud.com/djmagri"
+      },
+      {
+        "titulo": "Magri no Resident Advisor",
+        "url": "https://ra.co/dj/magri"
+      }
+    ],
+    "foto": {
+      "credito": "SoundCloud de Magri",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/djmagri"
+    }
+  },
+  {
+    "slug": "mai-lawson",
+    "nome": "Mai Lawson",
+    "resumo": "Mai Lawson é DJ e produtora argentina que toca house, deep house, indie dance e melodic. Profissional desde 2007, tem lançamentos em selos como Warung Recordings e esteve no Surreal Park e no D-EDGE Rio em 2026.",
+    "origem": "Argentina",
+    "ativo_desde": "2007",
+    "estilos": [
+      "House",
+      "Deep house",
+      "Indie dance",
+      "Melodic"
+    ],
+    "historia": [
+      "Mai Lawson é DJ e produtora da Argentina. Iniciou a carreira profissional em 2007 e construiu um repertório que passa por house, deep house, indie dance e melodic, circulando entre pistas de clube e palcos de festival.",
+      "Tocou em clubes argentinos e em palcos da América Latina, dos Estados Unidos e da Europa. Já dividiu a cabine com nomes como Nick Warren, ARTBAT, Hernán Cattaneo, Guy J, Maceo Plex, Ben Böhmer, Dixon e Sasha, segundo o Electronic Groove.",
+      "Entre os selos pelos quais aparece estão The Soundgarden, Stripped, Cachai, Klapmusic e Warung Recordings. Ela também é instrutora na Academia de Ariaus e assina o episódio EG AFTER.149 da série de mixes do Electronic Groove.",
+      "No Brasil, consta no line-up da festa Hot Beats Music Conference Road To Balance x Eletronic Groove, no D-EDGE Rio, em 23 de maio de 2026, e da House Mag, no Surreal Park, em 19 de setembro de 2026."
+    ],
+    "gravadoras": [
+      "The Soundgarden",
+      "Stripped",
+      "Cachai",
+      "Klapmusic",
+      "Warung Recordings"
+    ],
+    "marcos": [
+      "2007: início da carreira profissional",
+      "Mix EG AFTER.149 para o Electronic Groove",
+      "2026: D-EDGE Rio, festa Hot Beats x Electronic Groove (23 de maio)",
+      "2026: Surreal Park, festa House Mag (19 de setembro)"
+    ],
+    "fontes": [
+      {
+        "titulo": "EG AFTER.149: Mai Lawson (Electronic Groove)",
+        "url": "https://electronicgroove.com/eg-artists/eg-after-149-mai-lawson/"
+      },
+      {
+        "titulo": "Mai Lawson no SoundCloud",
+        "url": "https://soundcloud.com/mailawson"
+      }
+    ],
+    "foto": {
+      "credito": "SoundCloud de Mai Lawson",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/mailawson"
+    }
+  },
+  {
+    "slug": "malone",
+    "nome": "Malóne",
+    "resumo": "Malóne consta no line-up do Ame Laroc Festival, em fevereiro de 2026, e da festa D-Rete Inside, no D-EDGE São Paulo.",
+    "origem": "A confirmar",
+    "historia": [
+      "Malóne está no line-up do Ame Laroc Festival, no Laroc, em 14 de fevereiro de 2026, e da festa D-Rete Inside, no D-EDGE São Paulo, em 12 de fevereiro de 2026. Há outros artistas com nome parecido, e não foi possível confirmar qual deles integra essas festas, por isso não atribuímos gênero, cidade ou carreira."
+    ]
+  },
+  {
+    "slug": "mania-djs",
+    "nome": "MANIA DJs",
+    "resumo": "MANIA DJs consta no line-up de festas do D-EDGE Rio em 2026.",
+    "origem": "A confirmar",
+    "historia": [
+      "MANIA DJs está no line-up da festa D-Housers Pride, no D-EDGE Rio, em 27 de junho de 2026, e da Rara Djs Convida, em 6 de fevereiro de 2026, no mesmo clube. Ainda não encontramos fonte pública confiável sobre a formação ou a trajetória do projeto."
+    ]
+  },
+  {
+    "slug": "marcio-s",
+    "nome": "Marcio S",
+    "resumo": "Marcio S é DJ brasileiro de house e techno, com carreira iniciada em São Paulo no começo dos anos 1990. Integra o time de residentes wildcard do D-EDGE e toca no projeto Tomba Trio.",
+    "origem": "São Paulo, Brasil",
+    "ativo_desde": "1990",
+    "estilos": [
+      "House",
+      "Techno"
+    ],
+    "historia": [
+      "Marcio S é um DJ brasileiro de house e techno. Sua trajetória começou no início dos anos 1990, em São Paulo, em festas de garage. Ele mistura o techno de Detroit com o house de Chicago e suas variações, com seleção que combina clássicos e lançamentos contemporâneos.",
+      "É apresentado como referência nacional no gênero, com mais de três décadas de carreira, e faz parte do time de residentes wildcard do D-EDGE. Hoje se dedica por inteiro à discotecagem e integra o projeto Tomba Trio, com DJ Tuca e DJ Mimi da Silva.",
+      "Tem um set gravado para um episódio do Boiler Room na Amazônia e já tocou no Seven Music Festival, no Egg London (Reino Unido), no Macarena Club (Espanha), no Sisyphos (Alemanha), no Pratersauna (Áustria), no Warung Beach Club e no TribalTech. No D-EDGE São Paulo, esteve nas festas Nave, em 9 de maio de 2026, e Freak Chic, em 20 de fevereiro de 2026."
+    ],
+    "marcos": [
+      "Anos 1990: começa em festas de garage em São Paulo",
+      "Residente wildcard do D-EDGE",
+      "Formação do projeto Tomba Trio com DJ Tuca e DJ Mimi da Silva",
+      "Set gravado para o Boiler Room na Amazônia"
+    ],
+    "fontes": [
+      {
+        "titulo": "Marcio S no Xceed",
+        "url": "https://xceed.me/de/artist/marcio-s"
+      }
+    ]
+  },
+  {
+    "slug": "mat-p",
+    "nome": "Mat.P",
+    "resumo": "Mat.P consta no line-up de festas do Terraza Music Park em 2026.",
+    "origem": "A confirmar",
+    "historia": [
+      "Mat.P está no line-up da festa Жronika, no Terraza Music Park, em 17 de janeiro de 2026, e da Жronika 1 Ano, em 23 de maio de 2026. Ainda não foi possível confirmar uma fonte pública que ligue o nome a um perfil específico, por isso não afirmamos gênero, cidade ou carreira."
+    ]
+  },
+  {
+    "slug": "mau-lopes",
+    "nome": "Mau Lopes",
+    "resumo": "Mau Lopes, ou Maurício Lopes, é descrito como um dos DJs pioneiros da cena underground do Rio de Janeiro e um dos responsáveis pelo crescimento da comunidade techno da cidade.",
+    "origem": "Rio de Janeiro, Brasil",
+    "estilos": [
+      "Techno",
+      "House"
+    ],
+    "historia": [
+      "Mau Lopes, que assina também como Maurício Lopes, é descrito na bio do seu SoundCloud como um dos DJs pioneiros da cena de clubes underground do Rio de Janeiro e, em grande parte, responsável pelo crescimento da comunidade techno da cidade.",
+      "No D-EDGE Rio, esteve nas festas Mau, em 13 de junho de 2026, e D-Housers, em 17 de outubro de 2026. A identificação com o perfil do SoundCloud se apoia na coincidência de nome e cidade, sem confirmação em fonte adicional."
+    ],
+    "marcos": [
+      "2026: festa Mau no D-EDGE Rio (13 de junho)",
+      "2026: D-Housers no D-EDGE Rio (17 de outubro)"
+    ],
+    "fontes": [
+      {
+        "titulo": "maulopes no SoundCloud",
+        "url": "https://soundcloud.com/maulopes"
+      }
+    ],
+    "foto": {
+      "credito": "SoundCloud de Mau Lopes",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/maulopes"
+    }
+  },
+  {
+    "slug": "melon-blush",
+    "nome": "Melon Blush",
+    "resumo": "Melon Blush é o nome artístico de Pedro Passoni, DJ e produtor nascido em São Paulo que divide seu tempo entre a capital paulista e Berlim. Faz música eletrônica híbrida e já tocou no D-EDGE e no Sisyphos.",
+    "origem": "São Paulo, Brasil",
+    "nome_civil": "Pedro Passoni",
+    "estilos": [
+      "Música eletrônica",
+      "Techno"
+    ],
+    "historia": [
+      "Melon Blush é o nome artístico de Pedro Passoni, DJ e produtor nascido e criado em São Paulo, que alterna entre a cidade e Berlim. Seu som é descrito como multidirecional, misturando harmonia com timbres futuristas em uma música eletrônica híbrida.",
+      "Tocou em clubes e festivais como o D-EDGE, em São Paulo, o Sisyphos, em Berlim, o Bad Festival, em Bruxelas, e o Cargo 111, em Lisboa. Seu lançamento mais recente citado em um guia de São Paulo que ele assina é a faixa 1234, pelo selo Volta Records, de Victor Ruiz.",
+      "No D-EDGE São Paulo, esteve na Superafter, em 24 de maio de 2026, e na Moving, em 26 de novembro de 2026."
+    ],
+    "gravadoras": [
+      "Volta Records"
+    ],
+    "faixas_marcantes": [
+      "1234"
+    ],
+    "marcos": [
+      "2026: Superafter no D-EDGE São Paulo (24 de maio)",
+      "2026: Moving no D-EDGE São Paulo (26 de novembro)",
+      "Lançamento de 1234 pela Volta Records"
+    ],
+    "fontes": [
+      {
+        "titulo": "Melon Blush (Truelove Music)",
+        "url": "https://truelovemusic.com/?p=6717"
+      },
+      {
+        "titulo": "Melon Blush's São Paulo Guide (Tunes and Wings)",
+        "url": "https://tunesandwings.com/blogs/news/melon-blush-s-sao-paulo-guide-techno-nightlife-food"
+      }
+    ]
+  },
+  {
+    "slug": "memachine",
+    "nome": "Memachine",
+    "resumo": "Memachine consta no line-up da festa Moving, no D-EDGE São Paulo, em 2026.",
+    "origem": "A confirmar",
+    "historia": [
+      "Memachine está no line-up da festa Moving, no D-EDGE São Paulo, em 23 de abril de 2026, com Badaro e Paola B, e em 22 de outubro de 2026, com SONE e WAND7R. Não foi possível confirmar uma fonte pública que ligue o nome a um perfil específico, por isso não afirmamos gênero, cidade ou carreira."
+    ]
+  },
+  {
+    "slug": "solara",
+    "nome": "Solara",
+    "resumo": "Solara é uma dupla brasileira de música eletrônica formada por Lugui e Henrique, que mistura composição melódica, sintetizadores inquietos e o lado mais pesado do som de pista. Lançam a série Helium pelo selo EЯЯORR e estrearam em 2026 no Laroc e no D-EDGE São Paulo.",
+    "origem": "Brasil",
+    "estilos": [
+      "Melodic",
+      "Electronic",
+      "Club"
+    ],
+    "historia": [
+      "Solara é uma dupla brasileira de música eletrônica formada por Lugui e Henrique. Segundo a Beatportal, o som do projeto une escrita melódica, sintetizadores inquietos e as arestas mais pesadas da música de club, sem se prender a um gênero fixo.",
+      "A produção do duo é organizada na série Helium, lançada pelo selo EЯЯORR. O projeto foi concebido como um álbum completo, depois dividido em EPs: o Helium Vol. 1 apresentou a sensibilidade melódica da dupla, o Vol. 2 avançou para o território de pista e o Vol. 3 traz as faixas Boredom, Take Control e Banshee. O álbum inteiro ainda não foi lançado.",
+      "Em outubro de 2026, a Solara fez suas primeiras apresentações em dois dos principais clubes do país. No dia 17, tocou no Laroc, em Valinhos, na festa Rave The World by Alok, a convite do próprio Alok. No dia 29, estreou no D-EDGE São Paulo, na festa Moving, ao lado de Zoldan, Riko & Guga e Nespatti."
+    ],
+    "gravadoras": [
+      "EЯЯORR"
+    ],
+    "faixas_marcantes": [
+      "Boredom",
+      "Take Control",
+      "Banshee"
+    ],
+    "marcos": [
+      "2026: lança o Helium Vol. 3 pelo EЯЯORR",
+      "2026: estreia no Laroc, em Valinhos, na Rave The World by Alok (17 de outubro)",
+      "2026: estreia no D-EDGE São Paulo, na festa Moving (29 de outubro)"
+    ],
+    "fontes": [
+      {
+        "titulo": "Beatportal: Solara unveils Helium Vol. 3 on EЯЯORR ahead of debut performances at Laroc and D-Edge",
+        "url": "https://www.beatportal.com/articles/1682625-solara-unveils-helium-vol-3-on-eiaiaorr-ahead-of-debut-performances-at-laroc-and-d-edge"
+      }
+    ]
+  },
+  {
+    "slug": "sone",
+    "nome": "SONE",
+    "resumo": "SONE é um DJ com perfil público em São Paulo, que toca em clubes como o D-EDGE São Paulo e já abriu pista no Ame Laroc Festival. Em 2026 esteve no line-up do Moving, no D-EDGE, e da Rave The World by Alok, no Laroc.",
+    "origem": "São Paulo, Brasil",
+    "estilos": [
+      "House"
+    ],
+    "historia": [
+      "SONE (grafado também como Sone.) é um DJ que mantém um perfil público no SoundCloud, com a cidade indicada como São Paulo. A página reúne sets gravados em clubes e festas, além de programas de rádio e mixes convidados para outros projetos.",
+      "Entre os registros listados no perfil estão um set no D-EDGE, em São Paulo, em 23 de janeiro de 2025, um warm up no Ame Laroc Festival 2025, em Valinhos, e apresentações em Manaus (AM) e em Madri. O perfil também lista o Superafter do D-EDGE São Paulo e o Moving de 22 de outubro de 2026.",
+      "Segundo a Beatportal, SONE integrou o line-up da Rave The World by Alok, no Laroc, em 17 de outubro de 2026. Nas festas do D-EDGE São Paulo, esteve no Freak Chic de 24 de julho de 2026 e no Moving de 22 de outubro de 2026."
+    ],
+    "marcos": [
+      "2025: set no D-EDGE São Paulo (23 de janeiro)",
+      "2025: warm up no Ame Laroc Festival, em Valinhos",
+      "2026: Moving no D-EDGE São Paulo (22 de outubro)",
+      "2026: line-up da Rave The World by Alok, no Laroc (17 de outubro)"
+    ],
+    "fontes": [
+      {
+        "titulo": "SoundCloud: sets de SONE",
+        "url": "https://m.soundcloud.com/createdbysone/sets/sets"
+      },
+      {
+        "titulo": "Beatportal: Solara unveils Helium Vol. 3 (line-up da Rave The World, Laroc)",
+        "url": "https://www.beatportal.com/articles/1682625-solara-unveils-helium-vol-3-on-eiaiaorr-ahead-of-debut-performances-at-laroc-and-d-edge"
+      }
+    ]
+  },
+  {
+    "slug": "sonic-massala",
+    "nome": "Sonic Massala",
+    "resumo": "Sonic Massala é um projeto brasileiro de psytrance e trance de Novo Hamburgo (RS), formado por Betina Carracho e Tiago Lutz. Tem faixas como Pachamama, lançada pelo selo Phantom Unit, e LSDance, em parceria com Essence.",
+    "origem": "Novo Hamburgo, Rio Grande do Sul",
+    "estilos": [
+      "Psytrance",
+      "Trance"
+    ],
+    "historia": [
+      "Sonic Massala é um projeto brasileiro de música eletrônica de Novo Hamburgo, no Rio Grande do Sul. Segundo a biografia no SoundCloud, o projeto é composto por Betina Carracho e Tiago Lutz. O perfil indica o selo Phantom Unit Rec, e o Viberate classifica a música como psytrance e trance.",
+      "Entre as faixas de maior alcance estão Pachamama, lançada pelo selo Phantom Unit, LSDance, em parceria com Essence, e Love In Sound, com Tijah, lançada pelo selo Synk87. No perfil também aparecem Origens (com Tijah), Boogudah (com Perception), Dune e Gathering.",
+      "Em 2026 o nome aparece em line-ups de clubes brasileiros: no Ame Laroc Festival, em Valinhos, no dia 14 de fevereiro, e na festa House Mag, no Surreal Park, em 19 de setembro."
+    ],
+    "gravadoras": [
+      "Phantom Unit Records",
+      "Synk87"
+    ],
+    "faixas_marcantes": [
+      "Pachamama",
+      "LSDance (com Essence)",
+      "Love In Sound (com Tijah)",
+      "Origens (com Tijah)",
+      "Boogudah (com Perception)"
+    ],
+    "marcos": [
+      "2026: line-up do Ame Laroc Festival, no Laroc (14 de fevereiro)",
+      "2026: line-up da House Mag, no Surreal Park (19 de setembro)"
+    ],
+    "fontes": [
+      {
+        "titulo": "SoundCloud: Sonic Massala",
+        "url": "https://m.soundcloud.com/sonicmassalalive"
+      },
+      {
+        "titulo": "Viberate: Sonic Massala",
+        "url": "https://www.viberate.com/artist/sonic-massala"
+      }
+    ]
+  },
+  {
+    "slug": "soulfie",
+    "nome": "Soulfie",
+    "resumo": "Soulfie é DJ e produtora de house do Brasil, escolhida em dezembro de 2025 como Future Talent DJ of the Month da Pete Tong DJ Academy. Em 2025 abriu para Alok e se apresentou no Amsterdam Dance Event.",
+    "origem": "Brasil",
+    "estilos": [
+      "House"
+    ],
+    "historia": [
+      "Soulfie é DJ e produtora brasileira de house. A Beatportal descreve seus sets como uma combinação de pegada percussiva, energia hipnótica e emoção, e o som como brilhante, saltitante e cheio de alma.",
+      "Em dezembro de 2025, a Pete Tong DJ Academy a escolheu como Future Talent DJ of the Month, o último prêmio do ano na série. Ainda em 2025, segundo a mesma matéria, Soulfie abriu um show de Alok e se apresentou no Amsterdam Dance Event (ADE).",
+      "No D-EDGE São Paulo, esteve no line-up do Nave de 10 de janeiro de 2026 e do Superafter de 22 de novembro de 2026."
+    ],
+    "marcos": [
+      "2025: abre um show de Alok",
+      "2025: apresentação no Amsterdam Dance Event (ADE)",
+      "2025: Future Talent DJ of the Month da Pete Tong DJ Academy (dezembro)",
+      "2026: Nave no D-EDGE São Paulo (10 de janeiro)"
+    ],
+    "fontes": [
+      {
+        "titulo": "Beatportal: Pete Tong DJ Academy's Future Talent DJ of the Month, Soulfie (dezembro de 2025)",
+        "url": "https://www.beatportal.com/articles/1223912-ptdja-future-talent-dj-of-the-month-soulfie-december-2025"
+      }
+    ]
+  },
+  {
+    "slug": "stereo",
+    "nome": "Stereo",
+    "resumo": "Stereo está no line-up do Superafter do D-EDGE São Paulo, em 29 de novembro de 2026, e da festa Magdalena, no Surreal Park, em 20 de junho de 2026.",
+    "historia": [
+      "Stereo aparece no line-up do Superafter, no D-EDGE São Paulo, em 29 de novembro de 2026, ao lado de Diogo Accioly e Luma, e da festa Magdalena, no Surreal Park, em 20 de junho de 2026. Não encontramos fonte pública confiável com biografia, e por isso este verbete registra apenas as presenças em line-up."
+    ]
+  },
+  {
+    "slug": "suisso",
+    "nome": "Suisso",
+    "resumo": "Suisso está no line-up de festas do D-EDGE Rio, como a D-Housers Pride (27 de junho de 2026) e a D.RETE (16 de fevereiro de 2026).",
+    "historia": [
+      "Suisso está no line-up da D-Housers Pride, no D-EDGE Rio, em 27 de junho de 2026, e da D.RETE, no mesmo clube, em 16 de fevereiro de 2026. Não encontramos fonte pública confiável com biografia, e por isso este verbete registra apenas as presenças em line-up."
+    ]
+  },
+  {
+    "slug": "synthatic",
+    "nome": "Synthatic",
+    "resumo": "Synthatic é o projeto do brasileiro Vinícius Ferreira, de Santa Catarina, criado em 2015 e ligado ao psy-trance com elementos de techno. Está no line-up de festas do CAOS e do Laroc em 2026.",
+    "origem": "Santa Catarina, Brasil",
+    "nome_civil": "Vinícius Ferreira",
+    "ativo_desde": "2015",
+    "estilos": [
+      "Psytrance",
+      "Techno"
+    ],
+    "historia": [
+      "Synthatic é um projeto de música eletrônica do brasileiro Vinícius Ferreira, de Santa Catarina, criado em 2015. Segundo o Volumo, explora o psy-trance com criatividade e traz elementos de techno ao estilo, com passagens também por peak time techno, chill out e downtempo.",
+      "O catálogo inclui lançamentos pelos selos Iboga, Shamanic Tales, Magic Moments, Zenon, Synk87, Spin Twist e Alien Records. O álbum de estreia, Take a Ride, saiu em 2020. Em 2026 há a coletânea Brazilian Ritual (Iboga Records, 14 de agosto), o single We Are Underground, com Tijah e Groundbass (16 de março), e o remix de Models on Cocaine (19 de janeiro).",
+      "O nome aparece nos line-ups da festa Ryanosaurus, no CAOS, em 7 de novembro de 2026, e do Ame Laroc Festival, no Laroc, em 16 de fevereiro de 2026. A ligação entre o perfil do Volumo e essas festas se baseia na grafia do nome, sem página de line-up conferida."
+    ],
+    "gravadoras": [
+      "Iboga Records",
+      "Shamanic Tales",
+      "Magic Moments",
+      "Zenon",
+      "Synk87",
+      "Spin Twist",
+      "Alien Records"
+    ],
+    "faixas_marcantes": [
+      "We Are Underground (com Tijah e Groundbass)",
+      "Models on Cocaine (Synthatic & Capital Monkey Remix)"
+    ],
+    "marcos": [
+      "2015: início do projeto Synthatic",
+      "2020: álbum de estreia, Take a Ride",
+      "2026: remix de Models on Cocaine pelo Iboga Records",
+      "2026: single We Are Underground, com Tijah e Groundbass"
+    ],
+    "fontes": [
+      {
+        "titulo": "Volumo: Synthatic",
+        "url": "https://volumo.com/artist/121110-synthatic"
+      }
+    ]
+  },
+  {
+    "slug": "synthemesc",
+    "nome": "Synthemesc",
+    "resumo": "Synthemesc está no line-up de duas edições do Moving no D-EDGE São Paulo em 2026, nos dias 4 de junho e 10 de setembro.",
+    "historia": [
+      "Synthemesc está no line-up do Moving, no D-EDGE São Paulo, em 10 de setembro de 2026, ao lado de Ianni e Sheldon, e em 4 de junho de 2026, com Caproni, Diogo Accioly, Sheldon, Madre e John Hood. Não encontramos fonte pública confiável com biografia, e por isso este verbete registra apenas as presenças em line-up."
+    ],
+    "fontes": [
+      {
+        "titulo": "Visite São Paulo: Moving D-EDGE SP pres. Ianni, Sheldon, Synthemesc (10/09/2026)",
+        "url": "https://visitesaopaulo.com/evento/moving-d-edge-sp-pres-ianni-sheldon-synthemesc-2026/"
+      }
+    ]
+  },
+  {
+    "slug": "tato",
+    "nome": "TATO",
+    "resumo": "TATO está no line-up da festa Nave, no D-EDGE São Paulo, em 18 de abril e 20 de junho de 2026.",
+    "historia": [
+      "TATO está no line-up da Nave, no D-EDGE São Paulo, em 18 de abril de 2026, no palco P1 ao lado de Chemical Surf e Fancy Inc., e em 20 de junho de 2026, com Bakka. Não encontramos fonte pública confiável com biografia, e por isso este verbete registra apenas as presenças em line-up."
+    ],
+    "fontes": [
+      {
+        "titulo": "Visite São Paulo: Nave D-EDGE SP pres. Chemical Surf, Fancy Inc, TATO (18/04/2026)",
+        "url": "https://visitesaopaulo.com/evento/nave-d-edge-sp-pres-p1-chemical-surf-fancy-inc-tato-p2-guillen-jula-lounge-camilo-rocha-2026/"
+      }
+    ]
+  },
+  {
+    "slug": "tawwa",
+    "nome": "Tawwa",
+    "resumo": "Tawwa está no line-up do Laroc em 2026, na festa Meduza (21 de novembro) e no Ame Laroc Festival (16 de fevereiro).",
+    "historia": [
+      "Tawwa está no line-up da festa Meduza, no Laroc, em 21 de novembro de 2026, e do Ame Laroc Festival, no mesmo clube, em 16 de fevereiro de 2026. Não encontramos fonte pública confiável com biografia, e por isso este verbete registra apenas as presenças em line-up."
+    ]
+  },
+  {
+    "slug": "thariel",
+    "nome": "Thariel",
+    "resumo": "Thariel é DJ e produtor de house de Curitiba, cofundador do selo Laguna Music. Lançou faixas em selos como Material Series e Moon Circles e esteve em 2026 no line-up do D-EDGE São Paulo e do D-EDGE Rio.",
+    "origem": "Curitiba, Paraná",
+    "nome_civil": "Thariel Bacarin",
+    "estilos": [
+      "House"
+    ],
+    "historia": [
+      "Thariel, nome artístico de Thariel Bacarin, é DJ e produtor de Curitiba. Segundo o perfil no Amsterdam Dance Event, é cofundador e sócio do Laguna Music, selo de house music com uma década de atuação, e mantém também o selo Laguna Records.",
+      "Tem faixas lançadas em selos como Material Series e Moon Circles e colaborações com a Warung Recordings. Seu lançamento mais recente, segundo o mesmo perfil, é um EP pelo Laguna Records. Já dividiu line-ups com nomes como Loco Dice, Rafa Barrios e Artbat.",
+      "Em 2024, o artista celebrou dez anos de Laguna com apresentações pelo Brasil e uma turnê europeia. Em 2026, esteve no line-up da Nave, no D-EDGE São Paulo (24 de outubro), e da Ratier & Friends, no D-EDGE Rio (23 de outubro). A ligação entre o perfil do ADE e essas festas se baseia no nome e no gênero, sem página de line-up conferida."
+    ],
+    "gravadoras": [
+      "Laguna Music",
+      "Laguna Records",
+      "Material Series",
+      "Moon Circles",
+      "Warung Recordings"
+    ],
+    "marcos": [
+      "2014: início da trajetória com o Laguna Music (dez anos celebrados em 2024)",
+      "2024: turnê de dez anos de Laguna pelo Brasil e pela Europa",
+      "2026: Nave no D-EDGE São Paulo (24 de outubro)",
+      "2026: Ratier & Friends no D-EDGE Rio (23 de outubro)"
+    ],
+    "fontes": [
+      {
+        "titulo": "Amsterdam Dance Event: Thariel",
+        "url": "https://www.amsterdam-dance-event.nl/en/artists-speakers/thariel/2515432/"
+      }
+    ],
+    "foto": {
+      "credito": "Divulgação (Amsterdam Dance Event)",
+      "licenca": "Divulgação",
+      "pagina": "https://www.amsterdam-dance-event.nl/en/artists-speakers/thariel/2515432/"
+    }
+  },
+  {
+    "slug": "the-element",
+    "nome": "The Element",
+    "resumo": "The Element está no line-up de festas do Laroc em 2026, como a Argy + Omiki (20 de abril) e a TRIIIPLE Festival (14 de março).",
+    "historia": [
+      "The Element está no line-up da festa Argy + Omiki, no Laroc, em 20 de abril de 2026, e da TRIIIPLE Festival, de Dubdogz e Ruback, no mesmo clube, em 14 de março de 2026. Não encontramos fonte pública confiável com biografia, e por isso este verbete registra apenas as presenças em line-up. Há outros artistas com nome parecido, e nenhuma atribuição foi feita."
+    ]
+  },
+  {
+    "slug": "theuss",
+    "nome": "Theuss",
+    "resumo": "Theuss está no line-up de festas do D-EDGE São Paulo e do D-EDGE Rio em janeiro de 2026, como o Freak Chic e a Duna with Soldera.",
+    "historia": [
+      "Theuss está no line-up do Freak Chic, no D-EDGE São Paulo, em 30 de janeiro de 2026, e da Duna with Soldera, no D-EDGE Rio, em 17 de janeiro de 2026. Não encontramos fonte pública confiável com biografia, e por isso este verbete registra apenas as presenças em line-up."
+    ]
+  },
+  {
+    "slug": "thiago-haddad",
+    "nome": "Thiago Haddad",
+    "resumo": "Thiago Haddad é DJ com apresentações no D-EDGE São Paulo em 2026, na Nave de 16 de maio e no Superafter de 11 de outubro.",
+    "historia": [
+      "Thiago Haddad está no line-up da Nave, no D-EDGE São Paulo, em 16 de maio de 2026, e do Superafter, no mesmo clube, em 11 de outubro de 2026. O set da Nave consta no set79 como Thiago Haddad @ D-EDGE, Nave, em 16 de maio de 2026. Não encontramos fonte pública confiável com biografia, e por isso este verbete registra apenas as presenças em line-up."
+    ],
+    "fontes": [
+      {
+        "titulo": "set79: Thiago Haddad @ D-EDGE, Nave (16/05/2026)",
+        "url": "https://set79.com/dj/Thiago%20Haddad"
+      }
+    ]
+  },
+  {
+    "slug": "trallez",
+    "nome": "Trallez",
+    "resumo": "Trallez é um DJ e produtor brasileiro de tech house e minimal, com lançamentos por selos como Moon Harbour, Revival New York e Nervous. Esteve em 2026 no line-up do Club Vibe e do D-EDGE São Paulo.",
+    "origem": "Brasil",
+    "estilos": [
+      "Tech house",
+      "Minimal",
+      "Deep tech"
+    ],
+    "historia": [
+      "Trallez é um DJ e produtor brasileiro de tech house, house e deep tech. Segundo o Volumo, seu som é um tech house minimalista que combina grooves brasileiros com uma abordagem polida e enérgica.",
+      "O catálogo inclui lançamentos pelos selos Moon Harbour, Revival New York, Black Book, Organic Pieces, ABODE, Nervous e Deeperfect. Entre as faixas citadas estão Ritimadinha, Pop It Low e French Desire. O Volumo registra apoio de nomes como Jamie Jones, Loco Dice, The Martinez Brothers, Bob Sinclar e Dubfire.",
+      "Em 2026, esteve no line-up da festa de Roddy Lima, no Club Vibe, em 20 de novembro, e do Freak Chic, no D-EDGE São Paulo, em 23 de janeiro, no showcase 94A. A ligação entre o perfil do Volumo e essas festas se baseia no nome e no gênero, sem página de line-up conferida."
+    ],
+    "gravadoras": [
+      "Moon Harbour",
+      "Revival New York",
+      "Black Book",
+      "Organic Pieces",
+      "ABODE",
+      "Nervous",
+      "Deeperfect"
+    ],
+    "faixas_marcantes": [
+      "Ritimadinha",
+      "Pop It Low",
+      "French Desire"
+    ],
+    "marcos": [
+      "2026: Freak Chic, showcase 94A, no D-EDGE São Paulo (23 de janeiro)",
+      "2026: festa de Roddy Lima no Club Vibe (20 de novembro)"
+    ],
+    "fontes": [
+      {
+        "titulo": "Volumo: Trallez",
+        "url": "https://volumo.com/nl/artist/99108-trallez/about"
+      }
+    ]
+  },
+  {
+    "slug": "trepanado",
+    "nome": "Trepanado",
+    "resumo": "Trepanado é o nome artístico de Augusto Olivani, DJ, colecionador de discos e criador da festa Selvagem e do selo Selva Discos. Natural de Ribeirão Preto e baseado em São Paulo, toca em festas como a Selvagem, no D-EDGE Rio.",
+    "origem": "Ribeirão Preto, São Paulo",
+    "nome_civil": "Augusto Olivani",
+    "estilos": [
+      "House",
+      "Disco",
+      "Música brasileira"
+    ],
+    "historia": [
+      "Trepanado é o nome artístico de Augusto Olivani, que em entrevista ao Stamp the Wax (2019) disse usar o apelido há mais de 18 anos. Ele aparece ali como baseado em São Paulo e natural de Ribeirão Preto, além de jornalista e colecionador de discos que importa vinil.",
+      "É criador da Selvagem, festa que começou como dupla de DJs com Millos Kaiser e hoje, segundo ele, é tocada por ele sozinho, com edições em São Paulo e no Rio de Janeiro. A Tribuna do Sertão registra que a Selvagem completa 14 anos em 2026.",
+      "Em 2017, lançou o selo Selva Discos, voltado a música brasileira rara ou pouco lembrada, às vezes com remixes de produtores atuais. Em 2026, esteve no line-up da Selvagem, no D-EDGE Rio, em 19 de setembro, ao lado de The Twelves, Carrot Green b2b Filipe Shock e Elisa Amaral."
+    ],
+    "gravadoras": [
+      "Selva Discos"
+    ],
+    "marcos": [
+      "2017: lança o selo Selva Discos",
+      "2019: entrevista no Stamp the Wax, Diggers Directory",
+      "2026: Selvagem no D-EDGE Rio (19 de setembro)"
+    ],
+    "fontes": [
+      {
+        "titulo": "Stamp the Wax: Diggers Directory, Trepanado",
+        "url": "https://stampthewax.com/2019/08/15/diggers-directory-trepanado/"
+      },
+      {
+        "titulo": "Tribuna do Sertão: The Twelves toca na Selvagem no Rio",
+        "url": "https://tribunadosertao.com.br/curiosidades/2026/09/18/981430-apos-11-anos-longe-das-pistas-fenomeno-the-twelves-toca-na-selvagem-no-rio"
+      }
+    ]
+  },
+  {
+    "slug": "ttai",
+    "nome": "TTAI",
+    "resumo": "TTAI está no line-up da Lady of the House, no D-EDGE Rio (31 de janeiro de 2026), e do Freak Chic, no D-EDGE São Paulo (23 de janeiro de 2026).",
+    "historia": [
+      "TTAI está no line-up da Lady of the House, no D-EDGE Rio, em 31 de janeiro de 2026, e do Freak Chic, showcase 94A, no D-EDGE São Paulo, em 23 de janeiro de 2026. Não encontramos fonte pública confiável aberta com biografia, e por isso este verbete registra apenas as presenças em line-up."
+    ]
+  },
+  {
+    "slug": "tunis",
+    "nome": "Tunis",
+    "resumo": "Tunis está no line-up do D-EDGE São Paulo em 2026, no Moving de 19 de novembro e na D-Rete Inside de 13 de fevereiro.",
+    "historia": [
+      "Tunis está no line-up do Moving, no D-EDGE São Paulo, em 19 de novembro de 2026, e da D-Rete Inside, no mesmo clube, em 13 de fevereiro de 2026. Não encontramos fonte pública confiável com biografia, e por isso este verbete registra apenas as presenças em line-up."
+    ]
+  },
+  {
+    "slug": "tyz",
+    "nome": "tYz",
+    "resumo": "tYz está no line-up de festas do D-EDGE Rio em 2026, como a Manto (25 de setembro) e a Blessed (31 de julho).",
+    "historia": [
+      "tYz está no line-up da Manto, no D-EDGE Rio, em 25 de setembro de 2026, e da Blessed, no mesmo clube, em 31 de julho de 2026. Não encontramos fonte pública confiável com biografia, e por isso este verbete registra apenas as presenças em line-up."
+    ]
+  },
+  {
+    "slug": "vanjee",
+    "nome": "Vanjee",
+    "resumo": "Vanjee é DJ de tech house que aparece em line-ups de clubes brasileiros como o Surreal Park, onde tem festa com o próprio nome. Faltam fontes públicas detalhadas sobre sua carreira.",
+    "origem": "A confirmar",
+    "estilos": [
+      "Tech house"
+    ],
+    "historia": [
+      "Vanjee é um DJ de tech house que consta no line-up do Surreal Park, em Camboriú, Santa Catarina. Segundo a Mixmag Alemanha, ele esteve na programação do sábado, 1º de março de 2025, do especial de Carnaval do clube, dedicado ao tech house.",
+      "Em 2026 aparece no line-up da festa Freak Chic, no D-EDGE São Paulo, em 15 de maio, e em 21 de março no Surreal Park, na festa que leva seu nome, ao lado de Rod Brito, Bakka, Hoo, Kobbaia, Vicente Schiavenin e Vykk."
+    ],
+    "marcos": [
+      "2025: line-up do especial de Carnaval do Surreal Park, em 1º de março"
+    ],
+    "fontes": [
+      {
+        "titulo": "Mixmag Alemanha: especial de Carnaval do Surreal Park",
+        "url": "https://mixmagde.com/read/surreal-park-brazil-announces-two-day-carnival-special-news"
+      }
+    ]
+  },
+  {
+    "slug": "vic-emotion",
+    "nome": "Vic Emotion",
+    "resumo": "Vic Emotion está no line-up da festa Nave, no D-EDGE São Paulo, em 5 de setembro e 23 de maio de 2026.",
+    "historia": [
+      "Vic Emotion está no line-up da festa Nave, no D-EDGE São Paulo, em 5 de setembro e 23 de maio de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "vicente-schiavenin",
+    "nome": "Vicente Schiavenin",
+    "resumo": "Vicente Schiavenin está no line-up da festa Vanjee, no Surreal Park, em 21 de março de 2026, e da festa Medusa, no Terraza Music Park, em 28 de fevereiro de 2026.",
+    "historia": [
+      "Vicente Schiavenin está no line-up da festa Vanjee, no Surreal Park, em 21 de março de 2026, e da festa Medusa, no Terraza Music Park, em 28 de fevereiro de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "vick",
+    "nome": "Vick",
+    "resumo": "Vick está no line-up da festa D.RETE, em 16 de fevereiro de 2026, e do Techbox with André Buljat, em 9 de janeiro de 2026, ambos no D-EDGE Rio.",
+    "historia": [
+      "Vick está no line-up da festa D.RETE, em 16 de fevereiro de 2026, e do Techbox with André Buljat, em 9 de janeiro de 2026, ambos no D-EDGE Rio. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "villa",
+    "nome": "Villa",
+    "resumo": "Villa está no line-up da festa Nave, no D-EDGE São Paulo, em 17 de outubro e 24 de janeiro de 2026.",
+    "historia": [
+      "Villa está no line-up da festa Nave, no D-EDGE São Paulo, em 17 de outubro e 24 de janeiro de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "whomadewho",
+    "nome": "WhoMadeWho",
+    "resumo": "WhoMadeWho é um trio dinamarquês de Copenhague que mistura house e música eletrônica com instrumentos tocados ao vivo. Formado em 2003, soma nove álbuns de estúdio e passa por festivais e clubes pelo mundo, do Benicàssim ao Coachella.",
+    "origem": "Copenhague, Dinamarca",
+    "ativo_desde": "2003",
+    "estilos": [
+      "House",
+      "Melodic house",
+      "Electrônica"
+    ],
+    "historia": [
+      "WhoMadeWho é um trio de Copenhague, na Dinamarca, formado por Jeppe Kjellberg (voz e guitarra), Tomas Barfod (bateria e produção) e Tomas Høffding (voz e baixo). A banda surgiu em 2003 e se firmou na cena eletrônica unindo house e melodic house a instrumentos tocados ao vivo.",
+      "Os primeiros compactos saíram pelo selo alemão Gomma Records, e o álbum de estreia, homônimo, chegou em 2005. Em 2007 o grupo ganhou destaque ao encabeçar o festival de Benicàssim, na Espanha, depois que os Klaxons chegaram atrasados e não puderam se apresentar.",
+      "A discografia de estúdio segue com The Plot (2009), Knee Deep (2011), Brighter (2012), Dreams (2014), Through the Walls (2018), Synchronicity (2020), UUUU (2022) e Kiss & Forget (2024). O trio também lançou EPs como Ember (2015) e Obstacle (2020), e tem parcerias com a dupla alemã Adana Twins lançadas pela Kompakt.",
+      "Em fevereiro de 2014 o grupo tocou no Festival de Sanremo, ao lado de Arisa, em homenagem a Franco Battiato. Em fevereiro de 2021 fez um show transmitido pelo Cercle em Abu Simbel, no Egito, e em setembro de 2022 lançou o álbum UUUU no Koko, em Londres.",
+      "Mais recentemente, o WhoMadeWho tocou no Coachella em 2023 e 2026 e no Estéreo Picnic em 2024. No Brasil, aparece no line-up do Ame Laroc Festival, no Laroc, em fevereiro de 2026, ao lado de nomes como Steve Angello e Agents of Time."
+    ],
+    "gravadoras": [
+      "Gomma Records",
+      "Kompakt",
+      "Maison Arts"
+    ],
+    "faixas_marcantes": [
+      "Miracle",
+      "Miracle (RÜFÜS DU SOL Remix)",
+      "Flying Away with You",
+      "Heads Above",
+      "Mind Off",
+      "Tell Me Are We",
+      "Love Will Save Me",
+      "Kiss Me Hard"
+    ],
+    "marcos": [
+      "2003: formação do trio em Copenhague",
+      "2005: álbum de estreia homônimo",
+      "2007: headliner no festival de Benicàssim",
+      "2014: apresentação no Festival de Sanremo com Arisa",
+      "2021: show Cercle em Abu Simbel, Egito",
+      "2022: lançamento do álbum UUUU",
+      "2023: apresentação no Coachella",
+      "2024: álbum Kiss & Forget"
+    ],
+    "fontes": [
+      {
+        "titulo": "Wikipédia: WhoMadeWho",
+        "url": "https://en.wikipedia.org/wiki/WhoMadeWho"
+      },
+      {
+        "titulo": "Deezer: WhoMadeWho, faixas mais ouvidas",
+        "url": "https://api.deezer.com/artist/1854/top?limit=8"
+      }
+    ],
+    "foto": {
+      "credito": "Divulgação via Deezer",
+      "licenca": "Divulgação",
+      "pagina": "https://www.deezer.com/artist/1854"
+    }
+  },
+  {
+    "slug": "zaaitar",
+    "nome": "Zaaitar",
+    "resumo": "Zaaitar está no line-up da festa Blessed, no D-EDGE Rio, em 31 de julho de 2026, e da festa Moving, no D-EDGE São Paulo, em 9 de abril de 2026.",
+    "historia": [
+      "Zaaitar está no line-up da festa Blessed, no D-EDGE Rio, em 31 de julho de 2026, e da festa Moving, no D-EDGE São Paulo, em 9 de abril de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "zambelli",
+    "nome": "Zambelli",
+    "resumo": "Zambelli está no line-up da festa MA.TA, no D-EDGE Rio, em 3 de outubro e 12 de abril de 2026.",
+    "historia": [
+      "Zambelli está no line-up da festa MA.TA, no D-EDGE Rio, em 3 de outubro e 12 de abril de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "zopelar",
+    "nome": "Zopelar",
+    "resumo": "Zopelar é DJ, produtor e músico brasileiro, integrante do grupo queer multidisciplinar Teto Preto. Faz acid house e disco e já se apresentou fora do país.",
+    "origem": "Brasil",
+    "estilos": [
+      "Acid house",
+      "Disco",
+      "House"
+    ],
+    "historia": [
+      "Zopelar é um DJ, produtor e músico brasileiro. Segundo a página do festival CTM, faz parte do Teto Preto, grupo multidisciplinar queer do Brasil, conhecido pelo single Gasolina, lançado em 2016.",
+      "Ainda de acordo com o CTM, Zopelar atua como produtor solo há mais de uma década, com acid house e disco, e se apresenta internacionalmente, como na festa Deep Solace, no Paloma, em 2 de fevereiro de 2020.",
+      "No Brasil, aparece no line-up das festas Selvagem (21 de fevereiro de 2026) e D.RETE (16 de fevereiro de 2026), ambas no D-EDGE Rio."
+    ],
+    "faixas_marcantes": [
+      "Gasolina (com Teto Preto)"
+    ],
+    "marcos": [
+      "2016: single Gasolina, com o Teto Preto"
+    ],
+    "fontes": [
+      {
+        "titulo": "CTM Festival 2020: Zopelar",
+        "url": "https://archive2013-2020.ctm-festival.de/festival-2020/artists/u-z/zopelar/"
+      }
+    ]
+  },
+  {
+    "slug": "2m",
+    "nome": "2M",
+    "resumo": "2M está no line-up da festa Freak Chic, no D-EDGE São Paulo, em 30 de janeiro de 2026.",
+    "historia": [
+      "2M está no line-up da festa Freak Chic, no D-EDGE São Paulo, em 30 de janeiro de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "ac360",
+    "nome": "AC360",
+    "resumo": "AC360 está no line-up da festa Drop, no D-EDGE Rio, em 18 de abril de 2026.",
+    "historia": [
+      "AC360 está no line-up da festa Drop, no D-EDGE Rio, em 18 de abril de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "acid-chochi",
+    "nome": "Acid Chochi",
+    "resumo": "Acid Chochi está no line-up da festa Moving, no D-EDGE São Paulo, em 16 de julho de 2026.",
+    "historia": [
+      "Acid Chochi está no line-up da festa Moving, no D-EDGE São Paulo, em 16 de julho de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "acorsi",
+    "nome": "Acorsi",
+    "resumo": "Acorsi está no line-up da festa Rewind 6.0, no Laroc, em 4 de julho de 2026.",
+    "historia": [
+      "Acorsi está no line-up da festa Rewind 6.0, no Laroc, em 4 de julho de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "adana-twins",
+    "nome": "Adana Twins",
+    "resumo": "Adana Twins é uma dupla alemã de Hamburgo, ligada à cena de house melódico e indie dance. Começou a produzir em 2009, lançou o primeiro single oficial em 2012 e hoje comanda o selo TAU.",
+    "origem": "Hamburgo, Alemanha",
+    "ativo_desde": "2009",
+    "estilos": [
+      "House melódico",
+      "Indie dance",
+      "House"
+    ],
+    "historia": [
+      "Adana Twins é uma dupla de DJs e produtores de Hamburgo, na Alemanha. Os dois começaram a produzir em 2009, e o primeiro single oficial saiu em 2012, com a faixa Strange, que impulsionou a carreira como DJs.",
+      "Esse período aproximou a dupla do grupo Diynamic e a levou a residências no Ego, clube de Solomun em Hamburgo. Pela Diynamic saíram Uncompromising e My Computer, faixas que a colocaram entre os nomes do indie dance e do house melódico.",
+      "O sucesso rendeu o convite de Pete Tong para gravar um Essential Mix. A dupla também assinou uma coletânea da série Watergate, de Berlim, a primeira do formato a trazer apenas músicas inéditas e exclusivas, e fez a versão de Roar, de Patrice Bäumel.",
+      "No Cercle, tocou em Marselha, no Palais Longchamp. Suas colaborações com o WhoMadeWho saíram pela Kompakt e foram depois executadas ao vivo pelo trio. A dupla tem ainda o selo próprio TAU, que lançou artistas como Innellea, Echonomist e Biesmans, e um lançamento pela Innervisions, How Far Can We Go.",
+      "No Brasil, Adana Twins aparece no line-up da festa Moving, no D-EDGE São Paulo, em 9 de julho de 2026, ao lado de Taroba, Adria e From House to Disco."
+    ],
+    "gravadoras": [
+      "Diynamic",
+      "Kompakt",
+      "Innervisions",
+      "TAU"
+    ],
+    "faixas_marcantes": [
+      "Strange",
+      "Uncompromising",
+      "My Computer",
+      "Everyday",
+      "Reaction",
+      "Shadow of Doubt",
+      "Relentless (com Jeppe Kjellberg)",
+      "Roar (remix de Patrice Bäumel)"
+    ],
+    "marcos": [
+      "2009: início das produções",
+      "2012: primeiro single oficial, Strange"
+    ],
+    "fontes": [
+      {
+        "titulo": "Magnetic Magazine: cinco momentos que definiram a carreira do Adana Twins",
+        "url": "https://www.magneticmag.com/2022/08/five-moments-that-defined-adana-twins-career/"
+      },
+      {
+        "titulo": "Deezer: Adana Twins, faixas mais ouvidas",
+        "url": "https://api.deezer.com/artist/824351/top?limit=8"
+      }
+    ],
+    "foto": {
+      "credito": "Divulgação via Deezer",
+      "licenca": "Divulgação",
+      "pagina": "https://www.deezer.com/artist/824351"
+    }
+  },
+  {
+    "slug": "adriana-recchi",
+    "nome": "Adriana Recchi",
+    "resumo": "Adriana Recchi está no line-up da festa Freak Chic, no D-EDGE São Paulo, em 9 de janeiro de 2026.",
+    "historia": [
+      "Adriana Recchi está no line-up da festa Freak Chic, no D-EDGE São Paulo, em 9 de janeiro de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "aguila",
+    "nome": "Aguila",
+    "resumo": "Aguila está no line-up da festa Nave, no D-EDGE São Paulo, em 11 de julho de 2026.",
+    "historia": [
+      "Aguila está no line-up da festa Nave, no D-EDGE São Paulo, em 11 de julho de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "akula-hampton",
+    "nome": "Akula Hampton",
+    "resumo": "Akula Hampton está no line-up da festa Moving, no D-EDGE São Paulo, em 27 de agosto de 2026.",
+    "historia": [
+      "Akula Hampton está no line-up da festa Moving, no D-EDGE São Paulo, em 27 de agosto de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "ale",
+    "nome": "Ale",
+    "resumo": "Ale está no line-up da festa CTRL Groove + Dusk, no Club Vibe, em 12 de junho de 2026.",
+    "historia": [
+      "Ale está no line-up da festa CTRL Groove + Dusk, no Club Vibe, em 12 de junho de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "ale-schmitz",
+    "nome": "Ale Schmitz",
+    "resumo": "Ale Schmitz está no line-up da festa Marola Grooves, edição de 2 anos, no Club Vibe, em 10 de outubro de 2026.",
+    "historia": [
+      "Ale Schmitz está no line-up da festa Marola Grooves, edição de 2 anos, no Club Vibe, em 10 de outubro de 2026. Não encontramos fontes públicas confiáveis sobre a carreira, e por isso o verbete não afirma gênero, cidade de origem ou trajetória."
+    ]
+  },
+  {
+    "slug": "alex-gaudino",
+    "nome": "Alex Gaudino",
+    "resumo": "Alex Gaudino é DJ e produtor italiano de Salerno, nome do house e do electro house, conhecido por Destination Calabria e por parcerias com Crystal Waters e Kelly Rowland. Ativo desde 1993, tem passagem pelo Laroc no Rewind 6.0.",
+    "origem": "Salerno, Itália",
+    "nascimento": "1970-01-23",
+    "nome_civil": "Alessandro Alfonso Fortunato Gaudino",
+    "ativo_desde": "1993",
+    "estilos": [
+      "House",
+      "Electro house"
+    ],
+    "historia": [
+      "Alex Gaudino, nome artístico de Alessandro Alfonso Fortunato Gaudino, nasceu em 23 de janeiro de 1970 em Salerno, na Campânia, Itália. Atua como DJ e produtor de house e electro house desde 1993.",
+      "Em 1998 fundou o selo Rise Records, com apoio da Time Records. Em 2006 assinou com a Ministry of Sound, no Reino Unido, e no fim daquele ano lançou Destination Calabria, com Crystal Waters, que entrou no top 10 de nove países europeus e chegou ao oitavo lugar da parada de dance clubs dos Estados Unidos.",
+      "Em 2008 vieram Watch Out, com Shèna, que alcançou o 16º lugar na parada britânica, e o álbum de estreia My Destination, em 6 de outubro. Em 2010, I'm in Love (I Wanna Do It), com Maxine Ashley, foi ao 10º lugar no Reino Unido e rendeu o primeiro número um nos Estados Unidos, na parada Hot Dance Airplay.",
+      "Em 2011 lançou What a Feeling, com Kelly Rowland, que chegou ao sexto lugar no Reino Unido. Seguiram-se parcerias com Taboo, em I Don't Wanna Dance (2012), e com JRDN, em Playing with My Heart (2013), além de Rely on Me (2022), com Sigala e Gabry Ponte.",
+      "No Brasil, Alex Gaudino aparece no line-up do Rewind 6.0, no Laroc, em 4 de julho de 2026, festa que também reúne SNAP! e Technotronic."
+    ],
+    "gravadoras": [
+      "Rise Records",
+      "Ministry of Sound",
+      "Flying Records",
+      "Data Records"
+    ],
+    "faixas_marcantes": [
+      "Destination Calabria (com Crystal Waters)",
+      "Watch Out (com Shèna)",
+      "I'm in Love (I Wanna Do It) (com Maxine Ashley)",
+      "What a Feeling (com Kelly Rowland)",
+      "Que Pasa Contigo",
+      "I Don't Wanna Dance (com Taboo)",
+      "Playing with My Heart (com JRDN)",
+      "Rely on Me (com Sigala e Gabry Ponte)"
+    ],
+    "marcos": [
+      "1993: início da atividade como DJ e produtor",
+      "1998: fundação do selo Rise Records",
+      "2006: contrato com a Ministry of Sound e lançamento de Destination Calabria",
+      "2008: álbum de estreia My Destination",
+      "2010: primeiro número um nos Estados Unidos com I'm in Love (I Wanna Do It)",
+      "2011: What a Feeling, com Kelly Rowland",
+      "2022: Rely on Me, com Sigala e Gabry Ponte"
+    ],
+    "fontes": [
+      {
+        "titulo": "Wikipédia: Alex Gaudino",
+        "url": "https://en.wikipedia.org/wiki/Alex_Gaudino"
+      }
+    ],
+    "foto": {
+      "credito": "Divulgação via Deezer",
+      "licenca": "Divulgação",
+      "pagina": "https://www.deezer.com/artist/12125"
+    }
   }
 ]
