@@ -1,0 +1,65 @@
+{
+  "slug": "caos",
+  "nome": "CAOS",
+  "grafias": ["Caos", "CAOS Campinas", "Caos Club"],
+  "cidade": "Campinas/SP",
+  "venues": ["CAOS"],
+  "temperaturaClub": "caos",
+  "site": "https://www.instagram.com/caoscampinas/",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=CAOS+Rua+Lu%C3%ADs+Ot%C3%A1vio+2995+Campinas",
+  "fundacao": "2017-12",
+  "ondeTexto": "O CAOS fica na Rua Luís Otávio, 2995, no Parque Taquaral, em Campinas, num galpão industrial revitalizado.",
+  "kicker": "Parque Taquaral, Campinas · desde 2017",
+  "lede": "Um galpão industrial em Campinas, aberto em dezembro de 2017 com Carl Craig. Som L-Acoustics, luz da Corja e uma programação de techno que já trouxe Ben Klock, Marcel Dettmann e Adam Beyer.",
+  "descricao": "CAOS, em Campinas/SP: a história do galpão de techno que abriu em 2017, fotos, os aniversários, as festas de 2026 com line-up e a agenda de dezembro com Len Faki, Wade e ANNA.",
+  "hero": "ca-palco-feixes-azuis",
+  "heroTam": [1600, 1067],
+  "agendaKicker": "Dezembro de 2026",
+  "stats": [
+    ["2017", "ano de abertura, em dezembro"],
+    ["1.100", "pessoas por abertura"],
+    ["90", "funcionários entre técnicos, seguranças e bares"],
+    ["7", "festas na agenda do site em 2026"]
+  ],
+  "historia": [
+    { "ano": "2017", "titulo": "A estreia com Carl Craig", "foto": "ca-letreiro-neon",
+      "texto": "O CAOS abre em dezembro de 2017, num galpão industrial revitalizado em Campinas, com [[Carl Craig]] na noite de estreia. A imprensa do setor aponta os mesmos sócios do Club 88, no Jockey Club de Campinas." },
+    { "ano": "2018", "titulo": "Ben Klock no primeiro ano", "foto": "ca-palco-telas-brancas",
+      "texto": "[[Ben Klock]] toca no primeiro ano da casa, que já nasce com identidade visual própria, assinada por Yusuf Etiman." },
+    { "ano": "2021", "titulo": "24 horas de CAOS",
+      "texto": "Em 4 de dezembro, o aniversário de quatro anos dura das 14h às 14h, com [[Rebolledo]] como headliner. A casa ganha o Beco, uma pista externa de house, com cabine e bar." },
+    { "ano": "2022", "titulo": "Cinco anos com Marcel Dettmann", "foto": "ca-galpao-fisheye",
+      "texto": "Em 9 de dezembro, o aniversário tem [[Marcel Dettmann]], Red Axes e Echonomist, das 22h às 8h." },
+    { "ano": "2024", "titulo": "Krystal Klear, Rødhåd e Adam Beyer", "foto": "ca-feixes-vermelhos",
+      "texto": "A festa de seis anos, em 12 de janeiro, tem Krystal Klear, em estreia no Brasil, e [[Eli Iwasa]] como anfitriã. Em março, vem o Rødhåd. Em 13 de setembro, [[Adam Beyer]] toca numa noite intimista." },
+    { "ano": "2026", "titulo": "Oito anos e dezembro com Len Faki", "foto": "ca-teto-galpao",
+      "texto": "O aniversário de oito anos, em 24 de janeiro, tem [[Patrice Bäumel]] como atração principal, com Eli Iwasa, PACS e Joyce Muniz. Em dezembro, a agenda traz [[Len Faki]], no dia 5, Wade, no dia 13, e [[ANNA]], no dia 19." }
+  ],
+  "casa": [
+    ["Galpão industrial", "A casa ocupa um galpão revitalizado, com pé-direito alto e estrutura de ferro aparente."],
+    ["Som e luz", "O som é L-Acoustics, com projeto e operação da CPro Audio, e a luz é da Corja, de Julio Parente."],
+    ["Beco", "Pista externa criada em 2021, com cabine de DJ e bar, para o house."],
+    ["Casa segura", "Uma placa de regras na parede da entrada deixa claro que não há espaço para machismo, racismo ou homofobia."]
+  ],
+  "galeria": [
+    ["ca-palco-feixes-azuis", "Palco com feixes de luz azuis e o galpão ao fundo, com o público de costas", "largo"],
+    ["ca-letreiro-neon", "Letreiro CAOS em neon roxo, com feixes de luz azuis sobre a pista", ""],
+    ["ca-galpao-fisheye", "Visão ampla do galpão, com luz azul e laranja sobre a pista", "largo"],
+    ["ca-feixes-vermelhos", "Barras de luz vermelhas e laranja sobre o palco", ""],
+    ["ca-palco-azul-pista", "Palco com feixes de luz azuis, visto da pista", ""],
+    ["ca-palco-telas-brancas", "Palco com telas brancas e treliça, com o público de costas", "largo"],
+    ["ca-teto-galpao", "Teto do galpão com estrutura de luz, em plano de olho de peixe", ""],
+    ["ca-laser-vermelho", "Galpão com lasers vermelhos sobre a pista cheia", ""],
+    ["ca-parede-regras", "Parede de tijolos com a placa de regras da casa", ""]
+  ],
+  "fotosCredito": "Fotos: divulgação CAOS, via Wonderland In Rave, Alataj e Wego Out. Créditos: @RECREIOclubber, Gui Urban e divulgação.",
+  "fontes": [
+    ["Alataj: CAOS celebra 6 anos (jan/2024)", "https://alataj.com.br/trend/caos-celebra-6-anos-em-um-projeto-que-representa-muito-para-cena-em-campinas"],
+    ["Beat for Beat: com Rebolledo, CAOS celebra 4 anos (nov/2021)", "https://beatforbeat.com.br/site/caos-4-anos-rebolledo/"],
+    ["Tudobeats: CAOS celebra cinco anos com Marcel Dettmann (dez/2022)", "https://www.tudobeats.com.br/home/campinas-caos-celebra-cinco-anos-com-marcel-dettmann-dia-9/"],
+    ["Play BPM: CAOS anuncia Adam Beyer em noite intimista", "https://playbpm.com.br/noticias/caos-anuncia-adam-beyer-em-noite-intimista-em-setembro"],
+    ["Wego Out: Rødhåd no CAOS", "https://wegoout.com.br/eventos/caos-rodhad"],
+    ["Byma: 8 anos de CAOS (jan/2026)", "https://byma.com.br/8anosdecaos"],
+    ["BaresSP: CAOS", "https://baressp.com.br/baladas/caos"]
+  ]
+}
