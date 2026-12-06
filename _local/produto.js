@@ -13,6 +13,13 @@ const THAY8_VARIANTS = {
 const colorsFor = p => THAY8_VARIANTS[p.id] ? COLORS.filter(([value]) => value === THAY8_VARIANTS[p.id].color) : p.id === "15-thay6-branca" ? COLORS.slice(0, 1) : COLORS;
 const MEASURES = [["P", "56,5", "72", "21"], ["M", "60", "77", "22"], ["G", "61", "77,5", "22,5"], ["GG", "65", "84", "23,5"], ["XG", "65,5", "88,5", "23,5"]];
 
+// foto "só a peça" (scripts/pecas.py); as variantes de estampa branca na camiseta preta não têm essa foto
+const SEM_PECA = ["12-thay8-preta-branca", "15-thay6-branca", "16-thay9-branca"];
+const pecaSrc = (id, color) => {
+  if (SEM_PECA.includes(id)) return "";
+  const f = `assets/shop/peca/${id.replace(/-(?:preta|off-white|grafite)-(?:branca|preta)$/, "")}-${color}.webp`;
+  return require("fs").existsSync(require("path").join(__dirname, "..", f)) ? "/" + f : "";
+};
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const money = c => "R$ " + (c / 100).toFixed(2).replace(".", ",");
 const shot = (id, kind) => id === "19-pica-pantera" ? "/assets/shop/estudio-hotprint/pica-pantera-oversized-homem-preta.webp" : id === "17-thay1" ? "/assets/shop/estudio-hotprint/sorry-im-nonverbal-right-now-oversized-homem-preta.webp" : id === "16-thay9" && kind === "costas" ? "/assets/shop/bayle/16-thay9-preta-costas-v3.webp" : THAY8_VARIANTS[id] ? `/assets/shop/estudio-hotprint/${THAY8_VARIANTS[id].image}` : id === "07-keep-following" && kind === "costas" ? "/assets/shop/estudio-hotprint/keep-following-preta-centralizada-v2.webp" : id === "15-thay6-branca" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca-v3.webp" : id === "15-thay6" && kind === "costas" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v3.webp" : `/assets/shop/bayle/${id}-${kind}.webp`;
@@ -59,6 +66,7 @@ function body(p, all) {
     {id:p.id, color:"cinza", variantLabel:"Grafite / Branca"},
   ] : p.variantGroup ? all.filter(o => o.variantGroup === p.variantGroup) : [];
   const primaryColor = colorsFor(p)[0][1];
+  const peca = pecaSrc(p.id, colorsFor(p)[0][0]);
   const colorInputs = colorsFor(p).map(([value, label, hex], i) =>
     `<label class="pdp-swatch"><input type="radio" name="color" value="${value}"${i ? "" : " checked"}><span style="--swatch:${hex}" aria-hidden="true"></span><b>${label}</b></label>`).join("");
   const sizeInputs = SIZES.map(s => `<label class="pdp-size"><input type="radio" name="size" value="${s}" required><span>${s}</span></label>`).join("");
@@ -68,12 +76,13 @@ function body(p, all) {
 <div class="pdp-top">
 <section class="pdp-gallery" aria-label="Fotos da camiseta ${esc(p.name)}">
 <ul class="pdp-slides" id="pdpSlides">
-<li class="pdp-slide pdp-slide-main"><img id="pdpBack" src="${shot(p.id, "costas")}" alt="Camiseta ${esc(p.name)} ${esc(primaryColor.toLowerCase())}, vista de costas: ${esc(p.art)}" width="768" height="1024" fetchpriority="high"></li>
+${peca ? `<li class="pdp-slide pdp-slide-peca"><img id="pdpPeca" src="${peca}" alt="Camiseta ${esc(p.name)} ${esc(primaryColor.toLowerCase())}, só a peça, de costas" width="860" height="1142" fetchpriority="high"></li>` : ""}
+<li class="pdp-slide pdp-slide-main"><img id="pdpBack" src="${shot(p.id, "costas")}" alt="Camiseta ${esc(p.name)} ${esc(primaryColor.toLowerCase())}, vista de costas: ${esc(p.art)}" width="768" height="1024"${peca ? "" : ' fetchpriority="high"'}></li>
 ${p.studioOnly ? "" : `<li class="pdp-slide"><img src="${shot(p.id, "frente")}" alt="Camiseta ${esc(p.name)} preta, vista de frente com o papagaio verde no peito" width="768" height="1024" loading="lazy"></li>`}
 ${p.noVideo ? "" : `<li class="pdp-slide"><video src="/assets/shop/bayle/andando/${p.id}-andando.mp4" poster="/assets/shop/bayle/andando/${p.id}-andando.webp" width="720" height="720" muted loop playsinline autoplay preload="none" aria-label="Vídeo da camiseta ${esc(p.name)} no corpo, girando"></video></li>`}
 ${p.studioOnly || ["13-papagaio-neon","15-thay6","16-thay9"].includes(p.id) ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.id, "completo")}" alt="Camiseta ${esc(p.name)} preta, frente e costas lado a lado" width="1536" height="1024" loading="lazy"></li>`}
 </ul>
-<p class="pdp-dots" aria-hidden="true"><i></i>${p.studioOnly ? "" : ["13-papagaio-neon","15-thay6","16-thay9"].includes(p.id) ? "<i></i>" : "<i></i><i></i>"}${p.noVideo ? "" : "<i></i>"}</p>
+<p class="pdp-dots" aria-hidden="true">${peca ? "<i></i>" : ""}<i></i>${p.studioOnly ? "" : ["13-papagaio-neon","15-thay6","16-thay9"].includes(p.id) ? "<i></i>" : "<i></i><i></i>"}${p.noVideo ? "" : "<i></i>"}</p>
 <p class="pdp-mock">Mockup ilustrativo da cor selecionada.</p>
 </section>
 <section class="pdp-buy" aria-labelledby="pdpTitle">
@@ -105,7 +114,7 @@ ${variants.length ? `<div class="pdp-variant-links">${variants.map(v => `<label>
 </div>
 <div class="pdp-info">
 ${p.story ? `<section class="pdp-block" aria-labelledby="estampa"><h2 id="estampa">A estampa</h2><p>${esc(p.story)}</p></section>` : ""}
-<section class="pdp-block" aria-labelledby="detalhes"><h2 id="detalhes">Detalhes da peça</h2><ul class="pdp-list"><li>Camiseta oversized, de ombro caído e corpo amplo</li><li>Estampa grande nas costas: ${esc(p.art)}</li><li>Papagaio verde da Brazilian Bayle no peito</li><li>Cor: ${variants.length ? "Preta, Off-white e Grafite" : colorsFor(p).map(([, label]) => esc(label)).join(", ")}</li><li>Tamanhos do P ao XG</li></ul></section>
+<section class="pdp-block" aria-labelledby="detalhes"><h2 id="detalhes">Detalhes da peça</h2><ul class="pdp-list"><li>Camiseta oversized, de ombro caído e corpo amplo</li><li>Estampa grande nas costas: ${esc(p.art.replace(/^Estampa /, ""))}</li><li>Papagaio verde da Brazilian Bayle no peito</li><li>Cor: ${variants.length ? "Preta, Off-white e Grafite" : colorsFor(p).map(([, label]) => esc(label)).join(", ")}</li><li>Tamanhos do P ao XG</li></ul></section>
 <section class="pdp-block" aria-labelledby="medidas-titulo" id="medidas"><h2 id="medidas-titulo">Tabela de medidas</h2><table class="pdp-table"><caption class="sr-only">Medidas da camiseta em centímetros</caption><thead><tr><th scope="col">Tamanho</th><th scope="col">Largura</th><th scope="col">Comprimento</th><th scope="col">Manga</th></tr></thead><tbody>${MEASURES.map(([s, w, l, m]) => `<tr><th scope="row">${s}</th><td>${w}</td><td>${l}</td><td>${m}</td></tr>`).join("")}</tbody></table><p class="pdp-note">Medidas da peça em centímetros. Para acertar, estenda uma camiseta sua sobre a mesa e compare a largura de axila a axila. Pode variar até 2 cm.</p></section>
 <section class="pdp-block" aria-labelledby="duvidas"><h2 id="duvidas">Dúvidas frequentes</h2>
 <details><summary>Qual tamanho escolher?</summary><p>A modelagem é oversized, então ela já veste larga. Compare a largura da tabela com uma camiseta que você gosta. Se quiser mais ajustada, escolha um tamanho abaixo do que você costuma usar.</p></details>

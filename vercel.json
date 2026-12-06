@@ -6,6 +6,51 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/loja/camiseta-thay8",
+      "destination": "/loja/camiseta-see-u-on-the-dance-floor",
+      "permanent": true
+    },
+    {
+      "source": "/loja/camiseta-thay6",
+      "destination": "/loja/camiseta-lost-in-the-groove",
+      "permanent": true
+    },
+    {
+      "source": "/loja/camiseta-thay9",
+      "destination": "/loja/camiseta-i-want-your-soul",
+      "permanent": true
+    },
+    {
+      "source": "/loja/camiseta-thay1",
+      "destination": "/loja/camiseta-sorry-im-nonverbal-right-now",
+      "permanent": true
+    },
+    {
+      "source": "/loja/camiseta-thay2",
+      "destination": "/loja/camiseta-the-last-romantic",
+      "permanent": true
+    },
+    {
+      "source": "/loja/camiseta-thay8-preta-branca",
+      "destination": "/loja/camiseta-see-u-on-the-dance-floor?variante=12-thay8-preta-branca",
+      "permanent": false
+    },
+    {
+      "source": "/loja/camiseta-thay8-off-white-preta",
+      "destination": "/loja/camiseta-see-u-on-the-dance-floor?variante=12-thay8-off-white-preta",
+      "permanent": false
+    },
+    {
+      "source": "/loja/camiseta-thay8-grafite-branca",
+      "destination": "/loja/camiseta-see-u-on-the-dance-floor?variante=12-thay8-grafite-branca",
+      "permanent": false
+    },
+    {
+      "source": "/loja/camiseta-lost-in-the-groove-estampa-branca",
+      "destination": "/loja/camiseta-lost-in-the-groove?variante=15-thay6-branca",
+      "permanent": false
+    },
+    {
       "source": "/temperatura",
       "destination": "/intermediacao",
       "permanent": true

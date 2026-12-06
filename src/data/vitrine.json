@@ -59,7 +59,7 @@
       "Make DJs mix again",
       "I want your soul",
       "The last romantic",
-      "Sorry, I only date DJs"
+      "Sorry, I Only Date DJs"
     ]
   },
   "video": {
@@ -80,7 +80,7 @@
       "frase": "Lost in the groove",
       "sub": "Oversized · R$ 149,90 · P ao XG",
       "botao": "Comprar a camiseta",
-      "slug": "camiseta-thay6",
+      "slug": "camiseta-lost-in-the-groove",
       "foto": "lost-in-the-groove-preta-verde-v3"
     },
     {
@@ -91,7 +91,7 @@
       "foto": "make-djs-mix-again-oversized-homem-preta"
     },
     {
-      "frase": "Sorry, I only date DJs",
+      "frase": "Sorry, I Only Date DJs",
       "sub": "Cropped · R$ 39,90 · P ao GG",
       "botao": "Comprar o cropped",
       "slug": "cropped-sorry-i-only-date-djs",
@@ -101,7 +101,7 @@
       "frase": "See u on the dance floor",
       "sub": "Oversized · R$ 149,90 · P ao XG",
       "botao": "Comprar a camiseta",
-      "slug": "camiseta-thay8",
+      "slug": "camiseta-see-u-on-the-dance-floor",
       "foto": "see-u-on-the-dance-floor-oversized-homem-preta"
     }
   ],
@@ -165,7 +165,7 @@
     },
     {
       "id": "15-thay6",
-      "slug": "camiseta-thay6",
+      "slug": "camiseta-lost-in-the-groove",
       "nome": "Lost in the Groove",
       "tipo": "oversized",
       "foto": "lost-in-the-groove",
@@ -182,7 +182,7 @@
     },
     {
       "id": "12-thay8",
-      "slug": "camiseta-thay8",
+      "slug": "camiseta-see-u-on-the-dance-floor",
       "nome": "See U on the Dance Floor",
       "tipo": "oversized",
       "foto": "see-u-on-the-dance-floor",
@@ -198,7 +198,7 @@
     },
     {
       "id": "18-thay2",
-      "slug": "camiseta-thay2",
+      "slug": "camiseta-the-last-romantic",
       "nome": "The Last Romantic",
       "tipo": "oversized",
       "foto": "the-last-romantic",
@@ -210,7 +210,7 @@
     },
     {
       "id": "17-thay1",
-      "slug": "camiseta-thay1",
+      "slug": "camiseta-sorry-im-nonverbal-right-now",
       "nome": "Sorry, I’m Nonverbal Right Now",
       "tipo": "oversized",
       "foto": "sorry-im-nonverbal-right-now",
@@ -222,7 +222,7 @@
     },
     {
       "id": "16-thay9",
-      "slug": "camiseta-thay9",
+      "slug": "camiseta-i-want-your-soul",
       "nome": "I Want Your Soul",
       "tipo": "oversized",
       "foto": "i-want-your-soul",
@@ -362,7 +362,7 @@
     {
       "id": "20-cropped-sorry",
       "slug": "cropped-sorry-i-only-date-djs",
-      "nome": "Sorry, I only date DJs",
+      "nome": "Sorry, I Only Date DJs",
       "tipo": "cropped",
       "foto": "sorry-i-only-date-djs",
       "categorias": [
@@ -377,7 +377,7 @@
     {
       "id": "21-cropped-techno",
       "slug": "cropped-girls-just-wanna-have-techno",
-      "nome": "Girls just wanna have techno",
+      "nome": "Girls Just Wanna Have Techno",
       "tipo": "cropped",
       "foto": "girls-just-wanna-have-techno",
       "categorias": [
