@@ -1923,5 +1923,12 @@
     "source": "Divulgação",
     "width": 720,
     "height": 720
+  },
+  "pete-tong": {
+    "path": "assets/djs/pete-tong.webp",
+    "thumb": "assets/djs/thumbs/pete-tong.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }
