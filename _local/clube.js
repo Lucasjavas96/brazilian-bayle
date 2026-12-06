@@ -110,7 +110,7 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
       <p class="lead cl-lede">${esc(c.lede)}</p>
       <div class="cl-hero-cta">
         ${proximas.length ? `<a class="btn btn-y" href="#agenda">Próximas festas</a>` : ""}
-        <a class="btn btn-line-light" href="#arquivo">Festas de 2026</a>
+        ${passadas.length ? `<a class="btn btn-line-light" href="#arquivo">Festas de 2026</a>` : ""}
         <a class="btn btn-line-light" href="#historia">A história</a>
       </div>
     </div>
@@ -163,13 +163,13 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
     </div>
   </section>` : ""}
 
-  <section class="sec dark cl-sec" id="arquivo" aria-labelledby="h-arq">
+  ${passadas.length ? `<section class="sec dark cl-sec" id="arquivo" aria-labelledby="h-arq">
     <div class="wrap">
       <div class="cl-head"><p class="mono y">Arquivo</p><h2 class="display" id="h-arq">As festas de <em>2026</em></h2>
       <p class="dim">${passadas.length} festas públicas da ${esc(c.nome)} neste ano, com o line-up de cada uma. Em cada festa, quem foi dá a nota para os DJs.</p></div>
       ${meses.map(({ m, l }) => `<h3 class="cl-mes mono">${MESES[m]}</h3><ul class="cl-arq">${l.map(linhaArq).join("")}</ul>`).join("")}
     </div>
-  </section>
+  </section>` : ""}
 
   <section class="sec dark cl-sec cl-fim" aria-labelledby="h-onde">
     <div class="wrap cl-onde">
@@ -196,7 +196,7 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
     <p class="lead dim">A história de cada clube, as fotos, as festas do ano com o line-up e a agenda da próxima temporada.</p>
     <ul class="cl-idx-grid">${out.map(({ card: { c, n, prox } }) => `<li><a href="/clubes/${c.slug}">
       <figure>${img(c.slug + "/" + c.hero, "", ' loading="lazy"', "(min-width:1024px) 40vw, 100vw")}</figure>
-      <div><p class="mono y">${esc(c.cidade)}</p><h2 class="display">${esc(c.nome)}</h2><p class="dim">${esc(c.lede)}</p><p class="mono">${n} festas em 2026 · ${prox} anunciadas</p></div></a></li>`).join("")}</ul>
+      <div><p class="mono y">${esc(c.cidade)}</p><h2 class="display">${esc(c.nome)}</h2><p class="dim">${esc(c.lede)}</p><p class="mono">${n || prox ? `${n} festas em 2026 · ${prox} anunciadas` : "Sem festas na agenda de 2026"}</p></div></a></li>`).join("")}</ul>
   </div>
 </section>`;
   return [{ rel: "clubes", meta: idx, body: idxBody }, ...out.map(({ rel, meta, body }) => ({ rel, meta, body }))];
