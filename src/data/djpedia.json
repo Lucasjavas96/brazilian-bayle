@@ -39400,5 +39400,448 @@
       "licenca": "Divulgação",
       "pagina": "https://www.deezer.com/artist/12125"
     }
+  },
+  {
+    "slug": "marian",
+    "nome": "Marian",
+    "resumo": "Marian é um DJ que se apresentou ao lado de Simas no D-Edge Festival, em São Paulo, em abril de 2026. A fonte consultada descreve o set como minimal e house hipnótico.",
+    "origem": "São Paulo, SP",
+    "estilos": [
+      "Minimal",
+      "Deep house"
+    ],
+    "historia": [
+      "Marian aparece no line-up de festas de clubes brasileiros em 2026, entre elas PAWSA no Green Valley (21 de novembro), Medusa no Terraza Music Park (28 de fevereiro) e D-Rete Inside no D-EDGE São Paulo (12 de fevereiro).",
+      "Um set gravado ao vivo no D-Edge Festival, em 2 de abril de 2026, em back to back com Simas, está registrado no set79 com São Paulo como cidade e descrito como uma sessão de grooves minimais e house profundo e hipnótico. Não foi possível confirmar se o Marian dessas festas é o mesmo artista de outros perfis públicos com nome parecido, por isso nada além disso é afirmado."
+    ],
+    "marcos": [
+      "2026: set em back to back com Simas no D-Edge Festival, em 2 de abril"
+    ],
+    "fontes": [
+      {
+        "titulo": "set79: Marian B2B Simas no D-Edge Festival (02.04.2026)",
+        "url": "https://set79.com/tracklist/soundcloud.com/marian_br/marian-b2b-simas-dedge"
+      }
+    ]
+  },
+  {
+    "slug": "bioma-djs",
+    "nome": "Bioma DJs",
+    "resumo": "Bioma DJs está no line-up da festa Nave, no D-EDGE São Paulo, em 26 de setembro de 2026.",
+    "historia": [
+      "Bioma DJs consta na programação da Nave, festa do D-EDGE São Paulo, em 26 de setembro de 2026, na pista 2, ao lado de Ana Caoli e Gromma. A pista 1 reuniu Acid Asian, Bervon, HNGT e Moonphazes. O nome também aparece no line-up da festa Apollonia, no Surreal Park, em 17 de julho de 2026."
+    ],
+    "fontes": [
+      {
+        "titulo": "Visite São Paulo: Nave D-EDGE SP, 26/09/2026",
+        "url": "https://visitesaopaulo.com/evento/nave-d-edge-sp-pres-p1-acid-asian-bervon-hngt-moonphazes-p2-ana-caoli-bioma-djs-gromma-lounge-ingrid-tuxo-2026/"
+      }
+    ]
+  },
+  {
+    "slug": "rick-legnani",
+    "nome": "Rick Legnani",
+    "resumo": "Rick Legnani está no line-up de festas Moving do D-EDGE São Paulo em 2026.",
+    "historia": [
+      "Rick Legnani consta no line-up da Moving, em 26 de novembro de 2026, e da Moving de véspera de feriado, em 30 de abril de 2026, ambas no D-EDGE São Paulo. Nenhuma fonte aberta confirmou gênero, cidade ou carreira."
+    ]
+  },
+  {
+    "slug": "roddy-lima",
+    "nome": "Roddy Lima",
+    "resumo": "Roddy Lima é um DJ e produtor brasileiro do Paraná, de tech house e techno, com lançamentos em selos como Drumcode, Insomniac Records, Experts Only e Truesoul. Tem apoio de nomes como FISHER, John Summit e Anyma.",
+    "origem": "Paraná, Brasil",
+    "estilos": [
+      "Tech house",
+      "Techno"
+    ],
+    "historia": [
+      "Roddy Lima é DJ e produtor do Paraná, Brasil. Em poucos anos saiu da produção caseira para turnês internacionais, com passagens pelo Club Space, em Miami, e pelo Hï, em Ibiza, segundo o iWantEDM.",
+      "Antes do Drumcode ele lançou por Repopulate Mars, Experts Only, Black Book Records e Truesoul, e teve faixas nas paradas do Beatport. Seu som é apresentado como tech house com elementos de techno, e suas músicas são tocadas por FISHER, John Summit, Anyma e PAWSA.",
+      "Em 27 de fevereiro de 2026 saiu \"AWAKE\", sua estreia no Drumcode, na coletânea DC4 Vol. 3. No início do ano veio \"LICK IT\", com Sarah de Warren, pela Insomniac Records. A matéria também anuncia estreia no palco Do LaB do Coachella, em 11 de abril de 2026, e presença no EDC Las Vegas.",
+      "No Brasil, consta nos line-ups da festa própria Roddy Lima, no Club Vibe (20 de novembro de 2026), e da abertura da temporada de inverno do Ame Club, com Adam Beyer (20 de junho de 2026)."
+    ],
+    "gravadoras": [
+      "Drumcode",
+      "Insomniac Records",
+      "Experts Only",
+      "Truesoul",
+      "Black Book Records",
+      "Repopulate Mars"
+    ],
+    "faixas_marcantes": [
+      "AWAKE",
+      "LICK IT (com Sarah de Warren)"
+    ],
+    "marcos": [
+      "2026: estreia no Drumcode com AWAKE, em 27 de fevereiro",
+      "2026: LICK IT, com Sarah de Warren, na Insomniac Records",
+      "2026: Club Vibe, em 20 de novembro"
+    ],
+    "fontes": [
+      {
+        "titulo": "iWantEDM: Roddy Lima lança AWAKE no Drumcode",
+        "url": "https://www.iwantedm.com/roddy-lima-unveils-hypnotic-new-single-awake-on-drumcodes-dc4-vol-3/"
+      }
+    ]
+  },
+  {
+    "slug": "ryfer",
+    "nome": "Ryfer",
+    "resumo": "Ryfer é DJ e produtor do Rio de Janeiro, residente das festas Manto e Inception, que se apresentou no D-EDGE Rio.",
+    "origem": "Rio de Janeiro, RJ",
+    "historia": [
+      "Ryfer se apresenta no perfil público do SoundCloud como DJ e produtor do Rio de Janeiro e residente das festas Manto e Inception. O perfil não informa gênero nem selos.",
+      "Em 2026 consta nos line-ups da Manto, no D-EDGE Rio, em 25 de setembro, e da Me Gusta, também no D-EDGE Rio, em 25 de julho."
+    ],
+    "marcos": [
+      "2026: Manto no D-EDGE Rio, em 25 de setembro"
+    ],
+    "fontes": [
+      {
+        "titulo": "SoundCloud: Ryfer",
+        "url": "https://m.soundcloud.com/bernardoryfer"
+      }
+    ]
+  },
+  {
+    "slug": "salttor",
+    "nome": "Salttor",
+    "resumo": "Salttor está no line-up da Nave, festa do D-EDGE São Paulo, em 2026.",
+    "historia": [
+      "Salttor consta no line-up da Nave do D-EDGE São Paulo de 14 de março de 2026, na pista 2, ao lado de Pierg, com Gui Accula, Guys From Desert, Meriva e Mpozzetti na pista 1. O nome também está no line-up da Nave de 24 de outubro de 2026. Gênero, cidade e carreira não foram confirmados por fonte aberta."
+    ],
+    "fontes": [
+      {
+        "titulo": "Visite São Paulo: Nave D-EDGE SP, 14/03/2026",
+        "url": "https://visitesaopaulo.com/evento/nave-d-edge-sp-pres-p1-gui-accula-guys-from-desert-meriva-mpozzetti-p2-pierg-salttor-lounge-breno-mos-2026/"
+      }
+    ]
+  },
+  {
+    "slug": "she-mllr",
+    "nome": "She Mllr",
+    "resumo": "She Mllr está no line-up de festas do D-EDGE São Paulo em 2026.",
+    "historia": [
+      "She Mllr consta no line-up da Nave, em 12 de setembro de 2026, e da Freak Chic, em 10 de abril de 2026, ambas no D-EDGE São Paulo. Nenhuma fonte aberta confirmou gênero, cidade ou carreira."
+    ]
+  },
+  {
+    "slug": "alex-justino",
+    "nome": "Alex Justino",
+    "resumo": "Alex Justino está no line-up de Neblina, em D-EDGE Rio, em 01/05/2026.",
+    "historia": [
+      "Alex Justino está no line-up de Neblina, em D-EDGE Rio, em 01/05/2026, ao lado de Ciribelli, Day9, Myla, Lorio."
+    ]
+  },
+  {
+    "slug": "alexandre-rodrigues",
+    "nome": "Alexandre Rodrigues",
+    "resumo": "Alexandre Rodrigues está no line-up de Deeper Purpose by Trivø, em Club Vibe, em 26/09/2026.",
+    "historia": [
+      "Alexandre Rodrigues está no line-up de Deeper Purpose by Trivø, em Club Vibe, em 26/09/2026, ao lado de Deeper Purpose, Inntraw, Wellington, Kobbaia."
+    ]
+  },
+  {
+    "slug": "alot",
+    "nome": "ALOT",
+    "resumo": "ALOT está no line-up de Toy Tonics, em D-EDGE Rio, em 12/09/2026.",
+    "historia": [
+      "ALOT está no line-up de Toy Tonics, em D-EDGE Rio, em 12/09/2026, ao lado de Stump Valley, Marta Supernova, TropiCals, Bauhouse."
+    ]
+  },
+  {
+    "slug": "alucas-do-tropico-sul",
+    "nome": "Alucas do Trópico Sul",
+    "resumo": "Alucas do Trópico Sul está no line-up de 4FE Technival, em D-EDGE Rio, em 20/02/2026.",
+    "historia": [
+      "Alucas do Trópico Sul está no line-up de 4FE Technival, em D-EDGE Rio, em 20/02/2026, ao lado de Cesare vs Disorder, Gabi Fischer, Guizei, NOT_ME_."
+    ]
+  },
+  {
+    "slug": "ammit",
+    "nome": "Ammit",
+    "resumo": "Ammit está no line-up de Moving, em D-EDGE São Paulo, em 17/09/2026.",
+    "historia": [
+      "Ammit está no line-up de Moving, em D-EDGE São Paulo, em 17/09/2026, ao lado de Lost my Keys, DJ Murphy, Vallas Martins."
+    ]
+  },
+  {
+    "slug": "ana-caoli",
+    "nome": "Ana Caoli",
+    "resumo": "Ana Caoli está no line-up de Nave , Bioma Showcase, em D-EDGE São Paulo, em 26/09/2026.",
+    "historia": [
+      "Ana Caoli está no line-up de Nave , Bioma Showcase, em D-EDGE São Paulo, em 26/09/2026, ao lado de Moonphazes, HNGT, Acid Asian, Bervon, Bioma DJs, Gromma."
+    ],
+    "fontes": [
+      {
+        "titulo": "Visite São Paulo: NAVE D-EDGE SP, 26/09/2026",
+        "url": "https://visitesaopaulo.com/evento/nave-d-edge-sp-pres-p1-acid-asian-bervon-hngt-moonphazes-p2-ana-caoli-bioma-djs-gromma-lounge-ingrid-tuxo-2026/"
+      }
+    ]
+  },
+  {
+    "slug": "ana-de-araujo",
+    "nome": "Ana de Araujo",
+    "resumo": "Ana de Araujo está no line-up de Superafter, em D-EDGE São Paulo, em 30/08/2026.",
+    "historia": [
+      "Ana de Araujo está no line-up de Superafter, em D-EDGE São Paulo, em 30/08/2026, ao lado de Fel C, Handek."
+    ]
+  },
+  {
+    "slug": "ana-jones",
+    "nome": "Ana Jones",
+    "resumo": "Ana Jones está no line-up de Nave, em D-EDGE São Paulo, em 28/11/2026.",
+    "historia": [
+      "Ana Jones está no line-up de Nave, em D-EDGE São Paulo, em 28/11/2026, ao lado de BAPP, Na7an, Dking, Amine Edge, Ragie Ban, Deeft."
+    ]
+  },
+  {
+    "slug": "anatada",
+    "nome": "Anatada",
+    "resumo": "Anatada está no line-up de Habit 4 anos, em Terraza Music Park, em 18/07/2026.",
+    "historia": [
+      "Anatada está no line-up de Habit 4 anos, em Terraza Music Park, em 18/07/2026, ao lado de Carmee, Benicci, GKD, Drakko."
+    ]
+  },
+  {
+    "slug": "andre-moret",
+    "nome": "André Moret",
+    "resumo": "André Moret é um DJ e produtor brasileiro de progressive house, com lançamentos por selos como Transensations e colaborações com Gorkiz. Já tocou em clubes como CAOS e D-Edge.",
+    "origem": "Brasil",
+    "estilos": [
+      "Progressive house"
+    ],
+    "historia": [
+      "André Moret é um DJ e produtor brasileiro de progressive house. De acordo com a Magnetic Magazine, ele toca em várias cidades do país e já passou por clubes como CAOS e D-Edge.",
+      "Seus primeiros lançamentos saíram por selos como Balkan Connection, Freegrant Music e Fluxo. Depois vieram trabalhos por Mango Alley, Onedotsixtwo, Bloom Rec e Clubsonica Rec, além da Transensations Records, onde ele faz parte da curadoria.",
+      "Em 2020 lançou o EP Waltz of the Dew pela Transensations. Seu EP mais recente na época da matéria, Rudebox, foi feito com Gorkiz, chefe do selo, e abriu uma série chamada Transientes.",
+      "A matéria cita apoio de Hernan Cattaneo, Juan Ibanez e DJ Ruby, e uma faixa tocada no programa Hernan Resident. Ele também esteve em turnê por Argentina, Colômbia e Uruguai no último ano.",
+      "Em 29/08/2026, André Moret tem festa própria no Terraza Music Park, com Cordini."
+    ],
+    "gravadoras": [
+      "Transensations Records",
+      "Balkan Connection",
+      "Freegrant Music",
+      "Fluxo",
+      "Mango Alley",
+      "Bloom Rec"
+    ],
+    "faixas_marcantes": [
+      "Waltz of the Dew",
+      "Rudebox (com Gorkiz)",
+      "Water Space",
+      "The Hollow"
+    ],
+    "marcos": [
+      "2020: EP Waltz of the Dew na Transensations",
+      "Lançamentos com posições de destaque nas paradas do Beatport",
+      "Turnê por Argentina, Colômbia e Uruguai",
+      "2024: citado pela Magnetic Magazine como artista para acompanhar",
+      "2026: festa própria no Terraza Music Park"
+    ],
+    "fontes": [
+      {
+        "titulo": "Magnetic Magazine: Meet André Moret",
+        "url": "https://magneticmag.com/2024/05/meet-andre-moret/"
+      }
+    ]
+  },
+  {
+    "slug": "andre-werneck",
+    "nome": "André Werneck",
+    "resumo": "André Werneck está no line-up de TRIIIPLE Festival , Dubdogz & Ruback, em Laroc, em 14/03/2026.",
+    "historia": [
+      "André Werneck está no line-up de TRIIIPLE Festival , Dubdogz & Ruback, em Laroc, em 14/03/2026, ao lado de Chemical Surf, Dubdogz, ETTA, Fatsync, Liu, NERVO."
+    ]
+  },
+  {
+    "slug": "andrey-pushkarev",
+    "nome": "Andrey Pushkarev",
+    "resumo": "Andrey Pushkarev é um DJ e produtor russo de techno e house minimalista e dub, radicado em Berlim. Dono do selo Luck of Access, construiu carreira internacional a partir de uma residência em rádio de Moscou.",
+    "origem": "Votkinsk, Rússia",
+    "ativo_desde": "2006",
+    "estilos": [
+      "Techno",
+      "Deep techno",
+      "Dub house"
+    ],
+    "historia": [
+      "Andrey Pushkarev é um DJ e produtor russo de techno profundo e house dub. Segundo a fabric, ele cresceu na pequena cidade de Votkinsk e só teve acesso à música eletrônica ao se mudar adolescente para Moscou.",
+      "Na capital russa trabalhou no braço local da distribuidora alemã TraumBaum, onde formou uma grande coleção de discos de techno europeu. Em 2006 assumiu uma residência na rádio moscovita Deep Mix, passo que o levou além das fronteiras do país.",
+      "Depois de se mudar para Berlim, passou a tocar em pistas de vários países. Seu estilo é descrito pela fabric como pensativo, com sets que misturam techno minimalista profundo e cortes de house com dub.",
+      "Pushkarev comanda o selo Luck of Access, o LOA. Fez sua estreia no Reino Unido na Sala Um da fabric ao lado de Barac, com quem já havia dividido as picapes em outras ocasiões.",
+      "No Brasil, está no line-up da festa Mihai Popoviciu & Andrey Pushkarev, em 17/10/2026, no Terraza Music Park."
+    ],
+    "gravadoras": [
+      "Luck of Access"
+    ],
+    "marcos": [
+      "2006: residência na rádio Deep Mix, em Moscou",
+      "Mudança para Berlim e carreira internacional",
+      "Estreia no Reino Unido na Sala Um da fabric, com Barac",
+      "2026: line-up da festa com Mihai Popoviciu no Terraza Music Park"
+    ],
+    "fontes": [
+      {
+        "titulo": "fabric: Andrey Pushkarev introduces his pensive playing style",
+        "url": "https://fabriclondon.com/posts/audio-andrey-pushkarev-introduces-his-pensive-playing-style"
+      }
+    ]
+  },
+  {
+    "slug": "andromedik",
+    "nome": "Andromedik",
+    "resumo": "Andromedik é um DJ e produtor belga de drum and bass, ligado ao lado melódico do gênero. Despontou em 2016 pela Radar Records e lançou também pela Liquicity, entre outros selos.",
+    "origem": "Bélgica",
+    "ativo_desde": "2016",
+    "estilos": [
+      "Drum and bass",
+      "Liquid drum and bass"
+    ],
+    "historia": [
+      "Andromedik é um DJ e produtor de drum and bass da Bélgica. Segundo entrevista publicada pela UKF, ele estudou música fora da escola por cerca de dez anos, com aulas de piano clássico, jazz e teoria musical, e tocava piano desde a infância.",
+      "Sua estreia aconteceu em 2016 na Radar Records, onde lançou o primeiro EP. Em 2018 já acumulava lançamentos por selos como NCS, Liquicity, Radar, Rampage e High Tea, e os primeiros trabalhos na Liquicity foram descritos por ele como seu maior momento até então.",
+      "Em 2019 saiu pela Liquicity a faixa \"Won't Let Go\", em parceria com Voicians. Na mesma entrevista ele conta que recebeu apoio de nomes como Metrik e Friction na BBC Radio 1 e de Koven e Murdock, além de ter feito seu primeiro show internacional como atração principal na Estônia e uma apresentação da Liquicity em Praga.",
+      "No Brasil, Andromedik aparece no line-up do Ame Laroc Festival, dia 3, em 16/02/2026, no Laroc, ao lado de nomes como Steve Angello, Öwnboss, RUBACK e ETTA."
+    ],
+    "gravadoras": [
+      "Radar Records",
+      "Liquicity",
+      "NCS",
+      "High Tea"
+    ],
+    "faixas_marcantes": [
+      "Won't Let Go (com Voicians)",
+      "Forever"
+    ],
+    "marcos": [
+      "2016: estreia na Radar Records com o primeiro EP",
+      "2018: lançamentos por NCS, Liquicity, Radar, Rampage e High Tea",
+      "2019: Won't Let Go, com Voicians, pela Liquicity",
+      "2026: line-up do Ame Laroc Festival, dia 3, no Laroc"
+    ],
+    "fontes": [
+      {
+        "titulo": "UKF: Get to know Andromedik",
+        "url": "https://ukf.com/read/get-to-know-andromedik/"
+      }
+    ]
+  },
+  {
+    "slug": "angello",
+    "nome": "Angello",
+    "resumo": "Angello está no line-up de Nave, em D-EDGE São Paulo, em 25/07/2026.",
+    "historia": [
+      "Angello está no line-up de Nave, em D-EDGE São Paulo, em 25/07/2026, ao lado de Iaell, Anønimat, Perote, Klarø, Cahio."
+    ]
+  },
+  {
+    "slug": "anneto",
+    "nome": "Annëto",
+    "resumo": "Annëto está no line-up de Victor Lou , O Retorno do Shark, em Club Vibe, em 27/02/2026.",
+    "historia": [
+      "Annëto está no line-up de Victor Lou , O Retorno do Shark, em Club Vibe, em 27/02/2026, ao lado de Victor Lou, BUJA."
+    ]
+  },
+  {
+    "slug": "anton",
+    "nome": "Anton",
+    "resumo": "Anton está no line-up de Entropia, em D-EDGE Rio, em 31/10/2026.",
+    "historia": [
+      "Anton está no line-up de Entropia, em D-EDGE Rio, em 31/10/2026, ao lado de All of me, Bervon, Doguez, Elle, Kafer, KAF3R."
+    ]
+  },
+  {
+    "slug": "antonn",
+    "nome": "Antonn",
+    "resumo": "Antonn está no line-up de Blessed with Pacs, em D-EDGE Rio, em 29/05/2026.",
+    "historia": [
+      "Antonn está no line-up de Blessed with Pacs, em D-EDGE Rio, em 29/05/2026, ao lado de Doguez, PACS, Ed Lopes, Junix."
+    ]
+  },
+  {
+    "slug": "appo",
+    "nome": "appo",
+    "resumo": "appo está no line-up de Superafter, em D-EDGE São Paulo, em 25/10/2026.",
+    "historia": [
+      "appo está no line-up de Superafter, em D-EDGE São Paulo, em 25/10/2026, ao lado de Anderson Noise."
+    ]
+  },
+  {
+    "slug": "osgemeos",
+    "nome": "OSGEMEOS",
+    "resumo": "OSGEMEOS é a dupla de irmãos gêmeos Otavio e Gustavo Pandolfo, de São Paulo, conhecida mundialmente como artista visual e grafiteira. Nos últimos anos a dupla também se apresenta como DJs e lançou faixas autorais que misturam house, disco e electrofunk. O nome aparece no cartaz \"Caracal apr. Osgemeos\", marcado para 17 de dezembro de 2026 no Club Vibe, em Curitiba.",
+    "origem": "São Paulo, SP, Brasil",
+    "nascimento": "1974",
+    "nome_civil": "Otavio Pandolfo e Gustavo Pandolfo",
+    "estilos": [
+      "House",
+      "Disco",
+      "Electrofunk",
+      "Nu-disco"
+    ],
+    "historia": [
+      "OSGEMEOS é o nome artístico dos gêmeos idênticos Otavio e Gustavo Pandolfo, nascidos em 1974 em São Paulo. Eles são, antes de tudo, artistas visuais: pintores, muralistas e grafiteiros que cresceram no bairro do Cambuci e se tornaram uma das duplas brasileiras mais conhecidas da arte urbana. Por isso o verbete de OSGEMEOS no DJ Index tem uma particularidade: é uma dupla de artes visuais que também subiu nas cabines.",
+      "A trajetória vem do hip hop. Segundo a Wikipédia em inglês, eles começaram a pintar grafite em 1987, depois de descobrirem a cultura hip hop e o break; a Wikipédia em português data o início em 1990, então as fontes divergem. O estilo mistura personagens amarelos, cenas oníricas e referências ao cotidiano paulistano, e levou a obra deles a cidades dos Estados Unidos, da Europa e de Cuba, entre outros países.",
+      "Os marcos são de museu e de rua: em 2008 pintaram a fachada e murais da Tate Modern, em Londres, na mostra Street Art; em 2009 receberam a Ordem do Mérito Cultural do Brasil; em 2014 concluíram Giants, seu maior trabalho, em seis silos em Vancouver. Entre 2024 e 2025, o Hirshhorn Museum, em Washington, apresentou a mostra OSGEMEOS: Endless Story, segundo a Wikipédia em inglês.",
+      "A música sempre esteve no caminho. Em entrevista ao Billboard Brasil, na série Música que Não Toca por Aí (abril de 2026), eles contam que o contato com os discos veio dos avós, que um deles trabalhava na fábrica da Continental, em São Paulo, e que guardam vinis desde 1983 e 1984, quando o hip hop chegou ao Brasil. A seleção citada passa por disco, electro e dance, com nomes como Sylvester, Malcolm McLaren e Dimitri from Paris.",
+      "Na música eletrônica, o Billboard Brasil registrou em julho de 2024 a festa Other Planet, label party de música e arte criada pela dupla Marsellie (Júlio Torres e Sarria) junto com OSGEMEOS e com Phillippi, do Fatnotronic. Em 6 de novembro de 2026, a revista noticiou as faixas autorais Sube El Volume, com o artista José Parlá, e Third Rail, previstas para as plataformas em 20 de novembro. A matéria diz que a dupla se apresenta como DJs, com música, animação 3D e projeções audiorreativas, e cita The Town, Só Track Boa e Gop Tun entre os eventos em que tocou.",
+      "Em Curitiba, o Club Vibe, casa de música eletrônica do bairro Batel, divulga a noite Caracal apr. Osgemeos para 17 de dezembro de 2026, às 23h, com ingressos pela Blueticket. As páginas do clube e da agenda abertas não detalham o formato da apresentação nem o line-up completo, portanto este verbete não afirma se a atuação será set de DJ, performance visual ou os dois."
+    ],
+    "faixas_marcantes": [
+      "Sube El Volume (com José Parlá)",
+      "Third Rail"
+    ],
+    "marcos": [
+      "2008: pintam a fachada e murais da Tate Modern, em Londres, na mostra Street Art",
+      "2009: recebem a Ordem do Mérito Cultural do Brasil",
+      "2014: concluem Giants, em seis silos em Vancouver, seu maior trabalho",
+      "2024: festa Other Planet, label party de música e arte criada com Marsellie e Phillippi (Fatnotronic)",
+      "2024: início da mostra OSGEMEOS: Endless Story no Hirshhorn Museum, Washington (até 2025)",
+      "2026: lançamento das faixas autorais Sube El Volume e Third Rail, anunciado para 20 de novembro",
+      "2026: noite Caracal apr. Osgemeos no Club Vibe, Curitiba, marcada para 17 de dezembro"
+    ],
+    "referencias_musicais": [
+      "Sylvester",
+      "Malcolm McLaren",
+      "Dimitri from Paris",
+      "Purple Disco Machine"
+    ],
+    "fontes": [
+      {
+        "titulo": "Billboard Brasil: OSGEMEOS unem house, disco e electrofunk em faixas autorais",
+        "url": "https://billboard.com.br/osgemeos-sube-el-volume-third-rail/"
+      },
+      {
+        "titulo": "Billboard Brasil: Música que Não Toca por Aí, OSGEMEOS",
+        "url": "https://billboard.com.br/musica-que-nao-toca-por-ai-osgemeos-falam-de-infancia-e-discos-importantes/"
+      },
+      {
+        "titulo": "Billboard Brasil: Marsellie une música e arte em festa com OSGEMEOS",
+        "url": "https://billboard.com.br/marsellie-une-musica-e-arte-em-festa-com-osgemeos/"
+      },
+      {
+        "titulo": "Wikipédia: OSGEMEOS",
+        "url": "https://en.wikipedia.org/wiki/OSGEMEOS"
+      },
+      {
+        "titulo": "Wikipédia: Os Gêmeos",
+        "url": "https://pt.wikipedia.org/wiki/Os_Gêmeos"
+      },
+      {
+        "titulo": "Vibe Index: Caracal apr. Osgemeos [Club Vibe]",
+        "url": "https://www.vibeindex.com.br/event/curitiba-pr-caracal-apr-osgemeos-club-vibe-dec-17-2026"
+      },
+      {
+        "titulo": "Club Vibe",
+        "url": "https://clubvibe.com.br/"
+      }
+    ],
+    "foto": {
+      "credito": "Fatima Haidara (Flickr, via Wikimedia Commons), foto Os Gêmeos in New York, 16 de abril de 2007",
+      "licenca": "CC BY 2.0",
+      "pagina": "https://commons.wikimedia.org/wiki/File:Os_G%C3%AAmeos_(2007).jpg"
+    }
   }
 ]

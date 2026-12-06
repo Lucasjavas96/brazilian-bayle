@@ -1986,5 +1986,12 @@
     "source": "Divulgação",
     "width": 720,
     "height": 720
+  },
+  "osgemeos": {
+    "path": "assets/djs/osgemeos.webp",
+    "thumb": "assets/djs/thumbs/osgemeos.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }
