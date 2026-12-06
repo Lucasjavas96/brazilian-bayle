@@ -1,0 +1,59 @@
+{
+  "slug": "terraza",
+  "nome": "Terraza Music Park",
+  "grafias": ["Terraza", "Terraza Jurerê", "Terraza Music Park Jurerê"],
+  "cidade": "Florianópolis/SC",
+  "venues": ["Terraza Music Park"],
+  "temperaturaClub": "terraza",
+  "site": "https://terrazamusicpark.com.br/",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Terraza+Music+Park+Jurer%C3%AA+Florian%C3%B3polis",
+  "fundacao": "2012",
+  "ondeTexto": "O Terraza fica dentro do complexo Music Park, em Jurerê Internacional, no norte da Ilha de Santa Catarina. O endereço é a Rodovia Jornalista Maurício Sirotski Sobrinho, 1050.",
+  "kicker": "Jurerê Internacional, Florianópolis · desde 2012",
+  "lede": "O clube de house e techno do complexo Music Park, em Jurerê. Nasceu em 2012 como espaço de after das noites do Pacha, ganhou vida própria e hoje abre só em datas especiais, com tenda a céu aberto e pista coberta.",
+  "descricao": "Terraza Music Park, em Jurerê Internacional, Florianópolis/SC: a história do clube de house e techno que nasceu em 2012, fotos, as festas de 2026 com line-up e a agenda até janeiro de 2027, com Sasha e o INFNTY Festival.",
+  "hero": "tz-pista-por-do-sol",
+  "heroTam": [1600, 1067],
+  "agendaKicker": "Réveillon e verão 2027",
+  "stats": [
+    ["2012", "ano de abertura"],
+    ["14", "anos de pista em 2026"],
+    ["33", "festas na agenda do site em 2026"],
+    ["7", "festas anunciadas até janeiro de 2027"]
+  ],
+  "historia": [
+    { "ano": "2012", "titulo": "Do after do Pacha ao clube", "foto": "tz-tenda-noite",
+      "texto": "O Terraza surge em Jurerê como espaço de after das festas do Pacha, no mesmo complexo. As noites ganham público próprio, e o lugar passa a funcionar como clube de house e techno." },
+    { "ano": "2016", "titulo": "Pista e palco maiores",
+      "texto": "Em 21 de maio, a casa inaugura a ampliação da pista e do palco, segundo a Mixmag Brasil." },
+    { "ano": "2026", "titulo": "Mais de dez anos de pista", "foto": "tz-tenda-pista-lotada",
+      "texto": "O site da casa fala em mais de dez anos de pista e em grandes nomes nacionais e internacionais. A agenda de 2026 tem 33 festas, com [[Ricardo Lin]] como presença frequente. Em 27 de dezembro, a casa recebe [[Beltran]]." },
+    { "ano": "2027", "titulo": "Sunrise, INFNTY e Sasha",
+      "texto": "O ano novo começa com o Terraza Sunrise 2027, em 1º de janeiro. Em 9 de janeiro vem o INFNTY Festival, com Bob Moses, e em 22 de janeiro a casa recebe [[Sasha]]." }
+  ],
+  "casa": [
+    ["Tenda a céu aberto", "A fachada com o letreiro Terraza, luzes de varal e plantas abre para a pista, em ambiente aberto e intimista."],
+    ["Pista coberta com projeção", "O salão principal tem paredes e teto com mapping de luz e painéis de LED."],
+    ["House e techno", "A programação vai do house ao techno e às subvertentes, com DJs convidados."],
+    ["Só em datas especiais", "A casa não tem agenda semanal fixa e abre para eventos marcados, no complexo Music Park."]
+  ],
+  "galeria": [
+    ["tz-pista-por-do-sol", "Pista ao pôr do sol, em grande angular, sob a estrutura da cobertura e das luzes", "largo"],
+    ["tz-salao-projecao-laranja", "Salão com paredes de projeção laranja e magenta e o público de costas", ""],
+    ["tz-mapping-branco", "Teto e paredes com mapping de luz branco sobre a pista", "largo"],
+    ["tz-tenda-noite", "Tenda do Terraza iluminada à noite, com plantas e luz verde", ""],
+    ["tz-tenda-pista-lotada", "Tenda com o letreiro Terraza e luzinhas, diante da pista lotada", ""],
+    ["tz-letreiro", "Letreiro Terraza na fachada, com a sombra de uma palmeira", ""],
+    ["tz-salao-led-azul", "Salão amplo com painéis de LED azul e roxo e a pista cheia", "largo"],
+    ["tz-palco-telao", "Palco com telão e caixas de som, diante da pista", ""]
+  ],
+  "fotosCredito": "Fotos: divulgação Terraza Music Park (terrazamusicpark.com.br).",
+  "fontes": [
+    ["Site oficial do Terraza Music Park", "https://terrazamusicpark.com.br/"],
+    ["Music Park Jurerê", "https://musicpark.com.br/"],
+    ["Resident Advisor: Terraza Music Park", "https://pt-br.ra.co/clubs/84765"],
+    ["Mixmag Brasil: Club Terraza inaugura nova pista em Floripa", "https://mixmag.com.br/read/club-underground-terraza-inaugura-nova-pista-em-floripa-news"],
+    ["Techno Airlines: Terraza Music Park", "https://www.technoairlines.com/club/terraza-music-park-florianopolis"],
+    ["Pensa no Evento: Terraza Music Park", "https://www.pensanoevento.com.br/casas/20/terraza-music-park"]
+  ]
+}
