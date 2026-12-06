@@ -1,0 +1,71 @@
+{
+  "slug": "matahari",
+  "nome": "Matahari Music Stage",
+  "grafias": ["Matahari", "Matahari Indaial", "Matahari Music Stage Indaial"],
+  "cidade": "Indaial/SC",
+  "venues": ["Matahari"],
+  "temperaturaClub": "matahari",
+  "site": "https://www.instagram.com/mataharimusicstage/",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Matahari+Music+Stage+Rua+Bertolina+May+Kechele+950+Indaial",
+  "fundacao": "2010",
+  "ondeTexto": "O Matahari fica na Rua Bertolina May Kechele, 950, no Encano do Norte, em Indaial, no Vale do Itajaí. É uma área rural cercada por Mata Atlântica, com estacionamento.",
+  "kicker": "Indaial, Vale do Itajaí · desde 2010",
+  "lede": "Uma tenda de velas brancas no alto de um morro, no Vale do Itajaí. Abriu em 2010, entrou no Top 100 Clubs da DJ Mag a partir de 2014 e é conhecido pela White Party e pelas festas ao pôr do sol.",
+  "descricao": "Matahari Music Stage, em Indaial/SC: a história da casa de música eletrônica do Vale do Itajaí, aberta em 2010, no Top 100 Clubs da DJ Mag, fotos, as festas de 2026 e a White Party.",
+  "hero": "mt-tenda-por-do-sol",
+  "heroTam": [1600, 1067],
+  "agendaKicker": "Temporada 2026",
+  "stats": [
+    ["2010", "ano de abertura"],
+    ["16", "anos de casa em 2026"],
+    ["41º", "melhor posição confirmada na DJ Mag, em 2015"],
+    ["5 mil", "pessoas de capacidade"]
+  ],
+  "historia": [
+    { "ano": "2010", "titulo": "A abertura em Indaial", "foto": "mt-tenda-dia",
+      "texto": "O Matahari abre em 2010, em Indaial, numa antiga fazenda no alto de um morro, cercada de Mata Atlântica. Os espaços internos e externos se integram sob uma tenda de velas brancas." },
+    { "ano": "2014", "titulo": "Estreia no Top 100 Clubs", "foto": "mt-interior-palco-azul",
+      "texto": "A casa entra no ranking da DJ Mag em 47º lugar, na estreia. O perfil da revista cita [[Gui Boratto]], Phonique e Miguel Campbell entre os DJs que passaram por lá." },
+    { "ano": "2015", "titulo": "41º do mundo",
+      "texto": "O Matahari sobe seis posições e fica em 41º, a melhor colocação que consegui confirmar nas páginas do ranking." },
+    { "ano": "2017", "titulo": "White Party e pôr do sol", "foto": "mt-tenda-noite-verde",
+      "texto": "O perfil da DJ Mag destaca a White Party anual e as festas ao pôr do sol. A casa fica em 69º no ranking." },
+    { "ano": "2018", "titulo": "Reforma e 5 mil pessoas", "foto": "mt-palco-vermelho",
+      "texto": "O Matahari fica em 54º e passa por reforma, com backstage novo e novas cabines. A capacidade informada é de 5 mil pessoas." },
+    { "ano": "2022", "titulo": "Doze anos e festival", "foto": "mt-cabine-tenda",
+      "texto": "O Matahari Music Festival acontece em 28 de maio, e o aniversário de 12 anos é celebrado em 27 de agosto." },
+    { "ano": "2026", "titulo": "Dezesseis anos", "foto": "mt-pista-vermelha",
+      "texto": "A temporada tem seis festas na agenda do site: a abertura, em 28 de março, o Matahari Music Festival, o Winter Festival, o aniversário de 16 anos, em 29 de agosto, o Oktobertronic e a White Party, em 28 de novembro." }
+  ],
+  "djmag": { "2014": 47, "2015": 41, "2017": 69, "2018": 54 },
+  "djmagTitulo": "Quatro anos no <em>Top 100</em>",
+  "djmagTexto": "Posição no ranking mundial de clubes da DJ Mag. O Matahari estreia em 47º, em 2014, e chega ao 41º em 2015.",
+  "djmagFonte": "Posições conferidas nas páginas do Top 100 Clubs da DJ Mag. Os anos que não aparecem no gráfico não tiveram a posição confirmada.",
+  "casa": [
+    ["Tenda de velas brancas", "A pista fica sob velas brancas de tecido, no alto de um morro, com vista para a mata."],
+    ["Setores", "Pista, VIP, backstage e camarotes privativos, além de um segundo palco, o Lakeroom."],
+    ["Noites temáticas", "White Party, Oktobertronic, Winter Festival e noites de samba ao vivo marcam o calendário."],
+    ["House e tech house", "A programação vai do house ao tech house e ao bass house, para maiores de 18 anos."]
+  ],
+  "galeria": [
+    ["mt-tenda-por-do-sol", "Tenda de velas brancas ao pôr do sol, com palmeiras e a pista cheia", "largo"],
+    ["mt-tenda-dia", "Tenda de velas vista de fora, de dia, com o público na pista", ""],
+    ["mt-interior-palco-azul", "Interior da tenda, com o palco azul ao fundo e a pista lotada", "largo"],
+    ["mt-fachada-noite", "Fachada e entrada à noite, com luz verde e o logo Matahari", ""],
+    ["mt-palco-bexigas", "Palco amplo com balões vermelhos sobre a pista", ""],
+    ["mt-palco-vermelho", "Palco com luz vermelha e telão, com a pista de costas", ""],
+    ["mt-pista-vermelha", "Pista lotada sob luz vermelha, vista da cabine", "largo"],
+    ["mt-tenda-noite-verde", "Tenda iluminada à noite, com luz verde sobre a mata", ""],
+    ["mt-cabine-tenda", "Cabine sob a tenda, com o DJ de costas diante da pista", ""]
+  ],
+  "fotosCredito": "Fotos: divulgação Matahari Music Stage, via Wego Out, Clube do Champanhe, Play BPM e Lithoral News. Créditos: Diego Jarschel.",
+  "fontes": [
+    ["Techno Airlines: Matahari, Indaial", "https://www.technoairlines.com/club/matahari-indaial"],
+    ["DJ Mag: Matahari no Top 100 Clubs 2014", "https://direct.djmag.com/top100clubs/2014/47/Matahari"],
+    ["DJ Mag: Matahari no Top 100 Clubs 2015", "https://djmag.com/top100clubs/2015/41/Matahari"],
+    ["DJ Mag: Matahari no Top 100 Clubs 2017", "https://direct.djmag.com/top100clubs/2017/69/Matahari"],
+    ["DJ Mag: Matahari no Top 100 Clubs 2018", "https://djmag.com/top100clubs/2018/54/Matahari"],
+    ["DJ Mag: Top 100 Clubs 2014, foco na América Latina", "https://direct.djmag.com/content/top-100-clubs-2014-latin-america-focus"],
+    ["Clube do Champanhe: Matahari Music Festival (mai/2022)", "https://www.clubedochampanhe.com.br/"]
+  ]
+}
