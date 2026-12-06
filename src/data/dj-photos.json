@@ -1776,5 +1776,12 @@
     "source": "https://www.beatport.com/artist/shalomteck/786562",
     "width": 336,
     "height": 404
+  },
+  "omiki": {
+    "path": "assets/djs/omiki.webp",
+    "thumb": "assets/djs/thumbs/omiki.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }
