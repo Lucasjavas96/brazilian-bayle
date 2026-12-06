@@ -32,7 +32,6 @@ const bannerFoto = f => {
   return f;
 };
 const CORES = { preta: ["Preta", "#0b0b0b"], "off-white": ["Off-white", "#ece6d8"], cinza: ["Grafite", "#4a4a48"], branca: ["Branca", "#ffffff"] };
-const cores = p => p.cores || (p.tipo === "cropped" ? ["preta", "branca"] : ["preta", "off-white", "cinza"]);
 const TIPO = { oversized: "Camiseta oversized", cropped: "Cropped" };
 const SIZES = { oversized: ["P", "M", "G", "GG", "XG"], cropped: ["P", "M", "G", "GG"] };
 
@@ -71,15 +70,35 @@ function banners(data) {
 ${total > 1 ? `<div class="bbs-dots" role="group" aria-label="Escolher destaque"><button type="button" class="bbs-arrow" data-step="-1" aria-label="Destaque anterior">‹</button>${slides.map((_, i) => `<button type="button" data-dot aria-label="Destaque ${i + 1}"${i ? "" : ' aria-current="true"'}></button>`).join("")}<button type="button" class="bbs-arrow" data-step="1" aria-label="Próximo destaque">›</button></div>` : ""}</section>`;
 }
 
+/* cores do card = as da página do produto (preta, off-white, grafite; a cropped "off-white" é a branca) */
+const corNome = (p, c) => p.tipo === "cropped" && c === "off-white" ? "Branca" : CORES[c][0];
+const corHex = (p, c) => p.tipo === "cropped" && c === "off-white" ? CORES.branca[1] : CORES[c][1];
+const coresCard = p => (p.cores || (p.tipo === "cropped" ? ["preta", "off-white"] : ["preta", "off-white", "cinza"])).map(c => c === "branca" ? "off-white" : c);
+const existe = url => fs.existsSync(path.join(ROOT, url.replace(/^\//, "")));
+/* foto com modelo numa cor, se existir: própria da peça (se o modelo bate) ou a do estúdio */
+const modelo = (p, who, cor) => {
+  const own = p.fotos?.[cor], ownWho = p.fotos_quem || (p.tipo === "cropped" ? "mulher" : "homem");
+  if (own && ownWho === who) return sm(`/assets/shop/${own}.webp`);
+  const est = `${IMG}${p.foto}-${p.tipo}-${who}-${cor}.webp`;
+  return existe(est) ? sm(est) : "";
+};
+
 function produtos(data) {
   return data.produtos.map(p => {
     const who = p.tipo === "cropped" ? "mulher" : "homem";
-    const fem = p.categorias.includes("feminino") && p.tipo !== "cropped" ? ` data-fem="${photo(p, "mulher", "preta")}"` : "";
-    /* foto principal: só a peça (scripts/pecas.py); a foto com modelo entra no hover */
-    const peca = fs.existsSync(path.join(ROOT, `assets/shop/peca/${p.id}-preta.webp`)) ? sm(`/assets/shop/peca/${p.id}-preta.webp`) : "";
+    const comFem = p.categorias.includes("feminino") && p.tipo !== "cropped";
+    const cs = coresCard(p);
+    /* por cor: foto da peça (scripts/pecas.py), modelo (h) e modelo no filtro Feminino (m) */
+    const fotos = Object.fromEntries(cs.map(c => {
+      const peca = `/assets/shop/peca/${p.id}-${c}.webp`;
+      return [c, { p: existe(peca) ? sm(peca) : "", h: modelo(p, who, c), m: comFem ? modelo(p, "mulher", c) : "" }];
+    }));
+    const f0 = fotos.preta;
+    const main = f0.p || photo(p, who, "preta"), alt = f0.p ? (f0.h || photo(p, who, "preta")) : photo(p, who, "off-white");
     const sizes = SIZES[p.tipo].map(s => `<button type="button" data-size="${s}" aria-pressed="false">${s}</button>`).join("");
-    return `<article class="bbs-card" data-cat="${p.categorias.join(" ")} ${p.tipo}" data-id="${esc(p.id)}" data-tipo="${p.tipo}" data-price="${Number(String(p.preco).replace(",", ""))}" data-nome="${esc(p.nome)}" data-thumb="${photo(p, who, "preta")}"><a class="bbs-card-photo" href="/loja/${esc(p.slug)}">${peca ? `<img class="bbs-card-main bbs-card-peca" src="${peca}" alt="${esc(p.nome)}, ${TIPO[p.tipo].toLowerCase()} preta, estampa nas costas" width="860" height="1142" loading="lazy"><img class="bbs-card-alt" src="${photo(p, who, "preta")}" alt="" width="860" height="1142" loading="lazy"${fem}>` : `<img class="bbs-card-main" src="${photo(p, who, "preta")}" alt="${esc(p.nome)}, ${TIPO[p.tipo].toLowerCase()} preta, de costas" width="860" height="1142" loading="lazy"><img class="bbs-card-alt" src="${photo(p, who, "off-white")}" alt="" width="860" height="1142" loading="lazy"${fem}>`}${p.tipo === "cropped" ? `<span class="bbs-tag">Cropped</span>` : ""}</a>
-<div class="bbs-card-info"><h3><a href="/loja/${esc(p.slug)}">${esc(p.nome)}</a></h3><p class="bbs-card-type">${TIPO[p.tipo]}</p><div class="bbs-card-row"><p class="bbs-price">R$ ${esc(p.preco)}</p><p class="bbs-colors" aria-label="Cores: ${cores(p).map(c => CORES[c][0].toLowerCase()).join(", ")}">${cores(p).map(c => `<i style="--c:${CORES[c][1]}"></i>`).join("")}</p></div><div class="bbs-sizes" role="group" aria-label="Tamanho de ${esc(p.nome)}, cor preta">${sizes}</div><a class="bbs-buy" href="/loja/${esc(p.slug)}" aria-label="Comprar ${esc(p.nome)}">Comprar</a></div></article>`;
+    const dots = cs.map((c, k) => `<button type="button" class="bbs-dot" data-cor="${c}" style="--c:${corHex(p, c)}" aria-pressed="${k ? "false" : "true"}" aria-label="${esc(corNome(p, c))}"></button>`).join("");
+    return `<article class="bbs-card" data-cat="${p.categorias.join(" ")} ${p.tipo}" data-id="${esc(p.id)}" data-tipo="${p.tipo}" data-price="${Number(String(p.preco).replace(",", ""))}" data-nome="${esc(p.nome)}" data-thumb="${photo(p, who, "preta")}" data-cor="preta" data-fotos="${esc(JSON.stringify(fotos))}"><a class="bbs-card-photo" href="/loja/${esc(p.slug)}"><img class="bbs-card-main${f0.p ? " bbs-card-peca" : ""}" src="${main}" alt="${esc(p.nome)}, ${TIPO[p.tipo].toLowerCase()} preta, estampa nas costas" width="860" height="1142" loading="lazy"><img class="bbs-card-alt" src="${alt}" alt="" width="860" height="1142" loading="lazy">${p.tipo === "cropped" ? `<span class="bbs-tag">Cropped</span>` : ""}</a>
+<div class="bbs-card-info"><h3><a href="/loja/${esc(p.slug)}">${esc(p.nome)}</a></h3><p class="bbs-card-type">${TIPO[p.tipo]}</p><div class="bbs-card-row"><p class="bbs-price">R$ ${esc(p.preco)}</p><div class="bbs-colors" role="group" aria-label="Cor de ${esc(p.nome)}">${dots}</div></div><div class="bbs-sizes" role="group" aria-label="Tamanho de ${esc(p.nome)}">${sizes}</div><a class="bbs-buy" href="/loja/${esc(p.slug)}" aria-label="Comprar ${esc(p.nome)}">Comprar</a></div></article>`;
   }).join("");
 }
 

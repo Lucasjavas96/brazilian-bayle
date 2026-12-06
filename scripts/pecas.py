@@ -14,9 +14,11 @@ OUT = ROOT / "assets/shop/peca"
 OUT_SM = ROOT / "assets/shop/sm/peca"
 W, H, S = 860, 1142, 3  # S: superamostragem para bordas suaves
 FUNDO = (226, 222, 214)
-TECIDO = {"preta": (20, 20, 20), "off-white": (236, 230, 216)}
+TECIDO = {"preta": (20, 20, 20), "off-white": (236, 230, 216), "cinza": (72, 72, 70), "branca": (248, 248, 246)}
+CLARAS = ("off-white", "branca")
 
-# estampa de cada peça por cor da camiseta (arquivos da biblioteca-v2)
+# estampa de cada peça por cor da camiseta: (preta, off-white[, grafite]); sem a 3ª, a grafite usa a da preta.
+# Conferido contra as fotos da página de cada produto: a foto da peça mostra a mesma estampa que é vendida.
 ESTAMPA = {
     "01-work-it": ("work-it-01-bceb7e7c3d", "work-it-02-f92246b632"),
     "02-make-djs-mix-again": ("make-djs-01-309c21a75a", "make-djs-02-e906a69d4f"),
@@ -25,14 +27,14 @@ ESTAMPA = {
     "07-keep-following": ("keep-following-01-40ef685a3f", "keep-following-02-794aeb4ce6"),
     "08-grafite": ("grafite-01-5037a3b271", "grafite-02-10029601cb"),
     "09-nem-bateu": ("nem-bateu-01-bcb990c250", "nem-bateu-02-2a86ac33bc"),
-    "12-thay8": ("see-u-02-eb4791e471", "see-u-03-251edd4bac"),
+    "12-thay8": ("see-u-01-707cbe58e8", "see-u-03-251edd4bac", "see-u-02-eb4791e471"),
     "13-papagaio-neon": ("techno-01-c8791a729b", "techno-01-c8791a729b"),
-    "15-thay6": ("lost-02-c8a1beac54", "lost-03-a16205da78"),
-    "16-thay9": ("soul-02-c8cec73ab2", "soul-03-290cd120a3"),
-    "17-thay1": ("nonverbal-02-04ff6667f9", "nonverbal-03-233c7e9772"),
-    "18-thay2": ("last-romantic-02-a4bcead3c0", "last-romantic-03-7fe5c2d3a3"),
+    "15-thay6": ("lost-01-c626966d3a", "lost-03-a16205da78", "lost-02-c8a1beac54"),
+    "16-thay9": ("soul-01-bfb2ef05ae", "soul-01-bfb2ef05ae", "soul-01-bfb2ef05ae"),
+    "17-thay1": ("nonverbal-02-04ff6667f9", "nonverbal-03-233c7e9772", "nonverbal-01-9fc51668c6"),
+    "18-thay2": ("last-romantic-02-a4bcead3c0", "last-romantic-03-7fe5c2d3a3", "last-romantic-01-5cb34d6e4f"),
     "19-pica-pantera": ("pica-pantera-01-2c3b1bd422", "pica-pantera-02-70441812dc"),
-    "22-vintage-clube-john": ("vintage-john-01-ae6637c8f1", "vintage-john-02-4e6831d4de"),
+    "22-vintage-clube-john": ("vintage-john-01-ae6637c8f1", "vintage-john-02-4e6831d4de", "vintage-john-02-4e6831d4de"),
     "20-cropped-sorry": ("cropped-sorry-01-839bab0076", "cropped-sorry-02-06744b30e0"),
     "21-cropped-techno": ("cropped-techno-01-7da0a89914", "cropped-techno-01-7da0a89914"),
     "23-cropped-afterparty": ("cropped-princess-01-aa8f812c71", "cropped-princess-02-3dc523d209"),
@@ -47,22 +49,23 @@ def silhueta(cropped):
             (r + 4, hem), (l - 4, hem), (l + 2, 500), (l - 62, 585), (l - 150, 500), (l + 8, 238)], hem, l, r
 
 
-def camiseta(cor, cropped):
+def camiseta(cor: str, cropped: bool):
     pts, hem, l, r = silhueta(cropped)
     big = lambda p: [(x * S, y * S) for x, y in p]
     mask = Image.new("L", (W * S, H * S), 0)
     ImageDraw.Draw(mask).polygon(big(pts), fill=255)
     mask = mask.resize((W, H), Image.LANCZOS)
 
-    base = Image.new("RGB", (W, H), TECIDO[cor])
+    tecido = TECIDO["branca" if cropped and cor == "off-white" else cor]
+    base = Image.new("RGB", (W, H), tecido)
     # sombra suave nas bordas e dobras: escurece de fora para dentro
     edge = mask.filter(ImageFilter.GaussianBlur(55))
     shade = ImageChops.subtract(mask, edge).point(lambda v: min(255, int(v * 1.3)))
-    dark = Image.new("RGB", (W, H), tuple(max(0, c - (12 if cor == "preta" else 20)) for c in TECIDO[cor]))
+    dark = Image.new("RGB", (W, H), tuple(max(0, c - (12 if cor == "preta" else 20)) for c in tecido))
     base = Image.composite(dark, base, shade)
     # costuras: ombro caído, barra da manga e barra do corpo
     d = ImageDraw.Draw(base)
-    seam = tuple(max(0, c - 28) for c in TECIDO[cor]) if cor == "off-white" else (40, 40, 40)
+    seam = tuple(max(0, c - 28) for c in tecido) if cor in CLARAS else tuple(min(255, c + 22) for c in tecido)
     d.line([(l + 10, 250), (l + 2, 498)], fill=seam, width=2)
     d.line([(r - 10, 250), (r - 2, 498)], fill=seam, width=2)
     d.line([(l - 138, 512), (l - 66, 570)], fill=seam, width=2)
@@ -92,14 +95,18 @@ def main():
     tipos = {p["id"]: p["tipo"] for p in json.loads((ROOT / "src/data/vitrine.json").read_text(encoding="utf-8"))["produtos"]}
     OUT.mkdir(parents=True, exist_ok=True)
     OUT_SM.mkdir(parents=True, exist_ok=True)
-    for pid, (escura, clara) in ESTAMPA.items():
+    for pid, arqs in ESTAMPA.items():
+        escura, clara = arqs[0], arqs[1]
+        grafite = arqs[2] if len(arqs) > 2 else escura
         cropped = tipos[pid] == "cropped"
-        for cor, arquivo in (("preta", escura), ("off-white", clara)):
+        # cropped: a "off-white" da loja é a cropped branca
+        cores = (("preta", escura), ("off-white", clara)) if cropped else (("preta", escura), ("off-white", clara), ("cinza", grafite))
+        for cor, arquivo in cores:
             img, (l, r, hem) = camiseta(cor, cropped)
             img = estampa(img, arquivo, l, r, hem, cropped)
             img.save(OUT / f"{pid}-{cor}.webp", quality=84, method=6)
             img.resize((600, round(600 * H / W)), Image.LANCZOS).save(OUT_SM / f"{pid}-{cor}.webp", quality=80, method=6)
-    print(f"{len(ESTAMPA) * 2} fotos em {OUT.relative_to(ROOT)}")
+    print(f"{len(list(OUT.glob('*.webp')))} fotos em {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

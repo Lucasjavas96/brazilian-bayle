@@ -24,12 +24,28 @@
     hero.addEventListener('touchend',e=>{if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40){go(i+(dx<0?1:-1));play()}x0=null});
     go(0);play();}
 
+  /* cor do card: a bolinha troca a foto da peça e a do modelo (no filtro Feminino, a modelo).
+     Passar o mouse mostra a cor; clicar escolhe, e a compra e o link do produto seguem a cor escolhida. */
+  const fotosDe=c=>{try{return JSON.parse(c.dataset.fotos||'{}')}catch{return {}}};
+  const paint=(c,cor=c.dataset.cor||'preta')=>{const f=fotosDe(c)[cor];if(!f)return;
+    const main=c.querySelector('.bbs-card-main'),alt=c.querySelector('.bbs-card-alt');
+    const fem=(root.dataset.filter||'').split('-').includes('feminino');
+    if(f.p)main.src=f.p;const m=(fem&&f.m)||f.h;if(m)alt.src=m};
+  const NOMES={preta:'preta','off-white':'off-white',cinza:'grafite'};
+  const choose=(c,cor)=>{c.dataset.cor=cor;c.querySelectorAll('.bbs-dot').forEach(d=>d.setAttribute('aria-pressed',String(d.dataset.cor===cor)));paint(c);
+    const nome=c.querySelector(`.bbs-dot[data-cor="${cor}"]`)?.getAttribute('aria-label')?.toLowerCase()||NOMES[cor];
+    c.querySelector('.bbs-card-main').alt=`${c.dataset.nome}, ${c.dataset.tipo==='cropped'?'cropped':'camiseta oversized'} ${nome}, estampa nas costas`;
+    c.querySelectorAll('a[href^="/loja/"]').forEach(a=>{const u=new URL(a.href);cor==='preta'?u.searchParams.delete('cor'):u.searchParams.set('cor',cor);a.href=u.pathname+u.search})};
+  root.querySelectorAll('.bbs-card').forEach(c=>c.querySelectorAll('.bbs-dot').forEach(d=>{
+    d.addEventListener('pointerenter',()=>paint(c,d.dataset.cor));
+    d.addEventListener('pointerleave',()=>paint(c));
+    d.addEventListener('focus',()=>paint(c,d.dataset.cor));d.addEventListener('blur',()=>paint(c));
+    d.addEventListener('click',()=>choose(c,d.dataset.cor))}));
+
   /* filtro */
   const cards=[...root.querySelectorAll('.bbs-card')],tabs=[...root.querySelectorAll('.bbs-tabs button')],count=root.querySelector('[data-count]');
-  const apply=f=>{let n=0;const want=f.split('-');cards.forEach(c=>{const have=c.dataset.cat.split(' ');const on=f==='todas'||want.every(t=>have.includes(t));c.hidden=!on;if(on)n++;
-      const img=c.querySelector('.bbs-card-main'),alt=c.querySelector('.bbs-card-alt');
-      /* a foto com modelo (hover) troca para a modelo no filtro Feminino; a foto da peça não muda */
-      if(alt.dataset.fem){alt.dataset.homem??=alt.src;alt.src=want.includes('feminino')?alt.dataset.fem:alt.dataset.homem}});
+  const apply=f=>{let n=0;const want=f.split('-');root.dataset.filter=f;cards.forEach(c=>{const have=c.dataset.cat.split(' ');const on=f==='todas'||want.every(t=>have.includes(t));c.hidden=!on;if(on)n++;
+      paint(c)});
     tabs.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.f===f||(!tabs.some(t=>t.dataset.f===f)&&b.dataset.f===want[0]))));if(count)count.textContent=n;root.dataset.filter=f};
   tabs.forEach(b=>b.addEventListener('click',()=>{apply(b.dataset.f);const u=new URL(location);b.dataset.f==='todas'?u.searchParams.delete('ver'):u.searchParams.set('ver',b.dataset.f);history.replaceState(null,'',u)}));
   apply(new URLSearchParams(location.search).get('ver')||root.dataset.filter||'todas');
@@ -57,14 +73,14 @@
   const unit=id=>prices[id]||(/cropped/.test(id)?3990:14990);
   const discount=n=>{let best=0;if(promos.includes('segunda-50'))best=Math.max(best,Math.floor(n/2)*7495);if(promos.includes('tres-por-349'))best=Math.max(best,Math.floor(n/3)*9980);return best};
 
-  /* compra direto no card: escolhe o tamanho, Comprar põe na sacola (cor preta, a da foto) */
+  /* compra direto no card: escolhe o tamanho, Comprar põe na sacola na cor escolhida nas bolinhas */
   cards.forEach(card=>{
     const sizes=[...card.querySelectorAll('[data-size]')],buy=card.querySelector('.bbs-buy');
     sizes.forEach(b=>b.addEventListener('click',()=>{sizes.forEach(o=>o.setAttribute('aria-pressed',String(o===b&&o.getAttribute('aria-pressed')!=='true')));
       const s=sizes.find(o=>o.getAttribute('aria-pressed')==='true');buy.textContent=s?'Pôr na sacola · '+s.dataset.size:'Comprar';card.classList.toggle('has-size',!!s)}));
     buy.addEventListener('click',e=>{const s=sizes.find(o=>o.getAttribute('aria-pressed')==='true');if(!s)return;e.preventDefault();
-      const id=card.dataset.id,size=s.dataset.size,items=readCart(),line=items.find(x=>x.id===id&&x.size===size&&(x.color??'preta')==='preta');
-      if(line){if(line.quantity>=5){buy.textContent='Máximo de 5';return}line.quantity++}else items.push({id,size,color:'preta',quantity:1});
+      const id=card.dataset.id,color=card.dataset.cor||'preta',size=s.dataset.size,items=readCart(),line=items.find(x=>x.id===id&&x.size===size&&(x.color??'preta')===color);
+      if(line){if(line.quantity>=5){buy.textContent='Máximo de 5';return}line.quantity++}else items.push({id,size,color,quantity:1});
       if(!saveCart(items)){location.href=buy.href;return}
       window.brbShopMetric?.('AddToCart',{content_ids:[id],content_type:'product'});
       buy.textContent='Na sacola ✓';card.classList.add('is-added');setTimeout(()=>{card.classList.remove('is-added');buy.textContent='Pôr na sacola · '+size},2200);

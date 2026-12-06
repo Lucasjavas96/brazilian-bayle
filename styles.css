@@ -4435,3 +4435,13 @@ a.ticket-card:hover{border-color:#c9a45c88}
   .bbs-card:hover .bbs-card-alt,.bbs-card:focus-within .bbs-card-alt{opacity:1}
 }
 @media (prefers-reduced-motion:reduce){.bbs-card .bbs-sizes,.bbs-card .bbs-buy{transition:none;transform:none}}
+/* bolinhas de cor do card viram botões (troca a foto) */
+.bbs-colors{gap:2px}
+.bbs-dot{position:relative;width:26px;height:26px;padding:0;border:0;background:none;cursor:pointer;display:grid;place-items:center}
+.bbs-dot::before{content:"";width:14px;height:14px;border-radius:50%;background:var(--c);border:1px solid #5a5a5a;transition:box-shadow .15s}
+.bbs-dot[aria-pressed="true"]::before{box-shadow:0 0 0 2px var(--k),0 0 0 3.5px var(--y)}
+.bbs-dot:hover::before{box-shadow:0 0 0 2px var(--k),0 0 0 3.5px var(--p)}
+.bbs-dot[aria-pressed="true"]:hover::before{box-shadow:0 0 0 2px var(--k),0 0 0 3.5px var(--y)}
+.bbs-dot::after{display:none!important}
+.bbs-dot:focus-visible{outline:2px solid var(--y);outline-offset:1px;border-radius:50%}
+@media (pointer:coarse){.bbs-dot{width:32px;height:44px;margin-block:-9px}}
