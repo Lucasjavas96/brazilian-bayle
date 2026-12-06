@@ -1,0 +1,68 @@
+{
+  "slug": "ame-club",
+  "nome": "Ame Club",
+  "grafias": ["Ame", "Âme Club", "Ame Club Valinhos"],
+  "cidade": "Valinhos/SP",
+  "venues": ["Ame Club"],
+  "temperaturaClub": "ame",
+  "site": "https://www.ameclub.com.br/",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Ame+Club+Rodovia+Dom+Pedro+I+km+118+Valinhos",
+  "fundacao": "2018-11-17",
+  "ondeTexto": "O Ame Club fica na Rodovia Dom Pedro I, km 118,1, no Bairro dos Lopes, em Valinhos, ao lado do Laroc Club.",
+  "kicker": "Valinhos, São Paulo · desde 2018",
+  "lede": "A casa underground do complexo do Laroc. Abriu em novembro de 2018, ao lado do vizinho mais famoso, com Joris Voorn na estreia, e divide com ele o Ame Laroc Festival, o carnaval eletrônico dos dois palcos.",
+  "descricao": "Ame Club, em Valinhos/SP: a história da casa underground vizinha ao Laroc, aberta em 2018 com Joris Voorn, fotos, as festas de 2026 com line-up e o Ame Laroc Festival de 2027.",
+  "hero": "am-aerea-por-do-sol",
+  "heroTam": [1600, 1152],
+  "agendaKicker": "Verão e Carnaval 2027",
+  "stats": [
+    ["2018", "ano de abertura, em 17 de novembro"],
+    ["3 mil", "pessoas de capacidade"],
+    ["25+", "atrações internacionais até o Carnaval de 2020"],
+    ["11", "festas na agenda do site em 2026"]
+  ],
+  "historia": [
+    { "ano": "2018", "titulo": "Abertura com Joris Voorn", "foto": "am-palco-arco-entardecer",
+      "texto": "O Ame Club abre em 17 de novembro de 2018, em Valinhos, com [[Joris Voorn]] na festa de estreia, para cerca de 3 mil pagantes. A casa nasce ao lado do Laroc, pensada para o som underground, e anuncia a data mantendo o line-up em segredo. O nome Âme quer dizer “alma” em francês." },
+    { "ano": "2019", "titulo": "Primeiro Ame Laroc Festival", "foto": "am-palco-roxo-dourado",
+      "texto": "No Carnaval, o festival reúne os dois clubes em três dias, com [[Seth Troxler]], [[CamelPhat]], [[Hot Since 82]], [[Dubfire]] e D-Nox entre as atrações. Em julho, a casa estreia o after oficial, e em agosto vem o primeiro sold out." },
+    { "ano": "2019", "titulo": "Um ano, com ARTBAT e Adriatique",
+      "texto": "O aniversário de 2 de novembro tem [[ARTBAT]] e [[Adriatique]] como headliners. Segundo a imprensa do setor, a casa vinha esgotando os ingressos havia dois meses seguidos. Entre a abertura e o Carnaval de 2020, passam mais de 25 atrações internacionais." },
+    { "ano": "2020", "titulo": "Segundo festival", "foto": "am-lasers-verdes",
+      "texto": "O Ame Laroc Festival volta no Carnaval, com Meduza e [[Claptone]] no primeiro dia, Guy Gerber e OXIA no segundo, e [[Mees Salomé]], ARTBAT e [[Joris Voorn]] no terceiro." },
+    { "ano": "2024", "titulo": "Âme Mélodique e novo festival", "foto": "am-palco-esculturas",
+      "texto": "A série Âme Mélodique chega à terceira edição em 22 de junho. O festival de 2024 anuncia [[Peggy Gou]], ARTBAT, Disclosure e Cosmic Gate." },
+    { "ano": "2026", "titulo": "Agenda e festival de 2027",
+      "texto": "O ano tem 11 festas na agenda do site. Em 19 de dezembro, o Ame recebe [[Beltran]]. O Ame Laroc Festival de 2027 acontece em 6 e 8 de fevereiro, com [[Mochakk]], [[Illusionize]] e Innellea entre as atrações." }
+  ],
+  "casa": [
+    ["Ao ar livre, quase um mirante", "O palco fica num vale, entre esculturas e palmeiras, com a pista aberta para a vista."],
+    ["Cabine sem palco convencional", "A cabine tem cenário e backstage atrás do DJ, e o público fica muito perto."],
+    ["Complexo com o Laroc", "O Ame divide o terreno com o Laroc Club e com o Folk Valley, e os dois se juntam no festival."],
+    ["Som underground", "A casa foi pensada para o techno, o house e as vertentes mais profundas."]
+  ],
+  "galeria": [
+    ["am-aerea-por-do-sol", "Vista aérea ao pôr do sol, com o palco, o vale e a área de público", "largo"],
+    ["am-palco-arco-entardecer", "Palco em arco ao entardecer, com palmeiras e luz roxa", ""],
+    ["am-lasers-verdes", "Lasers verdes sobre a pista, com o logo Ame ao centro", "alto"],
+    ["am-palco-roxo-dourado", "Pista e palco em roxo e dourado, vistos em olho de peixe", "largo"],
+    ["am-aerea-dia", "Vista aérea de dia, com a estrutura em arco e o vale ao fundo", ""],
+    ["am-palco-rosa-vista-alta", "Palco rosa com o público, visto de cima", ""],
+    ["am-palco-esculturas", "Palco com as esculturas e as luzes, em plano geral à noite", "largo"],
+    ["am-palco-lasers-logo", "Palco com lasers verdes e o logo Ame", ""],
+    ["am-palco-palmeiras", "Palco e palmeiras ao anoitecer", ""],
+    ["am-area-externa-led", "Área externa com palco de LED verde e o público circulando", ""]
+  ],
+  "fotosCredito": "Fotos: divulgação Ame Club e Laroc, via Escape Magazine (Alisson Demetrio), Alataj, Wego Out, Beat for Beat, Comfort Club e Wonderland In Rave.",
+  "fontes": [
+    ["GRVE: a trajetória do Ame Club em seus 365 dias", "https://grve.com.br/2019/11/a-trajetoria-do-ame-club/"],
+    ["Play BPM: Ame Club comemora um ano", "https://playbpm.com.br/noticias/ame-club-trajetoria/"],
+    ["Play BPM: Ame Club anuncia data de inauguração", "https://playbpm.com.br/noticias/ame-club-anuncia-data-de-inauguracao-mas-mantem-misterio-sobre-line-up-da-noite-de-abertura/"],
+    ["Wonderland In Rave: Mario Sergio de Albuquerque sobre o Ame Club", "https://wonderlandinrave.com/com-inauguracao-memoravel-mario-sergio-de-albuquerque-nos-conta-detalhes-sobre-o-ame-club/"],
+    ["Alataj: Ame Club Valinhos", "https://alataj.com.br/around-the-world/ame-club-valinhos"],
+    ["Eletro Vibez: Ame Club", "https://eletrovibez.com/ame-club-sao-paulo/"],
+    ["Wego Out: Ame Club", "https://wegoout.com.br/noticias/ame-club"],
+    ["Wego Out: Âme Mélodique", "https://wegoout.com.br/eventos/ame-club-ame-melodique"],
+    ["Play BPM: Ame Laroc Festival 2024", "https://playbpm.com.br/noticias/ame-laroc-festival-2024-anuncia-line-up-completo"]
+  ]
+}
