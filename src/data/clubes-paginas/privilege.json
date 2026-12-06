@@ -1,0 +1,59 @@
+{
+  "slug": "privilege",
+  "nome": "Privilège Búzios",
+  "grafias": ["Privilège", "Privilege Búzios", "Privilège Armação dos Búzios"],
+  "cidade": "Armação dos Búzios/RJ",
+  "venues": ["Privilège Búzios"],
+  "temperaturaClub": "privilege",
+  "site": "https://www.instagram.com/privilegebrasil/",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Priv%C3%A8lege+B%C3%BAzios+Av+Jos%C3%A9+Bento+Ribeiro+Dantas+550",
+  "fundacao": "2003",
+  "ondeTexto": "O Privilège Búzios fica na Orla Bardot, de frente para a Praia da Armação, na Avenida José Bento Ribeiro Dantas, 550, no centro de Armação dos Búzios.",
+  "kicker": "Orla Bardot, Armação dos Búzios · desde 2003",
+  "lede": "A casa noturna da Orla Bardot, de frente para a Praia da Armação. Abriu em dezembro de 2003, ajudou a fazer de Búzios o destino de balada dos cariocas e tem na semana do Réveillon o ponto alto do ano.",
+  "descricao": "Privilège Búzios, na Orla Bardot, em Armação dos Búzios/RJ: a história da casa que abriu em 2003, fotos, a semana de Réveillon 2026/27 com Mochakk, Cat Dealers e Dubdogz e todas as festas anunciadas com line-up.",
+  "hero": "pv-palco-baloes",
+  "heroTam": [1600, 1054],
+  "agendaKicker": "Semana de Réveillon",
+  "stats": [
+    ["2003", "ano de abertura, em dezembro"],
+    ["21", "anos festejados em 22 de março de 2025"],
+    ["3", "unidades da marca Privilège: Juiz de Fora, Búzios e Xangri-lá"],
+    ["7", "festas anunciadas até 2 de janeiro de 2027"]
+  ],
+  "historia": [
+    { "ano": "2003", "titulo": "A abertura em Búzios", "foto": "pv-fachada-letreiro",
+      "texto": "O Privilège abre em dezembro de 2003, na Orla Bardot. A Time Out registra que a casa ajudou a firmar Búzios como destino de fim de semana e de balada dos cariocas, e que por ali tocaram nomes como [[Steve Angello]], [[Carl Cox]] e Deep Dish." },
+    { "ano": "2019", "titulo": "Vinte anos da marca", "foto": "pv-palco-painel-p",
+      "texto": "A marca Privilège, que nasceu em Juiz de Fora e tem casas também em Búzios e Xangri-lá, comemora 20 anos em 2019, com festa em 19 de outubro, em Juiz de Fora." },
+    { "ano": "2025", "titulo": "Vinte e um anos de Búzios", "foto": "pv-pista-laser-azul",
+      "texto": "Em 22 de março, o Privilège Búzios faz a festa de 21 anos, com palco de telão oval, balões brancos e performers de plumas azuis." },
+    { "ano": "2026", "titulo": "A semana do Réveillon",
+      "texto": "A virada 2026/27 vai de 27 de dezembro a 2 de janeiro. Abre com [[Mochakk]] e segue com Illusionize, [[Cat Dealers]] e [[Adam Ten]] e Malive. O Réveillon Privilège + Go Fish, em 31 de dezembro, tem [[Maz]], e a semana fecha com [[Dubdogz]]." }
+  ],
+  "casa": [
+    ["De frente para a praia", "A casa fica na Orla Bardot, de frente para a Praia da Armação."],
+    ["Bar, deck e pista", "Antes da pista principal há o bar e um deck externo para os drinks."],
+    ["Palco com painéis", "O palco tem telão oval, painéis com o P do logo, plantas e estrutura de madeira."],
+    ["Réveillon como auge", "A semana entre o Natal e o Ano Novo é o período mais forte da casa, com uma festa por noite."]
+  ],
+  "galeria": [
+    ["pv-palco-baloes", "Palco com telão oval, balões brancos e luz rosa e azul sobre a pista cheia", "largo"],
+    ["pv-fachada-letreiro", "Fachada com o letreiro Privilège e performers com plumas azuis", "alto"],
+    ["pv-pista-laser-azul", "Pista com feixes de luz azul, laser e a estrutura do teto", ""],
+    ["pv-palco-plumas", "Palco com telão oval, performers de plumas e plantas, com o público de costas", "largo"],
+    ["pv-palco-painel-p", "Palco com painéis e o logo P, com o público de costas sob luz azul", ""],
+    ["pv-pista-vermelha", "Pista de costas sob luz vermelha e azul, com uma performer de plumas sobre o palco", ""],
+    ["pv-holofote-azul", "Palco com holofote azul e painéis com o P ao fundo, com mãos para o alto", "largo"],
+    ["pv-palco-letreiro-p", "Palco com o letreiro P iluminado, folhagens e a cabine ao fundo", ""]
+  ],
+  "fotosCredito": "Fotos: divulgação Privilège, via Flickr oficial do clube (flickr.com/photos/clubprivilege). Fotos do álbum dos 21 anos e de Ricardo Harok.",
+  "fontes": [
+    ["Techno Airlines: Privilège Búzios", "https://www.technoairlines.com/club/privilege-buzios-armacao-dos-buzios"],
+    ["Time Out: Privilège Búzios", "https://gb.guiadasemana.com.br/rio-de-janeiro/en/nightclubs/venues/652/privelege-buzios"],
+    ["Tribuna de Minas: Privilège e os 20 anos da marca (2019)", "https://tribunademinas.com.br/acervo/top-of-mind/22-09-2019/privilege-confirma-missao-de-levar-alegria-e-diversao.html?amp=1"],
+    ["Flickr do Privilège: 21 anos do Privilège Búzios (mar/2025)", "https://www.flickr.com/photos/clubprivilege/albums/72177720324833132"],
+    ["Be Timelapse: Réveillon Privilège Búzios", "https://betimelapse.com.br/eventos/reveillon-privilege-buzios"],
+    ["Instagram do Privilège", "https://www.instagram.com/privilegebrasil/"]
+  ]
+}
