@@ -1902,5 +1902,26 @@
     "source": "Divulgação",
     "width": 720,
     "height": 720
+  },
+  "emi-galvan": {
+    "path": "assets/djs/emi-galvan.webp",
+    "thumb": "assets/djs/thumbs/emi-galvan.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "enne": {
+    "path": "assets/djs/enne.webp",
+    "thumb": "assets/djs/thumbs/enne.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "fel-c": {
+    "path": "assets/djs/fel-c.webp",
+    "thumb": "assets/djs/thumbs/fel-c.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }
