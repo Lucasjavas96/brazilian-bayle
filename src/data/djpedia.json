@@ -2316,7 +2316,7 @@
     "nome": "Gabe",
     "nome_civil": "Gabriel Serrasqueiro",
     "ativo_desde": "2000",
-    "resumo": "Gabe é o nome artístico do produtor e DJ brasileiro Gabriel Serrasqueiro, que ganhou projeção internacional no psytrance com o live act Wrecked Machines a partir de 2000. Hoje assina como Gabe um trabalho de house e techno, com lançamentos pelo Catch & Release, de Fisher, e integrou o line-up do Rock in Rio 2026.",
+    "resumo": "Gabe é o nome artístico do produtor e DJ brasileiro Gabriel Serrasqueiro, que ganhou projeção internacional no psytrance com o live act Wrecked Machines a partir de 2000. Hoje assina como Gabe um trabalho de house e techno, com lançamentos pelo Catch & Release, de Fisher, e esteve no line-up do Rock in Rio 2026.",
     "estilos": [
       "House",
       "Techno",
@@ -2336,25 +2336,27 @@
       "Convidado pela Etnicanet, de Ibiza, a montar um live act, criou o Wrecked Machines, projeto de psytrance apontado pela Wikipédia como o primeiro brasileiro do gênero a se firmar no cenário internacional. Em 2003 lançou o vinil Worried World e o álbum de estreia, Blink, pela Etnicanet e pela japonesa Solstice Music, e no fim daquele ano assinou com a Spun Records, também de Ibiza.",
       "Vieram depois o segundo álbum, Second Thought (2005), e a compilação dupla Wreck Chords (2006). Com faixas como \"Trancespoting\" e \"Rounders\", o Wrecked Machines se apresentou no Japão, na Alemanha, na África do Sul, em Israel, em Portugal e no México, em festivais como Boom e Rainbow Serpent, além de eventos brasileiros como o Skol Beats. Ao lado de GMS, Gabe formou ainda o projeto Growling Machines.",
       "Mais tarde passou a usar o apelido Gabe num trabalho solo de house e techno. Faixas como \"Expressions\" e um remix de \"Caught in Between\" marcam essa fase, que o levou ao Catch & Release, selo do australiano Fisher. Em 2025 lançou \"Tell Us\", com Roddy Lima, e em 31 de julho de 2026 saiu pelo mesmo selo \"Let It Drop\", parceria de 129 BPM com o curitibano FatSync, testada por Fisher numa apresentação no Moscone Center, em São Francisco.",
-      "Em setembro de 2026 Gabe integrou a programação de música eletrônica do Rock in Rio, na noite de 12 de setembro, a mesma de Alok pres. Rave the World e Bhaskar. Com mais de duas décadas de estrada, sua trajetória liga duas cenas bem diferentes: o psytrance dos festivais ao ar livre dos anos 2000 e o house e o techno de clube que hoje dominam as pistas."
+      "Em setembro de 2026 Gabe integrou a programação de música eletrônica do Rock in Rio, no sábado, 12 de setembro, no palco New Dance Order. No catálogo recente também estão \"Snogo\", com Marco Strous, de 2023, o EP Sabor, de março de 2026, e \"Escape\", com FatSync, de novembro de 2026. Com mais de duas décadas de estrada, liga o psytrance dos anos 2000 ao house e ao techno de clube. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "faixas_marcantes": [
-      "Let It Drop (com FatSync)",
-      "Tell Us (com Roddy Lima)",
+      "Let It Drop (com FatSync, 2026)",
+      "Escape (com FatSync, 2026)",
+      "Tell Us (com Roddy Lima, 2025)",
+      "Snogo (com Marco Strous, 2023)",
+      "Caught in Between (Remix, com Vintage Culture e Bondi, 2020)",
       "Expressions",
-      "Blink (álbum, como Wrecked Machines)",
-      "Second Thought (álbum, como Wrecked Machines)",
-      "Trancespoting (como Wrecked Machines)",
-      "Rounders (como Wrecked Machines)"
+      "Blink (álbum, como Wrecked Machines, 2003)",
+      "Trancespoting (como Wrecked Machines)"
     ],
     "marcos": [
       "2000: entra na cena eletrônica e cria o live act Wrecked Machines",
       "2003: álbum de estreia Blink, como Wrecked Machines, e contrato com a Spun Records",
       "2005: álbum Second Thought",
       "2006: compilação dupla Wreck Chords",
-      "2025: lança Tell Us, com Roddy Lima",
-      "2026: lança Let It Drop, com FatSync, pelo Catch & Release (31 de julho)",
-      "2026: line-up do Rock in Rio (12 de setembro)"
+      "2023: lança \"Snogo\", com Marco Strous",
+      "2025: lança \"Tell Us\", com Roddy Lima, pelo Catch & Release",
+      "2026: lança \"Let It Drop\", com FatSync, pelo Catch & Release (31 de julho)",
+      "2026: Rock in Rio, palco New Dance Order (12 de setembro)"
     ],
     "fontes": [
       {
@@ -2368,8 +2370,21 @@
       {
         "titulo": "Rock in Rio 2026, Wikipédia (pt)",
         "url": "https://pt.wikipedia.org/wiki/Rock_in_Rio_2026"
+      },
+      {
+        "titulo": "Deezer: Gabe (discografia)",
+        "url": "https://www.deezer.com/artist/460562"
+      },
+      {
+        "titulo": "Beatport: Marco Strous, notícia no Beatportal sobre \"Snogo\" com Gabe",
+        "url": "https://www.beatportal.com/articles/1205717-marco-strous-makes-no-apology-in-his-return-to-black-book-records-delivering-a-groove-heavy-club-weapon-with-monkey-swag"
+      },
+      {
+        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
+        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
       }
-    ]
+    ],
+    "origem": "Brasil"
   },
   {
     "slug": "jetlag-music",
@@ -30322,52 +30337,71 @@
     "pais_nome": "Brasil",
     "estilos": [
       "Tech house",
-      "House",
-      "Indie dance"
+      "Minimal / Deep Tech",
+      "House"
     ],
-    "ativo_desde": "década de 2020",
+    "ativo_desde": "2018",
     "gravadoras": [
       "TH3RD BRAIN",
       "STMPD RCRDS",
       "Catch & Release",
       "Toolroom",
+      "HUB Records",
       "AFFAIRS",
-      "Player One Records",
-      "Broke"
+      "Player One Records"
     ],
-    "resumo": "DJ e produtor curitibano de tech house. \"How Does It Feel\", com Dubdogz e Fezzo, chegou ao 1º lugar da parada de Tech House do Beatport, e ele tem faixas por STMPD RCRDS, Catch & Release e Toolroom.",
+    "resumo": "ZAARK é um DJ e produtor curitibano de minimal, deep tech e tech house. \"How Does It Feel\", com Dubdogz e Fezzo, chegou ao 1º lugar da parada de Tech House do Beatport em 2026, e ele tem faixas por STMPD RCRDS, Catch & Release, Toolroom e HUB Records.",
     "historia": [
-      "ZAARK é um DJ e produtor de Curitiba. Segundo a biografia do Beatport, o som combina linhas de baixo marcadas e grooves de pista, partindo do tech house com influências de house e indie dance.",
-      "O catálogo passa por selos como STMPD RCRDS, de Martin Garrix, Catch & Release, de Fisher, Toolroom e TH3RD BRAIN. A mesma biografia cita apoio de Fisher, Vintage Culture, PAWSA, Marco Carola, Cloonee, Alok e Matroda, com faixas tocadas em palcos como Tomorrowland, EDC e Hï Ibiza.",
-      "O maior marco foi \"How Does It Feel\", com Dubdogz e Fezzo, lançada em 2026 pelo TH3RD BRAIN, que chegou ao 1º lugar da parada de Tech House do Beatport e ao 3º da parada geral. Outros destaques são \"Move It\", pelo Catch & Release, \"Take Our Flight\", com INNDRIVE, pelo STMPD RCRDS, \"Feel Good\", com Malaa, pelo Toolroom, e \"Hypnotize\", com Vintage Culture. Em 2026 também lançou \"Sky\", com Fezzo e InntRaw, \"Stolen Dance\", com Dubdogz, e \"Celebration\", com ILLUSIONIZE.",
-      "A biografia registra mais de 1 milhão de ouvintes mensais no Spotify. Ele está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026, e do Natal Mágico do Park Art, em Pinhais (PR), em 24 de dezembro de 2026."
+      "ZAARK é o projeto de Renan Pacheco, DJ e produtor de Curitiba, que tinha 28 anos em 2025, segundo a GRVE. O som combina linhas de baixo marcadas e grooves de pista, partindo do minimal, do deep tech e do tech house. O catálogo digital começa em 2018, com \"Variations\" e \"Get It\", pelo Deep Bear, e passa por uma série de selos pequenos até chegar aos grandes.",
+      "O primeiro grande impulso veio em 2025. \"Your Mind\", lançada em abril pelo HUB Records, viralizou no TikTok e rendeu ao artista o primeiro milhão de reproduções no Spotify. Em junho saiu \"Mines\", com Loudtech, e em setembro \"Skal\", com Ricck, ambas pelo mesmo selo. Em 13 de setembro de 2025 fez a primeira apresentação internacional, no Eutony, em Santa Cruz de la Sierra, na Bolívia.",
+      "Em 3 de outubro de 2025 lançou \"Take Our Flight\", com a dupla INNDRIVE, pelo STMPD RCRDS, selo de Martin Garrix, a estreia dos dois na casa, testada por FISHER, CID e Bradeazy. Ele estreou no Surreal Park no House Mag Festival, em setembro de 2025, e já tocou em casas como Park.Art, Field Club, Club Vibe e Danghai Club. Em 2025 também esteve no Só Track Boa, em b2b com BRN, e o set79 lista apresentações no Matahari Music Stage, em Indaial, e um set para a Boiler Room.",
+      "Em 2026 vieram \"Move It\", pelo Catch & Release, de FISHER, em janeiro, e \"Feel Good\", com Malaa, pelo Toolroom, no fim do mês. Em 27 de março saiu \"How Does It Feel\", com Dubdogz e Fezzo, pelo TH3RD BRAIN, que, segundo a Billboard Brasil, chegou ao 1º lugar da parada de Tech House do Beatport e ao top 12 geral.",
+      "Depois vieram \"Stolen Dance\", com Dubdogz, em junho, \"Celebration\", com ILLUSIONIZE, em julho, \"Right Here\", em agosto, e \"Hypnotize\", com Vintage Culture, em outubro. A GRVE cita apoio de FISHER, PAWSA, Cloonee, Marco Carola e Vintage Culture às faixas dele. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "faixas_marcantes": [
       "How Does It Feel, com Dubdogz e Fezzo (2026)",
+      "Your Mind (2025)",
+      "Take Our Flight, com INNDRIVE (2025)",
       "Move It (2026)",
       "Feel Good, com Malaa (2026)",
-      "Take Our Flight, com INNDRIVE",
+      "Stolen Dance, com Dubdogz (2026)",
       "Hypnotize, com Vintage Culture (2026)"
     ],
     "marcos": [
-      "2026: \"How Does It Feel\" chega ao 1º lugar da parada de Tech House do Beatport",
+      "2018: primeiros lançamentos digitais",
+      "2025: \"Your Mind\" viraliza e marca o primeiro milhão no Spotify",
+      "2025: primeira apresentação internacional, em Santa Cruz de la Sierra, na Bolívia (13 de setembro)",
+      "2025: estreia no Surreal Park, no House Mag Festival, e \"Take Our Flight\", pelo STMPD RCRDS",
       "2026: lança pelo Catch & Release e pelo Toolroom",
-      "2026: Connection Festival no Surreal Park e Natal Mágico no Park Art"
+      "2026: \"How Does It Feel\" chega ao 1º lugar da parada de Tech House do Beatport"
     ],
     "fontes": [
       {
-        "titulo": "Beatport: Zaark",
-        "url": "https://www.beatport.com/artist/zaark/664000"
+        "titulo": "GRVE: Zaark, primeira gig internacional e retorno à HUB Records",
+        "url": "https://grve.com.br/2025/09/zaark-retorno-a-hub-records/"
+      },
+      {
+        "titulo": "Comfort Club: Zaark estreia na STMPD RCRDS com INNDRIVE",
+        "url": "https://comfortclub.com.br/ampliando-presenca-internacional-zaark-estreia-na-gravadora-de-martin-garrix-em-collab-com-inndrive/"
+      },
+      {
+        "titulo": "Billboard Brasil: Dubdogz e RUBACK emplacam dois hits no Beatport",
+        "url": "https://billboard.com.br/dubgoz-e-ruback-beatport-2026/"
+      },
+      {
+        "titulo": "set79: Zaark",
+        "url": "https://www.set79.com/dj/Zaark"
+      },
+      {
+        "titulo": "Deezer: Zaark (discografia)",
+        "url": "https://www.deezer.com/artist/14100673"
       },
       {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
-      },
-      {
-        "titulo": "Ingresso Nacional: Natal Mágico no Park Art",
-        "url": "https://www.ingressonacional.com.br/evento/35114/natal-magico"
       }
-    ]
+    ],
+    "nome_civil": "Renan Pacheco"
   },
   {
     "slug": "jho-roscioli",
@@ -30895,34 +30929,63 @@
     "ativo_desde": "2005",
     "gravadoras": [
       "CUFF",
+      "Sleazy G",
+      "Desolat",
+      "Defected",
       "Skint Records",
       "Columbia/B1 Recordings"
     ],
-    "resumo": "DJ e produtor francês de Marselha que criou com DANCE o g-house no começo dos anos 2010. Comanda o selo CUFF e vive entre Portugal e o Brasil desde os anos 2020.",
+    "resumo": "Amine Edge é um DJ e produtor de Marselha, na França, conhecido por ter criado com DANCE o g-house, mistura de house com clima de hip hop, e por comandar o selo CUFF. Hoje divide a vida entre Portugal e o Brasil e segue em carreira solo de tech house.",
     "historia": [
-      "Amine Edge é um DJ e produtor de Marselha, na França. Segundo a biografia publicada no Beatport, começou a colecionar discos e a mixar ainda adolescente e teve a primeira residência aos 18 anos, num bar onde tocava só house e garage. Insatisfeito com a cena local, afastou-se das cabines e passou a se dedicar à produção em 2005, influenciado pelo progressive house de Hernán Cattaneo, Sasha e John Digweed.",
-      "Em 2011 formou com o amigo Laurent, o DANCE, a dupla Amine Edge & DANCE. Os dois usaram o SoundCloud para lançar as faixas e chamaram atenção com \"Going To Heaven With The Goodie-Goodies\", que chegou a Solomun. O rótulo g-house, criado de brincadeira para a mistura de house com clima de gangsta rap, virou a marca da dupla.",
-      "Amine Edge & DANCE tocaram em clubes e festivais como Pacha Ibiza e Coachella, foram capa da Mixmag e receberam um DJ Award, segundo a biografia. Entre os sucessos da dupla estão \"Booze & Pills\", com Prok & Fitch, e \"Lost To My Senses\".",
-      "A partir de 2020, Amine passou a viver entre Portugal e o Brasil, enquanto DANCE voltou ao hip hop. Seguiu em carreira solo à frente do selo CUFF, por onde lançou em 2025 e 2026 faixas como \"Come On\", \"Set The Tone\", \"Fala Muito, Pouco Faz\", com Pavesi e Riffel, e \"Slow Down\", com JHOWx. Em 2026 lançou ainda \"Lost\", com Daecolm, pelo Columbia/B1 Recordings.",
-      "No Brasil, está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "Amine Edge é um DJ e produtor de Marselha, na França, cidade onde nasceram e cresceram ele e o parceiro DANCE, segundo a Dancing Astronaut. Pela biografia do Beatport, começou a colecionar discos e a mixar ainda adolescente, teve a primeira residência aos 18 anos num bar de house e garage e passou a se dedicar à produção em 2005, influenciado pelo progressive house de Hernán Cattaneo, Sasha e John Digweed.",
+      "Em 2011 formou com o amigo DANCE a dupla Amine Edge & DANCE. Em entrevistas, os dois contam que o g-house nasceu como uma brincadeira, rótulo para fugir de serem enquadrados em deep house ou indie dance. A Insomniac lembra que \"Rack City Bitch\", de 2012, transformou um sample de Tyga em faixa de pista, e que o EP Our G-House Sauce, com samples de Frank Ocean e Zebra Katz, deu origem ao subselo Sleazy G.",
+      "Em 2014 a dupla lançou o selo CUFF, que um ano depois já reunia mais de 30 produtores e virou uma das casas do g-house. Entre as faixas mais lembradas estão as edições de \"Lost\", de Frank Ocean, e \"Going To Heaven With The Goodie-Goodies\", que cita The Notorious B.I.G. Em 2016 saiu o álbum gratuito Past Before Future, e a dupla passou por Coachella, Green Valley e por selos como Desolat e Defected, conforme as entrevistas.",
+      "Segundo a biografia do Beatport, Amine Edge & DANCE foram capa da Mixmag, receberam um DJ Award e tocaram em lugares como o Pacha Ibiza. A mesma fonte conta que, a partir de 2020, Amine passou a viver entre Portugal e o Brasil, enquanto DANCE voltou ao hip hop. A Dancing Astronaut já registrava, em 2016, os dois morando em cidades diferentes: Amine em Londres e DANCE em Marselha.",
+      "Em carreira solo, Amine segue à frente do CUFF e aproximou o som do público brasileiro. Lançou \"Mete Tudo\" e \"Me Olha\" em 2024, o EP Zo Mana em 2025, \"Fala Muito, Pouco Faz\", com Pavesi e Riffel, em novembro de 2025, e \"Slow Down\", com JHOWx, em 2026. Também em 2026 saiu \"Lost\", com Daecolm, pelo Columbia/B1 Recordings. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "faixas_marcantes": [
-      "Going To Heaven With The Goodie-Goodies, com DANCE",
-      "Booze & Pills, com Prok & Fitch e DANCE",
-      "Lost To My Senses, com DANCE (2024)",
-      "Fala Muito, Pouco Faz, com Pavesi e Riffel (2025)",
-      "Lost, com Daecolm (2026)"
+      "Going To Heaven With The Goodie-Goodies (com DANCE)",
+      "Rack City Bitch (com DANCE, 2012)",
+      "Lost (edição, com DANCE)",
+      "Lost To My Senses (com DANCE, 2024)",
+      "Fala Muito, Pouco Faz (com Pavesi e Riffel, 2025)",
+      "Slow Down (com JHOWx, 2026)",
+      "Lost (com Daecolm, 2026)"
     ],
     "marcos": [
       "2005: passa a se dedicar à produção",
-      "2011: forma a dupla Amine Edge & DANCE e lança o g-house",
-      "Década de 2020: passa a viver entre Portugal e o Brasil",
-      "2026: Connection Festival no Surreal Park"
+      "2011: forma a dupla Amine Edge & DANCE",
+      "2012: \"Rack City Bitch\" ajuda a consolidar o g-house",
+      "2014: lança o selo CUFF com DANCE",
+      "2016: álbum gratuito Past Before Future e show no Coachella",
+      "2020: passa a viver entre Portugal e o Brasil, segundo o Beatport",
+      "2025: EP Zo Mana e a faixa \"Fala Muito, Pouco Faz\"",
+      "2026: \"Lost\", com Daecolm, pelo Columbia/B1 Recordings"
     ],
     "fontes": [
       {
-        "titulo": "Beatport: Amine Edge",
+        "titulo": "Beatport: Amine Edge (biografia)",
         "url": "https://www.beatport.com/artist/amine-edge/43524"
+      },
+      {
+        "titulo": "Dancing Astronaut: Techno Tuesday, Amine Edge & DANCE (2016)",
+        "url": "https://dancingastronaut.com/2016/08/techno-tuesday-amine-edge-dance/"
+      },
+      {
+        "titulo": "Insomniac: How to Talk to Your Kids About G-house (2015)",
+        "url": "https://www.insomniac.com/magazine/how-to-talk-to-your-kids-about-g-house/"
+      },
+      {
+        "titulo": "Daily Beat: Amine Edge & DANCE, Past Before Future (2016)",
+        "url": "https://daily-beat.com/amine-edge-dance-past-before-future/"
+      },
+      {
+        "titulo": "Decoded Magazine: Q&A, Amine Edge & DANCE",
+        "url": "https://www.decodedmagazine.com/qa-meet-amine-edge-dance/"
+      },
+      {
+        "titulo": "Deezer: Amine Edge (discografia)",
+        "url": "https://www.deezer.com/artist/1211739"
       },
       {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
@@ -30937,7 +31000,8 @@
     "pais_nome": "Reino Unido",
     "estilos": [
       "Minimal / Deep Tech",
-      "Tech house"
+      "Tech house",
+      "Techno"
     ],
     "ativo_desde": "década de 2000",
     "gravadoras": [
@@ -30948,32 +31012,49 @@
       "Evolution Recordings",
       "Dribble Records"
     ],
-    "resumo": "DJ e produtor de Liverpool, nome do minimal de graves fortes no começo dos anos 2010, com faixas no 1º lugar da parada de minimal do Beatport. Parceiro frequente do português Louie Cut.",
+    "resumo": "Avrosse é um DJ e produtor de Liverpool, na Inglaterra, ligado ao minimal e ao deep tech de graves fortes. Teve faixas no 1º lugar da parada de minimal do Beatport em 2011, tem o selo Droplet Music e é parceiro frequente do português Louie Cut.",
     "historia": [
-      "Avrosse é um DJ e produtor de Liverpool, na Inglaterra. Segundo a biografia do Beatport, escrita em 2011, ele tinha então três anos de produção e o dobro disso como DJ, com influências de Ahmet Sendil, Dandi & Ugo, Cardo e Uto Karem.",
-      "Naquele ano colocou mais de 15 faixas nas paradas de minimal e geral do Beatport, incluindo dois primeiros lugares, \"That Beat\" e \"The Pink Panther\". Lançou por selos como Bosphorus Underground, Hamburg Aufnahmen e Evolution Recordings e criou o próprio selo, Droplet Music, cujo primeiro lançamento chegou ao topo da parada de minimal.",
-      "A parceria mais constante é com o português Louie Cut, que o chama de irmão. Juntos fizeram \"The Thief\", que entrou no top 10 de minimal em 2014, e lançaram pelo Strict Recordings, selo de Louie Cut, faixas como \"Good Old Days\" e a coletânea Minimal Boys Collection, com versões de \"The Pink Panther\" e \"Anger Management\". Em 2025 lançou \"The Boss\" pelo Dribble Records.",
-      "No Brasil, está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026, que também tem Louie Cut."
+      "Avrosse é um DJ e produtor de Liverpool, na Inglaterra. Segundo a biografia do Beatport, escrita em 2011, ele tinha então três anos de produção e o dobro disso como DJ, com influências de Ahmet Sendil, Dandi & Ugo, Cardo e Uto Karem. O som parte do minimal e do techno, com linhas de baixo marcadas, e o primeiro EP aparece nas lojas digitais em novembro de 2010.",
+      "O ano de 2011 foi o da virada. Naquele ano colocou mais de 15 faixas nas paradas de minimal e geral do Beatport, incluindo dois primeiros lugares, \"That Beat\" e \"The Pink Panther\". Um guia de festivais britânico acrescenta \"Minimal Impossible\" no 3º lugar, \"Rise\" no 4º e \"Go\" no 5º. Passou por selos como Bosphorus Underground, Hamburg Aufnahmen e Evolution Recordings.",
+      "Também em 2011 criou o próprio selo, o Droplet Music, cujo primeiro lançamento chegou ao topo da parada de minimal. Nos anos seguintes vieram faixas como \"The Joke's On You\" e \"Disco Shit\", de 2012, e \"The Thief\", de fevereiro de 2014. Em setembro do mesmo 2014 saiu o pacote Disco Shit The Brazil Remixes, sinal da ligação do catálogo com o público brasileiro.",
+      "A parceria mais constante é com o português Louie Cut, que o chama de irmão. Juntos fizeram \"The Thief\", que entrou no top 10 de minimal em 2014, e lançaram pelo Strict Recordings, selo de Louie Cut, faixas como \"Good Old Days\" e a coletânea Minimal Boys Collection, com versões de \"The Pink Panther\" e \"Anger Management\". Avrosse também assinou o remix de \"Gang Boy\", de Louie Cut, em 2015.",
+      "O catálogo seguiu com os álbuns Bomb, de 2017, e Dualism, de 2019, a reedição da Minimal Boys Collection em 2021 e a faixa \"0411\", de 2022. Em 2025 lançou \"The Boss\" pelo Dribble Records. Avrosse figurou no cartaz do festival britânico Noisily, em julho de 2018, segundo o guia de festivais. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "faixas_marcantes": [
       "That Beat (2011)",
       "The Pink Panther (2011)",
+      "Minimal Impossible (2011)",
       "Disco Shit (2012)",
-      "The Thief, com Louie Cut (2014)"
+      "The Thief, com Louie Cut (2014)",
+      "Good Old Days, com Louie Cut (2017)",
+      "The Boss (2025)"
     ],
     "marcos": [
-      "2011: duas faixas no 1º lugar da parada de minimal do Beatport",
+      "2010: primeiro EP, Avrosse EP",
+      "2011: dois primeiros lugares na parada de minimal do Beatport e criação do selo Droplet Music",
       "2014: \"The Thief\", com Louie Cut, entra no top 10 de minimal",
-      "2026: Connection Festival no Surreal Park"
+      "2017: álbum Bomb",
+      "2018: Noisily Festival, no Reino Unido",
+      "2019: álbum Dualism",
+      "2021: Minimal Boys Collection, com Louie Cut",
+      "2025: lança \"The Boss\" pelo Dribble Records"
     ],
     "fontes": [
       {
-        "titulo": "Beatport: Avrosse",
+        "titulo": "Beatport: Avrosse (biografia)",
         "url": "https://www.beatport.com/artist/avrosse/81764"
       },
       {
-        "titulo": "Resident Advisor: Louie Cut, biografia",
-        "url": "https://ra.co/dj/louiecut/biography"
+        "titulo": "UK Festival Guides: Avrosse",
+        "url": "https://www.ukfestivalguides.com/artists/avrosse"
+      },
+      {
+        "titulo": "Bonzai Progressive: Louie Cut",
+        "url": "https://www.bonzaiprogressive.com/artist/louie-cut/"
+      },
+      {
+        "titulo": "Deezer: Avrosse (discografia)",
+        "url": "https://www.deezer.com/artist/130096"
       },
       {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
@@ -30988,8 +31069,9 @@
     "origem": "Goiânia, Goiás",
     "pais_nome": "Brasil",
     "estilos": [
-      "Bass house",
       "Tech house",
+      "Bass house",
+      "Deep house",
       "Desande"
     ],
     "gravadoras": [
@@ -30998,9 +31080,13 @@
       "Warbeats Records",
       "BDV Records"
     ],
-    "resumo": "DJ e produtor goiano de bass house, autor de \"The Underground\", maior sucesso do selo Blackartel segundo o Play BPM.",
+    "resumo": "Flux Zone é o projeto do DJ e produtor goiano Paulo Maia, que mistura tech house, deep house e bass house. Ganhou projeção com \"The Underground\", de 2019, o maior sucesso do selo Blackartel, e segue lançando pela casa.",
     "historia": [
-      "Flux Zone é o projeto de Paulo Maia, DJ e produtor de Goiânia, segundo o perfil oficial no SoundCloud. O som é bass house com graves pesados, próximo do desande da cena goiana. Pelo Blackartel lançou \"The Underground\", citada pelo Play BPM em 2022 como o maior sucesso do selo, e \"Atmos\". O catálogo no Beatport inclui ainda \"Machine Hearts\" e \"Not Sorry\", com Hoost, \"Make It Right\", \"Spark My Flame\", com Hacelen Royer, \"Always\", com Breaking Beattz, e remixes para FlexB e Pricila Diaz. Está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "Flux Zone é o projeto de Paulo Maia, DJ e produtor de Goiás. Pelo perfil oficial no SoundCloud, a base é Goiânia. A revista House Mag descreveu em 2020 uma música que passeia por tech house, deep house e jackin' house, aberta a outros estilos, e registrou entre as inspirações Kellerkind, Karmon e Purple Disco Machine. A pegada de graves pesados também o aproxima do bass house.",
+      "O primeiro lançamento no catálogo digital é \"Up & Down\", de abril de 2019. Um mês depois, em maio, saiu \"The Underground\" pelo Blackartel, e foi ela que chamou atenção para o nome. O Play BPM a citou em 2022 como o maior sucesso do selo, fundado em 2019 por Visage, Victor Lou e Alfrexx, que reúne também nomes como Breaking Beattz e Mochakk.",
+      "Depois vieram \"What's Your Name\", lançada em 31 de janeiro de 2020 e comentada pela House Mag, e \"Machine Hearts\", de maio de 2020, com o Hoost, que voltaria a ser parceiro em \"Feelings\", \"Crossmind\" e \"Not Sorry\", esta de fevereiro de 2026. Em 2022 saíram o EP Freedom e a faixa \"Special\", com Victor Lou, e \"The Underground\" ganhou nova edição em agosto.",
+      "Em 2019 e 2020 o catálogo ainda reuniu \"Soo Fresh\", \"Hood\", \"Better\" e \"Sunlight\", e em 2021 vieram \"Let It Go\", \"Crossmind\", com Hoost e Alfrexx, e \"Bounce\". São mais de 25 lançamentos digitais entre 2019 e 2026 no Deezer, quase todos como single.",
+      "O catálogo mais recente inclui \"Lie Machine\", de 2023, \"Make It Right\" e \"Spark My Flame\", com Hacelen Royer, ambas de 2024, \"What You Want\", com Gustavo Koch e A.IFF, e \"Atmos\", de outubro de 2024. Flux Zone também assinou remixes para nomes como FlexB e Pricila Diaz, segundo o catálogo do Beatport. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "fontes": [
       {
@@ -31008,23 +31094,49 @@
         "url": "https://soundcloud.com/fluxzonemusic"
       },
       {
+        "titulo": "House Mag: Flux Zone surpreende em lançamento pela Blackartel Records",
+        "url": "https://www.housemag.com.br/508-flux-zone-surpreende-em-lancamento-pela-blackartel-records/"
+      },
+      {
+        "titulo": "Play BPM: Visage conquista pistas do Brasil (cita Flux Zone e Blackartel)",
+        "url": "https://playbpm.com.br/colunas/play-bpm-indica/visage-conquista-pistas-do-brasil"
+      },
+      {
         "titulo": "Beatport: Flux Zone",
         "url": "https://www.beatport.com/artist/flux-zone/627560"
       },
       {
-        "titulo": "Play BPM: Visage conquista pistas do Brasil (cita Flux Zone)",
-        "url": "https://playbpm.com.br/colunas/play-bpm-indica/visage-conquista-pistas-do-brasil"
+        "titulo": "Deezer: Flux Zone (discografia)",
+        "url": "https://www.deezer.com/artist/12895013"
       },
       {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
       }
+    ],
+    "ativo_desde": "2019",
+    "faixas_marcantes": [
+      "The Underground (2019)",
+      "What's Your Name (2020)",
+      "Machine Hearts, com Hoost (2020)",
+      "Feelings, com Hoost (2021)",
+      "Special, com Victor Lou (2022)",
+      "Spark My Flame, com Hacelen Royer (2024)",
+      "Atmos (2024)",
+      "Not Sorry, com Hoost (2026)"
+    ],
+    "marcos": [
+      "2019: lança \"The Underground\" pelo Blackartel",
+      "2020: \"What's Your Name\" e \"Machine Hearts\"",
+      "2022: EP Freedom e \"Special\", com Victor Lou",
+      "2024: \"Make It Right\", \"Spark My Flame\" e \"Atmos\"",
+      "2026: \"Not Sorry\", com Hoost"
     ]
   },
   {
     "slug": "juicce",
     "nome": "Juicce",
-    "origem": "Rio de Janeiro",
+    "origem": "Rio de Janeiro, Rio de Janeiro",
     "pais_nome": "Brasil",
     "estilos": [
       "Tech house",
@@ -31033,33 +31145,62 @@
     ],
     "gravadoras": [
       "TH3RD BRAIN",
-      "SPINNIN' RECORDS",
-      "Smash The House",
-      "Shake Music"
+      "Spinnin' Records",
+      "Smash The House"
     ],
-    "resumo": "DJ e produtor carioca da nova geração do tech house e bass house, autor de \"Tek Tek Tek\", com Ishimaru, pelo Spinnin' Records.",
+    "resumo": "Juicce é um DJ e produtor carioca da nova geração do tech house e do bass house. É autor de \"Tek Tek Tek\", com Ishimaru, lançada pelo Spinnin' Records em 2024, e de \"Hello\", com Liu, pelo Smash The House.",
     "historia": [
-      "Juicce é um DJ e produtor brasileiro, do Rio de Janeiro segundo o perfil no SoundCloud. A biografia do Beatport o apresenta como um dos nomes em ascensão da eletrônica nacional, com apresentações em clubes e festivais do país e no exterior. Os destaques do catálogo são \"Tek Tek Tek\", com Ishimaru, pelo Spinnin' Records, \"Hello\", com Liu, pelo Smash The House, e \"Connected\", pelo Shake Music, faixas que somam milhões de execuções. Em 2026 passou a lançar pelo TH3RD BRAIN, com \"Time (Party Alarm)\", \"Express\", com Faiolli, \"Blue Moon\" e \"Circus\", com Trampsta. Está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "Juicce é o nome artístico de Breno Felipe, DJ e produtor carioca, segundo reportagem de um jornal de Guarapuava. O som parte do tech house, com toques de minimal, bass house e até psytrance, e ele vem sendo apontado como um dos nomes em ascensão da eletrônica brasileira. O catálogo digital começa em 2019, com singles como \"Marshall\" e \"Hey Siri\".",
+      "\"Hey Siri\" viralizou e chamou a atenção de Alok, segundo o site Dusted Nation. O remix de \"The Way I Are\", feito com BARC, passou de 1,3 milhão de reproduções no Spotify. Na sequência vieram \"Chumbo Quente\", de 2020, \"Deep Inside\" e \"Fade\", de 2022, \"Booty\", com Deluxo, de 2023, e \"Oeste\", em dezembro de 2023, descrita como hino de verão.",
+      "\"Hello\", com Liu, saiu em fevereiro de 2024 pelo Smash The House e foi apresentada pelo selo como a primeira parceria entre dois nomes promissores da música eletrônica do país, com um vocal que brinca com o toque clássico da Motorola. Em agosto de 2024 chegou \"Tek Tek Tek\", com Ishimaru, pelo Spinnin' Records, que a reportagem diz ter passado de 3,5 milhões de reproduções no Spotify.",
+      "Em janeiro de 2025 lançou \"Connected\", faixa muito tocada nos sets registrados pelo set79, e fez um remix oficial de \"Bhajare\", de Pandora, comentado pelo Play BPM. Já tocou na Inglaterra, na Irlanda, em Moçambique e na Bolívia, além de festivais e clubes brasileiros como Surreal Park, Playground, Garden, El Fortin, Park.Art, Matahari, Laroc, Club Vibe e Green Valley.",
+      "Em 2026 passou a lançar pelo TH3RD BRAIN: \"Time (Party Alarm)\", em abril, \"Express\", com Faiolli, em julho, \"Blue Moon\", em setembro, e \"Circus\", com Trampsta, em outubro. O set79 registra ainda um b2b com REDÜKT no Surreal Park, no House Mag Festival, em 21 de setembro de 2024. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "faixas_marcantes": [
-      "Hello, com Liu (2024)",
       "Tek Tek Tek, com Ishimaru (2024)",
+      "Hello, com Liu (2024)",
       "Connected (2025)",
-      "Express, com Faiolli (2026)"
+      "Oeste (2023)",
+      "Booty, com Deluxo (2023)",
+      "Express, com Faiolli (2026)",
+      "Circus, com Trampsta (2026)"
     ],
     "fontes": [
       {
-        "titulo": "Beatport: Juicce",
-        "url": "https://www.beatport.com/artist/juicce/805944"
+        "titulo": "Extra Guarapuava: Juicce chega a Guarapuava",
+        "url": "https://www.extraguarapuava.com.br/cultura/juicce-talento-em-ascensao-na-musica-eletronica-nacional-chega-a-guarapuava-nesta-sexta/"
       },
       {
-        "titulo": "SoundCloud: Juicce",
-        "url": "https://soundcloud.com/juiccemusic"
+        "titulo": "Dusted Nation: Liu & Juicce, Hello",
+        "url": "https://dustednation.com/liu-juicce-debut-collaboration-hello-calls-to-ravers-across-the-globe/"
+      },
+      {
+        "titulo": "set79: Juicce",
+        "url": "https://set79.com/dj/Juicce"
+      },
+      {
+        "titulo": "Play BPM: Juicce transforma \"Bhajare\" em tech house",
+        "url": "https://playbpm.com.br/lancamentos/nacionais/pandora-bhajare-juicce-remix/"
+      },
+      {
+        "titulo": "Deezer: Juicce (discografia)",
+        "url": "https://www.deezer.com/artist/73776172"
       },
       {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
       }
+    ],
+    "nome_civil": "Breno Felipe",
+    "ativo_desde": "2019",
+    "marcos": [
+      "2019: primeiros lançamentos digitais",
+      "2023: \"Oeste\"",
+      "2024: \"Hello\", com Liu, pelo Smash The House",
+      "2024: \"Tek Tek Tek\", com Ishimaru, pelo Spinnin' Records",
+      "2024: b2b com REDÜKT no Surreal Park (21 de setembro)",
+      "2025: \"Connected\" e remix de \"Bhajare\"",
+      "2026: passa a lançar pelo TH3RD BRAIN"
     ]
   },
   {
@@ -31071,28 +31212,49 @@
     ],
     "gravadoras": [
       "Novakane",
-      "LouLou Records",
       "House Of Hustle",
       "Music is blaah!",
-      "Order"
+      "HanKan",
+      "LouLou Records"
     ],
-    "resumo": "DJ e produtor de tech house escalado para o Connection Festival do Surreal Park, em Camboriú (SC).",
+    "resumo": "KANIO é um DJ e produtor de tech house, com lançamentos desde 2008 por selos como Novakane e House Of Hustle. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026. As fontes públicas sobre ele são escassas.",
     "historia": [
-      "Kanio está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026. No Beatport, um artista grafado KANIO lança tech house desde 2009, com faixas como \"Golden Era\" e \"Slow Down\", pelo House Of Hustle, \"Chopsticks\", \"Check This\" e \"King of the Crossfader\", pelo Novakane, participação na coletânea do LouLou Records para o ADE de 2024 e \"Charlie Hustle\", de 2025, pelo Music is blaah!."
+      "KANIO é um DJ e produtor de tech house. Nas plataformas de música, um artista com esse nome tem catálogo contínuo desde 2008, quando saiu o EP Cockney Nutjob pelo Novakane, seguido de Happyslap e Follow the Weasel, em 2008 e 2009, de Dark Winners e de Sambucca, ambos de 2009. Não há biografia pública confirmada, então cidade natal e nome civil não são informados aqui.",
+      "O Novakane segue como a casa mais recorrente do artista. Depois de Back Doubles, de 2011, e de \"Claptomaniac\", de 2015, vieram os EPs Theramin Ruckus e Distant Shores, em 2022, e, em 2023 e 2024, as faixas \"Chopsticks\", \"Check This\" e \"King of the Crossfader\", todas por ali, segundo o Deezer.",
+      "Em fevereiro de 2023 lançou \"Golden Era\" pelo House Of Hustle, com \"Slow Down\" e \"Inspect Ya Decks\" entre os destaques do disco. Em janeiro de 2025 saiu \"Charlie Hustle\" pelo Music is blaah!, e em setembro de 2026 a faixa \"The Unseen Flower\" pelo HanKan. O Beatport também lista uma participação na coletânea do LouLou Records para o ADE de 2024.",
+      "Os registros não permitem afirmar mais do que isso com segurança. Por existirem outros artistas com nome parecido, este verbete se limita ao que as lojas e o Deezer atribuem ao perfil KANIO. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "fontes": [
+      {
+        "titulo": "Deezer: Kanio (discografia)",
+        "url": "https://www.deezer.com/artist/311358"
+      },
       {
         "titulo": "Beatport: KANIO",
         "url": "https://www.beatport.com/artist/kanio/53842"
       },
       {
-        "titulo": "SoundCloud: Kanio",
-        "url": "https://soundcloud.com/edkane84"
-      },
-      {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
       }
+    ],
+    "ativo_desde": "2008",
+    "faixas_marcantes": [
+      "Golden Era (2023)",
+      "Slow Down (2023)",
+      "Chopsticks (2023)",
+      "Check This (2023)",
+      "King of the Crossfader (2024)",
+      "Charlie Hustle (2025)",
+      "Sambucca (2009)"
+    ],
+    "marcos": [
+      "2008: EP Cockney Nutjob pelo Novakane",
+      "2009: EPs Dark Winners e Sambucca",
+      "2022: EPs Theramin Ruckus e Distant Shores",
+      "2023: \"Golden Era\", pelo House Of Hustle",
+      "2025: \"Charlie Hustle\", pelo Music is blaah!",
+      "2026: \"The Unseen Flower\", pelo HanKan"
     ]
   },
   {
@@ -31109,26 +31271,33 @@
       "Strict Recordings",
       "Rare Youth"
     ],
-    "resumo": "DJ e produtor português de minimal e tech house, fundador do selo Strict Recordings. Chegou várias vezes ao 1º lugar da parada de minimal do Beatport no começo dos anos 2010.",
+    "resumo": "Louie Cut é um DJ e produtor português de minimal, tech house e techno, criador do selo Strict Recordings. Chegou várias vezes ao 1º lugar da parada de minimal do Beatport no começo dos anos 2010 e mantém forte ligação com o Brasil.",
     "historia": [
-      "Louie Cut é um DJ e produtor nascido e criado em Portugal. Segundo a biografia do Resident Advisor, começou a discotecar em 2006 e passou por clubes de Lisboa como Kapital, Lx Factory, Op Art, The Loft, Club Souk e Kozee. O som mistura elementos funkeados da velha escola com minimal e techno.",
-      "Em 2011 chegou ao 1º lugar da parada de minimal do Beatport com várias faixas próprias, chegando a ter 14 faixas na parada no mesmo dia, e em agosto daquele ano fundou o selo Strict Recordings. Voltou ao topo em 2012, com o remix de \"Right On Time\", e em 2013, com \"Good Feeling\", e foi indicado ao prêmio de faixa do ano do Beatport Music Awards em 2012 e 2013, com \"Fat Bee\" e com o remix de \"Right On Time\".",
-      "A parceria com o inglês Avrosse, que ele chama de irmão, rendeu \"The Thief\", que entrou no top 10 de minimal em fevereiro de 2014. Em fevereiro de 2017 lançou o segundo álbum, \"Reach Out\", com 17 faixas. A biografia registra turnês por países como Brasil, Alemanha, México, Espanha, Finlândia, Reino Unido, Estados Unidos, França e Coreia do Sul.",
-      "O catálogo recente mostra laços fortes com o Brasil: \"Chanel\", com Jho Roscioli, \"Maciota\", com Matheus B., \"Novinha\", com Castelani, e faixas como \"Milionario\" e \"Tributo\", todas pelo Strict. Está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "Louie Cut é um DJ e produtor nascido e criado em Portugal. Segundo a biografia do Resident Advisor, começou a discotecar em 2006 e passou por clubes de Lisboa como Kapital, Lx Factory, Op Art, The Loft, Club Souk e Kozee. O som mistura elementos funkeados da velha escola com minimal e techno, e um perfil o apresenta como criador do chamado funky minimal.",
+      "Em 2011 chegou ao 1º lugar da parada de minimal do Beatport com várias faixas próprias, chegando a ter 14 na parada no mesmo dia, e em agosto daquele ano fundou o selo Strict Recordings. Voltou ao topo em 2012, com o remix de \"Right On Time\", e em 2013, com \"Good Feeling\", e foi indicado ao prêmio de faixa do ano do Beatport Music Awards em 2012 e 2013.",
+      "A parceria com o inglês Avrosse, que ele chama de irmão, rendeu \"The Thief\", que entrou no top 10 de minimal em fevereiro de 2014. Em novembro de 2013 assinou com a agência brasileira Kontrol e, em 17 de maio de 2014, foi atração do TRIBE!, em São Paulo. A biografia registra turnês por Brasil, Alemanha, México, Espanha, Finlândia, Reino Unido, Estados Unidos, França e Coreia do Sul.",
+      "Em fevereiro de 2017 lançou o segundo álbum, Reach Out, com 17 faixas, seguido de Seven Spheres, ainda em 2017, de Rare Youth, em 2018, e de Progressive Fix, em 2019, ano de \"Musa\", uma de suas faixas mais ouvidas no Deezer. Com Avrosse reuniu os dois em Minimal Boys Collection, reeditada em 2021, que traz \"The Pink Panther\" e \"Anger Management\".",
+      "O catálogo recente mostra laços fortes com o Brasil: \"Chanel\", com Jho Roscioli, em 2022, o álbum Tributo, em dezembro de 2024, \"Milionario\", em 2025, \"Maciota\", com Matheus B., em 2026, e \"Novinha\", com Castelani, em novembro de 2026. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "faixas_marcantes": [
       "Fat Bee",
-      "Right On Time (Louie Cut Remix)",
+      "Right On Time (Louie Cut Remix, 2012)",
       "Good Feeling (2013)",
       "The Thief, com Avrosse (2014)",
+      "Chanel, com Jho Roscioli (2022)",
+      "Tributo (2024)",
+      "Maciota, com Matheus B. (2026)",
       "Novinha, com Castelani (2026)"
     ],
     "marcos": [
       "2006: começa a discotecar",
       "2011: chega ao 1º lugar da parada de minimal do Beatport e funda o Strict Recordings",
       "2012 e 2013: indicado ao Beatport Music Awards",
+      "2013: assina com a agência brasileira Kontrol",
+      "2014: \"The Thief\", com Avrosse, no top 10 de minimal e show no TRIBE!, em São Paulo",
       "2017: lança o álbum Reach Out",
-      "2026: Connection Festival no Surreal Park"
+      "2024: álbum Tributo",
+      "2026: \"Maciota\" e \"Novinha\""
     ],
     "fontes": [
       {
@@ -31136,14 +31305,23 @@
         "url": "https://ra.co/dj/louiecut/biography"
       },
       {
+        "titulo": "Bonzai Progressive: Louie Cut",
+        "url": "https://www.bonzaiprogressive.com/artist/louie-cut/"
+      },
+      {
         "titulo": "Beatport: Louie Cut",
         "url": "https://www.beatport.com/artist/louie-cut/128321"
+      },
+      {
+        "titulo": "Deezer: Louie Cut (discografia)",
+        "url": "https://www.deezer.com/artist/382279"
       },
       {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
       }
-    ]
+    ],
+    "origem": "Portugal"
   },
   {
     "slug": "marco-strous",
@@ -31158,36 +31336,55 @@
       "Black Book Records",
       "Insomniac Records",
       "Sonic Café",
-      "Primavera Labels"
+      "Primavera Labels",
+      "Laevo",
+      "No Acetate"
     ],
-    "resumo": "DJ e produtor de tech house radicado em Bristol, com lançamentos pelo Black Book Records, de Chris Lake, e pelo Insomniac Records. Assinou remix com Chris Lake em 2026.",
+    "resumo": "Marco Strous é um DJ e produtor britânico de tech house e bass house, com lançamentos recorrentes pelo Black Book Records, de Chris Lake, e pelo Insomniac Records. Tem forte presença nos Estados Unidos e assinou um remix com Chris Lake em 2026.",
     "historia": [
-      "Marco Strous é um DJ e produtor baseado em Bristol, na Inglaterra. Segundo a biografia do Beatport, o som é feito para ditar o ritmo da pista, cheio de groove e peso, e recebeu apoio de nomes como Latmun, PAWSA, Shiba San e Billy Kenny.",
-      "O catálogo passa pelo tech house e pelo bass house: \"Snogo\", com o brasileiro Gabe, saiu em 2023, \"In the Park\" em 2024 e \"Tootsie Pop\" e \"Everyone's Your Friend\", com OMNOM, esta pelo Insomniac Records, em 2025. Pelo Black Book Records, selo de Chris Lake, lançou \"BaBaBa (Hangover)\", com Buraka Som Sistema e Chris Lorenzo, \"Monkey Swag\" e \"Professor X\", com Rusko.",
-      "Em 2026 assinou com Chris Lake um remix de \"Quiero Verte Bailar\", de Ciutat, e lançou \"Riot\" com it's murph e S. Product. Faixas dele aparecem em coletâneas oficiais do EDC Orlando 2025 e do EDC Las Vegas 2026.",
-      "No Brasil, está no line-up do Connection Festival do Surreal Park, em Camboriú (SC), em 5 de dezembro de 2026."
+      "Marco Strous é um DJ e produtor do Reino Unido. A biografia do Beatport e o perfil do Resident Advisor o situam em Bristol, na Inglaterra, e a imprensa norte-americana destaca a presença dele nos Estados Unidos. Pelo Beatport, o som é feito para ditar o ritmo da pista, cheio de groove e peso, com apoio de nomes como Latmun, PAWSA, Shiba San e Billy Kenny.",
+      "O catálogo ganha escala a partir de 2018, com \"Roll On\", pelo Laevo, e \"Tip Toe\", pelo No Acetate, e segue com \"Shred\", de 2019, \"Diva\", de 2020, \"LOL\", de 2022, e \"Kiki\", de 2023. Em julho de 2023 saiu \"Snogo\", com o brasileiro Gabe, pelo Black Book Records, selo de Chris Lake, que também lançou \"In the Park / Snakes\", em 2024.",
+      "Em 2025 lançou \"Everyone's Your Friend\", com OMNOM, pelo Insomniac Records, \"BaBaBa (Hangover)\", com Buraka Som Sistema e Chris Lorenzo, e \"Monkey Swag\", em dezembro, de volta ao Black Book. O Beatportal registra o apoio de Michael Bibi, Disclosure, Mau P, Dom Dolla, FISHER, Odd Mob e Beltran, que tocou o ID de \"Professor X\".",
+      "A mesma matéria lista shows em Red Rocks, no Bill Graham Civic Auditorium, em São Francisco, no Storehouse, no Brooklyn, no Zey Zey, em Miami, e no Spybar, em Chicago, além da festa Escape Halloween, da Insomniac. Ele também já dividiu cabines com Chris Lake, e a matéria anunciava passagens por Club Space, em Miami, durante a Art Basel, Academy LA e Nova SD. A biografia do Beatport menciona faixas dele em coletâneas oficiais do EDC Orlando 2025 e do EDC Las Vegas 2026.",
+      "Em 2026 vieram \"Professor X\", em março, pelo Black Book Records, o remix de \"Quiero Verte Bailar\", de Ciutat, assinado com Chris Lake, em maio, e \"Riot\", com it's murph e S. Product, em setembro, pelo Sonic Café. Está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
     ],
     "faixas_marcantes": [
       "Snogo, com Gabe (2023)",
+      "In The Park / Snakes (2024)",
+      "Everyone's Your Friend, com OMNOM (2025)",
       "BaBaBa (Hangover), com Buraka Som Sistema e Chris Lorenzo (2025)",
-      "Professor X, com Rusko (2026)",
+      "Monkey Swag (2025)",
+      "Professor X (2026)",
       "Quiero Verte Bailar, remix com Chris Lake (2026)"
     ],
     "marcos": [
-      "2025: lança pelo Insomniac Records e pelo Black Book Records",
+      "2017: primeiros lançamentos digitais",
+      "2018: \"Roll On\" e \"Tip Toe\"",
+      "2023: \"Snogo\", com Gabe, pelo Black Book Records",
+      "2025: lança pelo Insomniac Records e volta ao Black Book Records",
+      "2025: faixas em coletânea oficial do EDC Orlando",
       "2026: remix de \"Quiero Verte Bailar\" com Chris Lake",
-      "2026: Connection Festival no Surreal Park"
+      "2026: faixas em coletânea oficial do EDC Las Vegas"
     ],
     "fontes": [
       {
-        "titulo": "Beatport: Marco Strous",
+        "titulo": "Beatport: Marco Strous (biografia)",
         "url": "https://www.beatport.com/artist/marco-strous/437626"
+      },
+      {
+        "titulo": "Beatportal: Marco Strous e Monkey Swag",
+        "url": "https://www.beatportal.com/articles/1205717-marco-strous-makes-no-apology-in-his-return-to-black-book-records-delivering-a-groove-heavy-club-weapon-with-monkey-swag"
+      },
+      {
+        "titulo": "Deezer: Marco Strous (discografia)",
+        "url": "https://www.deezer.com/artist/6934963"
       },
       {
         "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
         "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
       }
-    ]
+    ],
+    "ativo_desde": "2017"
   },
   {
     "slug": "ale-vaz",
