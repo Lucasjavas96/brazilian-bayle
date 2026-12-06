@@ -1,0 +1,57 @@
+{
+  "slug": "park-art",
+  "nome": "Park Art",
+  "grafias": ["Park.Art", "ParkArt SuperClub", "Park Art SuperClub", "Parkinho"],
+  "cidade": "Pinhais/PR",
+  "venues": ["Park Art"],
+  "temperaturaClub": "parkart",
+  "site": "https://park.art.br/",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Park+Art+SuperClub+Av+Ira%C3%AD+1700+Pinhais",
+  "fundacao": "2012",
+  "ondeTexto": "O Park Art fica na Avenida Iraí, 1700, no Weissópolis, em Pinhais, na região metropolitana de Curitiba. A casa é 18+ e tem estacionamento próprio.",
+  "kicker": "Pinhais, Grande Curitiba · desde 2012",
+  "lede": "Um superclub entre lagoas e mata, na Grande Curitiba. Abriu em 2012 para juntar música e natureza, ganhou um domo na pista principal e o Garden Stage, e passou de 700 artistas já em 2018.",
+  "descricao": "Park Art, em Pinhais/PR: a história do superclub de música eletrônica da Grande Curitiba, aberto em 2012, fotos, o Domo e o Garden Stage, e as festas anunciadas, com Dubdogz, Natal Mágico e Summer Festival.",
+  "hero": "pa-palco-dourado",
+  "heroTam": [1440, 960],
+  "agendaKicker": "Verão 2026/27",
+  "stats": [
+    ["2012", "ano de abertura, segundo a casa"],
+    ["700+", "artistas já tinham tocado até 2018"],
+    ["10", "anos celebrados em 2022"],
+    ["5", "festas na agenda do site em 2026 e 2027"]
+  ],
+  "historia": [
+    { "ano": "2012", "titulo": "Música e natureza", "foto": "pa-drone-por-do-sol",
+      "texto": "O Park Art abre em 2012, em Pinhais, com a ideia de unir música e natureza. Começa como um club de médio porte, para as tardes de domingo, entre lagoas e mata. O lema da casa é “Música, Liberdade, Natureza”, e o apelido é Parkinho." },
+    { "ano": "2018", "titulo": "Garden Stage e mais de 700 artistas", "foto": "pa-domo-led-espiral",
+      "texto": "Em julho, o duo Clubbers inaugura o Garden Stage, a pista mais nova da casa. O Domo segue como pista principal. Segundo a House Mag, mais de 700 artistas já tinham passado por ali, com a programação dividida entre noites de labels e de coletivos." },
+    { "ano": "2022", "titulo": "Dez anos de Park Art", "foto": "pa-palco-10-anos",
+      "texto": "A casa celebra uma década com [[Visage]] como atração principal, ao lado de Almanac, Breaking Beattz e Fluxzone." },
+    { "ano": "2026", "titulo": "Fim de ano e verão", "foto": "pa-cabine-co2",
+      "texto": "A agenda de 2026 tem a Área 51, em 14 de novembro, e [[Dubdogz]], em 13 de dezembro. O Natal Mágico, em 24 de dezembro, abre a virada, e o Summer Festival fecha a temporada em 23 de janeiro de 2027." }
+  ],
+  "casa": [
+    ["O Domo", "A pista principal fica sob um domo geodésico, descrito pela House Mag como um dos maiores do mundo."],
+    ["Garden Stage", "Pista aberta, inaugurada em julho de 2018, em meio ao verde."],
+    ["Lagoas e mata", "A casa fica num terreno com lagoas, e o pôr do sol faz parte da programação."],
+    ["Música, Liberdade, Natureza", "Esse é o lema da casa, que recebe público a partir dos 18 anos."]
+  ],
+  "galeria": [
+    ["pa-palco-dourado", "Palco com luz dourada, raios e LED, com a pista de costas", "largo"],
+    ["pa-domo-led-espiral", "Interior do domo, com linhas de LED em espiral", ""],
+    ["pa-cabine-domo-fisheye", "Cabine sob o domo geodésico, vista em olho de peixe, com a pista cheia", ""],
+    ["pa-palco-10-anos", "Palco dos dez anos, com raios de luz verdes sobre a pista", "largo"],
+    ["pa-fachada-container", "Fachada de container com o letreiro Park.Art SuperClub, iluminada de verde", ""],
+    ["pa-cabine-co2", "Cabine com jatos de CO2 e o domo ao fundo", ""],
+    ["pa-drone-por-do-sol", "Vista de drone ao pôr do sol, com o complexo e as lagoas", "largo"]
+  ],
+  "fotosCredito": "Fotos: divulgação Park Art (park.art.br).",
+  "fontes": [
+    ["Site oficial do Park Art", "https://park.art.br/"],
+    ["Park Art: informações e regras de entrada", "https://park.art.br/infos"],
+    ["House Mag: de club a superclub, conheça mais sobre o Park Art (dez/2018)", "https://housemag.com.br/5781-de-club-a-superclub-conheca-mais-sobre-o-park-art-em-curitiba/"],
+    ["Wonderland In Rave: Visage e os 10 anos do Park Art (jul/2022)", "https://wonderlandinrave.com/visage-lanca-em-suas-redes-o-set-de-celebracao-dos-10-anos-de-park-art-em-curitiba/"],
+    ["Resident Advisor: Park Art", "https://pt-br.ra.co/clubs/77560"]
+  ]
+}
