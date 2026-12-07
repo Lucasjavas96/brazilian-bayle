@@ -9,6 +9,7 @@
  const fixedColors={'16-thay9-branca':'preta','12-thay8':'preta','12-thay8-preta-branca':'preta','12-thay8-off-white-preta':'off-white','12-thay8-grafite-branca':'cinza','15-thay6-branca':'preta'};
  const variantPhoto=(id,color)=>id==='19-pica-pantera'?'/assets/shop/estudio-hotprint/pica-pantera-'+(color==='preta'?'oversized-homem-preta':color==='cinza'?'grafite-v2':'off-white-v2')+'.webp':id==='17-thay1'&&color==='cinza'?'/assets/shop/estudio-hotprint/nonverbal-grafite-v2.webp':id==='17-thay1'?'/assets/shop/estudio-hotprint/sorry-im-nonverbal-right-now-oversized-homem-'+color+'.webp':id==="16-thay9-branca"?"/assets/shop/bayle/16-thay9-preta-branca-v1.webp":id==='16-thay9'&&color==='preta'?'/assets/shop/bayle/16-thay9-preta-costas-v3.webp':id==='16-thay9'&&color==='cinza'?'/assets/shop/bayle/16-thay9-grafite-costas-v2.webp':id==='13-papagaio-neon'&&color!=='cinza'?'/assets/shop/bayle/13-papagaio-neon'+(color==='off-white'?'-off-white':'')+'-costas.webp?v=parrot-v2':id==='13-papagaio-neon'&&color==='cinza'?'/assets/shop/bayle/13-papagaio-neon-cinza-costas.webp?v=c22817592c':thay8Photos[id]?'/assets/shop/estudio-hotprint/'+thay8Photos[id]:id==="07-keep-following"&&color==="preta"?"/assets/shop/estudio-hotprint/keep-following-preta-centralizada-v2.webp":id==="15-thay6-branca"?"/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca-v3.webp":id==='15-thay6'&&color==='off-white'?'/assets/shop/estudio-hotprint/lost-in-the-groove-off-white-preta-v3.webp':id==='15-thay6'&&color==='cinza'?'/assets/shop/estudio-hotprint/lost-in-the-groove-grafite-branca-v3.webp':id==='15-thay6'&&color==='preta'?'/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v3.webp':croppedPhotos[id]?'/assets/shop/cropped/'+croppedPhotos[id]+'-'+color+'-v3'+'.webp':'/assets/shop/bayle/'+id+(color==='cinza'||color==='off-white'?'-'+color:(["11-thay5","12-thay8","14-thay3","15-thay6","16-thay9","17-thay1","18-thay2"].includes(id)?'-alpha-v2':''))+'-costas.webp'+(id==='08-grafite' && color==='off-white' ? '?v=grafite-ink-v3' : color!=='cinza' && ['03-vintage-culture','08-grafite','09-nem-bateu'].includes(id) ? '?v=mockups-v2' : '');
  const pecaPhoto=(id,color)=>['12-thay8-preta-branca','15-thay6-branca','16-thay9-branca'].includes(id)?'':'/assets/shop/peca/'+id.replace(/-(?:preta|off-white|grafite)-(?:branca|preta)$/,'')+'-'+color+'.webp';
+ const colorName=(id,color)=>croppedPhotos[id]&&color==='off-white'?'Branca':colors[color];
  const colorsForProduct=id=>croppedPhotos[id]?['preta','off-white']:fixedColors[id]?[fixedColors[id]]:Object.keys(colors);
  const money=value=>new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL'}).format(value/100);
  const el=id=>document.getElementById(id);
@@ -70,7 +71,7 @@
  configuration.catch(()=>notice('Não conseguimos confirmar o estoque agora. Sua sacola continua salva: confira de novo em instantes antes de finalizar.'));
  function lines(container,items,controls=false,allowVariantEdit=true){container.replaceChildren();for(const [index,item] of items.entries()){
   const p=products.find(p=>p.id===item.id);if(!p)continue;const div=document.createElement('div');div.className='commerce-line';
-  div.innerHTML=`<img src="${escape(variantPhoto(item.id,item.color))}" alt="${escape(p.name)} · ${escape(colors[item.color]||'Preta')} · costas"><div><h3>${escape(p.name)}</h3><p>${escape(colors[item.color]||'Preta')} · ${escape(item.size)} · ${item.quantity} ${item.quantity===1?'unidade':'unidades'}</p><p>${money((item.unit_cents||p.price_cents)*item.quantity)}</p>${controls?`<div class="commerce-line-controls"><button type="button" data-minus="${index}" aria-label="Diminuir quantidade de ${escape(p.name)}, ${escape(colors[item.color]||'Preta').toLowerCase()}, tamanho ${escape(item.size)}">−</button><span aria-live="polite">${item.quantity}</span><button type="button" data-plus="${index}" aria-label="Aumentar quantidade de ${escape(p.name)}, ${escape(colors[item.color]||'Preta').toLowerCase()}, tamanho ${escape(item.size)}"${item.quantity>=5?' disabled title="Máximo de 5 por peça"':''}>+</button><button type="button" class="remove" data-remove="${index}" aria-label="Remover ${escape(p.name)}, ${escape(colors[item.color]||'Preta').toLowerCase()}, tamanho ${escape(item.size)}, da sacola">Remover</button></div>`:''}</div>`;
+  div.innerHTML=`<img src="${escape(variantPhoto(item.id,item.color))}" alt="${escape(p.name)} · ${escape(colorName(item.id,item.color)||'Preta')} · costas"><div><h3>${escape(p.name)}</h3><p>${escape(colorName(item.id,item.color)||'Preta')} · ${escape(item.size)} · ${item.quantity} ${item.quantity===1?'unidade':'unidades'}</p><p>${money((item.unit_cents||p.price_cents)*item.quantity)}</p>${controls?`<div class="commerce-line-controls"><button type="button" data-minus="${index}" aria-label="Diminuir quantidade de ${escape(p.name)}, ${escape(colorName(item.id,item.color)||'Preta').toLowerCase()}, tamanho ${escape(item.size)}">−</button><span aria-live="polite">${item.quantity}</span><button type="button" data-plus="${index}" aria-label="Aumentar quantidade de ${escape(p.name)}, ${escape(colorName(item.id,item.color)||'Preta').toLowerCase()}, tamanho ${escape(item.size)}"${item.quantity>=5?' disabled title="Máximo de 5 por peça"':''}>+</button><button type="button" class="remove" data-remove="${index}" aria-label="Remover ${escape(p.name)}, ${escape(colorName(item.id,item.color)||'Preta').toLowerCase()}, tamanho ${escape(item.size)}, da sacola">Remover</button></div>`:''}</div>`;
   if(controls && allowVariantEdit && p.active){
    const form=document.createElement('form');
    form.className='commerce-fields';
@@ -106,9 +107,9 @@
    const {color}=selected();
    const variant=form.querySelector('[name=variant]:checked');
    if(variant){id=variant.dataset.productId;name=(id.startsWith('15-thay6')?'Lost in the Groove':id.startsWith('16-thay9')?'I Want Your Soul':'See U on the Dance Floor')+' · '+variant.parentElement.textContent.trim();}
-   if(el('pdpColorName'))el('pdpColorName').value=colors[color];
+   if(el('pdpColorName'))el('pdpColorName').value=colorName(id,color);
    back.src=variantPhoto(id,color);
-   back.alt='Camiseta '+name+' '+colors[color].toLowerCase()+', vista de costas';
+   back.alt='Camiseta '+name+' '+colorName(id,color).toLowerCase()+', vista de costas';
    const peca=el('pdpPeca');
    if(peca){const src=pecaPhoto(id,color);peca.closest('li').hidden=!src;if(src){peca.src=src;peca.alt=(croppedPhotos[id]?'Cropped ':'Camiseta ')+name+' '+(croppedPhotos[id]&&color==='off-white'?'branco':colors[color].toLowerCase())+', só a peça, de costas';}}
    pdp.dataset.galleryColor=color;
@@ -134,7 +135,7 @@
    if(!save(items)){error.textContent='Seu navegador bloqueou o armazenamento desta página. Libere os cookies para comprar.';return;}
    if(increased)window.brbShopMetric?.('AddToCart',{content_ids:[id],content_type:'product'});
    if(event.submitter?.value!=='add'){location.href='/sacola';return;}
-   const n=el('pdpAdded');n.replaceChildren(document.createTextNode(name+' · '+colors[color]+' · '+size+' entrou na sacola. '));
+   const n=el('pdpAdded');n.replaceChildren(document.createTextNode(name+' · '+colorName(id,color)+' · '+size+' entrou na sacola. '));
    const go=document.createElement('a');go.href='/sacola';go.textContent='Ver sacola e finalizar →';n.append(go);n.hidden=false;
   });
   el('pdpBarBuy').addEventListener('click',()=>selected().size?form.requestSubmit(el('pdpBuy')):askSize());
@@ -183,7 +184,7 @@
    if(!selectedProduct||!variantImage)return;
    const color=variantForm.elements.color.value||'preta';
    variantImage.src=variantPhoto(selectedProduct.id,color);
-   variantImage.alt=selectedProduct.name+' · '+colors[color]+' · costas';
+   variantImage.alt=selectedProduct.name+' · '+colorName(selectedProduct.id,color)+' · costas';
   }
   variantForm?.elements.color.addEventListener('change',updateVariantImage);
   const openVariant=()=>{
@@ -234,7 +235,7 @@
   /* Confirma a peça que acabou de entrar e oferece voltar à coleção sem perder nada. */
   const showAdded=(p,size,color)=>{
    const n=el('commerceAdded');if(!n)return;
-   n.replaceChildren(document.createTextNode(p.name+' · '+colors[color]+' · '+size+' entrou na sacola. '));
+   n.replaceChildren(document.createTextNode(p.name+' · '+colorName(p.id,color)+' · '+size+' entrou na sacola. '));
    const back=document.createElement('a');back.href=pdp?.dataset.collection==='feminina'||p.id in croppedPhotos?'/loja-feminina#feminina':'/loja#catalogo';back.textContent='Continuar vendo a coleção';n.append(back);n.hidden=false;
   };
   variantForm?.addEventListener('submit',event=>{
