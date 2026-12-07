@@ -150,7 +150,7 @@
       "curto": "Compre 2, leve 3"
     }
   ],
-  "colecoes_leia": "Drops da loja, na ordem da vitrine. Cada coleção lista os ids de produtos abaixo; o que não estiver em nenhuma aparece no fim, em \"Mais da loja\".",
+  "colecoes_leia": "Drops da loja, na ordem da vitrine. Cada coleção lista os ids de produtos abaixo; kicker (opcional) troca o rótulo \"Coleção NN\". O que não estiver em nenhuma aparece no fim, em \"Mais da loja\".",
   "colecoes": [
     {
       "nome": "Intensifies",
@@ -180,6 +180,21 @@
         "13-papagaio-neon",
         "09-nem-bateu",
         "19-pica-pantera"
+      ]
+    },
+    {
+      "nome": "Lendas do Bayle",
+      "ids": [
+        "22-vintage-clube-john"
+      ]
+    },
+    {
+      "nome": "Feminina",
+      "kicker": "Cropped",
+      "ids": [
+        "20-cropped-sorry",
+        "21-cropped-techno",
+        "23-cropped-afterparty"
       ]
     }
   ],

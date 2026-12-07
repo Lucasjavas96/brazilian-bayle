@@ -76,7 +76,7 @@ function produtos(data) {
   if (resto.length) grupos.push({ nome: "Mais da loja", itens: resto });
   return grupos.map((c, i) => {
     const id = "drop-" + c.nome.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
-    const kicker = i < (data.colecoes || []).length ? `Coleção ${String(i + 1).padStart(2, "0")}${c.sub ? " · " + esc(c.sub) : ""}` : "Outras peças";
+    const kicker = c.kicker ? esc(c.kicker) : i < (data.colecoes || []).length ? `Coleção ${String(i + 1).padStart(2, "0")}${c.sub ? " · " + esc(c.sub) : ""}` : "Outras peças";
     return `<section class="bbs-drop" id="${id}" aria-labelledby="${id}-t"><header class="bbs-drop-head"><p class="bbs-kicker">${kicker}</p><h3 class="bbs-drop-title" id="${id}-t">${esc(c.nome)}</h3><p class="bbs-drop-n">${c.itens.length} ${c.itens.length === 1 ? "estampa" : "estampas"}</p></header><div class="bbs-grid">${c.itens.map(card).join("")}</div></section>`;
   }).join("");
 }
