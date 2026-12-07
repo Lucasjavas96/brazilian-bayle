@@ -37,6 +37,8 @@ module.exports = function clubes({ paginas, temp, events, SITE, slugify, temDJ, 
       if (!base) { const k = [...porId.keys()].find(k => porId.get(k).date === f.date && !(temp.festas || []).some(t => t.id === k)); if (k) { base = { ...porId.get(k), outroId: k }; porId.delete(k); } }
       porId.set(f.id, { ...(base || {}), ...f });
     }
+    // festas só desta página (clube sem agenda própria nos arquivos): campo opcional festasExtras no JSON
+    for (const f of c.festasExtras || []) if (!porId.has(f.id)) porId.set(f.id, { venue: c.nome, ...f });
     const festas = [...porId.values()].map(f => ({ ...f, lineup: [...new Set(f.lineup || [])] })).filter(f => f.lineup.length).sort((a, b) => a.date.localeCompare(b.date));
     const proximas = festas.filter(f => f.date >= hoje);
     const passadas = festas.filter(f => f.date < hoje && f.date >= "2026-01-01").reverse();
