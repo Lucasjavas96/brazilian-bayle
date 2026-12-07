@@ -6049,10 +6049,12 @@
         "Fewer",
         "Due",
         "Sheldon",
-        "Haik"
+        "Haik",
+        "Haiik",
+        "Ross7"
       ],
       "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/moving031226/).",
-      "checked_at": "2026-11-30"
+      "checked_at": "2026-12-07"
     },
     {
       "id": "club-vibe-2026-12-04",
@@ -6077,6 +6079,18 @@
       ],
       "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/freak041226/).",
       "checked_at": "2026-11-30"
+    },
+    {
+      "id": "d-edge-rio-2026-12-04",
+      "date": "2026-12-04",
+      "venue": "D-EDGE Rio",
+      "name": "Cat Dealers",
+      "lineup": [
+        "Cat Dealers"
+      ],
+      "source": "Portal Pop Cyber: Cat Dealers 'e convidados', line-up completo não divulgado (festa passada) (https://www.portalpopcyber.com/verao-carioca-fora-do-obvio-d-edge-rio-fecha-2026-com-cat-dealers-gui-boratto-victor-ruiz-giu-mary-mesk-e-patrice-baumel/).",
+      "checked_at": "2026-12-07",
+      "photo": "/assets/djs/cat-dealers.webp"
     },
     {
       "id": "surreal-park-2026-12-05",
@@ -6200,6 +6214,21 @@
       "source": "Ingresse, página do evento com timetable (https://www.ingresse.com/nave051226/).",
       "checked_at": "2026-11-30",
       "photo": "/assets/djs/mary-gripa.webp"
+    },
+    {
+      "id": "d-edge-rio-2026-12-05",
+      "date": "2026-12-05",
+      "venue": "D-EDGE Rio",
+      "name": "DOG_MA",
+      "lineup": [
+        "Gui Boratto",
+        "Elisa Amaral",
+        "Man From Rio",
+        "Underdogs"
+      ],
+      "source": "Portal Pop Cyber, programação de dezembro do D-EDGE Rio (festa passada, últimos 30 dias) (https://www.portalpopcyber.com/verao-carioca-fora-do-obvio-d-edge-rio-fecha-2026-com-cat-dealers-gui-boratto-victor-ruiz-giu-mary-mesk-e-patrice-baumel/).",
+      "checked_at": "2026-12-07",
+      "photo": "/assets/djs/gui-boratto.webp"
     },
     {
       "id": "d-edge-sao-paulo-2026-12-06",
@@ -6639,10 +6668,11 @@
         "Miss Monique",
         "Victor Ruiz",
         "Tao Andra",
-        "Luch"
+        "Luch",
+        "Ayla"
       ],
       "source": "Site oficial do Greenvalley (agenda) e Guichê Web. Mudança: link de ingresso novo (https://greenvalleybr.com).",
-      "checked_at": "2026-11-18",
+      "checked_at": "2026-12-07",
       "photo": "/assets/album/fotos/miss-monique.webp"
     },
     {
@@ -6666,10 +6696,11 @@
         "Monolink",
         "Deep Dish",
         "Rafael",
-        "Volkoder"
+        "Volkoder",
+        "Carmo"
       ],
       "source": "Site oficial do Greenvalley (agenda) e Guichê Web. Mudança: link de ingresso novo (https://greenvalleybr.com).",
-      "checked_at": "2026-11-18",
+      "checked_at": "2026-12-07",
       "photo": "/assets/album/fotos/monolink.webp"
     },
     {
@@ -6959,12 +6990,15 @@
       "name": "INFNTY Festival",
       "lineup": [
         "Bob Moses",
+        "Kasablanca",
+        "D-Nox",
         "Clüb De Combat",
         "Philou",
         "Ricardo Lin"
       ],
       "source": "Blueticket, página do evento (vendas abertas; line-up ainda não divulgado na página, mantido o que já estava no site) (https://www.blueticket.com.br/evento/42115/infnty-festival).",
-      "checked_at": "2026-11-23"
+      "checked_at": "2026-12-07",
+      "photo": "/assets/djs/bob-moses.webp"
     },
     {
       "id": "p12-2027-01-15",
@@ -7180,10 +7214,12 @@
         "Fisher",
         "Little Fritter",
         "NoCapz",
-        "Bruna Strait"
+        "Bruna Strait",
+        "Brisotti",
+        "Jord"
       ],
       "source": "Site oficial do Greenvalley (agenda) e Guichê Web. Mudança: link de ingresso novo (https://greenvalleybr.com).",
-      "checked_at": "2026-11-18",
+      "checked_at": "2026-12-07",
       "photo": "/assets/album/fotos/fisher.webp"
     },
     {
@@ -7247,6 +7283,22 @@
       "source": "Agenda da intermediação da Brazilian Bayle (ingresso: https://www.ingresse.com/meet-day-blancah-p12-jurere-05-03).",
       "checked_at": "2026-11-18",
       "photo": "/assets/djs/blancah.webp"
+    },
+    {
+      "id": "terraza-2027-03-06",
+      "date": "2027-03-06",
+      "venue": "Terraza Music Park",
+      "name": "94A & Eximir",
+      "lineup": [
+        "94A",
+        "Eximir",
+        "Abbud",
+        "Lomike",
+        "Trallez"
+      ],
+      "source": "Blueticket, página do evento (título traz os cinco nomes; abertura 23h) (https://www.blueticket.com.br/terraza).",
+      "checked_at": "2026-12-07",
+      "photo": "/assets/djs/abbud.webp"
     },
     {
       "id": "p12-2027-03-12",
