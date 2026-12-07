@@ -150,6 +150,39 @@
       "curto": "Compre 2, leve 3"
     }
   ],
+  "colecoes_leia": "Drops da loja, na ordem da vitrine. Cada coleção lista os ids de produtos abaixo; o que não estiver em nenhuma aparece no fim, em \"Mais da loja\".",
+  "colecoes": [
+    {
+      "nome": "Intensifies",
+      "ids": [
+        "15-thay6",
+        "12-thay8",
+        "18-thay2",
+        "16-thay9",
+        "17-thay1"
+      ]
+    },
+    {
+      "nome": "The Power of the Words",
+      "sub": "O poder das palavras",
+      "ids": [
+        "02-make-djs-mix-again",
+        "04-546-im-yours",
+        "01-work-it",
+        "08-grafite"
+      ]
+    },
+    {
+      "nome": "Welcome to Bayle",
+      "ids": [
+        "05-que-festa-boa",
+        "07-keep-following",
+        "13-papagaio-neon",
+        "09-nem-bateu",
+        "19-pica-pantera"
+      ]
+    }
+  ],
   "produtos": [
     {
       "id": "02-make-djs-mix-again",

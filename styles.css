@@ -4506,3 +4506,13 @@ span.fs-dj small{color:rgba(255,255,255,.5)}
   .fs-djnotas li{grid-template-columns:30px 1fr 48px}
   .fs-djnotas small{display:none}
 }
+
+/* coleções (drops) da vitrine */
+.bbs-drop{margin-top:clamp(40px,6vw,84px)}
+.bbs-drop:first-of-type{margin-top:8px}
+.bbs-drop[hidden]{display:none}
+.bbs-drop-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:6px 16px;border-top:1px solid var(--line);padding-top:clamp(18px,2.4vw,28px);margin-bottom:clamp(20px,2.6vw,32px)}
+.bbs-drop-head .bbs-kicker{grid-column:1/-1}
+.bbs-drop-title{font:800 clamp(32px,4.6vw,64px)/.92 Syne,sans-serif;letter-spacing:-.03em;text-transform:uppercase;color:var(--p);margin:0}
+.bbs-drop-n{font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+@media (max-width:640px){.bbs-drop-title{font-size:clamp(28px,9vw,40px)}}

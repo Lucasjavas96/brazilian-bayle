@@ -55,13 +55,29 @@ function banners(data) {
 ${total > 1 ? `<div class="bbs-dots" role="group" aria-label="Escolher destaque"><button type="button" class="bbs-arrow" data-step="-1" aria-label="Destaque anterior">‹</button>${slides.map((_, i) => `<button type="button" data-dot aria-label="Destaque ${i + 1}"${i ? "" : ' aria-current="true"'}></button>`).join("")}<button type="button" class="bbs-arrow" data-step="1" aria-label="Próximo destaque">›</button></div>` : ""}</section>`;
 }
 
-function produtos(data) {
-  return data.produtos.map(p => {
+function card(p) {
+  {
     const who = p.tipo === "cropped" ? "mulher" : "homem";
     const fem = p.categorias.includes("feminino") && p.tipo !== "cropped" && p.fem_nova !== false ? ` data-fem="${photo(p, "mulher", "preta")}" data-fem-alt="${photo(p, "mulher", "off-white")}"` : "";
     const sizes = SIZES[p.tipo].map(s => `<button type="button" data-size="${s}" aria-pressed="false">${s}</button>`).join("");
     return `<article class="bbs-card" data-cat="${p.categorias.join(" ")} ${p.tipo}" data-id="${esc(p.id)}" data-tipo="${p.tipo}" data-price="${Number(String(p.preco).replace(",", ""))}" data-nome="${esc(p.nome)}" data-thumb="${photo(p, who, "preta")}"><a class="bbs-card-photo" href="/loja/${esc(p.slug)}"><img class="bbs-card-main" src="${photo(p, who, "preta")}" alt="${esc(p.nome)}, ${TIPO[p.tipo].toLowerCase()} preta, de costas" width="860" height="1142" loading="lazy"${fem}><img class="bbs-card-alt" src="${photo(p, who, "off-white")}" alt="" width="860" height="1142" loading="lazy">${p.tipo === "cropped" ? `<span class="bbs-tag">Cropped</span>` : ""}</a>
 <div class="bbs-card-info"><h3><a href="/loja/${esc(p.slug)}">${esc(p.nome)}</a></h3><p class="bbs-card-type">${TIPO[p.tipo]}</p><div class="bbs-card-row"><p class="bbs-price">R$ ${esc(p.preco)}</p><p class="bbs-colors" aria-label="Cores: ${cores(p).map(c => CORES[c][0].toLowerCase()).join(", ")}">${cores(p).map(c => `<i style="--c:${CORES[c][1]}"></i>`).join("")}</p></div><div class="bbs-sizes" role="group" aria-label="Tamanho de ${esc(p.nome)}, cor preta">${sizes}</div><a class="bbs-buy" href="/loja/${esc(p.slug)}" aria-label="Comprar ${esc(p.nome)}">Comprar</a></div></article>`;
+  }
+}
+
+/* grade dividida em coleções (drops), na ordem de data.colecoes; o que sobra vai para "Mais da loja" */
+function produtos(data) {
+  const byId = new Map(data.produtos.map(p => [p.id, p]));
+  const usados = new Set();
+  const grupos = (data.colecoes || []).map(c => ({ ...c, itens: c.ids.map(id => byId.get(id)).filter(Boolean) }));
+  grupos.forEach(c => c.itens.forEach(p => usados.add(p.id)));
+  const resto = data.produtos.filter(p => !usados.has(p.id));
+  if (!grupos.length) return `<div class="bbs-grid">${resto.map(card).join("")}</div>`;
+  if (resto.length) grupos.push({ nome: "Mais da loja", itens: resto });
+  return grupos.map((c, i) => {
+    const id = "drop-" + c.nome.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const kicker = i < (data.colecoes || []).length ? `Coleção ${String(i + 1).padStart(2, "0")}${c.sub ? " · " + esc(c.sub) : ""}` : "Outras peças";
+    return `<section class="bbs-drop" id="${id}" aria-labelledby="${id}-t"><header class="bbs-drop-head"><p class="bbs-kicker">${kicker}</p><h3 class="bbs-drop-title" id="${id}-t">${esc(c.nome)}</h3><p class="bbs-drop-n">${c.itens.length} ${c.itens.length === 1 ? "estampa" : "estampas"}</p></header><div class="bbs-grid">${c.itens.map(card).join("")}</div></section>`;
   }).join("");
 }
 
