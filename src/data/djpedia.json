@@ -28601,7 +28601,12 @@
         "titulo": "Techno Airlines: Réveillon D-EDGE SP (31/12/2026)",
         "url": "https://www.technoairlines.com/event/reveillon-d-edge-sp-save-the-date-indira-paganotto-d-edge-2026-12-31"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.mixcloud.com/betrizamusic/"
+    }
   },
   {
     "slug": "murphy",
@@ -28820,7 +28825,12 @@
         "titulo": "Ingresse: Réveillon D-EDGE SP 2026/2027",
         "url": "https://www.ingresse.com/d-edge-sp-reveillon-2026-2027/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://deezer.com/fr/artist/838961"
+    }
   },
   {
     "slug": "tao-andra",
@@ -29300,7 +29310,12 @@
         "titulo": "Guichê Web: Fisher no Carnaval Greenvalley (08/02/2027)",
         "url": "https://www.guicheweb.com.br/fisher-no-carnaval-greenvalley_56529"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.numeronetherlands.com/in-conversation-with/in-conversation-with-nocapz"
+    }
   },
   {
     "slug": "bob-sinclar",
@@ -31010,7 +31025,12 @@
         "titulo": "Play BPM: Visage conquista pistas do Brasil",
         "url": "https://playbpm.com.br/colunas/play-bpm-indica/visage-conquista-pistas-do-brasil"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://playbpm.com.br/colunas/play-bpm-indica/visage-conquista-pistas-do-brasil"
+    }
   },
   {
     "slug": "adam-ten",
@@ -32978,7 +32998,12 @@
         "titulo": "Ingresse: 27.DEZ Surreal Park 5 Years Festival",
         "url": "https://www.ingresse.com/27-dez-surreal-park-5-years-festival/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Electronic Groove / Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://electronicgroove.com/eg-artists/eg-938-mita-gami/"
+    }
   },
   {
     "slug": "pacs",
@@ -35153,7 +35178,12 @@
         "titulo": "Renan Mendes no Mixcloud",
         "url": "https://www.mixcloud.com/renanmendesdj/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (SoundCloud)",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/renanmendes-1"
+    }
   },
   {
     "slug": "rod-brito",
@@ -35202,7 +35232,12 @@
         "titulo": "Rod Brito no Deezer (discografia)",
         "url": "https://www.deezer.com/artist/203014617"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://magneticmag.com/2025/12/rod-brito-interview/"
+    }
   },
   {
     "slug": "scorz",
@@ -35258,7 +35293,12 @@
         "titulo": "Scorz no Deezer (discografia)",
         "url": "https://www.deezer.com/artist/57853252"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (Deezer)",
+      "licenca": "Divulgação",
+      "pagina": "https://www.deezer.com/artist/57853252"
+    }
   },
   {
     "slug": "spuri",
@@ -35776,7 +35816,12 @@
         "titulo": "Deezer: From House To Disco (discografia)",
         "url": "https://www.deezer.com/artist/114386482"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.amsterdam-dance-event.nl/en/artists-speakers/from-house-to-disco/2170011/"
+    }
   },
   {
     "slug": "gedrah",
@@ -36064,7 +36109,12 @@
         "titulo": "Interview Rafael Cerato (Per Vurt)",
         "url": "https://per-vurt.com/interview-rafael-cerato/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://electronicgroove.com/rafael-cerato-interview-2024/"
+    }
   },
   {
     "slug": "ragie-ban",
@@ -36102,7 +36152,12 @@
         "titulo": "Conheça Groove: Ragie Ban (Play BPM)",
         "url": "https://playbpm.com.br/colunas/fala-ai/play-bpm/conheca-groove-ragie-ban"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://playbpm.com.br/colunas/fala-ai/play-bpm/conheca-groove-ragie-ban"
+    }
   },
   {
     "slug": "riascode",
@@ -36264,7 +36319,12 @@
         "titulo": "Steve Angello (Wikipédia)",
         "url": "https://pt.wikipedia.org/wiki/Steve_Angello"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Wikimedia Commons (Steve Angello 2015)",
+      "licenca": "Licença livre (Wikimedia Commons)",
+      "pagina": "https://pt.wikipedia.org/wiki/Steve_Angello"
+    }
   },
   {
     "slug": "supernova",
@@ -36337,7 +36397,12 @@
         "titulo": "Gray Area: Agents Of Time",
         "url": "https://grayarea.co/artists/agents-of-time"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (Gray Area)",
+      "licenca": "Divulgação",
+      "pagina": "https://grayarea.co/artists/agents-of-time"
+    }
   },
   {
     "slug": "acid-asian",
@@ -36394,7 +36459,12 @@
         "titulo": "Deezer: Acid Asian",
         "url": "https://www.deezer.com/artist/98165022"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.astateoftrance.com/artist-spotlight-acid-asian/"
+    }
   },
   {
     "slug": "wrecked-machines",
@@ -36874,7 +36944,12 @@
         "titulo": "Electronic Groove: Interview Bernardo Campos",
         "url": "https://electronicgroove.com/interview-bernardo-campos/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://electronicgroove.com/interview-bernardo-campos/"
+    }
   },
   {
     "slug": "blemmes",
@@ -36962,7 +37037,12 @@
         "titulo": "Tanzgemeinschaft: Interview Bruce Leroys",
         "url": "https://www.tanzgemeinschaft.com/interview-bruce-leroys-3301"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (press)",
+      "licenca": "Divulgação",
+      "pagina": "https://electronicgroove.com/bruce-leroys-shares-5-brazilian-songs-you-need-to-know-can-inspire-you/"
+    }
   },
   {
     "slug": "buja",
@@ -37037,7 +37117,12 @@
         "titulo": "Resident Advisor: notícia sobre a dupla",
         "url": "https://www.residentadvisor.net/news.aspx?id=13925"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://partysan.net/global-news/smalltalk-with-d-nox-beckers/"
+    }
   },
   {
     "slug": "damatta",
@@ -37605,7 +37690,12 @@
         "titulo": "Deezer: Joyce Muniz",
         "url": "https://www.deezer.com/artist/469689"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "DJ Mag / Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://djmag.com/content/joyce-muniz-matters"
+    }
   },
   {
     "slug": "juliana-mendez",
@@ -37736,7 +37826,12 @@
         "titulo": "Beatport: Kobbaia",
         "url": "https://www.beatport.com/artist/kobbaia/743422"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatport.com/artist/kobbaia/743422"
+    }
   },
   {
     "slug": "konnin",
@@ -37878,7 +37973,12 @@
         "titulo": "set79: Luciano Scheffer no D-EDGE",
         "url": "https://set79.com/tracklist/soundcloud.com/luciano-scheffer/luciano-scheffer-dedge-21set2025-recorded-live"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://volumo.com/artist/156641-luciano-scheffer"
+    }
   },
   {
     "slug": "luiz-dias",
@@ -37949,7 +38049,12 @@
         "titulo": "Deezer: Miguel Bastida",
         "url": "https://www.deezer.com/artist/492032"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://volumo.com/es/artist/6725-miguel-bastida"
+    }
   },
   {
     "slug": "nick-curly",
@@ -38006,7 +38111,12 @@
         "titulo": "Deezer: Nick Curly",
         "url": "https://www.deezer.com/artist/133858"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://volumo.com/it/artist/2983-nick-curly"
+    }
   },
   {
     "slug": "nana-torres",
@@ -39726,7 +39836,12 @@
         "titulo": "UKF: Get to know Andromedik",
         "url": "https://ukf.com/read/get-to-know-andromedik/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://ukf.com/read/get-to-know-andromedik/"
+    }
   },
   {
     "slug": "angello",
