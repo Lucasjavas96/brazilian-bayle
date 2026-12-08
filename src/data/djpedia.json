@@ -27670,7 +27670,12 @@
         "titulo": "Superafter D-EDGE SP, 13/12/2026, Ingresse",
         "url": "https://www.ingresse.com/superafter131226/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.musicmetricsvault.com/artists/diogo-accioly/2W34WzG5jRb0DxKJTOaCwX"
+    }
   },
   {
     "slug": "iso",
@@ -32382,7 +32387,12 @@
         "url": "https://www.connectionfestival.com.br"
       }
     ],
-    "origem": "Florianópolis, Santa Catarina"
+    "origem": "Florianópolis, Santa Catarina",
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/lucasnorole"
+    }
   },
   {
     "slug": "pranksters",
@@ -33724,7 +33734,12 @@
         "titulo": "Blueticket: Terraza Music Park, ZAC long set",
         "url": "https://www.blueticket.com.br/evento/41630/terraza-music-park-zac-long-set"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://volumo.com/artist/440244-maya-fourteen"
+    }
   },
   {
     "slug": "ricardo-lin",
@@ -33781,7 +33796,12 @@
         "titulo": "Blueticket: Terraza Pocket, Tangram, Marian Flow ft. Mari-Anna",
         "url": "https://www.blueticket.com.br/evento/42191/terraza-pocket-tangram-marian-flow-ft-mari-anna"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatport.com/artist/marianna/422884/tracks"
+    }
   },
   {
     "slug": "bhhaer",
@@ -33918,7 +33938,12 @@
         "titulo": "Blueticket: Terraza Music Park, Leo Janeiro + Vivi Seixas + Kaká Franco",
         "url": "https://www.blueticket.com.br/evento/42113/terraza-music-park-leo-janeiro-vivi-seixas-kaka-franco"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/djkakafranco"
+    }
   },
   {
     "slug": "caio-castilho",
@@ -34611,7 +34636,12 @@
         "titulo": "Play BPM: Com 1 milhão de plays no Spotify, Bauhouse debuta hoje (25) na Freakchic no D-EDGE",
         "url": "https://playbpm.com.br/noticias/bauhouse-whole-lotta-groove-show-d-egde/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o",
+      "licenca": "Divulga��o",
+      "pagina": "https://playbpm.com.br/noticias/bauhouse-whole-lotta-groove-show-d-egde/"
+    }
   },
   {
     "slug": "bigfett",
@@ -34695,7 +34725,12 @@
         "titulo": "Electronic Groove: HOO (5 de maio de 2025)",
         "url": "https://electronicgroove.com/?p=168193"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Ebraim Martini",
+      "licenca": "Divulgação",
+      "pagina": "https://electronicgroove.com/?p=168193"
+    }
   },
   {
     "slug": "ray",
@@ -34740,7 +34775,12 @@
         "titulo": "Electronic Groove: D-EDGE presents new release Andre Torquato, Cena 6",
         "url": "https://electronicgroove.com/d-edge-presents-new-release-andre-torquato-cena-6p-cena-6/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://electronicgroove.com/d-edge-presents-new-release-andre-torquato-cena-6p-cena-6/"
+    }
   },
   {
     "slug": "ciribelli",
@@ -34854,7 +34894,12 @@
         "titulo": "Resident Advisor: Entropia II, Expansão",
         "url": "https://ra.co/events/2156475"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o (avatar oficial do SoundCloud)",
+      "licenca": "Divulga��o",
+      "pagina": "https://soundcloud.com/doguez"
+    }
   },
   {
     "slug": "elisa-amaral",
@@ -34886,7 +34931,12 @@
         "titulo": "Amsterdam Dance Event: Elisa Amaral",
         "url": "https://www.amsterdam-dance-event.nl/en/artists-speakers/elisa-amaral/2683566/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://volumo.com/artist/670678-elisa-amaral"
+    }
   },
   {
     "slug": "emekate",
@@ -35071,7 +35121,12 @@
         "titulo": "Play BPM: Evolução Nezello e retorno ao Warung Beach Club",
         "url": "https://playbpm.com.br/evolucao-nezello-retorno-warung-beach-club"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o",
+      "licenca": "Divulga��o",
+      "pagina": "https://playbpm.com.br/evolucao-nezello-retorno-warung-beach-club"
+    }
   },
   {
     "slug": "olga-korol",
@@ -35557,7 +35612,12 @@
         "titulo": "Bruna Val no Deezer",
         "url": "https://www.deezer.com/artist/159640792"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatport.com/artist/bruna-val/1044165"
+    }
   },
   {
     "slug": "cactunes",
@@ -35874,7 +35934,12 @@
         "titulo": "set79: Gui Accula b2b Gedrah, D-Edge",
         "url": "https://set79.com/tracklist/soundcloud.com/guilherme-accula/gui-accula-b2b-gedrah-dedge"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://playbpm.com.br/colunas/guia-de-profissoes/promoter-de-eventos-com-gui-accula"
+    }
   },
   {
     "slug": "junior-c",
@@ -35907,7 +35972,12 @@
         "titulo": "TrueLove Music: Junior C",
         "url": "https://truelovemusic.com/?p=4915"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://truelovemusic.com/?p=4915"
+    }
   },
   {
     "slug": "kiko-franco",
@@ -36267,7 +36337,12 @@
         "titulo": "Simo Not Simon lança Simo Goes to the Club (Sopa Cultural)",
         "url": "https://sopacultural.com/?p=63910"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o / redes sociais",
+      "licenca": "Divulga��o",
+      "pagina": "https://sopacultural.com/?p=63910"
+    }
   },
   {
     "slug": "so-lyma",
@@ -36510,7 +36585,12 @@
         "titulo": "Deezer: Wrecked Machines",
         "url": "https://www.deezer.com/artist/461445"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o",
+      "licenca": "Divulga��o",
+      "pagina": "https://www.deezer.com/artist/461445"
+    }
   },
   {
     "slug": "villain-mode",
@@ -36560,7 +36640,12 @@
         "titulo": "Deezer: Villain Mode",
         "url": "https://www.deezer.com/artist/62816572"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Fernando Sigma (press kit)",
+      "licenca": "Divulga��o",
+      "pagina": "https://www.musicis4lovers.com/?p=99533"
+    }
   },
   {
     "slug": "acrobatik",
@@ -38158,7 +38243,12 @@
         "titulo": "Deezer: Nana Torres",
         "url": "https://www.deezer.com/artist/6688127"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.viberate.com/artist/nana-torres"
+    }
   },
   {
     "slug": "neoclassic",
@@ -38275,7 +38365,12 @@
         "titulo": "Moving D-EDGE SP pres. P1: Praise, Pedräda, Rigooni (Visite São Paulo)",
         "url": "https://visitesaopaulo.com/evento/moving-d-edge-sp-pres-p1-praise-pedrada-rigooni-2026/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/pedradamusic"
+    }
   },
   {
     "slug": "pedro-gariani",
@@ -38303,7 +38398,12 @@
         "titulo": "Pedro Gariani no Shotgun (resultado de busca)",
         "url": "https://shotgun.live/en/artists/pedrogariani"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/pedrogariani"
+    }
   },
   {
     "slug": "pete-tong",
@@ -38499,7 +38599,12 @@
         "titulo": "Banana Gold Records no Bandcamp",
         "url": "https://bananagoldrecords.bandcamp.com"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/djlysia"
+    }
   },
   {
     "slug": "m4rkz",
@@ -38693,7 +38798,12 @@
         "titulo": "Marcio S no Xceed",
         "url": "https://xceed.me/de/artist/marcio-s"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o",
+      "licenca": "Divulga��o",
+      "pagina": "https://xceed.me/de/artist/marcio-s"
+    }
   },
   {
     "slug": "mat-p",
@@ -38882,7 +38992,12 @@
         "titulo": "Viberate: Sonic Massala",
         "url": "https://www.viberate.com/artist/sonic-massala"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://m.soundcloud.com/sonicmassalalive"
+    }
   },
   {
     "slug": "soulfie",
@@ -38966,7 +39081,12 @@
         "titulo": "Volumo: Synthatic",
         "url": "https://volumo.com/artist/121110-synthatic"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o",
+      "licenca": "Divulga��o",
+      "pagina": "https://volumo.com/artist/121110-synthatic"
+    }
   },
   {
     "slug": "synthemesc",
@@ -39111,7 +39231,12 @@
         "titulo": "Volumo: Trallez",
         "url": "https://volumo.com/nl/artist/99108-trallez/about"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://volumo.com/nl/artist/99108-trallez/about"
+    }
   },
   {
     "slug": "trepanado",
@@ -39146,7 +39271,12 @@
         "titulo": "Tribuna do Sertão: The Twelves toca na Selvagem no Rio",
         "url": "https://tribunadosertao.com.br/curiosidades/2026/09/18/981430-apos-11-anos-longe-das-pistas-fenomeno-the-twelves-toca-na-selvagem-no-rio"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o",
+      "licenca": "Divulga��o",
+      "pagina": "https://stampthewax.com/2019/08/15/diggers-directory-trepanado/"
+    }
   },
   {
     "slug": "ttai",
@@ -39593,7 +39723,12 @@
         "titulo": "iWantEDM: Roddy Lima lança AWAKE no Drumcode",
         "url": "https://www.iwantedm.com/roddy-lima-unveils-hypnotic-new-single-awake-on-drumcodes-dc4-vol-3/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o",
+      "licenca": "Divulga��o",
+      "pagina": "https://www.deezer.com/artist/100935242"
+    }
   },
   {
     "slug": "ryfer",
@@ -39755,7 +39890,12 @@
         "titulo": "Magnetic Magazine: Meet André Moret",
         "url": "https://magneticmag.com/2024/05/meet-andre-moret/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o",
+      "licenca": "Divulga��o",
+      "pagina": "https://magneticmag.com/2024/05/meet-andre-moret/"
+    }
   },
   {
     "slug": "andre-werneck",
