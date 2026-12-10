@@ -20,7 +20,6 @@ const NAV = [
   ["after", "/after", "Onde é o after?"],
   ["album", "/album", "Bayle All Stars Album"],
   ["clube", "/clube", "BB Network"],
-  ["network", "/network", "Comunidade"],
   ["manifesto", "/manifesto", "Manifesto"],
   ["djindex", "/djindex", "DJ Index"],
   ["curitiba", "/curitiba", "Bayle Curitibano"],
@@ -95,7 +94,6 @@ ${meta.noindex ? '<meta name="robots" content="noindex">' : ""}
 <link rel="preload" href="/assets/fonts/syne-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/intertight-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/styles.css">
-${meta.nav === "network" ? '<link rel="stylesheet" href="/network.css">' : ""}
 ${meta.nav === "after" ? '<link rel="stylesheet" href="/assets/vendor/leaflet-1.9.4/leaflet.css">' : ""}
 ${meta.preload || ""}
 ${jsonld}
@@ -204,7 +202,6 @@ ${meta.nav === "album" ? '<script src="/album.js" defer></script>' : ""}
 ${meta.nav === "manifesto" ? '<script src="/manifesto.js" defer></script>' : ""}
 ${meta.nav === "temperatura" ? '<script src="/temperatura.js" defer></script><script src="/ingressos.js" defer></script>' : ""}
 ${meta.nav === "festa" ? '<script src="/ingressos.js" defer></script><script src="/festa.js" defer></script>' : ""}
-${meta.nav === "network" ? '<script src="/network.js" defer></script>' : ""}
 </body>
 </html>
 `;
@@ -464,8 +461,7 @@ copyDir(path.join(ROOT, "assets"), path.join(OUT, "assets"));
 const css = fs.readFileSync(path.join(ROOT, "assets/fonts/fonts.css"), "utf8") + fs.readFileSync(path.join(ROOT, "styles.css"), "utf8");
 // CSS enxuto: fontes embutidas, sem comentários nem espaços sobrando
 fs.writeFileSync(path.join(OUT, "styles.css"), css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n"));
-for (const js of ["backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "festa.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js", "network.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
-fs.copyFileSync(path.join(ROOT, "network.css"), path.join(OUT, "network.css"));
+for (const js of ["backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "festa.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
 // promoções ligadas em src/data/vitrine.json valem também na sacola (commerce.js)
 { const ativas = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/vitrine.json"), "utf8")).promocoes.filter(p => p.ativo).map(p => p.id);
   const f = path.join(OUT, "commerce.js"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("/*PROMOS*/[]", JSON.stringify(ativas))); }
@@ -510,15 +506,10 @@ Instagram: ${IG}
 const BR_RE = /Brasil|, (São Paulo|Rio de Janeiro|Minas Gerais|Goiás|Paraná|Santa Catarina|Mato Grosso|Bahia|Pernambuco|Ceará|Rio Grande|Distrito)|^(São Paulo|Rio de Janeiro|Minas Gerais|Goiás|Santa Catarina|Rio Grande do Sul)|^Florian|Goiânia|Curitiba|Brasília/;
 const isBrazilian = d => { const s = slugify(d.nome), p = PROFILES[s] || {}; if (d.curitiba) return true; if (d.extra) return d.pais === "Brasil" || d.br === true || d.pais === "A confirmar"; if (d.album) return d.album.paisNome === "Brasil"; if (s === "cloonee") return false; return BR_RE.test(p.origem || "") || (!p.origem && /brasileir/i.test(p.resumo || "")); };
 const DJNAMES = (() => { const m = fs.readFileSync(path.join(ROOT, "app.js"), "utf8").match(/const DJS = \[[\s\S]*?\]\];/); if (!m) return []; const v = {}; new Function("v", m[0].replace("const DJS", "v.d") + ";")(v); return (v.d || []).map(d => d[0]); })();
-{ // comunidade BB Network: festas recentes e DJs, da agenda do site
-  const hojeNw = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
-  const fotoNw = s => DJ_PHOTOS[s]?.thumb || (fs.existsSync(path.join(ROOT, "assets/djs/thumbs", s + ".webp")) ? "assets/djs/thumbs/" + s + ".webp" : null);
-  fs.writeFileSync(path.join(OUT, "network-data.json"), JSON.stringify(require("./network.js")({ events: readJson("events-2026.json").events, alias: DJ_ALIAS, slugify, fotoDJ: fotoNw, hoje: hojeNw })));
-}
 fs.writeFileSync(path.join(OUT,"events-2026.js"),"window.BRB_DJNAMES="+JSON.stringify(DJNAMES)+";window.BRB_BR="+JSON.stringify([...new Set(DJLIST.filter(isBrazilian).map(d=>slugify(d.nome)))])+";window.BRB_PEDIA="+JSON.stringify([...new Set(DJLIST.filter(d=>!d.curitiba).map(d=>slugify(d.nome)))])+";window.BRB_DJPAGE="+JSON.stringify([...new Set(DJLIST.filter(d=>!HIDDEN.has(slugify(d.nome))).map(d=>slugify(d.nome)))])+";window.BRB_DJALIAS="+JSON.stringify(DJ_ALIAS)+";window.BRB_EVENTS="+JSON.stringify(readJson("events-2026.json").events)+";window.BRB_CLUBS="+JSON.stringify(readJson("clubes.json").clubes)+";window.BRB_TEMP="+JSON.stringify((({ clubs, festas }) => ({ clubs, festas: festas.map(f => FESTA_ALIAS[f.id] ? { ...f, pagina: FESTA_ALIAS[f.id] } : f) }))(readJson("temperatura.json")))+";");
 // Content hashes prevent old CSS and card scripts being mixed after a deploy.
 const crypto = require('crypto');
-const versioned = ['styles.css','meta-shop.js','commerce.js','card-effects.js','app.js','support.js','session-menu.js','points-badge.js','account.js','management.js','backend.js','spotted.js','album.js','after.js','djedit.js','djindex.js','moderation.js','temperatura.js','ingressos.js','events-2026.js','after-motion.js','network.js','network.css'].map(file => [file, crypto.createHash('sha256').update(fs.readFileSync(path.join(OUT,file))).digest('hex').slice(0,12)]);
+const versioned = ['styles.css','meta-shop.js','commerce.js','card-effects.js','app.js','support.js','session-menu.js','points-badge.js','account.js','management.js','backend.js','spotted.js','album.js','after.js','djedit.js','djindex.js','moderation.js','temperatura.js','ingressos.js','events-2026.js','after-motion.js'].map(file => [file, crypto.createHash('sha256').update(fs.readFileSync(path.join(OUT,file))).digest('hex').slice(0,12)]);
 function versionHtml(dir) {
   for (const entry of fs.readdirSync(dir,{withFileTypes:true})) {
     const file = path.join(dir,entry.name);
