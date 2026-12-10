@@ -2476,5 +2476,61 @@
     "source": "Divulgação",
     "width": 720,
     "height": 720
+  },
+  "tropicals": {
+    "path": "assets/djs/tropicals.webp",
+    "thumb": "assets/djs/thumbs/tropicals.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "ricardo-lin": {
+    "path": "assets/djs/ricardo-lin.webp",
+    "thumb": "assets/djs/thumbs/ricardo-lin.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "lomike": {
+    "path": "assets/djs/lomike.webp",
+    "thumb": "assets/djs/thumbs/lomike.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "cactunes": {
+    "path": "assets/djs/cactunes.webp",
+    "thumb": "assets/djs/thumbs/cactunes.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "gian-granito": {
+    "path": "assets/djs/gian-granito.webp",
+    "thumb": "assets/djs/thumbs/gian-granito.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "witz": {
+    "path": "assets/djs/witz.webp",
+    "thumb": "assets/djs/thumbs/witz.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "east-brothers": {
+    "path": "assets/djs/east-brothers.webp",
+    "thumb": "assets/djs/thumbs/east-brothers.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "nicolau-marinho": {
+    "path": "assets/djs/nicolau-marinho.webp",
+    "thumb": "assets/djs/thumbs/nicolau-marinho.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }

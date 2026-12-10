@@ -28303,7 +28303,12 @@
         "titulo": "Ingresse: Superafter D-EDGE SP (20/12/2026)",
         "url": "https://www.ingresse.com/superafter201226/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o (avatar SoundCloud)",
+      "licenca": "Divulga��o",
+      "pagina": "https://soundcloud.com/giangranito"
+    }
   },
   {
     "slug": "henrique",
@@ -30295,7 +30300,12 @@
         "titulo": "Ingresso Nacional: Sunshine Sunset no Park Art",
         "url": "https://www.ingressonacional.com.br/evento/35219/sunshine-sunset"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/eastbrothers"
+    }
   },
   {
     "slug": "gaddi",
@@ -30651,7 +30661,12 @@
         "titulo": "Beatport: Nicolau Marinho",
         "url": "https://www.beatport.com/artist/nicolau-marinho/396636"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatport.com/artist/nicolau-marinho/396636"
+    }
   },
   {
     "slug": "balanka",
@@ -33785,7 +33800,12 @@
         "titulo": "Blueticket: INFNTY Festival",
         "url": "https://www.blueticket.com.br/evento/42115/infnty-festival"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o",
+      "licenca": "Divulga��o",
+      "pagina": "https://www.viberate.com/artist/ricardo-lin/"
+    }
   },
   {
     "slug": "mari-anna",
@@ -35687,7 +35707,12 @@
         "titulo": "Cactunes no Deezer",
         "url": "https://www.deezer.com/artist/375796091"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o",
+      "licenca": "Divulga��o",
+      "pagina": "https://www.viberate.com/artist/cactunes/"
+    }
   },
   {
     "slug": "carol-seubert",
@@ -36799,7 +36824,12 @@
         "titulo": "Viberate: TropiCals",
         "url": "https://www.viberate.com/artist/tropicals/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o (avatar SoundCloud)",
+      "licenca": "Divulga��o",
+      "pagina": "https://m.soundcloud.com/calstropicals"
+    }
   },
   {
     "slug": "witz",
@@ -36820,7 +36850,12 @@
         "titulo": "SoundCloud: Witz",
         "url": "https://m.soundcloud.com/witzwav"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/witzwav"
+    }
   },
   {
     "slug": "ana-jablonski",
@@ -38044,7 +38079,12 @@
         "titulo": "Mixcloud: Lomike",
         "url": "https://www.mixcloud.com/Lomike/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulga��o (avatar SoundCloud)",
+      "licenca": "Divulga��o",
+      "pagina": "https://soundcloud.com/lomike"
+    }
   },
   {
     "slug": "lost-in-the-supermarket",
