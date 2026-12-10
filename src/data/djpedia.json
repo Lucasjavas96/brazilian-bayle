@@ -28879,7 +28879,12 @@
         "titulo": "Greenvalley: agenda oficial",
         "url": "https://greenvalleybr.com"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (Volumo)",
+      "licenca": "Divulgação",
+      "pagina": "https://volumo.com/artist/160335-tao-andra"
+    }
   },
   {
     "slug": "luch",
@@ -29151,7 +29156,12 @@
         "titulo": "Guichê Web: ARTBAT no Greenvalley (02/01/2027)",
         "url": "https://www.guicheweb.com.br/artbat-no-greenvalley_54959"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (Electronic Groove)",
+      "licenca": "Divulgação",
+      "pagina": "https://electronicgroove.com/eg-artists/eg-983-adam-sellouk/"
+    }
   },
   {
     "slug": "roket",
@@ -29590,7 +29600,12 @@
         "titulo": "Ingresse: Ame Laroc Festival 2027",
         "url": "https://www.ingresse.com/ame-laroc-festival-2027/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatport.com/artist/etta/127150"
+    }
   },
   {
     "slug": "morgana-ferrer",
@@ -33566,7 +33581,12 @@
         "titulo": "Ingresse: 31.DEZ Surreal Park New Years Eve",
         "url": "https://www.ingresse.com/31-dez-surreal-park-new-years-eve/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatport.com/artist/cour-t/760663"
+    }
   },
   {
     "slug": "discotecaio",
@@ -34687,7 +34707,12 @@
         "titulo": "Shazam: Bigfett",
         "url": "https://shazam.com/artist/bigfett/1522594166"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (SoundCloud)",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/bigfettboy"
+    }
   },
   {
     "slug": "ed-lopes",
@@ -35171,7 +35196,12 @@
         "titulo": "Deezer: Olga Korol",
         "url": "https://www.deezer.com/artist/10661435"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (Trommel)",
+      "licenca": "Divulgação",
+      "pagina": "https://trommelmusic.com/featured/olga-korol-riding-the-eastern-wave/"
+    }
   },
   {
     "slug": "rara-djs",
@@ -35904,7 +35934,12 @@
         "titulo": "Visite São Paulo: Nave D-EDGE SP, 27/06/2026",
         "url": "https://visitesaopaulo.com/evento/nave-d-edge-sp-pres-p1-gedrah-gui-accula-lary-lima-tonaco-p2-ehqmf-anastacia-b2b-vitor-allb-duram-b2b-gobbato-gabrizer-b2b-pacheco-lounge-nadia-sacchi-2026/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Sigma F (marca na foto)",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/gedrah"
+    }
   },
   {
     "slug": "gui-accula",
@@ -36587,8 +36622,8 @@
       }
     ],
     "foto": {
-      "credito": "Divulga��o",
-      "licenca": "Divulga��o",
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
       "pagina": "https://www.deezer.com/artist/461445"
     }
   },
@@ -36666,7 +36701,12 @@
         "titulo": "Beatport: Acrobatik",
         "url": "https://www.beatport.com/artist/acrobatik/890185"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatport.com/artist/acrobatik/890185"
+    }
   },
   {
     "slug": "alexiz-bcx",
@@ -36693,7 +36733,12 @@
         "titulo": "Resident Advisor: Alexiz BcX",
         "url": "https://ra.co/dj/alexizbcx"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.viberate.com/artist/alexiz-bcx"
+    }
   },
   {
     "slug": "aleakim",
@@ -36725,7 +36770,12 @@
         "titulo": "Resident Advisor: Aleakim",
         "url": "https://ra.co/dj/aleakim"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/4leakim"
+    }
   },
   {
     "slug": "tropicals",
@@ -37075,7 +37125,12 @@
         "titulo": "SoundCloud: Breno Mos",
         "url": "https://m.soundcloud.com/brenomos"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/brenomos"
+    }
   },
   {
     "slug": "bruce-leroys",
@@ -37845,7 +37900,12 @@
         "titulo": "Beatportal: KAF3R & CASTRØ estreiam parceria na Truesoul",
         "url": "https://www.beatportal.com/articles/1358604-brazilian-artists-kaf3r-castro-link-for-debut-collaboration-on-truesoul"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.deezer.com/artist/100796132"
+    }
   },
   {
     "slug": "kair",
@@ -38878,7 +38938,12 @@
         "titulo": "Melon Blush's São Paulo Guide (Tunes and Wings)",
         "url": "https://tunesandwings.com/blogs/news/melon-blush-s-sao-paulo-guide-techno-nightlife-food"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://truelovemusic.com/?p=6717"
+    }
   },
   {
     "slug": "memachine",
@@ -38922,7 +38987,12 @@
         "titulo": "Beatportal: Solara unveils Helium Vol. 3 on EЯЯORR ahead of debut performances at Laroc and D-Edge",
         "url": "https://www.beatportal.com/articles/1682625-solara-unveils-helium-vol-3-on-eiaiaorr-ahead-of-debut-performances-at-laroc-and-d-edge"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (Beatportal)",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatportal.com/articles/1682625-solara-unveils-helium-vol-3-on-eiaiaorr-ahead-of-debut-performances-at-laroc-and-d-edge"
+    }
   },
   {
     "slug": "sone",
@@ -39023,7 +39093,12 @@
         "titulo": "Beatportal: Pete Tong DJ Academy's Future Talent DJ of the Month, Soulfie (dezembro de 2025)",
         "url": "https://www.beatportal.com/articles/1223912-ptdja-future-talent-dj-of-the-month-soulfie-december-2025"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (Pete Tong DJ Academy / Beatportal)",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatportal.com/articles/1223912-ptdja-future-talent-dj-of-the-month-soulfie-december-2025"
+    }
   },
   {
     "slug": "stereo",
@@ -39457,7 +39532,12 @@
         "titulo": "CTM Festival 2020: Zopelar",
         "url": "https://archive2013-2020.ctm-festival.de/festival-2020/artists/u-z/zopelar/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://volumo.com/artist/139783-zopelar"
+    }
   },
   {
     "slug": "2m",
@@ -39662,7 +39742,12 @@
         "titulo": "set79: Marian B2B Simas no D-Edge Festival (02.04.2026)",
         "url": "https://set79.com/tracklist/soundcloud.com/marian_br/marian-b2b-simas-dedge"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/marian_br"
+    }
   },
   {
     "slug": "bioma-djs",
@@ -39725,9 +39810,9 @@
       }
     ],
     "foto": {
-      "credito": "Divulga��o",
-      "licenca": "Divulga��o",
-      "pagina": "https://www.deezer.com/artist/100935242"
+      "credito": "Divulgação (Beatport)",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatport.com/artist/roddy-lima/900082"
     }
   },
   {
@@ -39937,7 +40022,12 @@
         "titulo": "fabric: Andrey Pushkarev introduces his pensive playing style",
         "url": "https://fabriclondon.com/posts/audio-andrey-pushkarev-introduces-his-pensive-playing-style"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação (fabric)",
+      "licenca": "Divulgação",
+      "pagina": "https://fabriclondon.com/posts/audio-andrey-pushkarev-introduces-his-pensive-playing-style"
+    }
   },
   {
     "slug": "andromedik",
