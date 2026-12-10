@@ -2330,13 +2330,6 @@
     "width": 720,
     "height": 720
   },
-  "lucas-norole": {
-    "path": "assets/djs/lucas-norole.webp",
-    "thumb": "assets/djs/thumbs/lucas-norole.webp",
-    "source": "Divulgação",
-    "width": 720,
-    "height": 720
-  },
   "mari-anna": {
     "path": "assets/djs/mari-anna.webp",
     "thumb": "assets/djs/thumbs/mari-anna.webp",
@@ -2540,13 +2533,6 @@
     "width": 720,
     "height": 720
   },
-  "kair": {
-    "path": "assets/djs/kair.webp",
-    "thumb": "assets/djs/thumbs/kair.webp",
-    "source": "Divulgação",
-    "width": 720,
-    "height": 720
-  },
   "cris-hoefling": {
     "path": "assets/djs/cris-hoefling.webp",
     "thumb": "assets/djs/thumbs/cris-hoefling.webp",
@@ -2554,37 +2540,9 @@
     "width": 720,
     "height": 720
   },
-  "synthemesc": {
-    "path": "assets/djs/synthemesc.webp",
-    "thumb": "assets/djs/thumbs/synthemesc.webp",
-    "source": "Divulgação",
-    "width": 720,
-    "height": 720
-  },
-  "malone": {
-    "path": "assets/djs/malone.webp",
-    "thumb": "assets/djs/thumbs/malone.webp",
-    "source": "Divulgação",
-    "width": 720,
-    "height": 720
-  },
-  "salttor": {
-    "path": "assets/djs/salttor.webp",
-    "thumb": "assets/djs/thumbs/salttor.webp",
-    "source": "Divulgação",
-    "width": 720,
-    "height": 720
-  },
-  "awka": {
-    "path": "assets/djs/awka.webp",
-    "thumb": "assets/djs/thumbs/awka.webp",
-    "source": "Divulgação",
-    "width": 720,
-    "height": 720
-  },
-  "memachine": {
-    "path": "assets/djs/memachine.webp",
-    "thumb": "assets/djs/thumbs/memachine.webp",
+  "dessanti": {
+    "path": "assets/djs/dessanti.webp",
+    "thumb": "assets/djs/thumbs/dessanti.webp",
     "source": "Divulgação",
     "width": 720,
     "height": 720

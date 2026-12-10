@@ -689,19 +689,6 @@
     "br": true
   },
   {
-    "nome": "Toma",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Nuun",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "GIU",
     "estilo": "Tech house",
     "grupo": "Tech house",
@@ -765,35 +752,11 @@
     "br": true
   },
   {
-    "nome": "Taroba",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Hoffman",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Eloy",
     "estilo": "Afro house",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Rodrigo S",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Lion",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Guss",
@@ -808,12 +771,6 @@
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Bibi Gertz",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Mary Gripa",
@@ -851,29 +808,11 @@
     "br": true
   },
   {
-    "nome": "Black Over",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Choet",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Vini Pistori",
     "estilo": "House",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Victor Palanca",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Jame C",
@@ -887,12 +826,6 @@
     "estilo": "House",
     "grupo": "House",
     "pais": "Reino Unido"
-  },
-  {
-    "nome": "Flor",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Malive",
@@ -920,35 +853,11 @@
     "pais": "A confirmar"
   },
   {
-    "nome": "N.A.S.S.I",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Diogo Accioly",
     "estilo": "Techno",
     "grupo": "Techno",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Iso",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Anne Koch",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Lucca",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Caran",
@@ -996,18 +905,6 @@
     "br": true
   },
   {
-    "nome": "Ingrid",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Macroon",
-    "estilo": "Eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Teclas",
     "estilo": "Progressive house",
     "grupo": "House",
@@ -1020,61 +917,7 @@
     "pais": "Argentina"
   },
   {
-    "nome": "Untold Stories",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Longo",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Vini Puntel",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "White Sheep",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Soni",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "The Russels",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Lary Lima",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Meszo",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Loowl",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Gabriel Costa",
     "estilo": "Música eletrônica",
     "grupo": "Eletrônica",
     "pais": "A confirmar"
@@ -1087,12 +930,6 @@
     "br": true
   },
   {
-    "nome": "Henrique",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Transvegana",
     "estilo": "Música eletrônica",
     "grupo": "Eletrônica",
@@ -1100,29 +937,11 @@
     "br": true
   },
   {
-    "nome": "Mavik",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Gabão",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Adnan Sharif",
     "estilo": "House",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Anas.tacia",
-    "estilo": "Música eletrônica",
-    "grupo": "Techno",
-    "pais": "A confirmar"
   },
   {
     "nome": "Bllack Rose",
@@ -1146,25 +965,6 @@
     "br": true
   },
   {
-    "nome": "Lu.cian",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Miracle",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Miss Belini",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Vinter",
     "estilo": "Tech house",
     "grupo": "Tech house",
@@ -1178,28 +978,10 @@
     "pais": "Romênia"
   },
   {
-    "nome": "Luch",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Rafael",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Echonomist",
     "estilo": "Tech house",
     "grupo": "House",
     "pais": "Grécia"
-  },
-  {
-    "nome": "JACKSON",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Meca",
@@ -1215,22 +997,9 @@
     "pais": "Alemanha"
   },
   {
-    "nome": "MBalla",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "South Birds",
     "estilo": "Afro house",
     "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Tiago Kuhnen",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
     "pais": "Brasil",
     "br": true
   },
@@ -1239,12 +1008,6 @@
     "estilo": "Melodic techno",
     "grupo": "Techno",
     "pais": "Israel"
-  },
-  {
-    "nome": "Röket",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Franky Rizardo",
@@ -1293,13 +1056,6 @@
   {
     "nome": "Schillist",
     "estilo": "Bass house",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Analu",
-    "estilo": "House",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
@@ -1355,12 +1111,6 @@
     "pais": "Bélgica"
   },
   {
-    "nome": "Petroski",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Fran Bortolossi",
     "estilo": "House",
     "grupo": "House",
@@ -1382,12 +1132,6 @@
   {
     "nome": "Nahs",
     "estilo": "Progressive house",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Ibarra",
-    "estilo": "House",
     "grupo": "House",
     "pais": "A confirmar"
   },
@@ -1417,12 +1161,6 @@
     "grupo": "Tech house",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "João Vitor",
-    "estilo": "Tech house",
-    "grupo": "Tech house",
-    "pais": "A confirmar"
   },
   {
     "nome": "Schurtz",
@@ -1592,12 +1330,6 @@
     "br": true
   },
   {
-    "nome": "Camacho",
-    "estilo": "Psytrance",
-    "grupo": "Trance",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Chapeleiro",
     "estilo": "Psytrance",
     "grupo": "Trance",
@@ -1653,12 +1385,6 @@
     "pais": "Reino Unido"
   },
   {
-    "nome": "Baac",
-    "estilo": "Tech house",
-    "grupo": "Tech house",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Barja",
     "estilo": "Tech house",
     "grupo": "Tech house",
@@ -1671,12 +1397,6 @@
     "grupo": "Techno",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Lucas Norole",
-    "estilo": "Tech house",
-    "grupo": "Tech house",
-    "pais": "A confirmar"
   },
   {
     "nome": "Pranksters",
@@ -1700,41 +1420,11 @@
     "br": true
   },
   {
-    "nome": "Dayan",
-    "estilo": "Tech house",
-    "grupo": "Tech house",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Evvy",
-    "estilo": "Tech house",
-    "grupo": "Tech house",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Flávia Souza",
-    "estilo": "Tech house",
-    "grupo": "Tech house",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Hot Sync",
     "estilo": "Tech house",
     "grupo": "Tech house",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Margot",
-    "estilo": "Tech house",
-    "grupo": "Tech house",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Nando",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Pytt Gardin",
@@ -1749,21 +1439,9 @@
     "pais": "A confirmar"
   },
   {
-    "nome": "Tarii",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Trey Mykail",
     "estilo": "Psytrance",
     "grupo": "Trance",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Zamp",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
     "pais": "A confirmar"
   },
   {
@@ -1785,12 +1463,6 @@
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Sheldon",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Ranger Trucco",
@@ -1842,33 +1514,9 @@
     "pais": "A confirmar"
   },
   {
-    "nome": "Brume DJs",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Cour T.",
     "estilo": "Indie Dance",
     "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Discotecaio",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Dix",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Laura Solar",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
     "pais": "A confirmar"
   },
   {
@@ -1904,23 +1552,11 @@
     "pais": "A confirmar"
   },
   {
-    "nome": "Bhhaer",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Bianco Vargas",
     "estilo": "Organic House",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Cau Bartholo",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Vivi Seixas",
@@ -1935,12 +1571,6 @@
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Caio Castilho",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Joaum",
@@ -1996,42 +1626,6 @@
     "br": true
   },
   {
-    "nome": "Agrabah",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Scure",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Hot Bullet",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Jayboo",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Redd",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Chaouiche",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Júlia Cruvinel",
     "estilo": "Deep House",
     "grupo": "House",
@@ -2044,18 +1638,6 @@
     "grupo": "Tech house",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Marco Franco",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Bacco",
-    "estilo": "Música eletrônica",
-    "grupo": "Eletrônica",
-    "pais": "A confirmar"
   },
   {
     "nome": "Dessanti",
@@ -2098,23 +1680,11 @@
     "br": true
   },
   {
-    "nome": "Ed Lopes",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "HOO",
     "estilo": "Melodic house",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Ray",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Andre Torquato",
@@ -2124,23 +1694,11 @@
     "br": true
   },
   {
-    "nome": "Ciribelli",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Coppola",
     "estilo": "House",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Day9",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Doguez",
@@ -2157,35 +1715,11 @@
     "br": true
   },
   {
-    "nome": "Emekate",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Filhos Crew",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Gabriel Brasil",
     "estilo": "Melodic techno psicodélico",
     "grupo": "Techno",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Ianni",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "JULA",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Julio Torres",
@@ -2206,13 +1740,6 @@
     "estilo": "Minimal techno e deep house",
     "grupo": "Techno",
     "pais": "Ucrânia"
-  },
-  {
-    "nome": "Rara Djs",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
   },
   {
     "nome": "Renan Mendes",
@@ -2236,18 +1763,6 @@
     "br": true
   },
   {
-    "nome": "Spuri",
-    "estilo": "Techno",
-    "grupo": "Techno",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Vykk",
-    "estilo": "A confirmar",
-    "grupo": "Techno",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Zaro",
     "estilo": "A confirmar",
     "grupo": "House",
@@ -2255,51 +1770,8 @@
     "br": true
   },
   {
-    "nome": "Ale F",
-    "estilo": "A confirmar",
-    "grupo": "Techno",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "All of me",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Almanac",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Ayla",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Balahaus",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Becker",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Benan",
     "estilo": "House",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Beno",
-    "estilo": "House e sons brasileiros",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
@@ -2346,23 +1818,11 @@
     "br": true
   },
   {
-    "nome": "DJ Andy",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "DJ Meme",
     "estilo": "House, disco e dance music",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "DPR",
-    "estilo": "A confirmar",
-    "grupo": "Techno",
-    "pais": "A confirmar"
   },
   {
     "nome": "From House to Disco",
@@ -2399,12 +1859,6 @@
     "br": true
   },
   {
-    "nome": "Lorio",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Lucenna",
     "estilo": "Techno e house",
     "grupo": "Techno",
@@ -2424,24 +1878,6 @@
     "grupo": "Tech house",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Miguel Arcanjo",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Myla",
-    "estilo": "A confirmar",
-    "grupo": "Techno",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Óscar",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Rafael Cerato",
@@ -2464,24 +1900,6 @@
     "br": true
   },
   {
-    "nome": "Rigooni",
-    "estilo": "Melodic house",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Romina",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Seed Selector",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "simo not simon",
     "estilo": "Disco, house e electro",
     "grupo": "House",
@@ -2489,28 +1907,10 @@
     "br": true
   },
   {
-    "nome": "Sô Lyma",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Steve Angello",
     "estilo": "Progressive house e electro house",
     "grupo": "House",
     "pais": "Suécia"
-  },
-  {
-    "nome": "Supernova",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "The Checkup",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Agents of Time",
@@ -2575,24 +1975,6 @@
     "br": true
   },
   {
-    "nome": "Ana Jablonski",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "AIKO",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Anastacia",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Anønimat",
     "estilo": "Progressive house",
     "grupo": "House",
@@ -2600,22 +1982,10 @@
     "br": true
   },
   {
-    "nome": "Awka",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Axwell",
     "estilo": "Progressive house",
     "grupo": "EDM",
     "pais": "Suécia"
-  },
-  {
-    "nome": "Ayres",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "BACKFOR3",
@@ -2632,23 +2002,11 @@
     "br": true
   },
   {
-    "nome": "Bandeira",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Bernardo Campos",
     "estilo": "House e disco brasileiro",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Blémmes",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Breno Mos",
@@ -2665,82 +2023,10 @@
     "br": true
   },
   {
-    "nome": "BUJA",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Cordini",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "D-Nox & Beckers",
     "estilo": "Progressive house e techno melódico",
     "grupo": "House",
     "pais": "Alemanha"
-  },
-  {
-    "nome": "Damatta",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Dan C",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Danee",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Deeft",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Dekin",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Dion",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "DiskoTekaa",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Dj Chance da Silva",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "DJ Glen",
-    "estilo": "A confirmar",
-    "grupo": "Techno",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "DUE",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Edu Schwartz",
@@ -2748,18 +2034,6 @@
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Ella Candeu",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Elle",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Emi Galvan",
@@ -2782,102 +2056,11 @@
     "br": true
   },
   {
-    "nome": "FIT",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "FRL",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Gabi Bessa",
-    "estilo": "A confirmar",
-    "grupo": "Techno",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Gabi Fischer",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "GAS",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "GENESI",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Guilherme VAC",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Gullyt",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Human Heart",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Icehead",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Jamback",
-    "estilo": "Tech house",
-    "grupo": "Tech house",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "John Hood",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Jordi Iven",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Joyce Muniz",
     "estilo": "House, tech house e afro house",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Juliana Mendez",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Junix",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "KAF3R",
@@ -2887,18 +2070,6 @@
     "br": true
   },
   {
-    "nome": "Kair",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Kari Bazzo",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Kobbaia",
     "estilo": "Techno e progressive house",
     "grupo": "Techno",
@@ -2906,21 +2077,8 @@
     "br": true
   },
   {
-    "nome": "Konnin",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Laguna Sound Department",
     "estilo": "House e minimal",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Laurent F",
-    "estilo": "House",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
@@ -2933,29 +2091,11 @@
     "br": true
   },
   {
-    "nome": "Lost in the Supermarket",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Lu",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Luciano Scheffer",
     "estilo": "Progressive house e techno",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Luiz Dias",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Miguel Bastida",
@@ -2982,60 +2122,6 @@
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Moonshn",
-    "estilo": "Música eletrônica",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Moses",
-    "estilo": "Música eletrônica",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "NA7AN",
-    "estilo": "Música eletrônica",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "NAZA",
-    "estilo": "Música eletrônica",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Neverdogs",
-    "estilo": "Música eletrônica",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Noctis",
-    "estilo": "Música eletrônica",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "NOT_ME_",
-    "estilo": "Música eletrônica",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "ØKTN",
-    "estilo": "Música eletrônica",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Onsoul",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Pedräda",
@@ -3065,53 +2151,11 @@
     "br": true
   },
   {
-    "nome": "Pierg",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Rafa Ferreira",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Rafael Melo",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Rafael Onid",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Reeis",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Reiko",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Lysia",
     "estilo": "House",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "M4RKZ",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Magda",
@@ -3133,29 +2177,11 @@
     "pais": "Argentina"
   },
   {
-    "nome": "Malóne",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "MANIA DJs",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Marcio S",
     "estilo": "House e techno",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Mat.P",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Mau Lopes",
@@ -3170,12 +2196,6 @@
     "grupo": "Techno",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Memachine",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Solara",
@@ -3206,18 +2226,6 @@
     "br": true
   },
   {
-    "nome": "Stereo",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Suisso",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Synthatic",
     "estilo": "Psytrance",
     "grupo": "Trance",
@@ -3225,47 +2233,11 @@
     "br": true
   },
   {
-    "nome": "Synthemesc",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "TATO",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Tawwa",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Thariel",
     "estilo": "House",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "The Element",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Theuss",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Thiago Haddad",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Trallez",
@@ -3282,70 +2254,10 @@
     "br": true
   },
   {
-    "nome": "TTAI",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Tunis",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "tYz",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Vanjee",
-    "estilo": "Tech house",
-    "grupo": "Tech house",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Vic Emotion",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Vicente Schiavenin",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Vick",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Villa",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "WhoMadeWho",
     "estilo": "Melodic house",
     "grupo": "House",
     "pais": "Dinamarca"
-  },
-  {
-    "nome": "Zaaitar",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Zambelli",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Zopelar",
@@ -3355,64 +2267,10 @@
     "br": true
   },
   {
-    "nome": "2M",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "AC360",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Acid Chochi",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Acorsi",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "Adana Twins",
     "estilo": "House melódico",
     "grupo": "House",
     "pais": "Alemanha"
-  },
-  {
-    "nome": "Adriana Recchi",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Aguila",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Akula Hampton",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Ale",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Ale Schmitz",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Alex Gaudino",
@@ -3426,18 +2284,6 @@
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "Bioma DJs",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Rick Legnani",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Roddy Lima",
@@ -3454,83 +2300,11 @@
     "br": true
   },
   {
-    "nome": "Salttor",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "She Mllr",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Alex Justino",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Alexandre Rodrigues",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "ALOT",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Alucas do Trópico Sul",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Ammit",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Ana Caoli",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Ana de Araujo",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Ana Jones",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Anatada",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
     "nome": "André Moret",
     "estilo": "Progressive house",
     "grupo": "House",
     "pais": "Brasil",
     "br": true
-  },
-  {
-    "nome": "André Werneck",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "Andrey Pushkarev",
@@ -3543,36 +2317,6 @@
     "estilo": "Drum and bass",
     "grupo": "EDM",
     "pais": "Bélgica"
-  },
-  {
-    "nome": "Angello",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Annëto",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Anton",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Antonn",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "appo",
-    "estilo": "A confirmar",
-    "grupo": "House",
-    "pais": "A confirmar"
   },
   {
     "nome": "OSGEMEOS",
