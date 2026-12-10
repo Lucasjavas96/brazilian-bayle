@@ -34130,7 +34130,12 @@
         "titulo": "Blueticket: Terraza Sunrise 2027",
         "url": "https://www.blueticket.com.br/evento/42107/terraza-sunrise-2027-after-reveillon-fabricio-pecanha"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/crishoefling"
+    }
   },
   {
     "slug": "bob-moses",
@@ -36169,7 +36174,12 @@
         "titulo": "Viberate: Meriva aka Pepe",
         "url": "https://www.viberate.com/artist/meriva-aka-pepe/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.viberate.com/artist/meriva-aka-pepe/"
+    }
   },
   {
     "slug": "miguel-arcanjo",
@@ -36943,7 +36953,12 @@
         "titulo": "Resident Advisor: Awka",
         "url": "https://ra.co/dj/awka"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/awkasounds"
+    }
   },
   {
     "slug": "axwell",
@@ -37953,7 +37968,12 @@
         "titulo": "Resident Advisor: D-EDGE Rio presents D.RETE",
         "url": "https://ra.co/events/2108234"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.viberate.com/artist/kair/"
+    }
   },
   {
     "slug": "kari-bazzo",
@@ -38861,7 +38881,12 @@
     "origem": "A confirmar",
     "historia": [
       "Malóne está no line-up do Ame Laroc Festival, no Laroc, em 14 de fevereiro de 2026, e da festa D-Rete Inside, no D-EDGE São Paulo, em 12 de fevereiro de 2026. Há outros artistas com nome parecido, e não foi possível confirmar qual deles integra essas festas, por isso não atribuímos gênero, cidade ou carreira."
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://insomniac.com/music/artists/malone"
+    }
   },
   {
     "slug": "mania-djs",
@@ -38992,7 +39017,12 @@
     "origem": "A confirmar",
     "historia": [
       "Memachine está no line-up da festa Moving, no D-EDGE São Paulo, em 23 de abril de 2026, com Badaro e Paola B, e em 22 de outubro de 2026, com SONE e WAND7R. Não foi possível confirmar uma fonte pública que ligue o nome a um perfil específico, por isso não afirmamos gênero, cidade ou carreira."
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatport.com/artist/memachine/974248"
+    }
   },
   {
     "slug": "solara",
@@ -39215,7 +39245,12 @@
         "titulo": "Visite São Paulo: Moving D-EDGE SP pres. Ianni, Sheldon, Synthemesc (10/09/2026)",
         "url": "https://visitesaopaulo.com/evento/moving-d-edge-sp-pres-ianni-sheldon-synthemesc-2026/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://www.beatport.com/artist/synthemesc-dj/1288987"
+    }
   },
   {
     "slug": "tato",
@@ -39886,7 +39921,12 @@
         "titulo": "Visite São Paulo: Nave D-EDGE SP, 14/03/2026",
         "url": "https://visitesaopaulo.com/evento/nave-d-edge-sp-pres-p1-gui-accula-guys-from-desert-meriva-mpozzetti-p2-pierg-salttor-lounge-breno-mos-2026/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Divulgação",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/salttor"
+    }
   },
   {
     "slug": "she-mllr",
