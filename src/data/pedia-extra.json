@@ -92,13 +92,6 @@
     "br": true
   },
   {
-    "nome": "Malu",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
     "nome": "Solare",
     "estilo": "House",
     "grupo": "House",
@@ -866,31 +859,6 @@
     "pais": "A confirmar"
   },
   {
-    "nome": "Kova",
-    "estilo": "Techno",
-    "grupo": "Techno",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Ceres",
-    "estilo": "Techno",
-    "grupo": "Techno",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Sayba",
-    "estilo": "Techno",
-    "grupo": "Techno",
-    "pais": "A confirmar"
-  },
-  {
-    "nome": "Miranda",
-    "estilo": "Minimal",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
     "nome": "Duarte",
     "estilo": "Tech house",
     "grupo": "Tech house",
@@ -1218,13 +1186,6 @@
     "br": true
   },
   {
-    "nome": "Holt 88",
-    "estilo": "Bass house",
-    "grupo": "Tech house",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
     "nome": "Inndrive",
     "estilo": "Tech house",
     "grupo": "Tech house",
@@ -1352,13 +1313,6 @@
   },
   {
     "nome": "Vermont",
-    "estilo": "Psytrance",
-    "grupo": "Trance",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Vivaz",
     "estilo": "Psytrance",
     "grupo": "Trance",
     "pais": "Brasil",
@@ -1626,13 +1580,6 @@
     "br": true
   },
   {
-    "nome": "Júlia Cruvinel",
-    "estilo": "Deep House",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
     "nome": "ShalomTeck",
     "estilo": "Tech House",
     "grupo": "Tech house",
@@ -1718,13 +1665,6 @@
     "nome": "Gabriel Brasil",
     "estilo": "Melodic techno psicodélico",
     "grupo": "Techno",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Julio Torres",
-    "estilo": "Deep melodic house",
-    "grupo": "House",
     "pais": "Brasil",
     "br": true
   },
@@ -1859,13 +1799,6 @@
     "br": true
   },
   {
-    "nome": "Lucenna",
-    "estilo": "Techno e house",
-    "grupo": "Techno",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
     "nome": "Marta Supernova",
     "estilo": "House e tech house",
     "grupo": "House",
@@ -1889,13 +1822,6 @@
     "nome": "Ragie Ban",
     "estilo": "Tech house",
     "grupo": "Tech house",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Riascode",
-    "estilo": "Afro house",
-    "grupo": "House",
     "pais": "Brasil",
     "br": true
   },
@@ -1988,13 +1914,6 @@
     "pais": "Suécia"
   },
   {
-    "nome": "BACKFOR3",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
     "nome": "Baldacci",
     "estilo": "Deep house e tech house",
     "grupo": "Tech house",
@@ -2077,13 +1996,6 @@
     "br": true
   },
   {
-    "nome": "Laguna Sound Department",
-    "estilo": "House e minimal",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
     "nome": "Lomike",
     "estilo": "Electro e italo house",
     "grupo": "House",
@@ -2117,13 +2029,6 @@
     "br": true
   },
   {
-    "nome": "Neoclassic",
-    "estilo": "Música eletrônica",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
     "nome": "Pedräda",
     "estilo": "House",
     "grupo": "House",
@@ -2142,13 +2047,6 @@
     "estilo": "House",
     "grupo": "House",
     "pais": "Reino Unido"
-  },
-  {
-    "nome": "Petri",
-    "estilo": "Minimal deep tech",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
   },
   {
     "nome": "Lysia",
@@ -2289,13 +2187,6 @@
     "nome": "Roddy Lima",
     "estilo": "Tech house e techno",
     "grupo": "Tech house",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
-    "nome": "Ryfer",
-    "estilo": "A confirmar",
-    "grupo": "House",
     "pais": "Brasil",
     "br": true
   },

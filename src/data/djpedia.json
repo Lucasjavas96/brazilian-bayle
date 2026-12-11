@@ -18673,43 +18673,6 @@
     ]
   },
   {
-    "slug": "malu",
-    "nome": "Malu",
-    "estilos": [
-      "House",
-      "Tech house"
-    ],
-    "ativo_desde": "2026 (primeiros registros públicos no D-EDGE)",
-    "resumo": "Malu é uma DJ brasileira de house e tech house com presença na programação do D-EDGE, em São Paulo, ao longo de 2026. Tocou nas festas MOVING e NAVE, nesta em B2B com Adrià, e integrou o Unlimited de 31 de outubro, edição especial do Outubro Rosa.",
-    "historia": [
-      "Malu é um nome da nova geração do circuito de clubes de São Paulo, com atuação documentada no D-EDGE, casa da Barra Funda inaugurada em 2003 pelo DJ e produtor Renato Ratier e uma das principais referências da música eletrônica de clube no Brasil. O clube funciona também como vitrine para DJs locais, que dividem as pistas com atrações internacionais em noites recorrentes como NAVE, MOVING e Unlimited.",
-      "O primeiro registro público de Malu na casa é de 12 de março de 2026, uma quinta-feira, na MOVING, uma das festas recorrentes do D-EDGE. Ela tocou na segunda pista, ao lado de Abbale, Mary Mesk e Solaris, enquanto a pista principal recebia Atkö, Perote, Unfazed e Underdogs. É o formato típico do clube, que divide a programação entre pistas com propostas próprias.",
-      "Em 12 de setembro de 2026, um sábado, voltou ao D-EDGE na NAVE para dividir a pista principal com Adrià num B2B. No formato B2B, ou back-to-back, dois DJs se revezam faixa a faixa num mesmo set. A programação daquela noite reuniu ainda Carola em B2B com Carol Fávero e Taroba, além de um long set de Barja na segunda pista e de She Mllr no lounge.",
-      "No fim de outubro foi incluída no line-up do Unlimited de sábado, 31 de outubro, edição especial do Outubro Rosa dedicada à presença feminina na música eletrônica. O Unlimited é outra das séries de festas do D-EDGE, que mistura house, tech house e techno e costuma reunir DJs residentes e convidados da cena brasileira.",
-      "Nas pistas, Malu circula pelo house e pelo tech house. O primeiro descende da música de clube de Chicago e Nova York dos anos 1980; o segundo junta a estrutura e o groove do house à percussão mais seca e repetitiva do techno, combinação que domina boa parte das noites paulistanas. Até aqui, os registros públicos da carreira dela se concentram nos line-ups do D-EDGE, divulgados pelo clube e por agendas culturais da cidade, como a do Visite São Paulo."
-    ],
-    "fonte_texto": "Texto enviado pela Brazilian Bayle, reunido de fontes públicas. Os links de cada fonte entram em breve.",
-    "marcos": [
-      "2026: toca na festa MOVING, no D-EDGE São Paulo (12 de março)",
-      "2026: B2B com Adrià na festa NAVE, no D-EDGE São Paulo (12 de setembro)",
-      "2026: line-up do Unlimited especial Outubro Rosa, no D-EDGE São Paulo (31 de outubro)"
-    ],
-    "fontes": [
-      {
-        "titulo": "MOVING D-EDGE SP pres.: Atkö, Perote, Unfazed, Underdogs, Abbale, Malu, Visite São Paulo",
-        "url": "https://visitesaopaulo.com/evento/moving-d-edge-sp-pres-p1-atko-perote-unfazed-underdogs-p2-abbale-malu-mary-mesk-solaris-2026/"
-      },
-      {
-        "titulo": "NAVE D-EDGE SP pres.: Adria b2b Malu, Carola b2b Carol Favero, Taroba, Visite São Paulo",
-        "url": "https://visitesaopaulo.com/evento/nave-d-edge-sp-pres-p1-adria-b2b-malu-carola-b2b-carol-favero-taroba-p2-barja-long-set-lounge-she-mllr-2026/"
-      },
-      {
-        "titulo": "D-EDGE SP pres.: UNLIMITED, Especial Outubro Rosa, Resident Advisor",
-        "url": "https://de.ra.co/events/2557376"
-      }
-    ]
-  },
-  {
     "slug": "solare",
     "nome": "Solare",
     "nome_civil": "Juliana Arcangelo",
@@ -27442,111 +27405,17 @@
       {
         "titulo": "Tantša Festival, por Technera Memes, Play BPM",
         "url": "https://playbpm.com.br/colunas/fala-ai/player/tantsa-festival-technera-memes"
-      }
-    ]
-  },
-  {
-    "slug": "kova",
-    "nome": "Kova",
-    "estilos": [
-      "Techno"
-    ],
-    "resumo": "Nome escalado na Moving do D-EDGE São Paulo de 17 de dezembro de 2026, noite apresentada pelo Technera Memes.",
-    "historia": [
-      "Kova toca na Moving do D-EDGE São Paulo em 17 de dezembro de 2026, da meia-noite às 2h, numa noite com curadoria do Technera Memes, perfil criado em 2019 para divulgar e explicar o techno brasileiro. Dividem a noite Caran, Ceres e Sayba."
-    ],
-    "fontes": [
-      {
-        "titulo": "Moving D-EDGE SP, 17/12/2026, Ingresse",
-        "url": "https://www.ingresse.com/moving171226/"
       },
       {
-        "titulo": "Tantša Festival, por Technera Memes, Play BPM",
-        "url": "https://playbpm.com.br/colunas/fala-ai/player/tantsa-festival-technera-memes"
+        "titulo": "Caran, Resident Advisor",
+        "url": "https://ra.co/dj/caran"
       }
-    ]
-  },
-  {
-    "slug": "ceres",
-    "nome": "Ceres",
-    "estilos": [
-      "Techno"
     ],
-    "resumo": "Nome escalado na Moving do D-EDGE São Paulo de 17 de dezembro de 2026, noite apresentada pelo Technera Memes.",
-    "historia": [
-      "Ceres toca na Moving do D-EDGE São Paulo em 17 de dezembro de 2026, das 2h às 4h30, numa noite com curadoria do Technera Memes, perfil criado em 2019 para divulgar e explicar o techno brasileiro. Dividem a noite Caran, Kova e Sayba."
-    ],
-    "fontes": [
-      {
-        "titulo": "Moving D-EDGE SP, 17/12/2026, Ingresse",
-        "url": "https://www.ingresse.com/moving171226/"
-      },
-      {
-        "titulo": "Tantša Festival, por Technera Memes, Play BPM",
-        "url": "https://playbpm.com.br/colunas/fala-ai/player/tantsa-festival-technera-memes"
-      }
-    ]
-  },
-  {
-    "slug": "sayba",
-    "nome": "Sayba",
-    "estilos": [
-      "Techno"
-    ],
-    "resumo": "Nome que fecha a Moving do D-EDGE São Paulo de 17 de dezembro de 2026, noite apresentada pelo Technera Memes.",
-    "historia": [
-      "Sayba fecha a Moving do D-EDGE São Paulo em 17 de dezembro de 2026, das 4h30 às 6h, numa noite com curadoria do Technera Memes, perfil criado em 2019 para divulgar e explicar o techno brasileiro. Antes tocam Caran, Kova e Ceres."
-    ],
-    "fontes": [
-      {
-        "titulo": "Moving D-EDGE SP, 17/12/2026, Ingresse",
-        "url": "https://www.ingresse.com/moving171226/"
-      },
-      {
-        "titulo": "Tantša Festival, por Technera Memes, Play BPM",
-        "url": "https://playbpm.com.br/colunas/fala-ai/player/tantsa-festival-technera-memes"
-      }
-    ]
-  },
-  {
-    "slug": "miranda",
-    "nome": "Miranda",
-    "nome_civil": "Lucas Miranda",
-    "origem": "Goiânia, Goiás",
-    "pais_nome": "Brasil",
-    "estilos": [
-      "Minimal",
-      "Deep house",
-      "Indie dance"
-    ],
-    "ativo_desde": "década de 2020",
-    "gravadoras": [
-      "D-EDGE Records Black",
-      "Nervous Records",
-      "Otherwise Records",
-      "Mood Child",
-      "Two Faces"
-    ],
-    "resumo": "Projeto do DJ e produtor goiano Lucas Miranda, entre o minimal, o deep house e o indie dance. Lança por D-EDGE Records, Nervous e Otherwise e comanda o selo Two Faces.",
-    "historia": [
-      "Miranda é o projeto do DJ e produtor Lucas Miranda, baseado em Goiânia (GO), que se destaca no underground com um som maduro e voltado para a pista. Sua estética mistura o estranho, o hipnótico e o psicodélico, com grooves envolventes, timbres incomuns e estruturas pouco convencionais, transitando entre minimal, deep house e indie dance.",
-      "Em 2026 lançou o Interpretation EP pela Otherwise Records, o Ozymandias EP pela D-EDGE Records Black, \"First Place I Could Go\" pelo próprio selo, Two Faces, e \"Close To Me\" pela Nervous. Em 18 de dezembro de 2026 abre a pista 1 da Freak Chic do D-EDGE São Paulo, das 23h59 às 2h30, antes de Duarte e Pedroz."
-    ],
-    "faixas_marcantes": [
-      "Interpretation EP (2026)",
-      "Ozymandias EP (2026)",
-      "Close To Me (2026)"
-    ],
-    "fontes": [
-      {
-        "titulo": "Miranda(BR), Beatport",
-        "url": "https://www.beatport.com/artist/mirandabr/2321553"
-      },
-      {
-        "titulo": "Freak Chic D-EDGE SP, 18/12/2026, Ingresse",
-        "url": "https://www.ingresse.com/freak181226/"
-      }
-    ]
+    "foto": {
+      "credito": "Foto do perfil de Caran, via Resident Advisor",
+      "licenca": "Divulgação",
+      "pagina": "https://ra.co/dj/caran"
+    }
   },
   {
     "slug": "duarte",
@@ -27721,8 +27590,17 @@
       {
         "titulo": "Ingresse: Meet Day Ubbah e Teclas, P12 Jurerê (12/03/2027)",
         "url": "https://www.ingresse.com/meet-day-ubbah-e-teclas-p12-jurere"
+      },
+      {
+        "titulo": "Teclas, perfil público no Instagram",
+        "url": "https://www.instagram.com/djteclas/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Foto de perfil de Teclas, via Instagram",
+      "licenca": "Divulgação",
+      "pagina": "https://www.instagram.com/djteclas/"
+    }
   },
   {
     "slug": "antrim",
@@ -30014,32 +29892,6 @@
     ]
   },
   {
-    "slug": "holt-88",
-    "nome": "Holt 88",
-    "pais_nome": "Brasil",
-    "estilos": [
-      "Bass house",
-      "Tech house"
-    ],
-    "ativo_desde": "2016",
-    "gravadoras": [
-      "FANATIKO RECORDS",
-      "Almost Like We Met",
-      "House Of Hustle",
-      "Los Brutos Rec"
-    ],
-    "resumo": "Dupla brasileira de bass house formada por Rafael Moraes e Yan Senes em 2016, com graves de 808 e apoio do selo DIRTYBIRD.",
-    "historia": [
-      "Holt 88 é uma dupla brasileira formada por Rafael Moraes e Yan Senes, criada em fevereiro de 2016, segundo a biografia do Beatport. O som aposta em linhas exóticas e graves de 808, e a dupla cita o apoio do selo DIRTYBIRD. Em 2026 lançou \"Pushi\", \"Trick Trick\" e \"Neon\" pelo FANATIKO RECORDS, \"Eat My Beat\" pelo House Of Hustle e \"Do This\", com GuzBass, pelo Almost Like We Met. No Park Art, em Pinhais (PR), está no line-up do Summer Festival de 23 de janeiro de 2027."
-    ],
-    "fontes": [
-      {
-        "titulo": "Beatport: Holt 88",
-        "url": "https://www.beatport.com/artist/holt-88/559096"
-      }
-    ]
-  },
-  {
     "slug": "inndrive",
     "nome": "INNDRIVE",
     "pais_nome": "Brasil",
@@ -31195,65 +31047,6 @@
       "2025: lança \"Poseidon\" e \"Angels Opera\" pelo Minus32 Gold",
       "2026: lança \"MOYA\" pelo X7M Records e \"Baila Lento\" com BackHaze",
       "2026: Connection Festival, Surreal Park"
-    ]
-  },
-  {
-    "slug": "vivaz",
-    "nome": "VIVAZ",
-    "pais_nome": "Brasil",
-    "estilos": [
-      "Psytrance",
-      "Hi-tech"
-    ],
-    "gravadoras": [
-      "PTL Music",
-      "Purple Haze Records",
-      "Polifonia Records",
-      "SX LABEL"
-    ],
-    "resumo": "VIVAZ, que assina VIVAZ (BR) nas plataformas, é um produtor e DJ brasileiro de psytrance, com foco no hi-tech. Lança em parceria com nomes como Spec (BR), Henrique Camacho e Chapeleiro, por selos como PTL Music, Polifonia Records e SX LABEL.",
-    "historia": [
-      "VIVAZ, que assina VIVAZ (BR) nas plataformas de música, é um produtor e DJ brasileiro de psytrance, com trabalho voltado ao hi-tech, vertente de andamento bem acelerado e graves marcantes dentro da música psicodélica. Seu nome aparece em catálogos de selos brasileiros do gênero, quase sempre em faixas assinadas junto de outros produtores da cena.",
-      "O primeiro lançamento encontrado nas plataformas é \"Space X\", de julho de 2022, em parceria com Specnoize e Psycanalise, pelo PTL Music. Em novembro do mesmo ano saiu \"Metamorfose\", assinado com Henrique Camacho e Raz, que reúne faixas como \"Umbaya\" e que tem o Purple Haze Records entre os selos ligados ao produtor.",
-      "Em 2023 veio \"Irmão do Jorel\", feita com Psycanalise e Spec (BR). Em setembro de 2024 foi a vez de \"Beethoven Hitech\", com Henrique Camacho e Spec (BR), lançada pelo Polifonia Records. O catálogo tem esse perfil de colaboração constante: o mesmo grupo de produtores se alterna nas assinaturas, o que é comum em cenas de nicho nas quais os artistas se conhecem das festas e dos estúdios. Os nomes de Spec (BR) e Henrique Camacho se repetem em mais de um lançamento.",
-      "Em 2026 participou de \"Capitã\", ao lado de Chapeleiro, Samantha Machado e Spec (BR), pelo SX LABEL. Somando as faixas conhecidas, o produtor circula por pelo menos quatro selos brasileiros de psytrance e hi-tech: PTL Music, Purple Haze Records, Polifonia Records e SX LABEL. A faixa mais recente mostra que o produtor segue ativo e inserido no mesmo círculo de parceiros dos lançamentos anteriores.",
-      "O psytrance é um gênero de pista de batida contínua e andamento rápido, com camadas de sintetizadores e efeitos, e o Brasil tem uma das cenas mais ativas do mundo, com festivais e clubes dedicados ao estilo. O hi-tech, em particular, leva o andamento e a densidade sonora ao limite, e é nesse território que VIVAZ concentra o que já lançou.",
-      "VIVAZ está no line-up do Connection Festival, Surreal Park, em 5 de dezembro de 2026."
-    ],
-    "fontes": [
-      {
-        "titulo": "Beatport: VIVAZ (BR)",
-        "url": "https://www.beatport.com/artist/vivaz-br/1062926"
-      },
-      {
-        "titulo": "Deezer: VIVAZ (BR)",
-        "url": "https://www.deezer.com/artist/172731457"
-      },
-      {
-        "titulo": "Apple Music: Beethoven Hitech (Henrique Camacho, Spec (BR) e VIVAZ (BR))",
-        "url": "https://music.apple.com/br/search?term=Beethoven%20Hitech%20VIVAZ"
-      },
-      {
-        "titulo": "Ingresso Nacional: Connection Festival in Surreal Park",
-        "url": "https://www.ingressonacional.com.br/evento/34510/connection-festival-in-surreal-park"
-      }
-    ],
-    "origem": "Brasil",
-    "ativo_desde": "2022",
-    "faixas_marcantes": [
-      "Space X, com Specnoize e Psycanalise (2022)",
-      "Umbaya, com Henrique Camacho e Raz (2022)",
-      "Irmão do Jorel, com Psycanalise e Spec (BR) (2023)",
-      "Beethoven Hitech, com Henrique Camacho e Spec (BR) (2024)",
-      "Capitã, com Chapeleiro, Samantha Machado e Spec (BR) (2026)"
-    ],
-    "marcos": [
-      "2022: lança \"Space X\", com Specnoize e Psycanalise, pelo PTL Music",
-      "2022: assina o lançamento \"Metamorfose\", com Henrique Camacho e Raz",
-      "2023: lança \"Irmão do Jorel\", com Psycanalise e Spec (BR)",
-      "2024: lança \"Beethoven Hitech\" pelo Polifonia Records",
-      "2026: participa de \"Capitã\", pelo SX LABEL",
-      "2026: Connection Festival no Surreal Park"
     ]
   },
   {
@@ -32535,8 +32328,17 @@
       {
         "titulo": "Beatport: Gromma",
         "url": "https://www.beatport.com/artist/gromma/133177"
+      },
+      {
+        "titulo": "Gromma, perfil público no Instagram",
+        "url": "https://www.instagram.com/gromma/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Foto de perfil de Gromma, via Instagram",
+      "licenca": "Divulgação",
+      "pagina": "https://www.instagram.com/gromma/"
+    }
   },
   {
     "slug": "cour-t",
@@ -33226,29 +33028,6 @@
     ]
   },
   {
-    "slug": "julia-cruvinel",
-    "nome": "Júlia Cruvinel",
-    "pais_nome": "Brasil",
-    "estilos": [
-      "Deep House",
-      "Minimal"
-    ],
-    "resumo": "Seletora brasileira de deep house e minimal hipnótico, escalada para a noite \"Caracal apr. Osgemeos\" no Club Vibe, em Curitiba.",
-    "historia": [
-      "Júlia Cruvinel é uma seletora brasileira. Assinou o terceiro episódio da série Cura Radio, uma mixagem de uma hora de deep house e minimal hipnótico. Em 17 de dezembro de 2026 está no line-up da noite \"Caracal apr. Osgemeos\" no Club Vibe, em Curitiba (PR)."
-    ],
-    "fontes": [
-      {
-        "titulo": "set79: Cura Radio 003, Júlia Cruvinel",
-        "url": "https://www.set79.com/tracklist/soundcloud.com/curarecords/cura-radio-003-julia-cruvinel"
-      },
-      {
-        "titulo": "Club Vibe: agenda",
-        "url": "https://clubvibe.com.br/"
-      }
-    ]
-  },
-  {
     "slug": "shalomteck",
     "nome": "ShalomTeck",
     "nome_civil": "Thiago Vidal",
@@ -33337,8 +33116,17 @@
       {
         "titulo": "fabric London: 10 years of Dumb Unit, Cesare vs Disorder's guide to Sao Paulo",
         "url": "https://www.fabriclondon.com/posts/10-years-of-dumb-unit-cesare-vs-disorders-guide-to-sao-paulo"
+      },
+      {
+        "titulo": "Cesare vs Disorder, Resident Advisor",
+        "url": "https://ra.co/dj/cesarevsdisorder"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Foto do perfil, via Resident Advisor",
+      "licenca": "Divulgação",
+      "pagina": "https://ra.co/dj/cesarevsdisorder"
+    }
   },
   {
     "slug": "brisotti",
@@ -33772,39 +33560,6 @@
       "licenca": "Divulgação",
       "pagina": "https://www.deezer.com/artist/95014182"
     }
-  },
-  {
-    "slug": "julio-torres",
-    "nome": "Julio Torres",
-    "resumo": "Julio Torres é DJ e produtor de São Paulo, ligado à house e à melodic house. Já tocou no Warung Beach Club e no Green Valley, e em 2026 lançou Thought I Should Go All The Way pelo selo Paranormal.",
-    "origem": "São Paulo, SP",
-    "estilos": [
-      "House",
-      "Melodic house"
-    ],
-    "historia": [
-      "Julio Torres é DJ e produtor paulistano. Em entrevista à Magnetic Magazine, ele diz ter tocado no Rock in Rio, no Tomorrowland e no Space Ibiza, e conta de um fim de semana no Sul do Brasil em que tocou no Warung Beach Club na sexta e no Green Valley no dia seguinte, ao lado de Pete Tong.",
-      "O som dele se apoia na história da house brasileira e mira as pistas atuais. A faixa mais recente citada na matéria é Thought I Should Go All The Way, lançada em 2026 pelo selo Paranormal, com vocais de Carol Monteiro, e a revista também registra uma colaboração com Ketoots.",
-      "Em 2026 aparece nos line-ups do D-EDGE São Paulo, na Moving e na Freak Chic, do D-EDGE Rio, na Zero Gravity, e do Surreal Park, na festa Magdalena de 20 de junho."
-    ],
-    "gravadoras": [
-      "Paranormal"
-    ],
-    "faixas_marcantes": [
-      "Thought I Should Go All The Way (com Carol Monteiro)"
-    ],
-    "marcos": [
-      "2026: Zero Gravity no D-EDGE Rio, em 19 de janeiro",
-      "2026: Thought I Should Go All The Way, pelo selo Paranormal, chega em maio",
-      "2026: festa Magdalena no Surreal Park, em 20 de junho",
-      "2026: Moving no D-EDGE São Paulo, em 6 de agosto"
-    ],
-    "fontes": [
-      {
-        "titulo": "Magnetic Magazine: Julio Torres and Ketoots",
-        "url": "https://magneticmag.com/2026/06/julio-torres-and-ketoots/"
-      }
-    ]
   },
   {
     "slug": "nezello",
@@ -34571,32 +34326,6 @@
     }
   },
   {
-    "slug": "lucenna",
-    "nome": "Lucenna",
-    "resumo": "Lucenna é DJ de Florianópolis, Santa Catarina, cujos sets partem das raízes do techno e do house e passam pelos estilos que vieram deles. Em 2026 esteve no line-up do Terraza Music Park.",
-    "origem": "Florianópolis, Santa Catarina",
-    "estilos": [
-      "Techno",
-      "House"
-    ],
-    "historia": [
-      "Lucenna é DJ baseado em Florianópolis, Santa Catarina. Segundo o próprio perfil no SoundCloud, seus sets partem das raízes do techno e do house e transitam pelos vários estilos que cresceram a partir delas.",
-      "O perfil traz o mix \"Impulsos\" e um set b2b com Lachouski gravado no Underbeat em 25 de março de 2018.",
-      "Em 2026 aparece em line-ups do Terraza Music Park, clube eletrônico de Jurerê, em Florianópolis: a Жronika de 17 de janeiro, a Жronika 1 Ano de 23 de maio e o Terraza 14th Anniversary de 3 de junho."
-    ],
-    "marcos": [
-      "2018: set b2b com Lachouski no Underbeat (25/03)",
-      "2026: line-up da Жronika no Terraza Music Park (17/01)",
-      "2026: line-up do Terraza 14th Anniversary (03/06)"
-    ],
-    "fontes": [
-      {
-        "titulo": "SoundCloud: Lucenna",
-        "url": "https://m.soundcloud.com/lucennadj"
-      }
-    ]
-  },
-  {
     "slug": "marta-supernova",
     "nome": "Marta Supernova",
     "resumo": "Marta Supernova é DJ, produtora e artista visual e sonora do Rio de Janeiro. Seus sets misturam tech house, house, miami bass e techno, e ela está confirmada no Time Warp Alemanha e no Time Warp Brasil em 2027.",
@@ -34736,40 +34465,6 @@
       "licenca": "Divulgação",
       "pagina": "https://playbpm.com.br/colunas/fala-ai/play-bpm/conheca-groove-ragie-ban"
     }
-  },
-  {
-    "slug": "riascode",
-    "nome": "Riascode",
-    "resumo": "Riascode é DJ e produtor de afro house, com incursões em organic house e melodic house and techno. Aparece em line-ups do Club Vibe, do D-EDGE São Paulo e do Green Valley.",
-    "estilos": [
-      "Afro house",
-      "Organic house",
-      "Melodic house and techno"
-    ],
-    "historia": [
-      "Riascode é DJ e produtor de música eletrônica cujo catálogo se concentra no afro house, com faixas também classificadas como organic house e melodic house and techno. Um levantamento de catálogo no Mixgraph mostra faixas na faixa de 92 a 126 BPM, a maioria perto de 122.",
-      "Entre as faixas listadas estão Suno, Baianá, com os Barbatuques, Pop It, com RalphTheKiD, Themba, com Tabia, Fire Tree, Phase 1 (Labyrinth) e The Testament (Prologue). A presença de Barbatuques e de títulos em português sugere ligação com a cena brasileira.",
-      "Em 2026 o nome aparece em festas de clubes do país: a Frame, com o nome do artista, no Club Vibe em 3 de outubro, a D-Rete Inside, no D-EDGE São Paulo, em 15 de fevereiro, e o Carnaval com Vintage Culture, no Green Valley, em 14 de fevereiro. Cidade natal e início de carreira não foram confirmados em fonte aberta."
-    ],
-    "faixas_marcantes": [
-      "Suno",
-      "Baianá (com Barbatuques)",
-      "Pop It (com RalphTheKiD)",
-      "Themba (com Tabia)",
-      "Fire Tree",
-      "Phase 1 (Labyrinth)"
-    ],
-    "marcos": [
-      "2026: Carnaval com Vintage Culture no Green Valley, em 14 de fevereiro",
-      "2026: D-Rete Inside no D-EDGE São Paulo, em 15 de fevereiro",
-      "2026: Festa Frame no Club Vibe, em 3 de outubro"
-    ],
-    "fontes": [
-      {
-        "titulo": "Riascode (Mixgraph)",
-        "url": "https://www.mixgraph.io/artists/riascode"
-      }
-    ]
   },
   {
     "slug": "simo-not-simon",
@@ -35274,8 +34969,17 @@
       {
         "titulo": "Visite São Paulo: Nave D-EDGE SP, 25/07/2026",
         "url": "https://visitesaopaulo.com/evento/nave-d-edge-sp-pres-p1-anonimat-iaell-klaro-perote-p2-angello-b2b-cahio-lounge-vilela-2026/"
+      },
+      {
+        "titulo": "Anønimat, perfil público no Instagram",
+        "url": "https://www.instagram.com/anonimat_ofc/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Foto de perfil de Anønimat, via Instagram",
+      "licenca": "Divulgação",
+      "pagina": "https://www.instagram.com/anonimat_ofc/"
+    }
   },
   {
     "slug": "axwell",
@@ -35333,26 +35037,6 @@
     }
   },
   {
-    "slug": "backfor3",
-    "nome": "BACKFOR3",
-    "resumo": "BACKFOR3 é uma dupla de DJs de São Paulo formada por Luiz Marcelo e Joss. O formato dos sets é de revezamento, com três faixas para cada um contar uma história.",
-    "origem": "São Paulo, SP",
-    "estilos": [
-      "House"
-    ],
-    "historia": [
-      "BACKFOR3 é um projeto de São Paulo formado pelos DJs Luiz Marcelo e Joss, segundo a descrição do próprio perfil no Mixcloud. A proposta reúne referências diferentes em sets energéticos, que às vezes se cruzam e às vezes trazem algo novo.",
-      "A ideia original é um revezamento: cada DJ toca três faixas, constrói uma narrativa e passa a vez, com liberdade crescente a partir daí. A dupla diz buscar com isso uma experiência inovadora para o público.",
-      "Em 2026, o nome aparece no line-up do D-EDGE São Paulo, na festa Nave de 11 de julho e na Freak Chic de 2 de outubro."
-    ],
-    "fontes": [
-      {
-        "titulo": "Mixcloud: BACKFOR3",
-        "url": "https://www.mixcloud.com/backfor3/"
-      }
-    ]
-  },
-  {
     "slug": "baldacci",
     "nome": "Baldacci",
     "resumo": "Baldacci é o projeto de house de Pedro Baldacci, de São Paulo, com foco em deep house e tech house e influências de techno e minimal. Entrou na cena eletrônica em 2018.",
@@ -35382,8 +35066,17 @@
       {
         "titulo": "Resident Advisor: Freak Chic B MGMT Showcase",
         "url": "https://ra.co/events/1640586"
+      },
+      {
+        "titulo": "Baldacci, Resident Advisor",
+        "url": "https://ra.co/dj/baldacci"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Foto do perfil de Baldacci, via Resident Advisor",
+      "licenca": "Divulgação",
+      "pagina": "https://ra.co/dj/baldacci"
+    }
   },
   {
     "slug": "bernardo-campos",
@@ -35624,8 +35317,17 @@
       {
         "titulo": "Edu Schwartz no Deezer",
         "url": "https://www.deezer.com/artist/14528853"
+      },
+      {
+        "titulo": "Edu Schwartz, perfil público no Instagram",
+        "url": "https://www.instagram.com/eduschwartz/"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Foto de perfil de Edu Schwartz, via Instagram",
+      "licenca": "Divulgação",
+      "pagina": "https://www.instagram.com/eduschwartz/"
+    }
   },
   {
     "slug": "emi-galvan",
@@ -35920,35 +35622,6 @@
     }
   },
   {
-    "slug": "laguna-sound-department",
-    "nome": "Laguna Sound Department",
-    "resumo": "Laguna Sound Department é o trio de residentes da Laguna Music, formado por Thariel, Petri e CAOAK, com foco em house e minimal. O projeto toca em clubes como Terraza Music Park, Surreal Park e Warung.",
-    "estilos": [
-      "House",
-      "Minimal"
-    ],
-    "historia": [
-      "O Laguna Sound Department, ou LSD, reúne os três principais residentes da Laguna Music, label de house music do Sul do país descrita pela imprensa como uma das curitibanas com mais tempo de mercado: Thariel, Petri e CAOAK. Juntos ou em line-ups separados, eles representam a marca.",
-      "Segundo a coluna Play BPM Indica, de abril de 2023, a história começou na brincadeira, com sons feitos em casa e depois eventos. As primeiras festas foram afterparties na região Sul, para poucas pessoas, até o primeiro convite para tocar em um club.",
-      "Cada integrante tem sua linha: CAOAK fica entre o tech e o house, Thariel vai para o lado percussivo do minimal e Petri transita entre vertentes. O conjunto é descrito como house com inclinação para o minimal.",
-      "A matéria cita passagens por Club Inbox, Terraza Music Park, Surreal Park e Chakra Club, além de showcases em outros espaços. Em 2026 o nome aparece nas festas Magdalena, no Surreal Park (20 de junho), e Carnaval 2026, no Warung (13 de fevereiro)."
-    ],
-    "gravadoras": [
-      "Laguna Music"
-    ],
-    "marcos": [
-      "2023: Play BPM apresenta o trio e anuncia as primeiras faixas conjuntas, com EP previsto para o segundo semestre",
-      "2026: line-up da Carnaval 2026, no Warung, em 13 de fevereiro",
-      "2026: line-up da festa Magdalena, no Surreal Park, em 20 de junho"
-    ],
-    "fontes": [
-      {
-        "titulo": "Play BPM Indica: Laguna Sound Department",
-        "url": "https://playbpm.com.br/colunas/play-bpm-indica/laguna-sound-department"
-      }
-    ]
-  },
-  {
     "slug": "lomike",
     "nome": "Lomike",
     "origem": "Florianópolis, Santa Catarina",
@@ -36198,29 +35871,6 @@
     }
   },
   {
-    "slug": "neoclassic",
-    "nome": "Neoclassic",
-    "resumo": "Neoclassic é um artista brasileiro de música eletrônica que tocou em b2b com Blancah no Warung Day Festival, em Curitiba, em 2 de maio de 2026.",
-    "origem": "Brasil",
-    "estilos": [
-      "Música eletrônica"
-    ],
-    "historia": [
-      "Neoclassic é descrito pela Billboard Brasil como artista brasileiro no line-up do Warung Day Festival 2026, realizado em 2 de maio de 2026 em Curitiba, na Pedreira Paulo Leminski e na Ópera de Arame. A programação previa um b2b com Blancah às 13h, no palco Warung.",
-      "O nome também consta em 2026 na festa Innersounds, do D-EDGE Rio, em 8 de agosto. Não encontramos fonte que detalhe cidade de origem, selos ou datas de carreira, e há homônimos nas plataformas, por isso não atribuímos discografia."
-    ],
-    "marcos": [
-      "2026: toca em b2b com Blancah no Warung Day Festival, em Curitiba",
-      "2026: line-up da Innersounds no D-EDGE Rio"
-    ],
-    "fontes": [
-      {
-        "titulo": "Billboard Brasil: Warung Day Festival 2026",
-        "url": "https://billboard.com.br/warung-day-festival-2026/"
-      }
-    ]
-  },
-  {
     "slug": "pedrada",
     "nome": "Pedräda",
     "resumo": "Pedräda é um DJ e produtor de São Paulo, citado como A&R da gravadora Transensations Records. Está no line-up de noites do D-EDGE São Paulo em 2026.",
@@ -36328,30 +35978,6 @@
       "licenca": "CC BY 2.0",
       "pagina": "https://commons.wikimedia.org/wiki/File:Pete_tong_head_crop.jpg"
     }
-  },
-  {
-    "slug": "petri",
-    "nome": "Petri",
-    "resumo": "Petri é DJ e produtor brasileiro, residente e criador da festa Laguna Music, de Curitiba, e da gravadora Laguna Records. Seu som é descrito como minimal deep e tech.",
-    "estilos": [
-      "Minimal deep",
-      "Tech house"
-    ],
-    "historia": [
-      "Petri é DJ e produtor do Brasil, apresentado pelo Amsterdam Dance Event como um dos principais representantes do minimal deep e tech do país. É residente e criador da festa Laguna Music, de Curitiba.",
-      "Segundo a mesma biografia, ele mantém a Laguna Records, selo descrito como referência nacional, com quase 80 EPs lançados, de artistas brasileiros e estrangeiros. Seu estilo se apoia na house, com grooves minimalistas e batidas hipnóticas.",
-      "A página lista passagens por Club Vibe, Park Art, Clube Inbox, Surreal Park, D-EDGE, Matahari Super Club, Usina Cinco e Pedreira Paulo Leminski, além dos festivais Kubik Brasil e EOL Festival.",
-      "Em 2026, Petri está no line-up da Ratier & Friends, no D-EDGE Rio, em 23 de outubro, e da Nave, no D-EDGE São Paulo, em 24 de outubro."
-    ],
-    "gravadoras": [
-      "Laguna Records"
-    ],
-    "fontes": [
-      {
-        "titulo": "Petri no Amsterdam Dance Event",
-        "url": "https://www.amsterdam-dance-event.nl/en/artists-speakers/petri/2515425/"
-      }
-    ]
   },
   {
     "slug": "lysia",
@@ -36696,7 +36322,12 @@
         "titulo": "Beatportal: Solara unveils Helium Vol. 3 (line-up da Rave The World, Laroc)",
         "url": "https://www.beatportal.com/articles/1682625-solara-unveils-helium-vol-3-on-eiaiaorr-ahead-of-debut-performances-at-laroc-and-d-edge"
       }
-    ]
+    ],
+    "foto": {
+      "credito": "Avatar do perfil de SONE, via SoundCloud",
+      "licenca": "Divulgação",
+      "pagina": "https://soundcloud.com/createdbysone"
+    }
   },
   {
     "slug": "sonic-massala",
@@ -37218,25 +36849,6 @@
       "licenca": "Divulgação",
       "pagina": "https://www.beatport.com/artist/roddy-lima/900082"
     }
-  },
-  {
-    "slug": "ryfer",
-    "nome": "Ryfer",
-    "resumo": "Ryfer é DJ e produtor do Rio de Janeiro, residente das festas Manto e Inception, que se apresentou no D-EDGE Rio.",
-    "origem": "Rio de Janeiro, RJ",
-    "historia": [
-      "Ryfer se apresenta no perfil público do SoundCloud como DJ e produtor do Rio de Janeiro e residente das festas Manto e Inception. O perfil não informa gênero nem selos.",
-      "Em 2026 consta nos line-ups da Manto, no D-EDGE Rio, em 25 de setembro, e da Me Gusta, também no D-EDGE Rio, em 25 de julho."
-    ],
-    "marcos": [
-      "2026: Manto no D-EDGE Rio, em 25 de setembro"
-    ],
-    "fontes": [
-      {
-        "titulo": "SoundCloud: Ryfer",
-        "url": "https://m.soundcloud.com/bernardoryfer"
-      }
-    ]
   },
   {
     "slug": "andre-moret",

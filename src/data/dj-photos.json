@@ -2546,5 +2546,61 @@
     "source": "Divulgação",
     "width": 720,
     "height": 720
+  },
+  "an-nimat": {
+    "path": "assets/djs/an-nimat.webp",
+    "thumb": "assets/djs/thumbs/an-nimat.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "edu-schwartz": {
+    "path": "assets/djs/edu-schwartz.webp",
+    "thumb": "assets/djs/thumbs/edu-schwartz.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "teclas": {
+    "path": "assets/djs/teclas.webp",
+    "thumb": "assets/djs/thumbs/teclas.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "gromma": {
+    "path": "assets/djs/gromma.webp",
+    "thumb": "assets/djs/thumbs/gromma.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "sone": {
+    "path": "assets/djs/sone.webp",
+    "thumb": "assets/djs/thumbs/sone.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "cesare-vs-disorder": {
+    "path": "assets/djs/cesare-vs-disorder.webp",
+    "thumb": "assets/djs/thumbs/cesare-vs-disorder.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "baldacci": {
+    "path": "assets/djs/baldacci.webp",
+    "thumb": "assets/djs/thumbs/baldacci.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "caran": {
+    "path": "assets/djs/caran.webp",
+    "thumb": "assets/djs/thumbs/caran.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }
