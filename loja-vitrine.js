@@ -14,8 +14,8 @@
       video.addEventListener('pause',()=>{toggle.setAttribute('aria-pressed','false');toggle.firstChild.textContent='Tocar o vídeo'});
       toggle.addEventListener('click',()=>{clearInterval(t);video.paused?setVideo(true):setVideo(false)});}
     const go=n=>{i=(n+slides.length)%slides.length;slides.forEach((s,k)=>{s.classList.toggle('is-on',k===i);s.toggleAttribute('inert',k!==i)});dots.forEach((d,k)=>k===i?d.setAttribute('aria-current','true'):d.removeAttribute('aria-current'));
-      setVideo(!reduce&&slides[i].classList.contains('bbs-slide-video'))};
-    const play=()=>{clearInterval(t);if(!reduce&&slides.length>1)t=setInterval(()=>go(i+1),slides[i]?.classList.contains('bbs-slide-video')?9000:6000)};
+      setVideo(!reduce&&slides[i].classList.contains('bbs-slide-video'));hero.dispatchEvent(new CustomEvent('brb:slide'))};
+    const play=()=>{clearInterval(t);if(!reduce&&slides.length>1)t=setInterval(()=>go(i+1),slides[i]?.matches('.bbs-slide-video,.bbs-slide-pista')?9000:6000)};
     dots.forEach((d,k)=>d.addEventListener('click',()=>{go(k);play()}));
     hero.querySelectorAll('[data-step]').forEach(b=>b.addEventListener('click',()=>{go(i+Number(b.dataset.step));play()}));
     hero.addEventListener('pointerenter',()=>clearInterval(t));hero.addEventListener('pointerleave',play);
@@ -84,7 +84,7 @@
       if(!saveCart(items)){location.href=buy.href;return}
       window.brbShopMetric?.('AddToCart',{content_ids:[id],content_type:'product'});
       buy.textContent='Na sacola ✓';card.classList.add('is-added');setTimeout(()=>{card.classList.remove('is-added');buy.textContent='Pôr na sacola · '+size},2200);
-      refresh(true)});
+      refresh(true);document.dispatchEvent(new CustomEvent('brb:add',{detail:{card}}))});
   });
 
   /* barra "monte seu set" */

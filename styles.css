@@ -4555,3 +4555,94 @@ span.fs-dj small{color:rgba(255,255,255,.5)}
 .bbs-entrada-t em{font:italic 500 1.16em/.7 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em}
 .bbs-entrada-s{position:relative;justify-self:start;max-width:34ch;padding:4px 8px;margin-left:-8px;background:#0a0b0ad9;font-size:16px;line-height:1.35}
 @media(prefers-reduced-motion:reduce){.bbs-entrada-porta{transition:none}}
+/* ===== A noite da loja (12/12): porta com vídeo, relógio da noite, luz na grade, nascer do sol =====
+   Vídeos de ambiente feitos no Kling (assets/shop/pista). Comportamento em loja-noite.js.
+   Movimento só roda com .is-motion (o JS tira quando o aparelho pede menos movimento). */
+.bbs-hora{color:var(--p);font-variant-numeric:tabular-nums}
+.bbs-pista-bg{grid-area:1/1;position:relative;min-height:0;overflow:hidden;background:#050505}
+.bbs-pista-bg picture,.bbs-sun-bg picture{position:absolute;inset:0}
+.bbs-pista-bg img,.bbs-sun-bg img,.bbs-amb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.bbs-amb{opacity:0;transition:opacity .9s ease;pointer-events:none}
+.bbs-amb.is-playing{opacity:1}
+.bbs-tile .bbs-amb{z-index:-2;object-position:center 22%}
+.bbs-pista-glow{position:absolute;inset:0;background:radial-gradient(58% 56% at 50% 36%,rgba(255,212,0,.2),transparent 70%);mix-blend-mode:screen;opacity:0;transition:opacity .5s ease-out;pointer-events:none}
+.bbs.is-kick .bbs-pista-glow{opacity:1;transition-duration:.04s}
+.bbs-slide-pista::after{background:linear-gradient(90deg,rgba(10,10,10,.82),rgba(10,10,10,.28) 55%,rgba(10,10,10,.1)),linear-gradient(0deg,rgba(10,10,10,.6),transparent 45%)}
+.bbs-pista-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
+.bbs-ghost{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 22px;border-radius:999px;border:2px solid var(--y);background:rgba(10,10,10,.55);color:var(--p);font:700 16px "Inter Tight",sans-serif;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background-color .15s ease,color .15s ease}
+.bbs-ghost::before,.bbs-ghost::after,.bbs-hud-snd::before,.bbs-hud-snd::after{display:none!important}
+.bbs-ghost[hidden],.bbs-hud-snd[hidden]{display:none}
+.bbs-ghost:hover,.bbs-ghost[aria-pressed="true"]{background:var(--y);color:var(--k)}
+.bbs-pista-hint{margin:-4px 0 0;font:500 12px/1.4 "JetBrains Mono",monospace;letter-spacing:.06em;text-transform:uppercase;color:var(--p)}
+.bbs-pista-hint[hidden]{display:none}
+
+/* barrinhas do som: seguem a música (loja-noite.js); paradas quando o som está desligado */
+.bbs-eq{display:inline-flex;align-items:flex-end;gap:3px;height:16px}
+.bbs-eq i{display:block;width:3px;height:100%;border-radius:1px;background:currentColor;transform-origin:50% 100%;transition:transform .09s linear}
+.bbs-eq i:nth-child(1){transform:scaleY(var(--v,.4))}.bbs-eq i:nth-child(2){transform:scaleY(var(--v,.75))}.bbs-eq i:nth-child(3){transform:scaleY(var(--v,.5))}.bbs-eq i:nth-child(4){transform:scaleY(var(--v,.95))}
+.bbs.is-live:not(.has-graph) .bbs-eq i{animation:bbs-eq .62s ease-in-out infinite alternate}
+.bbs.is-live:not(.has-graph) .bbs-eq i:nth-child(2){animation-delay:-.2s}.bbs.is-live:not(.has-graph) .bbs-eq i:nth-child(3){animation-delay:-.45s}.bbs.is-live:not(.has-graph) .bbs-eq i:nth-child(4){animation-delay:-.1s}
+@keyframes bbs-eq{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+
+/* relógio da noite no topo */
+.bbs-hud{display:flex;align-items:center;gap:10px}
+.bbs-hud-snd{width:44px;height:44px;flex:none;display:grid;place-items:center;padding:0;border-radius:50%;border:2px solid color-mix(in srgb,var(--y) 65%,transparent);background:none;color:var(--y);cursor:pointer;transition:background-color .15s ease,color .15s ease,border-color .15s ease,transform .35s ease-out}
+.bbs-hud-snd:hover{border-color:var(--y)}
+.bbs-hud-snd[aria-pressed="true"]{background:var(--y);border-color:var(--y);color:var(--k)}
+.bbs.is-kick .bbs-hud-snd{transform:scale(1.09);transition-duration:.03s}
+.bbs-hud-read{display:grid;gap:4px;margin:0;font-family:"JetBrains Mono",monospace;line-height:1}
+.bbs-hud-time{font-weight:700;font-size:17px;letter-spacing:.02em;color:var(--y);font-variant-numeric:tabular-nums}
+.bbs-hud-where{min-width:15ch;max-width:24ch;overflow:hidden;text-overflow:ellipsis;font-size:11px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+.bbs-hud.is-flash .bbs-hud-where{animation:bbs-hud-flash 1.8s ease both}
+@keyframes bbs-hud-flash{0%,80%{color:var(--y)}100%{color:var(--mute)}}
+/* com a música ligada, o botão de desligar aparece também no celular (produto, sacola); na vitrine quem manda é o relógio */
+@media(max-width:767px){.page-loja .site-snd.on,.page-produto .site-snd.on{display:grid}}
+.has-hud .site-snd,.has-hud .site-snd.on{display:none}
+
+/* pista principal: canhões de luz atrás da grade e holofote que segue o mouse */
+.bbs-shop{position:relative;isolation:isolate}
+.bbs-lights{position:absolute;z-index:-1;inset:0 0 auto;height:min(820px,100%);overflow:hidden;pointer-events:none;opacity:.7;transition:opacity .55s ease-out;-webkit-mask-image:linear-gradient(#000 30%,transparent);mask-image:linear-gradient(#000 30%,transparent)}
+.bbs-lights i{position:absolute;top:-30px;left:var(--x);width:560px;height:900px;margin-left:-280px;transform-origin:50% 0;transform:rotate(var(--a));background:conic-gradient(from 180deg at 50% 0,transparent -15deg,rgba(var(--beam,255,212,0),.08) -9deg,rgba(var(--beam,255,212,0),.42) 0deg,rgba(var(--beam,255,212,0),.08) 9deg,transparent 15deg);-webkit-mask-image:linear-gradient(#000,transparent 92%);mask-image:linear-gradient(#000,transparent 92%)}
+.bbs-lights i:nth-child(1){--x:14%;--a:-24deg;--b:6deg}
+.bbs-lights i:nth-child(2){--x:52%;--a:14deg;--b:-16deg;--beam:246,244,239}
+.bbs-lights i:nth-child(3){--x:88%;--a:26deg;--b:-4deg}
+.bbs.is-motion .bbs-lights i{animation:bbs-beam 11s ease-in-out infinite alternate}
+.bbs.is-motion .bbs-lights i:nth-child(2){animation-duration:14s}.bbs.is-motion .bbs-lights i:nth-child(3){animation-duration:9s}
+@keyframes bbs-beam{from{transform:rotate(var(--a))}to{transform:rotate(var(--b))}}
+.bbs.is-kick .bbs-lights,.bbs.is-dropflash .bbs-lights{opacity:1;transition-duration:.04s}
+.bbs-shop::before{content:"";position:absolute;z-index:-1;inset:0;pointer-events:none;opacity:0;transition:opacity .4s ease;background:radial-gradient(520px circle at var(--mx,50%) var(--my,0px),rgba(255,212,0,.14),transparent 65%)}
+.bbs.is-motion .bbs-shop.is-spot::before{opacity:1}
+@media (hover:hover) and (pointer:fine){
+  .bbs-card-photo{transition:filter .3s ease,box-shadow .3s ease}
+  .bbs-grid:hover .bbs-card:not(:hover):not(:focus-within) .bbs-card-photo{filter:brightness(.78)}
+  .bbs-card:hover .bbs-card-photo{box-shadow:0 0 0 2px var(--y),0 26px 70px -22px rgba(255,212,0,.55)}
+}
+/* drop: a peça entrou na sacola */
+.bbs-card.is-flash .bbs-card-photo::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:radial-gradient(circle at 50% 62%,rgba(255,212,0,.9),rgba(255,212,0,0) 62%);animation:bbs-flash .8s ease-out both}
+@keyframes bbs-flash{from{opacity:.95;transform:scale(.35)}to{opacity:0;transform:scale(1.7)}}
+
+/* fim da noite: nascer do sol */
+.bbs-sunrise{position:relative;isolation:isolate;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:clamp(20px,4vw,56px);min-height:clamp(480px,44vw,640px);padding:clamp(28px,5vw,64px) clamp(16px,3vw,40px);overflow:hidden;scroll-margin-top:80px}
+.bbs-sun-bg{position:absolute;inset:0;z-index:-1;background:#1a1206}
+.bbs-sun-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--k),rgba(10,10,10,0) 24%,rgba(10,10,10,0) 42%,rgba(10,10,10,.9)),linear-gradient(90deg,rgba(10,10,10,.5),transparent 62%)}
+.bbs-sun-title{margin:12px 0 14px;font:800 clamp(40px,6vw,92px)/.9 Syne,sans-serif;letter-spacing:-.03em;text-transform:uppercase;color:var(--p);text-wrap:balance}
+.bbs-sun-title em{font-style:normal;color:var(--y)}
+.bbs-sun-sub{margin:0 0 24px;font:500 clamp(16px,1.5vw,20px)/1.4 "Inter Tight",sans-serif;color:var(--p)}
+.bbs-sun-card{display:grid;grid-template-columns:116px minmax(0,1fr);align-items:center;gap:16px;max-width:400px;padding:12px 22px 12px 12px;border-radius:8px;border:1px solid color-mix(in srgb,var(--y) 45%,transparent);background:rgba(10,10,10,.78);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);transition:border-color .15s ease,transform .2s ease}
+.bbs-sun-card:hover{border-color:var(--y);transform:translateY(-3px)}
+.bbs-sun-card img{display:block;width:116px;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:4px;background:#d9d1c7}
+.bbs-sun-card-info{display:grid;gap:7px}
+.bbs-sun-card b{font:700 20px/1.1 Syne,sans-serif;color:var(--p)}
+.bbs-sun-card-go{font:700 14px "Inter Tight",sans-serif;color:var(--y)}
+
+@media (max-width:900px){.bbs-hud-where{display:none}}
+@media (max-width:700px){
+  .bbs-hud{gap:7px}.bbs-hud-time{font-size:14px}
+  .bbs-slide-pista::after{background:linear-gradient(180deg,rgba(10,10,10,.1) 30%,rgba(10,10,10,.94) 80%)}
+  .bbs-pista-cta{gap:10px}.bbs-pista-cta .bbs-btn,.bbs-ghost{min-height:48px;padding:0 18px;font-size:15px}
+  .bbs-sunrise{grid-template-columns:1fr;align-content:end;min-height:640px}
+  .bbs-sun-bg::after{background:linear-gradient(180deg,var(--k),rgba(10,10,10,0) 20%,rgba(10,10,10,0) 34%,rgba(10,10,10,.94) 72%)}
+  .bbs-sun-card{max-width:none}
+  .bbs-lights i{width:380px;margin-left:-190px}
+}
+@media (prefers-reduced-motion:reduce){.bbs-amb,.bbs-card-photo,.bbs-sun-card{transition:none}.bbs-sun-card:hover{transform:none}}
