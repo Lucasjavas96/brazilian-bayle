@@ -42,17 +42,6 @@
     d.addEventListener('focus',()=>paint(c,d.dataset.cor));d.addEventListener('blur',()=>paint(c));
     d.addEventListener('click',()=>choose(c,d.dataset.cor))}));
 
-  /* os dois lados da pista: o botão troca o tema (html[data-lado]) e a cor de todas as peças que têm aquela cor */
-  const ladoBtns=[...root.querySelectorAll('.bbs-lados-sw [data-lado]')],LADO_COR={noite:'preta',sol:'cinza',dia:'off-white'};
-  const vesteLado=lado=>{document.documentElement.dataset.lado=lado;ladoBtns.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.lado===lado)));
-    root.querySelectorAll('.bbs-card').forEach(c=>{const cor=LADO_COR[lado];if(c.querySelector('.bbs-dot[data-cor="'+cor+'"]'))choose(c,cor);else if(c.querySelector('.bbs-dot[data-cor="preta"]'))choose(c,'preta')})};
-  ladoBtns.forEach(b=>b.addEventListener('click',()=>{const lado=b.dataset.lado,d=document.documentElement;
-    try{localStorage.setItem('brb-lado',lado)}catch{}
-    if(d.dataset.lado===lado||reduce||!document.startViewTransition)return vesteLado(lado);
-    const r=b.getBoundingClientRect();d.style.setProperty('--lado-x',Math.round(r.left+r.width/2)+'px');d.style.setProperty('--lado-y',Math.round(r.top+r.height/2)+'px');
-    d.classList.add('lado-vt');document.startViewTransition(()=>vesteLado(lado)).finished.finally(()=>d.classList.remove('lado-vt'))}));
-  if(ladoBtns.length)vesteLado(LADO_COR[document.documentElement.dataset.lado]?document.documentElement.dataset.lado:'noite');
-
   /* filtro */
   const cards=[...root.querySelectorAll('.bbs-card')],tabs=[...root.querySelectorAll('.bbs-tabs button')],count=root.querySelector('[data-count]');
   const apply=f=>{let n=0;const want=f.split('-');root.dataset.filter=f;cards.forEach(c=>{const have=c.dataset.cat.split(' ');const on=f==='todas'||want.every(t=>have.includes(t));c.hidden=!on;if(on)n++;

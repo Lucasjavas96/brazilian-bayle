@@ -20,18 +20,17 @@ const pecaSrc = (id, color) => {
   const f = `assets/shop/peca/${id.replace(/-(?:preta|off-white|grafite)-(?:branca|preta)$/, "")}-${color}.webp`;
   return require("fs").existsSync(require("path").join(__dirname, "..", f)) ? "/" + f : "";
 };
-/* Os dois lados da pista: a cor da camiseta define o lado da página.
-   Preta = noite, Grafite = nascer do sol, Off-white = dia (commerce.js troca o tema ao escolher). */
-const LADO = { preta: "noite", cinza: "sol", "off-white": "dia" };
+/* Os dois lados da pista: noite, nascer do sol e dia são o clima do site, escolhido pela pessoa (lado.js).
+   A cor da camiseta é outra escolha e não muda o clima. */
 const LADO_NOME = { noite: "Noite", sol: "Nascer do sol", dia: "Dia" };
-const OUTRO = { preta: "off-white", "off-white": "preta", cinza: "off-white" };
 const glyph = lado => `<svg class="pdp-lado-g" viewBox="0 0 32 20" width="32" height="20" aria-hidden="true" focusable="false"><path d="M2 15.5h28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>${
   lado === "noite" ? '<path d="M19.6 3.2a5.4 5.4 0 1 0 3.9 8.6 4.6 4.6 0 0 1-3.9-8.6z" fill="currentColor"/>'
   : lado === "sol" ? '<path d="M9.5 15.5a6.5 6.5 0 0 1 13 0z" fill="currentColor"/><path d="M16 4.2v2.4M7.6 7.9l1.7 1.7M24.4 7.9l-1.7 1.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>'
   : '<circle cx="16" cy="7.2" r="4.8" fill="currentColor"/>'}</svg>`;
+/* clima do site na página de produto: mesmos três lados da vitrine, sem mexer na cor da peça */
+const vira = () => `<div class="pdp-vira" role="group" aria-label="Clima do site">${Object.entries(LADO_NOME).map(([l, n]) => `<button type="button" data-lado="${l}" aria-pressed="false" aria-label="${n}" title="${n}">${glyph(l)}</button>`).join("")}</div>`;
 // última palavra do nome em itálico (regra da marca: uma palavra por título em Cormorant)
 const titulo = name => { const i = name.lastIndexOf(" "); return i < 0 ? esc(name) : `${esc(name.slice(0, i))} <em>${esc(name.slice(i + 1))}</em>`; };
-const temFoto = src => require("fs").existsSync(require("path").join(__dirname, "..", src));
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const money = c => "R$ " + (c / 100).toFixed(2).replace(".", ",");
 const shot = (id, kind) => id === "19-pica-pantera" ? "/assets/shop/estudio-hotprint/pica-pantera-oversized-homem-preta.webp" : id === "17-thay1" ? "/assets/shop/estudio-hotprint/sorry-im-nonverbal-right-now-oversized-homem-preta.webp" : id === "16-thay9" && kind === "costas" ? "/assets/shop/bayle/16-thay9-preta-costas-v3.webp" : THAY8_VARIANTS[id] ? `/assets/shop/estudio-hotprint/${THAY8_VARIANTS[id].image}` : id === "07-keep-following" && kind === "costas" ? "/assets/shop/estudio-hotprint/keep-following-preta-centralizada-v2.webp" : id === "15-thay6-branca" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-branca-v3.webp" : id === "15-thay6" && kind === "costas" ? "/assets/shop/estudio-hotprint/lost-in-the-groove-preta-verde-v3.webp" : `/assets/shop/bayle/${id}-${kind}.webp`;
@@ -80,13 +79,12 @@ function body(p, all) {
   const primaryColor = colorsFor(p)[0][1];
   const peca = pecaSrc(p.id, colorsFor(p)[0][0]);
   const colorInputs = colorsFor(p).map(([value, label, hex], i) =>
-    `<label class="pdp-swatch" data-lado="${LADO[value]}"><input type="radio" name="color" value="${value}"${i ? "" : " checked"}>${glyph(LADO[value])}<i>${LADO_NOME[LADO[value]]}</i><b><span style="--swatch:${hex}" aria-hidden="true"></span>${label}</b></label>`).join("");
-  const lado0 = LADO[colorsFor(p)[0][0]];
-  const doisLados = variants.length ? new Set(variants.map(v => v.color ?? THAY8_VARIANTS[v.id].color)).size > 1 : colorsFor(p).length > 1;
+    `<label class="pdp-swatch"><input type="radio" name="color" value="${value}"${i ? "" : " checked"}><span style="--swatch:${hex}" aria-hidden="true"></span><b>${label}</b></label>`).join("");
+  const duasCores = variants.length ? new Set(variants.map(v => v.color ?? THAY8_VARIANTS[v.id].color)).size > 1 : colorsFor(p).length > 1;
   const sizeInputs = SIZES.map(s => `<label class="pdp-size"><input type="radio" name="size" value="${s}" required><span>${s}</span></label>`).join("");
   return `<header class="commerce-nav"><a href="/loja" class="commerce-brand"><img class="commerce-logo" src="/assets/logo-grande-b6-240.webp" alt="Brazilian Bayle, voltar à loja" width="234" height="110"><img class="commerce-logo commerce-logo-dia" src="/assets/logo-dia-240.webp" alt="" width="468" height="214" loading="lazy"></a><div class="commerce-nav-links"><a href="/loja#catalogo">Coleção</a><button type="button" class="commerce-help" data-support-open aria-haspopup="dialog" aria-controls="supportDialog">Ajuda</button><a href="/sacola">Sacola (<span data-cart-count>0</span>)</a></div></header>
-<div class="pdp" id="pdp" data-lado="${lado0}" data-product="${p.id}" data-name="${esc(p.name)}" data-price="${PRICE_CENTS}">
-<nav class="pdp-crumbs" aria-label="Você está em"><ol><li><a href="/">Início</a></li><li><a href="/loja">Loja</a></li><li aria-current="page">${esc(p.name)}</li></ol></nav>
+<div class="pdp" id="pdp" data-product="${p.id}" data-name="${esc(p.name)}" data-price="${PRICE_CENTS}">
+<div class="pdp-topo"><nav class="pdp-crumbs" aria-label="Você está em"><ol><li><a href="/">Início</a></li><li><a href="/loja">Loja</a></li><li aria-current="page">${esc(p.name)}</li></ol></nav>${vira()}</div>
 <div class="pdp-top">
 <section class="pdp-gallery" aria-label="Fotos da camiseta ${esc(p.name)}">
 <ul class="pdp-slides" id="pdpSlides">
@@ -97,25 +95,23 @@ ${p.noVideo ? "" : `<li class="pdp-slide"><video src="/assets/shop/bayle/andando
 ${p.studioOnly || ["13-papagaio-neon","15-thay6","16-thay9"].includes(p.id) ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.id, "completo")}" alt="Camiseta ${esc(p.name)} preta, frente e costas lado a lado" width="1536" height="1024" loading="lazy"></li>`}
 </ul>
 <p class="pdp-dots" aria-hidden="true">${peca ? "<i></i>" : ""}<i></i>${p.studioOnly ? "" : ["13-papagaio-neon","15-thay6","16-thay9"].includes(p.id) ? "<i></i>" : "<i></i><i></i>"}${p.noVideo ? "" : "<i></i>"}</p>
-${doisLados ? `<div class="pdp-vira" role="group" aria-label="Trocar o lado">${[...new Set((variants.length ? variants.map(v => v.color ?? THAY8_VARIANTS[v.id].color) : colorsFor(p).map(([v]) => v)))].sort((a, b) => ["preta", "cinza", "off-white"].indexOf(a) - ["preta", "cinza", "off-white"].indexOf(b)).map(c => `<button type="button" data-vira="${c}" aria-pressed="false" aria-label="${LADO_NOME[LADO[c]]}: ${COLORS.find(([v]) => v === c)[1].toLowerCase()}">${glyph(LADO[c])}<b>${LADO_NOME[LADO[c]]}</b></button>`).join("")}</div>` : ""}
 <p class="pdp-mock">Mockup ilustrativo da cor selecionada.</p>
 </section>
 <section class="pdp-buy" aria-labelledby="pdpTitle">
-<p class="pdp-kicker"><span id="pdpLadoNome">${lado0 === "sol" ? "Nascer do sol" : "Lado " + (lado0 === "dia" ? "do dia" : "da noite")}</span> · Camiseta oversized</p>
+<p class="pdp-kicker">Camiseta oversized · Coleção própria</p>
 <h1 id="pdpTitle">${titulo(p.name)}</h1>
 <p class="pdp-lede">${esc(p.lede)}</p>
 <p class="pdp-price"><strong data-pdp-price>${money(PRICE_CENTS)}</strong><span>no Pix ou no cartão</span></p>
 <form id="pdpForm" class="pdp-form" novalidate>
-<fieldset class="pdp-colors"><legend>${variants.length ? "Escolha o seu lado" : 'Escolha o seu lado <output id="pdpColorName">' + esc(primaryColor) + '</output>'}</legend>
-${variants.length ? `<div class="pdp-variant-links">${variants.map(v => `<label data-lado="${LADO[v.color ?? THAY8_VARIANTS[v.id].color]}">${glyph(LADO[v.color ?? THAY8_VARIANTS[v.id].color])}<input type="radio" name="variant" value="${v.color && v.color !== "preta" ? v.id + "-" + v.color : v.id}" data-product-id="${v.id}" data-color="${v.color ?? THAY8_VARIANTS[v.id].color}"${v.id === p.id && (!v.color || v.color === "preta") ? " checked" : ""}> ${esc(v.variantLabel)}</label>`).join("")}</div>` : `<div>${colorInputs}</div>`}</fieldset>
-<p class="pdp-lado-linha" id="pdpLadoLinha" aria-live="polite"></p>
+<fieldset class="pdp-colors"><legend>${variants.length ? "Camiseta / Estampa" : 'Cor: <output id="pdpColorName">' + esc(primaryColor) + '</output>'}</legend>
+${variants.length ? `<div class="pdp-variant-links">${variants.map(v => `<label><input type="radio" name="variant" value="${v.color && v.color !== "preta" ? v.id + "-" + v.color : v.id}" data-product-id="${v.id}" data-color="${v.color ?? THAY8_VARIANTS[v.id].color}"${v.id === p.id && (!v.color || v.color === "preta") ? " checked" : ""}> ${esc(v.variantLabel)}</label>`).join("")}</div>` : `<div>${colorInputs}</div>`}</fieldset>
 <fieldset class="pdp-sizes" aria-describedby="pdpFit"><legend>Tamanho<a href="#medidas" class="pdp-guide-link">Tabela de medidas</a></legend><div>${sizeInputs}</div></fieldset>
 <p class="pdp-fit" id="pdpFit">Modelagem oversized: mais larga e mais comprida que a camiseta tradicional. No tamanho M, 60 cm de largura e 77 cm de comprimento.</p>
 <p class="commerce-error" id="pdpError" role="alert"></p>
 <button class="commerce-primary pdp-cta" type="submit" name="intent" value="buy" id="pdpBuy">Comprar agora</button>
 <button class="pdp-add" type="submit" name="intent" value="add">Adicionar à sacola e continuar vendo</button>
 <div class="commerce-notice pdp-added" id="pdpAdded" role="status" hidden></div>
-${doisLados ? `<aside class="pdp-par" id="pdpPar" aria-labelledby="pdpParT" hidden><img id="pdpParImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="96" height="128"><div><h2 id="pdpParT">Leve os <em>dois</em> lados</h2><p id="pdpParTxt"></p><button type="button" class="pdp-par-btn" id="pdpParAdd">Levar as duas</button></div></aside>` : ""}
+${duasCores ? `<aside class="pdp-par" id="pdpPar" aria-labelledby="pdpParT" hidden><img id="pdpParImg" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" width="96" height="128"><div><h2 id="pdpParT">Leve em <em>duas</em> cores</h2><p id="pdpParTxt"></p><button type="button" class="pdp-par-btn" id="pdpParAdd">Levar as duas</button></div></aside>` : ""}
 </form>
 <form id="pdpFreight" class="pdp-freight" novalidate>
 <label for="pdpCep">Calcule o frete e o prazo</label>
@@ -141,7 +137,7 @@ ${p.story ? `<section class="pdp-block" aria-labelledby="estampa"><h2 id="estamp
 </section>
 </div>
 <div class="pdp-horizonte" aria-hidden="true"><p>A pista tem <em>dois</em> lados.</p><span>Sol, som e suor.</span></div>
-<section class="pdp-more" aria-labelledby="outras"><p class="pdp-kicker" id="pdpOutroNome">Do outro lado</p><h2 id="outras">Outras estampas da <em>coleção</em></h2><ul>${others.map(o => { const escura = shot(o.id, "costas"), c = backPhoto(o.id, "off-white"), clara = !THAY8_VARIANTS[o.id] && c !== escura && temFoto(c.slice(1)) ? c : ""; return `<li><a href="/loja/${o.slug}"${clara ? ' data-cor-clara' : ""}><img src="${escura}"${clara ? ` data-noite="${escura}" data-dia="${clara}"` : ""} alt="" width="768" height="1024" loading="lazy"><span>${esc(o.name)}</span><small>${money(PRICE_CENTS)}</small></a></li>`; }).join("")}</ul></section>
+<section class="pdp-more" aria-labelledby="outras"><h2 id="outras">Outras estampas da <em>coleção</em></h2><ul>${others.map(o => `<li><a href="/loja/${o.slug}"><img src="${shot(o.id, "costas")}" alt="" width="768" height="1024" loading="lazy"><span>${esc(o.name)}</span><small>${money(PRICE_CENTS)}</small></a></li>`).join("")}</ul></section>
 <p class="pdp-legal">Brazilian Bayle é um projeto independente, sem vínculo com os artistas citados nas estampas.</p>
 <div class="pdp-bar" id="pdpBar" hidden><div><b>${esc(p.name)}</b><span data-pdp-price>${money(PRICE_CENTS)}</span></div><button type="button" class="commerce-primary" id="pdpBarBuy">Comprar</button></div>
 </div>`;
@@ -167,4 +163,4 @@ module.exports = function productPages(products, SITE) {
   });
 };
 module.exports.SIZES = SIZES;
-module.exports.lados = { LADO, LADO_NOME, glyph, titulo };
+module.exports.lados = { LADO_NOME, glyph, titulo, vira };

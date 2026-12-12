@@ -4557,8 +4557,8 @@ span.fs-dj small{color:rgba(255,255,255,.5)}
 @media(prefers-reduced-motion:reduce){.bbs-entrada-porta{transition:none}}
 
 /* ============ Os dois lados da pista: página de produto ============
-   A cor da camiseta define o lado da página (commerce.js põe html[data-lado]):
-   preta = noite, grafite = nascer do sol, off-white = dia. O fim da página mostra o outro lado. */
+   Clima do site escolhido pela pessoa (lado.js põe html[data-lado]); a cor da peça é outra escolha.
+   O fim da página mostra o outro lado. */
 .page-produto{--lado-acc:#FFD400;--lado-on:#0a0a0a;--lado-sombra:var(--g);--lado-em:#FFD400}
 html[data-lado="dia"] .page-produto{--lado-acc:#002776;--lado-on:#fff;--lado-sombra:#009C3B;--lado-em:#009C3B}
 html[data-lado="sol"] .page-produto{--lado-acc:#FFB648;--lado-on:#17121f;--lado-sombra:#e2572b;--lado-em:#FFB648}
@@ -4591,23 +4591,28 @@ html[data-lado="sol"] .page-produto .pdp .commerce-primary{background:linear-gra
 .pdp-dots i.on{background:var(--lado-acc)}
 .pdp-bar:not([hidden]){background:var(--paper)}
 .pdp-variant-links label:has(input:checked){background:var(--lado-acc);border-color:var(--lado-acc);color:var(--lado-on)}
-.pdp-variant-links .pdp-lado-g{width:22px;height:14px;margin-right:7px;flex:none}
 
-/* escolha do lado: cada cor é um lado da pista */
+/* cor da camiseta: bolinha e nome */
 .pdp-form legend output{font-weight:400}
-.pdp-colors>div:not(.pdp-variant-links){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.pdp-swatch{display:grid;align-content:start;justify-items:start;gap:3px;padding:12px 12px 11px;border:1px solid var(--line);border-radius:14px;transition:border-color .15s,background-color .15s}
-.pdp-swatch[data-lado="noite"]{order:1}.pdp-swatch[data-lado="sol"]{order:2}.pdp-swatch[data-lado="dia"]{order:3}
-.pdp-swatch .pdp-lado-g{display:block;width:32px;height:20px;margin-bottom:6px;color:var(--ink-soft);transition:color .15s}
-.pdp-swatch i{font:normal 700 14px/1.15 "Inter Tight",Arial,sans-serif;color:var(--ink)}
-.pdp-swatch b{position:static;width:auto;height:auto;overflow:visible;clip:auto;display:flex;align-items:center;gap:6px;font:400 13px/1.2 "Inter Tight",Arial,sans-serif;color:var(--ink-soft)}
-.pdp-swatch b span{display:block;flex:none;width:12px;height:12px;border-radius:50%;background:var(--swatch);box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 35%,transparent);outline:0}
+.pdp-colors>div:not(.pdp-variant-links){display:flex;flex-wrap:wrap;gap:8px}
+.pdp-swatch{display:flex;align-items:center;gap:9px;min-height:46px;padding:0 16px 0 12px;border:1px solid var(--line);border-radius:999px;transition:border-color .15s,background-color .15s}
+.pdp-swatch span,.pdp-swatch input:checked+span{flex:none;width:20px;height:20px;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ink) 40%,transparent);outline:0}
+.pdp-swatch b{position:static;width:auto;height:auto;overflow:visible;clip:auto;font:600 14px/1.2 "Inter Tight",Arial,sans-serif;color:var(--ink)}
 .pdp-swatch:hover{border-color:var(--ink-soft)}
 .pdp-swatch:has(input:checked){border-color:var(--lado-acc);background:color-mix(in srgb,var(--lado-acc) 11%,transparent);box-shadow:inset 0 0 0 1px var(--lado-acc)}
-.pdp-swatch:has(input:checked) .pdp-lado-g{color:var(--lado-em)}
 .pdp-swatch:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
-.pdp-lado-linha{margin:16px 0 0;padding-left:14px;border-left:3px solid var(--lado-em);font:italic 500 22px/1.2 "Cormorant Garamond",Georgia,serif;color:var(--ink);text-wrap:balance}
-.pdp-lado-linha:empty{display:none}
+
+/* clima do site, no fim da linha do caminho da página */
+.pdp-topo{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:0 0 18px}
+.pdp-topo .pdp-crumbs{min-width:0}
+.pdp-topo .pdp-crumbs ol{margin:0}
+.pdp-vira{display:flex;flex:none;border:1px solid var(--line);border-radius:999px;padding:2px}
+.pdp-vira button{display:grid;place-items:center;width:44px;height:40px;padding:0;border:0;border-radius:999px;background:none;color:var(--ink-soft);cursor:pointer;transition:color .15s,background-color .15s}
+.pdp-vira button::after{content:none}
+.pdp-vira button:hover{color:var(--ink)}
+.pdp-vira button[aria-pressed="true"]{background:var(--lado-acc);color:var(--lado-on)}
+.pdp-vira button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.pdp-vira .pdp-lado-g{width:26px;height:16px}
 
 /* Lado A · Lado B, como no vinil */
 .pdp-slide{position:relative}
@@ -4638,14 +4643,17 @@ html[data-lado="dia"] .pdp-horizonte{--h1:#F6F4EF;--h2:#ffc247;--h3:#d9603a;--h4
 .page-produto .pdp-more .pdp-kicker{margin-bottom:8px}
 .page-produto .pdp-legal{margin:0;padding:0 0 96px;border-image:conic-gradient(var(--paper) 0 0) fill 0/0/0 100vw}
 @media(max-width:767px){
- .pdp-swatch{padding:10px 9px 9px}
- .pdp-swatch i{font-size:13px}
+ .pdp-topo{padding:0 18px;gap:10px}
+ .pdp-topo .pdp-crumbs{padding:0}
+ .pdp-topo .pdp-crumbs ol{flex-wrap:nowrap}
+ .pdp-topo .pdp-crumbs li{white-space:nowrap}
+ .pdp-topo .pdp-crumbs li:last-child{min-width:0;overflow:hidden;text-overflow:ellipsis}
  .pdp-horizonte{margin-top:40px}
  .page-produto .pdp-more{padding:24px 18px 40px}
  .page-produto .pdp-legal{padding:0 18px 130px}
  .page-produto .pdp-more:last-of-type:not(:has(~.pdp-legal)){padding-bottom:110px}
 }
-/* a troca de lado abre em círculo a partir da cor tocada */
+/* a troca de lado abre em círculo a partir do botão tocado */
 @media(prefers-reduced-motion:no-preference){
  .page-produto :is(.content,.commerce-nav,.pdp){transition:background-color .45s ease,color .45s ease}
  html.lado-vt::view-transition-old(root){animation:none}
@@ -4661,7 +4669,7 @@ html[data-lado] .page-produto :is(.pdp-block,.pdp-block details,.pdp-table td,.p
 @media(max-width:767px){.bbs-drop-n{grid-column:1/-1}.bbs-drop-title{min-width:0;overflow-wrap:anywhere}}
 
 /* ============ Os dois lados da pista: vitrine ============
-   lado.js escolhe o lado antes da pintura; os botões de .bbs-lados trocam o tema e a cor das peças. */
+   lado.js escolhe o lado antes da pintura; os botões de .bbs-lados trocam só o tema. */
 html[data-lado="dia"] .page-loja .bbs{--k:#F6F4EF;--k2:#ECE8DE;--line:#d8d3c7;--p:#0A0B0A;--mute:#57534a;--t:#002776}
 html[data-lado="sol"] .page-loja .bbs{--k:#17121f;--k2:#221a2c;--line:#3d3144;--p:#fdf4e7;--mute:#c8b9ad;--y:#FFB648;--g:#e2572b;background:radial-gradient(1200px 520px at 50% -60px,#e2572b55,#e2572b00 72%),linear-gradient(180deg,#2b1838 0,#17121f 700px) var(--k)}
 html[data-lado="dia"] .page-loja{background:#F6F4EF;scrollbar-color:#b9b3a4 #F6F4EF}
@@ -4688,7 +4696,6 @@ html[data-lado="dia"] .bbs-lados-t em{color:#009C3B}
 .bbs-lados-sw button::after{content:none}
 .bbs-lados-sw .pdp-lado-g{display:block;width:32px;height:20px;margin-bottom:6px;color:var(--mute)}
 .bbs-lados-sw b{font:700 15px/1.15 "Inter Tight",Arial,sans-serif}
-.bbs-lados-sw span{font:400 12px/1.2 "Inter Tight",Arial,sans-serif;color:var(--mute)}
 .bbs-lados-sw button:hover{border-color:var(--mute)}
 .bbs-lados-sw button[aria-pressed="true"]{border-color:var(--t,var(--y));background:color-mix(in srgb,var(--t,var(--y)) 11%,transparent);box-shadow:inset 0 0 0 1px var(--t,var(--y))}
 .bbs-lados-sw button[aria-pressed="true"] .pdp-lado-g{color:var(--t,var(--y))}
@@ -4701,20 +4708,7 @@ html[data-lado="dia"] .bbs-lados-sw button[aria-pressed="true"] .pdp-lado-g{colo
 }
 @media(prefers-reduced-motion:no-preference){.page-loja,.page-loja .bbs{transition:background-color .45s ease,color .45s ease}}
 
-/* produto no celular: os lados ficam sobre a foto, na primeira tela */
 .pdp-slide-peca{background:#e2ded6}
-.pdp-vira{display:none}
-@media(max-width:767px){
- .pdp-gallery{position:relative}
- .pdp-vira{position:absolute;z-index:2;right:10px;top:10px;display:flex;gap:2px;padding:3px;border-radius:999px;background:#0a0b0a}
- .pdp-vira button{display:flex;align-items:center;gap:6px;min-height:36px;padding:0 9px;border:0;border-radius:999px;background:none;color:#f6f4ef;cursor:pointer}
- .pdp-vira button::after{content:none}
- .pdp-vira .pdp-lado-g{width:26px;height:16px}
- .pdp-vira b{display:none;font:700 12px/1 "Inter Tight",Arial,sans-serif}
- .pdp-vira button[aria-pressed="true"]{background:#f6f4ef;color:#0a0b0a}
- .pdp-vira button[aria-pressed="true"] b{display:block}
- .pdp-face{top:14px}
-}
 html[data-lado="dia"] .page-loja .bbs :is(.bbs-drop-head .bbs-kicker,.bbs-count b){color:#002776}
 html[data-lado="dia"] .page-loja .bbs .shop-newsletter h2 em{color:#009C3B;-webkit-text-fill-color:#009C3B}
 html[data-lado="dia"] .page-loja .bbs .bbs-dot[aria-pressed="true"]{outline-color:#002776;border-color:#002776}
