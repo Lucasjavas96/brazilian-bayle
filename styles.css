@@ -4646,5 +4646,3 @@ span.fs-dj small{color:rgba(255,255,255,.5)}
   .bbs-lights i{width:380px;margin-left:-190px}
 }
 @media (prefers-reduced-motion:reduce){.bbs-amb,.bbs-card-photo,.bbs-sun-card{transition:none}.bbs-sun-card:hover{transform:none}}
-/* contagem da coleção em linha própria no celular: ao lado do título ela saía cortada */
-@media(max-width:767px){.bbs-drop-n{grid-column:1/-1}.bbs-drop-title{min-width:0;overflow-wrap:anywhere}}

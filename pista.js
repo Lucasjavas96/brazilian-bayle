@@ -76,15 +76,6 @@
   Object.assign(cabine, { muted: true, loop: true, playsInline: true, preload: 'none', src: '/assets/hero-dj.mp4' });
   const poster = new Image(); poster.src = '/assets/hero-dj-poster-800.webp';
   const economia = navigator.connection?.saveData;
-  /* no final, a galera de mãos pra cima entra em fusão sobre a cabine; só toca quando a pessoa chega lá */
-  const FINAL = `/assets/shop/pista/pista-${innerWidth < 900 ? 'm' : 'd'}`;
-  const festa = document.createElement('video'), festaPoster = new Image();
-  Object.assign(festa, { muted: true, loop: true, playsInline: true, preload: 'none', src: FINAL + '.mp4' });
-  const tocaFesta = () => {
-    const perto = cam > N - 2;
-    if (perto && !festaPoster.src) festaPoster.src = FINAL + '.webp';
-    if (perto && !economia && !document.hidden) { if (festa.paused) festa.play().catch(() => {}); } else if (!festa.paused) festa.pause();
-  };
 
   /* ---------- medidas ---------- */
   const porta = $('.pt-porta'), fim = $('.pt-fim');
@@ -272,12 +263,6 @@
     g.drawImage(fonte, (fw - sw) / 2, (fh - sh) * .35, sw, sh, vx - bw / 2, mix(hz - bh * .9, 0, q), bw, bh);
     g.globalAlpha = 1;
   };
-  const desenhaFesta = a => {
-    const fonte = festa.readyState >= 2 ? festa : festaPoster, fw = fonte.videoWidth || fonte.naturalWidth, fh = fonte.videoHeight || fonte.naturalHeight;
-    if (!fw || a <= 0) return;
-    const k = Math.max(W / fw, H / fh);
-    g.globalAlpha = a; g.drawImage(fonte, (W - fw * k) / 2, (H - fh * k) / 2, fw * k, fh * k); g.globalAlpha = 1;
-  };
   /* teto de cúpulas, como o da pista de verdade, acendendo em onda; e a luz que cai no chão */
   const desenhaTeto = (vx, hz, bt, forca, some) => {
     const zf = (cam * 2 - Math.floor(cam * 2)) / 2;
@@ -325,7 +310,6 @@
     g.globalCompositeOperation = 'source-over'; g.fillStyle = '#070807'; g.fillRect(0, 0, W, H);
     brilho(vx, hz, Math.max(W, H) * .75, .42 * forca, .13 * forca);
     desenhaCabine(vx, hz, db, q);
-    desenhaFesta(suave((q - .5) / .45));
     g.globalCompositeOperation = 'lighter';
     desenhaTeto(vx, hz, bt, forca, some); desenhaFachos(vx, bt, forca, some);
     g.globalCompositeOperation = 'source-over';
@@ -357,14 +341,12 @@
     dock.classList.toggle('fora', !naPista);
     if (naPista && idx !== ativo) mostra(idx);
     if (!economia && cabine.paused && quadro % 60 === 5) cabine.play().catch(() => {});
-    if (quadro % 20 === 0) tocaFesta();
     desenhaGente(bt);
     if (!toque || quadro % 2 === 0) desenhaLuz(bt, toque ? dt * 2 : dt);
   };
 
   medir(); mostra(0); atualizaSacola();
   addEventListener('resize', () => { const i = Math.round(alvo), w = W; medir(); if (innerWidth !== w) scrollTo(0, topoDe(i)); });
-  document.addEventListener('visibilitychange', tocaFesta);
   document.fonts?.ready.then(medir);
   addEventListener('storage', e => { if (e.key === CART) atualizaSacola(); });
   cam = demora(posicao(scrollY)); requestAnimationFrame(loop);
