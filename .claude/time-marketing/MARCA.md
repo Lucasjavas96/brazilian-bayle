@@ -55,6 +55,8 @@ mas não larga a pista.
   7 a 15 s, CTA de marcar amigo, assunto que funciona fora da bolha.
 - Reel que flopa: DJ de costas como protagonista, frase de anúncio/agenda, emoção abstrata,
   imagem escura, vídeo longo.
+- Reels SEM frase ou legenda na tela por padrão (Gab, 24/11): a virada vem do corte, da fala ou do áudio. Texto na tela só se o Gab liberar.
+- Nunca sugerir "virada" sem dormir ("nem fui dormir", "saí do after direto pra corrida"): abre leitura de droga.
 - Reels sem legenda corrida. Não repetir takes parecidos. Crop vertical não corta o assunto
   (barco aparece inteiro, bandeira BRB inteira e legível). Sempre versão leve p/ celular.
 - Camisa: frase famosa da cena vende mais que frase autoral "cara de IA". Se tem arte,

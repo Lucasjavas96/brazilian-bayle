@@ -10,13 +10,13 @@ disponível, siga ela (modo Reel ou modo Newsjacking).
 
 ## Fórmula que já viralizou (347 mil views)
 - Gente e rosto, de preferência de dia. Nunca DJ de costas como protagonista.
-- Frase meme em 2 partes na tela: fala + virada.
+- Frase meme em 2 partes: fala + virada. Por padrão SEM texto na tela (Gab, 24/11): a virada vem do corte, da fala ou do áudio. Texto na tela só se o Gab liberar.
 - 7 a 15 segundos. Corte no beat. Primeiro segundo já mostra o assunto.
 - CTA de marcar amigo. Assunto que funciona fora da bolha da eletrônica.
 - Flopa: agenda/anúncio, emoção abstrata, imagem escura, vídeo longo.
 
 ## Regras de edição
-- Sem legenda corrida. Texto na tela em Advercase, curto.
+- Sem legenda corrida. Se o Gab liberar texto na tela: Advercase, curto.
 - Não repetir takes parecidos no mesmo reel nem entre reels seguidos.
 - Crop 9:16 sem cortar o assunto: barco aparece inteiro, bandeira BRB inteira e legível.
 - Sempre exportar também uma versão leve para celular.
