@@ -1,9 +1,12 @@
 /* /pista: andar pela festa rolando a página. Cada estampa está nas costas de alguém da galera;
    a barra de compra acompanha quem está na frente. Luz, público e peças seguem a batida da música
-   do site (126 BPM). Sem JS ou com movimento reduzido, fica a lista com links. */
+   do site (126 BPM). Sem JS ou com movimento reduzido, fica a lista com links; nesse caso, Entrar liga a pista. */
 (() => {
   const root = document.querySelector('.pista');
-  if (!root || matchMedia('(prefers-reduced-motion:reduce)').matches) return;
+  if (!root) return;
+  const html = document.documentElement, LIGADA = 'brb-pista-ligada';
+  const lembra = () => { try { return sessionStorage.getItem(LIGADA) === '1'; } catch { return false; } };
+  const iniciar = () => {
   const $ = s => root.querySelector(s), $$ = s => [...root.querySelectorAll(s)];
   const itens = JSON.parse(document.getElementById('pista-dados').textContent);
   const N = itens.length, BPM = 126, PRIMEIRA = .375, CART = 'brb-cart-v1';
@@ -16,7 +19,7 @@
   const dock = $('.pt-dock'), som = $('.pt-som'), aud = document.getElementById('site-aud'), btnSom = document.getElementById('site-snd');
   const toque = matchMedia('(pointer:coarse)').matches;
 
-  document.documentElement.classList.add('pista-on');
+  html.classList.remove('pista-espera'); html.classList.add('pista-on');
   dock.hidden = false; dock.classList.add('fora');
 
   let W = 0, H = 0, passo = 1, cam = -1, alvo = -1, ativo = -1, flash = 0, cor = [...LUZ.verde], papeis = [];
@@ -347,4 +350,16 @@
   document.fonts?.ready.then(medir);
   addEventListener('storage', e => { if (e.key === CART) atualizaSacola(); });
   cam = demora(posicao(scrollY)); requestAnimationFrame(loop);
+  };
+
+  if (!matchMedia('(prefers-reduced-motion:reduce)').matches || lembra()) { iniciar(); return; }
+  /* aparelho com animações desligadas: começa na lista e só liga a pista se a pessoa pedir */
+  html.classList.add('pista-espera');
+  let ligou = false;
+  root.querySelectorAll('[data-entrar]').forEach(b => b.addEventListener('click', () => {
+    if (ligou) return;
+    ligou = true;
+    try { sessionStorage.setItem(LIGADA, '1'); } catch { /* sem armazenamento: vale só nesta página */ }
+    scrollTo(0, 0); iniciar(); b.click();
+  }));
 })();

@@ -36,7 +36,7 @@ module.exports = (data, fotos) => {
 <section class="pt-porta" aria-labelledby="pt-titulo"><h1 id="pt-titulo">A pista está <em>aberta</em></h1>
 <div class="pt-entrada"><p>${itens.length} estampas no meio da galera. Vai andando e escolhe a sua.</p>
 <div class="pt-botoes"><button type="button" class="pt-btn" data-entrar="som">Entrar com som</button><button type="button" class="pt-btn pt-btn-2" data-entrar="mudo">Entrar sem som</button></div>
-<a class="pt-grade" href="/loja">Ver a loja em grade</a></div></section>
+<p class="pt-aviso">Seu aparelho está com as animações desligadas. Entrar liga a luz e o movimento só aqui.</p><a class="pt-grade" href="/loja">Ver a loja em grade</a></div></section>
 <ol class="pt-set" aria-label="Estampas da pista">${lista}</ol>
 <section class="pt-fim" aria-labelledby="pt-fim-t"><div><h2 id="pt-fim-t">Que festa <em>boa</em></h2><p class="pt-fim-msg">Você atravessou a pista inteira.</p>
 <div class="pt-botoes"><a class="pt-btn" href="/sacola">Ver sacola</a><button type="button" class="pt-btn pt-btn-2" data-ir="0">Dar mais uma volta</button></div><p class="pt-assina">Keep following the Bayle.</p></div></section>

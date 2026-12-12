@@ -118,5 +118,7 @@ body:has(.pista) .foot{position:relative;z-index:12;background:#0a0b0a}
 }
 /* sem a pista 3D (sem JS ou movimento reduzido): só o que funciona como lista */
 html:not(.pista-on) .pt-nav{position:sticky;background:#0a0b0a}
-html:not(.pista-on) .pista :is([data-entrar],[data-ir],.pt-abre-lineup,.pt-som){display:none}
+html:not(.pista-on) .pista :is([data-ir],.pt-abre-lineup,.pt-som){display:none}
+html:not(.pista-on,.pista-espera) [data-entrar],html:not(.pista-espera) .pt-aviso{display:none}
+.pt-entrada .pt-aviso{margin:12px 0 0;font-size:14px;color:#c9c6b8}
 html:not(.pista-on) :is(.pt-porta,.pt-fim){min-height:0;padding-block:48px}
