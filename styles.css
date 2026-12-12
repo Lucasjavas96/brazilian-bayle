@@ -4729,3 +4729,4 @@ html[data-lado="dia"] .page-loja .bbs .bbs-dot[aria-pressed="true"]::before{box-
  html[data-lado="dia"] .page-loja .bbs .bbs-card:not(.has-size) .bbs-buy{background:rgba(246,244,239,.96)!important}
  html[data-lado="dia"] .page-loja .bbs .bbs-card:not(.has-size) .bbs-buy:hover{background:#002776!important}
 }
+html[data-lado="dia"] .page-loja .bbs :is(.bbs-hero,.bbs-entrada,.bbs-set,.bbs-menu-panel,.drop-form){color:var(--p)}
