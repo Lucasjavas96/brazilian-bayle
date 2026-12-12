@@ -13,7 +13,8 @@
       "em_breve": [
         "Camisetas",
         "Regatas"
-      ]
+      ],
+      "video": "/assets/shop/pista/tile-masculino"
     },
     {
       "nome": "Feminino",
@@ -33,7 +34,8 @@
       "em_breve": [
         "Biquínis",
         "Camisetas"
-      ]
+      ],
+      "video": "/assets/shop/pista/tile-feminino"
     },
     {
       "nome": "Acessórios",
@@ -61,6 +63,23 @@
       "The last romantic",
       "Sorry, I Only Date DJs"
     ]
+  },
+  "porta": {
+    "ativo": true,
+    "kicker": "Porta aberta",
+    "video": "/assets/shop/pista/pista",
+    "aviso": "O som abre quando você entra. Role pra baixo."
+  },
+  "nascer_do_sol": {
+    "ativo": true,
+    "kicker": "Nascer do sol",
+    "frase": "Você ficou até",
+    "destaque": "o fim.",
+    "sub": "A pista acaba. A camiseta fica.",
+    "video": "/assets/shop/pista/sol",
+    "produto": "04-546-im-yours",
+    "produto_kicker": "A camiseta desse horário",
+    "botao": "Escolher a minha"
   },
   "video": {
     "ativo": true,
@@ -453,5 +472,5 @@
       }
     }
   ],
-  "_leia": "Vitrine da /loja e /loja-feminina. A ordem aqui é a ordem na loja. foto = início do arquivo em assets/shop/estudio-hotprint/ (o build completa com -<tipo>-<homem|mulher>-<cor>.webp). Promoções só aparecem com ativo: true."
+  "_leia": "Vitrine da /loja e /loja-feminina. A ordem aqui é a ordem na loja. foto = início do arquivo em assets/shop/estudio-hotprint/ (o build completa com -<tipo>-<homem|mulher>-<cor>.webp). Promoções só aparecem com ativo: true. \"porta\" liga o vídeo de pista na abertura (usa a frase e a faixa de \"abertura\") e \"nascer_do_sol\" o bloco final; os horários aparecem no relógio do topo (loja-noite.js)."
 }
