@@ -4546,3 +4546,12 @@ span.fs-dj small{color:rgba(255,255,255,.5)}
 .bbs-drop-title{font:800 clamp(32px,4.6vw,64px)/.92 Syne,sans-serif;letter-spacing:-.03em;text-transform:uppercase;color:var(--p);margin:0}
 .bbs-drop-n{font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
 @media (max-width:640px){.bbs-drop-title{font-size:clamp(28px,9vw,40px)}}
+/* porta da /loja para a /pista */
+.bbs-entrada{position:relative;display:grid;align-content:end;gap:10px;min-height:clamp(230px,30vw,400px);padding:clamp(18px,3vw,40px);overflow:hidden;background:#0a0b0a;color:#f4f1e6;text-decoration:none}
+.bbs-entrada-porta{position:absolute;inset:0;clip-path:inset(0 12% 0 46%);transition:clip-path .9s cubic-bezier(.58,.01,0,1)}
+.bbs-entrada-porta img{width:100%;height:100%;object-fit:cover;object-position:60% 40%}
+.bbs-entrada:is(:hover,:focus-visible) .bbs-entrada-porta{clip-path:inset(0 0 0 0)}
+.bbs-entrada-t{position:relative;font:700 clamp(46px,10vw,150px)/.84 Syne,Arial,sans-serif;letter-spacing:-.055em;text-shadow:0 2px 26px #0a0b0a99}
+.bbs-entrada-t em{font:italic 500 1.16em/.7 "Cormorant Garamond",Georgia,serif;letter-spacing:-.02em}
+.bbs-entrada-s{position:relative;justify-self:start;max-width:34ch;padding:4px 8px;margin-left:-8px;background:#0a0b0ad9;font-size:16px;line-height:1.35}
+@media(prefers-reduced-motion:reduce){.bbs-entrada-porta{transition:none}}
