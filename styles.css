@@ -4656,3 +4656,6 @@ html:is([data-lado="noite"],[data-lado="sol"]) .page-produto :is(.pdp-more,.pdp-
 html[data-lado="dia"] .page-produto :is(.pdp-more,.pdp-legal){--lado-em:#FFD400}
 html[data-lado] .page-produto :is(.pdp-block,.pdp-block details,.pdp-table td,.pdp-table th,.pdp-freight,.pdp-info){border-color:var(--line)}
 .page-produto .pdp-more h2{font-size:clamp(24px,3vw,40px);margin-bottom:22px}
+
+/* contagem da coleção em linha própria no celular: ao lado do título ela saía cortada */
+@media(max-width:767px){.bbs-drop-n{grid-column:1/-1}.bbs-drop-title{min-width:0;overflow-wrap:anywhere}}
