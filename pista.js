@@ -71,12 +71,6 @@
   });
   const PUBLICO = Array.from({ length: 22 }, (_, i) => ({ z: i * .5 + .25, x: (i % 2 ? -1 : 1) * (.62 + (i * 37 % 100) / 100 * 1.5), f: (i * 53 % 100) / 100, h: .88 + (i * 29 % 100) / 100 * .2, t: i % 3, vira: i % 4 < 2 }));
 
-  /* a cabine no fundo: o vídeo do DJ, que cresce até virar a tela toda */
-  const cabine = document.createElement('video');
-  Object.assign(cabine, { muted: true, loop: true, playsInline: true, preload: 'none', src: '/assets/hero-dj.mp4' });
-  const poster = new Image(); poster.src = '/assets/hero-dj-poster-800.webp';
-  const economia = navigator.connection?.saveData;
-
   /* ---------- medidas ---------- */
   const porta = $('.pt-porta'), fim = $('.pt-fim');
   let inicio = 0, curso = 1;
@@ -88,7 +82,7 @@
     inicio = base + porta.offsetHeight; passo = root.querySelector('.pt-set li').offsetHeight; curso = fim.getBoundingClientRect().top + scrollY;
     pessoas.forEach(x => { x.frase.style.display = 'block'; x.fraseW = x.frase.offsetWidth; x.fraseH = x.frase.offsetHeight; x.frase.style.display = 'none'; });
   };
-  /* parada i: a peça i está de frente quando a seção dela ocupa a tela; N é a cabine */
+  /* parada i: a peça i está de frente quando a seção dela ocupa a tela; N é o fim da pista */
   const topoDe = i => i < 0 ? 0 : i >= N ? curso : inicio + i * passo;
   const posicao = y => {
     if (y < inicio) return y / inicio - 1;
@@ -254,15 +248,6 @@
     gr.addColorStop(0, rgba(cor, a)); if (meio) gr.addColorStop(.35, rgba(cor, meio)); gr.addColorStop(1, rgba(cor, 0));
     g.fillStyle = gr; g.fillRect(0, 0, W, H);
   };
-  const desenhaCabine = (vx, hz, db, q) => {
-    const s = 1 / (1 + (db - 1) * .2), bw = mix(Math.min(W, H * .9), W, q) * s, bh = H * s * mix(.82, 1, q);
-    const fonte = cabine.readyState >= 2 ? cabine : poster, fw = fonte.videoWidth || fonte.naturalWidth, fh = fonte.videoHeight || fonte.naturalHeight;
-    if (!fw) return;
-    const r = Math.max(bw / fw, bh / fh), sw = bw / r, sh = bh / r;
-    g.globalAlpha = mix(.95, .4, q);
-    g.drawImage(fonte, (fw - sw) / 2, (fh - sh) * .35, sw, sh, vx - bw / 2, mix(hz - bh * .9, 0, q), bw, bh);
-    g.globalAlpha = 1;
-  };
   /* teto de cúpulas, como o da pista de verdade, acendendo em onda; e a luz que cai no chão */
   const desenhaTeto = (vx, hz, bt, forca, some) => {
     const zf = (cam * 2 - Math.floor(cam * 2)) / 2;
@@ -306,10 +291,10 @@
   };
   const desenhaLuz = (bt, dt) => {
     const hz = H * HORIZONTE, vx = W / 2, pulso = Math.exp(-(bt - Math.floor(bt)) * 3.2), forca = .62 + pulso * .38 + flash * .9;
-    const db = N - cam + 1, q = suave((1 / (1 + (db - 1) * .2) - .42) / .58), some = 1 - q;
+    /* o fundo é só luz; no fim da pista ela baixa, sem apagar, para o texto ler bem */
+    const some = mix(1, .5, suave(cam - N + 1));
     g.globalCompositeOperation = 'source-over'; g.fillStyle = '#070807'; g.fillRect(0, 0, W, H);
     brilho(vx, hz, Math.max(W, H) * .75, .42 * forca, .13 * forca);
-    desenhaCabine(vx, hz, db, q);
     g.globalCompositeOperation = 'lighter';
     desenhaTeto(vx, hz, bt, forca, some); desenhaFachos(vx, bt, forca, some);
     g.globalCompositeOperation = 'source-over';
@@ -340,7 +325,6 @@
     const naPista = cam > -.35 && cam < N - .45;
     dock.classList.toggle('fora', !naPista);
     if (naPista && idx !== ativo) mostra(idx);
-    if (!economia && cabine.paused && quadro % 60 === 5) cabine.play().catch(() => {});
     desenhaGente(bt);
     if (!toque || quadro % 2 === 0) desenhaLuz(bt, toque ? dt * 2 : dt);
   };
