@@ -1,5 +1,6 @@
 /* /pista: a loja vista de dentro da festa. Monta a lista de peças na ordem das coleções do
-   vitrine.json, com os recortes de scripts/pista_recortes.py. Sem JavaScript (ou com movimento
+   vitrine.json, com os recortes de scripts/pista_recortes.py
+   e, nas peças que já têm clipe, a pessoa dançando (scripts/pista_danca.py). Sem JavaScript (ou com movimento
    reduzido) a página é esta lista, com link para cada produto; pista.js transforma em pista 3D. */
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
 const CORES = { preta: ["Preta", "#0b0b0b"], "off-white": ["Off-white", "#ece6d8"], cinza: ["Grafite", "#4a4a48"] };
@@ -8,7 +9,7 @@ const TIPO = { oversized: "Camiseta oversized", cropped: "Cropped" };
 /* luz de cada coleção, na ordem: verde do papagaio, amarelo e azul */
 const LUZES = ["verde", "amarelo", "azul"];
 
-function pecas(data, fotos) {
+function pecas(data, fotos, dancas) {
   const byId = new Map(data.produtos.map(p => [p.id, p]));
   const grupos = (data.colecoes || []).map(c => ({ nome: c.nome, itens: c.ids.map(id => byId.get(id)).filter(Boolean) }));
   const usados = new Set(grupos.flatMap(g => g.itens.map(p => p.id)));
@@ -19,13 +20,14 @@ function pecas(data, fotos) {
     precoTxt: p.preco, tamanhos: SIZES[p.tipo],
     cores: Object.keys(CORES).filter(c => fotos[`${p.id}-${c}`]).map(c => {
       const branca = p.tipo === "cropped" && c === "off-white";
-      return { id: c, nome: branca ? "Branca" : CORES[c][0], hex: branca ? "#ffffff" : CORES[c][1], foto: `/assets/pista/${p.id}-${c}.webp`, ...fotos[`${p.id}-${c}`] };
+      return { id: c, nome: branca ? "Branca" : CORES[c][0], hex: branca ? "#ffffff" : CORES[c][1], foto: `/assets/pista/${p.id}-${c}.webp`, ...fotos[`${p.id}-${c}`],
+        ...(dancas[`${p.id}-${c}`] && { danca: { foto: `/assets/pista/danca/${p.id}-${c}.webp`, ...dancas[`${p.id}-${c}`] } }) };
     }),
   })));
 }
 
-module.exports = (data, fotos) => {
-  const itens = pecas(data, fotos);
+module.exports = (data, fotos, dancas = {}) => {
+  const itens = pecas(data, fotos, dancas);
   const promos = data.promocoes.filter(p => p.ativo).map(p => p.id);
   const lista = itens.map(p => `<li><a href="/loja/${esc(p.slug)}"><img src="${p.cores[0].foto}" alt="${esc(p.nome)}, ${TIPO[p.tipo].toLowerCase()} preta, de costas" width="${p.cores[0].w}" height="${p.cores[0].h}" loading="lazy"><b>${esc(p.nome)}</b><span>${TIPO[p.tipo]} · R$ ${esc(p.precoTxt)}</span></a></li>`).join("");
   const lineup = itens.map((p, i) => `<li><button type="button" data-ir="${i}"><span>${esc(p.nome)}</span><small>R$ ${esc(p.precoTxt)}</small></button></li>`).join("");

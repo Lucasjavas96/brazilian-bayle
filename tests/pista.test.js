@@ -16,3 +16,10 @@ test("toda cor à venda na pista tem recorte em disco e a preta vem primeiro", (
 test("sem JavaScript, cada peça continua com link para a página dela", () => {
   for (const p of itens) assert.ok(html.includes(`href="/loja/${p.slug}"`), p.slug);
 });
+test("peça com clipe de dança aponta para um arquivo que existe, e as outras seguem com a foto", () => {
+  const dancas = json("pista-danca.json");
+  const com = JSON.parse(require("../_local/pista.js")(vitrine, json("pista-fotos.json"), dancas).match(/id="pista-dados">([\s\S]*?)<\/script>/)[1]);
+  const achadas = com.flatMap(p => p.cores.filter(c => c.danca).map(c => [`${p.id}-${c.id}`, c.danca]));
+  assert.deepEqual(achadas.map(a => a[0]).sort(), Object.keys(dancas).sort());
+  for (const [, d] of achadas) assert.ok(d.w > 0 && d.h > 0 && fs.existsSync(path.join(ROOT, d.foto)), d.foto);
+});

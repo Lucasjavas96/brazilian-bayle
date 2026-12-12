@@ -250,7 +250,7 @@ for (const f of pages) {
   // álbum: dados montados no build (países, numeração e notas pela régua), sem script inline
   // loja: banners e grade de camisetas montados de src/data/vitrine.json
   if (body.includes("<!--VITRINE_PRODUTOS-->")) body = require("./vitrine.js")(body, JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/vitrine.json"), "utf8")));
-  if (body.includes("<!--PISTA-->")) body = body.replace("<!--PISTA-->", () => require("./pista.js")(...["vitrine", "pista-fotos"].map(n => JSON.parse(fs.readFileSync(path.join(ROOT, `src/data/${n}.json`), "utf8")))));
+  if (body.includes("<!--PISTA-->")) body = body.replace("<!--PISTA-->", () => require("./pista.js")(...["vitrine", "pista-fotos", "pista-danca"].map(n => JSON.parse(fs.readFileSync(path.join(ROOT, `src/data/${n}.json`), "utf8")))));
   if (body.includes("<!--ALBUM_DATA-->")) body = body.replace("<!--ALBUM_DATA-->", () => JSON.stringify(require("./album.js")(ROOT)).replace(/</g, "\\u003c"));
   const html = optimize(layout(meta, body));
   const name = f.replace(/\.html$/, "");

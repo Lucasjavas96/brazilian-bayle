@@ -48,6 +48,15 @@
     const nova = new Image(); nova.src = c.foto;
     nova.decode().then(() => { if (x.querendo === c.foto) { x.img.src = x.breu.src = c.foto; x.foto = c; } }, () => { x.querendo = ''; });
   };
+  /* peça com clipe: a foto parada aparece na hora e vira a pessoa dançando quando o arquivo chega (só perto, e nunca com economia de dados) */
+  const economia = navigator.connection?.saveData;
+  const poeDanca = x => {
+    const c = x.foto, d = c?.danca;
+    if (!d || economia || x.esperando === d.foto) return;
+    x.esperando = d.foto;
+    const nova = new Image(); nova.src = d.foto;
+    nova.decode().then(() => { if (x.foto === c) { x.img.src = x.breu.src = d.foto; x.foto = d; } x.esperando = ''; }, () => { c.danca = null; x.esperando = ''; });
+  };
 
   /* público em silhueta, desenhado no canvas com um fio de luz na borda */
   const vultos = [];
@@ -226,6 +235,7 @@
         return;
       }
       if (!x.visivel) { x.el.style.display = 'block'; x.visivel = true; }
+      if (Math.abs(i - cam) < 1.6) poeDanca(x);
       const f = x.foto, e = 1 / d, k = alt / f.h * e * (x.p.tipo === 'cropped' ? .93 : 1);
       const pulo = Math.abs(Math.sin((bt + i * .31) * Math.PI)) * 7 * e, gira = Math.sin((bt * .5 + i * .4) * Math.PI) * .7;
       const px = W / 2 + x.lado * abre * W * (d - 1) / d, topo = hz - alt * .105 * e - pulo;
