@@ -99,6 +99,15 @@
         <textarea id="vComment" name="comentario" rows="3"></textarea>
       </div>
 
+      <div class="field vote-photo" id="vPhotoField">
+        <label for="vPhoto" class="mono">06 · Foto da festa <span class="opt">(opcional, vale +5 giros no álbum)</span></label>
+        <input id="vPhoto" type="file" accept="image/jpeg,image/png,image/webp" aria-describedby="ePhoto vPhotoHint">
+        <div class="vp-prev" id="vPhotoPrev" hidden><img alt="Prévia da foto"><button type="button" class="btn btn-line-light" id="vPhotoDel">Tirar a foto</button></div>
+        <label class="check"><input type="checkbox" id="vPhotoAnon"> Postar a foto sem o meu @</label>
+        <p class="hint" id="vPhotoHint">A foto aparece na página da festa, em "Fotos da pista", junto com a sua resenha.</p>
+        <p class="ferr" id="ePhoto"></p>
+      </div>
+
       <label class="check"><input type="checkbox" id="vConsent" aria-describedby="eConsent"> Li e aceito a <a href="/privacidade" target="_blank">política de privacidade</a>.</label>
       <p class="ferr" id="eConsent"></p>
 

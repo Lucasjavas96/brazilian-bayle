@@ -1,0 +1,245 @@
+{
+  "slug": "pedreira",
+  "nome": "Pedreira Paulo Leminski",
+  "grafias": [
+    "Pedreira",
+    "Pedreira Paulo Leminski",
+    "Pedreira Curitiba",
+    "Parque das Pedreiras"
+  ],
+  "cidade": "Curitiba/PR",
+  "venues": [
+    "Pedreira"
+  ],
+  "temperaturaClub": "pedreira",
+  "site": "https://www.curitiba.pr.gov.br/conteudo/parque-das-pedreiras-opera-de-arame/309",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Pedreira+Paulo+Leminski+Curitiba",
+  "fundacao": "1989",
+  "ondeTexto": "A Pedreira fica no bairro Abranches, em Curitiba, na Rua João Gava, 970, ao lado da Ópera de Arame. Juntas, as duas formam o Parque das Pedreiras.",
+  "kicker": "Curitiba, Paraná · arena a céu aberto",
+  "lede": "Não é um clube, é uma antiga pedreira de granito que virou a maior arena ao ar livre de Curitiba. A música eletrônica chegou lá em 2014, com o Warung Day Festival, e hoje a casa recebe festivais e pré-carnavais com os maiores nomes do gênero.",
+  "descricao": "Pedreira Paulo Leminski, em Curitiba/PR: a história da antiga pedreira de granito, fotos aéreas, o Warung Day Festival desde 2014, o Pré-Carnaval com Vintage Culture e a festa Solomun e Vintage Culture em 2026.",
+  "hero": "pdr-palco-lotado",
+  "heroTam": [
+    1080,
+    798
+  ],
+  "agendaKicker": "Festas",
+  "stats": [
+    [
+      "1989",
+      "primeiro show relatado, em homenagem a Paulo Leminski"
+    ],
+    [
+      "25 mil",
+      "capacidade segundo a Wikipédia; outras fontes falam em 26 a 30 mil"
+    ],
+    [
+      "2014",
+      "estreia do Warung Day Festival, em 17 de maio"
+    ],
+    [
+      "3",
+      "palcos no Warung Day Festival de 2026: Pedreira, Warung e Ópera"
+    ]
+  ],
+  "historia": [
+    {
+      "ano": "Anos 1980",
+      "titulo": "Uma pedreira de granito",
+      "foto": "pdr-topo",
+      "texto": "O espaço é uma antiga pedreira, cercada por uma parede de rocha de cerca de 30 metros. A extração de granito vai até o início dos anos 1980, e depois a área é reaproveitada como espaço de eventos."
+    },
+    {
+      "ano": "1989",
+      "titulo": "Os primeiros shows",
+      "texto": "Segundo a Tribuna do Paraná, a Pedreira é inaugurada com um show em homenagem ao poeta Paulo Leminski, com a banda Blindagem. A Wikipédia dá 1990 como o ano de abertura, então a data fica entre 1989 e 1990."
+    },
+    {
+      "ano": "1992",
+      "titulo": "A Ópera de Arame ao lado",
+      "foto": "pdr-opera-arame",
+      "texto": "A Ópera de Arame é inaugurada no 1º Festival de Teatro de Curitiba. Ela e a Pedreira formam o Parque das Pedreiras."
+    },
+    {
+      "ano": "2008",
+      "titulo": "Seis anos de portas fechadas",
+      "texto": "Uma liminar de julho, em ação do Ministério Público do Paraná que atendia a queixas de vizinhos, proíbe grandes eventos na Pedreira. A liberação vem em setembro de 2013."
+    },
+    {
+      "ano": "2014",
+      "titulo": "Reabertura e o primeiro Warung Day",
+      "foto": "pdr-lago-tendas",
+      "texto": "A Pedreira reabre em março, depois de cerca de R$ 17 milhões em obras. Em 17 de maio acontece a primeira edição do Warung Day Festival, com Dubfire, Ten Walls, Hot Since 82, Amine Edge & Dance e Paul Ritch, e DJs locais como [[Renato Ratier]]."
+    },
+    {
+      "ano": "2019",
+      "titulo": "Warung Day na Pedreira",
+      "texto": "Em 13 de abril, o festival acontece de novo na Pedreira. O line-up completo daquele ano não foi confirmado."
+    },
+    {
+      "ano": "2022",
+      "titulo": "A volta depois da pandemia",
+      "foto": "pdr-noite-verde",
+      "texto": "Depois da pausa de 2020 e 2021, o festival volta com 24 atrações e um palco novo na Ópera de Arame, segundo a imprensa paranaense."
+    },
+    {
+      "ano": "2023",
+      "titulo": "Vintage Culture e Adriatique",
+      "texto": "A 8ª edição do Warung Day, em 6 de maio, tem [[Vintage Culture]], Camelphat, Adriatique, Fran Bortolossi, Zac, Albuquerque e Eli Iwasa."
+    },
+    {
+      "ano": "2025",
+      "titulo": "Dez anos de Warung Day",
+      "foto": "pdr-noite-publico",
+      "texto": "A edição de 3 de maio ocupa a Pedreira e a Ópera de Arame por 12 horas, com [[Vintage Culture]], Kerri Chandler, Hernan Cattaneo, Joseph Capriati, Nina Kraviz, DJ Tennis e Âme Live. Segundo a Billboard Brasil, cerca de 60% do público vem de fora de Curitiba."
+    },
+    {
+      "ano": "2026",
+      "titulo": "Pré-Carnaval, Warung Day e Solomun",
+      "foto": "pdr-crepusculo",
+      "texto": "Em 7 de fevereiro, o Pré-Carnaval Curitiba tem [[Vintage Culture]], Departamento e Doozie. Em 2 de maio, o Warung Day de 3 palcos reúne [[Charlotte de Witte]], Guy Gerber, Deep Dish, Monolink, Enrico Sangiuliano e Guy J. Em 31 de outubro, a festa com Solomun e Vintage Culture estava anunciada para a Pedreira."
+    }
+  ],
+  "casa": [
+    [
+      "Anfiteatro natural",
+      "A parede de rocha ao redor do palco ajuda na acústica, e foi essa acústica que fez a Pedreira ser disputada por produtores de shows."
+    ],
+    [
+      "Pedreira e Ópera de Arame",
+      "Os festivais de eletrônica usam as duas. A Ópera de Arame tem palco próprio nas edições mais recentes."
+    ],
+    [
+      "Festivais de peso",
+      "A casa recebe de pré-carnaval a festivais de dia inteiro, com mais de 20 atrações e público de fora da cidade."
+    ],
+    [
+      "Shows de outros gêneros",
+      "A Pedreira também recebe rock, pop e música brasileira, como Rüfüs Du Sol, Coolritiba e Festival Paulo Leminski em 2026."
+    ]
+  ],
+  "galeria": [
+    [
+      "pdr-palco-lotado",
+      "Vista aérea do palco principal à noite, com a pista lotada e luzes verdes e roxas sobre a mata",
+      "largo"
+    ],
+    [
+      "pdr-lago-tendas",
+      "Vista aérea das tendas brancas e verdes do festival, em volta do lago",
+      ""
+    ],
+    [
+      "pdr-opera-arame",
+      "Vista aérea do palco principal e da Ópera de Arame, entre a mata e os telhados do bairro",
+      "largo"
+    ],
+    [
+      "pdr-noite-verde",
+      "Vista aérea noturna da estrutura do festival, iluminada de azul e com feixes de laser verdes",
+      ""
+    ],
+    [
+      "pdr-palco-vazio",
+      "Vista aérea do palco e da pista vazios, cercados pela mata e pela parede de rocha",
+      "largo"
+    ],
+    [
+      "pdr-crepusculo",
+      "Vista aérea ao entardecer, com o parque iluminado de verde e a Ópera de Arame em rosa",
+      ""
+    ],
+    [
+      "pdr-noite-publico",
+      "Pista cheia vista de cima à noite, com o palco iluminado e a cidade ao fundo",
+      ""
+    ],
+    [
+      "pdr-topo",
+      "Vista aérea de cima das tendas do festival e da Ópera de Arame, entre as árvores",
+      ""
+    ]
+  ],
+  "fotosCredito": "Fotos: divulgação, via Coolritiba (Topview), Veja, Bem Paraná, Comer e Curtir (Warung Day Festival), Curitiba Cult, Catraca Livre e Guia do Turismo Brasil.",
+  "fontes": [
+    [
+      "Wikipédia: Pedreira Paulo Leminski",
+      "https://en.wikipedia.org/wiki/Pedreira_Paulo_Leminski"
+    ],
+    [
+      "Tribuna do Paraná: músicos pedem a reabertura da Pedreira (dez/2010)",
+      "https://www.tribunapr.com.br/mais-pop/musicos-pedem-reabertura-da-pedreira-paulo-leminski/"
+    ],
+    [
+      "Resident Advisor: Warung Day Festival 2014",
+      "https://es.ra.co/news/24142"
+    ],
+    [
+      "Billboard Brasil: Warung Day Festival chega à 10ª edição (2025)",
+      "https://billboard.com.br/com-kerri-chandler-e-vintage-culture-warung-day-festival-chega-a-sua-10a-edicao/"
+    ],
+    [
+      "Billboard Brasil: Warung Day Festival 2026",
+      "https://billboard.com.br/warung-day-festival-2026/"
+    ],
+    [
+      "Bem Paraná: Warung Day Festival, 8ª edição (2023)",
+      "https://www.bemparana.com.br/especiais/barulho-curitiba/warung-day-festival-apresenta-lineup-e-programacao-de-pistas-da-8a-edicao/"
+    ],
+    [
+      "Prensa Mercosur: guia do Pré-Carnaval Curitiba 2026",
+      "https://prensamercosur.org/2026/02/05/confira-o-guia-pratico-para-o-pre-carnaval-curitiba-2026/"
+    ],
+    [
+      "Billboard Brasil: Solomun no Brasil em 2026",
+      "https://billboard.com.br/solomun-shows-brasil-2026/"
+    ],
+    [
+      "Play BPM: aftermovie do Warung Day 2019",
+      "https://playbpm.com.br/noticias/warung-day-festival-divulga-aftermovie-de-2019"
+    ]
+  ],
+  "festasExtras": [
+    {
+      "id": "pedreira-2026-02-07",
+      "date": "2026-02-07",
+      "name": "Pré-Carnaval Curitiba",
+      "tag": "1ª edição",
+      "lineup": [
+        "Vintage Culture",
+        "Departamento",
+        "Doozie"
+      ]
+    },
+    {
+      "id": "pedreira-2026-05-02",
+      "date": "2026-05-02",
+      "name": "Warung Day Festival",
+      "tag": "11ª edição · 3 palcos",
+      "lineup": [
+        "Charlotte de Witte",
+        "Guy Gerber",
+        "Deep Dish",
+        "Monolink",
+        "Enrico Sangiuliano",
+        "Guy J",
+        "Blancah",
+        "Neoclassic",
+        "Ruback",
+        "Enrico & Carmo",
+        "Badaro",
+        "Desiree",
+        "Fran Bortolossi",
+        "Malive",
+        "Beltran",
+        "Eli Iwasa",
+        "Rod Brito",
+        "Antonio Oliva",
+        "Chambord",
+        "Zac",
+        "Bhaskar"
+      ]
+    }
+  ]
+}

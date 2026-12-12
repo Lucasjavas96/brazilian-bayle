@@ -92,13 +92,6 @@
     "br": true
   },
   {
-    "nome": "Malu",
-    "estilo": "House",
-    "grupo": "House",
-    "pais": "Brasil",
-    "br": true
-  },
-  {
     "nome": "Solare",
     "estilo": "House",
     "grupo": "House",
@@ -652,6 +645,1574 @@
     "nome": "Fezzo",
     "estilo": "Tech house",
     "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Yamagucci",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Israel"
+  },
+  {
+    "nome": "Abbud",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Camila Jun",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Kream",
+    "estilo": "Melodic house",
+    "grupo": "House",
+    "pais": "Noruega"
+  },
+  {
+    "nome": "Silvio Soul",
+    "estilo": "Melodic house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "GIU",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "BRN",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Pricila Diaz",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Gadas",
+    "estilo": "Melodic techno",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "HELOAH",
+    "estilo": "Organic house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Mary Mesk",
+    "estilo": "Melodic techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Rafz",
+    "estilo": "Progressive house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Tonaco",
+    "estilo": "Progressive house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Perote",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Eloy",
+    "estilo": "Afro house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Guss",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Adria",
+    "estilo": "Indie dance",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Mary Gripa",
+    "estilo": "Afro house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Marian Flow",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Drunky Daniels",
+    "estilo": "House",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Melgazzo",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bervon",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Vini Pistori",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Jame C",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Demi Requisimo",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Reino Unido"
+  },
+  {
+    "nome": "Malive",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Afonso Caravaggio",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Sergio Saffe",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Argentina"
+  },
+  {
+    "nome": "Do Santos",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Diogo Accioly",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Caran",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Duarte",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Pedroz",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Teclas",
+    "estilo": "Progressive house",
+    "grupo": "House",
+    "pais": "Argentina"
+  },
+  {
+    "nome": "Antrim",
+    "estilo": "Progressive house",
+    "grupo": "House",
+    "pais": "Argentina"
+  },
+  {
+    "nome": "Lary Lima",
+    "estilo": "Música eletrônica",
+    "grupo": "Eletrônica",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Gian Granito",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Transvegana",
+    "estilo": "Música eletrônica",
+    "grupo": "Eletrônica",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Adnan Sharif",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bllack Rose",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Betriza",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Murphy",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Vinter",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Tao Andra",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "Romênia"
+  },
+  {
+    "nome": "Echonomist",
+    "estilo": "Tech house",
+    "grupo": "House",
+    "pais": "Grécia"
+  },
+  {
+    "nome": "Meca",
+    "estilo": "Música eletrônica",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Jean Claude Ades",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Alemanha"
+  },
+  {
+    "nome": "South Birds",
+    "estilo": "Afro house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Adam Sellouk",
+    "estilo": "Melodic techno",
+    "grupo": "Techno",
+    "pais": "Israel"
+  },
+  {
+    "nome": "Franky Rizardo",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Holanda"
+  },
+  {
+    "nome": "Miss Natalia",
+    "estilo": "Afro house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Little Fritter",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Austrália"
+  },
+  {
+    "nome": "NoCapz",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bob Sinclar",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "França"
+  },
+  {
+    "nome": "Kungs",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "França"
+  },
+  {
+    "nome": "Omiki",
+    "estilo": "Progressive trance",
+    "grupo": "Trance",
+    "pais": "Israel"
+  },
+  {
+    "nome": "Schillist",
+    "estilo": "Bass house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "ETTA",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Morgana Ferrer",
+    "estilo": "Afro house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Chapa & Castelo",
+    "estilo": "Deep house",
+    "grupo": "House",
+    "pais": "Argentina"
+  },
+  {
+    "nome": "Bob Tosh",
+    "estilo": "Melodic techno",
+    "grupo": "Techno",
+    "pais": "Argentina"
+  },
+  {
+    "nome": "Sébastien Léger",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "França"
+  },
+  {
+    "nome": "Juan Hansen",
+    "estilo": "Melodic techno",
+    "grupo": "Techno",
+    "pais": "Argentina"
+  },
+  {
+    "nome": "Temple Gate",
+    "estilo": "Progressive house",
+    "grupo": "House",
+    "pais": "Argentina"
+  },
+  {
+    "nome": "Kolombo",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Bélgica"
+  },
+  {
+    "nome": "Fran Bortolossi",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "LouLou Players",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Bélgica"
+  },
+  {
+    "nome": "Ubbah",
+    "estilo": "Melodic house & techno",
+    "grupo": "Techno",
+    "pais": "Argentina"
+  },
+  {
+    "nome": "Nahs",
+    "estilo": "Progressive house",
+    "grupo": "House",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Sharam Jey",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Alemanha"
+  },
+  {
+    "nome": "Dafthill",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "East Brothers",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Gaddi",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Schurtz",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Ishimaru",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "MØK",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Zaark",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Jho Roscioli",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Nicolau Marinho",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Balanka",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Gustavo Mota",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Inndrive",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "InntRaw",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Lemex",
+    "estilo": "Bass house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Rocksted",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Tim Baresko",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "França"
+  },
+  {
+    "nome": "Visage",
+    "estilo": "Desande",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Adam Ten",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Israel"
+  },
+  {
+    "nome": "Amine Edge",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "França"
+  },
+  {
+    "nome": "Avrosse",
+    "estilo": "Minimal / Deep Tech",
+    "grupo": "Tech house",
+    "pais": "Reino Unido"
+  },
+  {
+    "nome": "Fluxzone",
+    "estilo": "Bass house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Juicce",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Kanio",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Louie Cut",
+    "estilo": "Minimal / Deep Tech",
+    "grupo": "Tech house",
+    "pais": "Portugal"
+  },
+  {
+    "nome": "Marco Strous",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Reino Unido"
+  },
+  {
+    "nome": "Ale Vaz",
+    "estilo": "Psytrance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Backhaze",
+    "estilo": "Psytrance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Chapeleiro",
+    "estilo": "Psytrance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Pandora",
+    "estilo": "Psytrance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Solist",
+    "estilo": "Psytrance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Vermont",
+    "estilo": "Psytrance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bruno Furlan",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "PUKA",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "wAFF",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Reino Unido"
+  },
+  {
+    "nome": "Barja",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bry Ortega",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Pranksters",
+    "estilo": "Psytrance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Castelani",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "D.Ribeiro",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Hot Sync",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Pytt Gardin",
+    "estilo": "Tech House",
+    "grupo": "Tech house",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Quint-Eme",
+    "estilo": "Música eletrônica",
+    "grupo": "Eletrônica",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Trey Mykail",
+    "estilo": "Psytrance",
+    "grupo": "Trance",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Mita Gami",
+    "estilo": "Indie Dance",
+    "grupo": "House",
+    "pais": "Israel"
+  },
+  {
+    "nome": "PACS",
+    "estilo": "Melodic Techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Sarah Stenzel",
+    "estilo": "Afro House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Ranger Trucco",
+    "estilo": "Tech House",
+    "grupo": "Tech house",
+    "pais": "Estados Unidos"
+  },
+  {
+    "nome": "Toman",
+    "estilo": "Minimal / Deep Tech",
+    "grupo": "Tech house",
+    "pais": "Holanda"
+  },
+  {
+    "nome": "Anonimat",
+    "estilo": "Organic House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "James Zabiela",
+    "estilo": "Progressive House",
+    "grupo": "House",
+    "pais": "Inglaterra"
+  },
+  {
+    "nome": "CJ Jeff",
+    "estilo": "Tech House",
+    "grupo": "Tech house",
+    "pais": "Grécia"
+  },
+  {
+    "nome": "Philou",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "França"
+  },
+  {
+    "nome": "Sweely",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "França"
+  },
+  {
+    "nome": "Gromma",
+    "estilo": "Minimal",
+    "grupo": "Tech house",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Cour T.",
+    "estilo": "Indie Dance",
+    "grupo": "House",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Waltervelt",
+    "estilo": "Indie Dance",
+    "grupo": "House",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "HNGT",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Maya Fourteen",
+    "estilo": "Deep House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Ricardo Lin",
+    "estilo": "Música eletrônica",
+    "grupo": "Eletrônica",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Mari-Anna",
+    "estilo": "Organic House",
+    "grupo": "House",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Bianco Vargas",
+    "estilo": "Organic House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Vivi Seixas",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Kaká Franco",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Joaum",
+    "estilo": "Soulful House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Alaikke",
+    "estilo": "Deep House",
+    "grupo": "House",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Fabrício Peçanha",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Cris Hoefling",
+    "estilo": "Música eletrônica",
+    "grupo": "Eletrônica",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bob Moses",
+    "estilo": "Deep House",
+    "grupo": "House",
+    "pais": "Canadá"
+  },
+  {
+    "nome": "Clüb De Combat",
+    "estilo": "Acid House",
+    "grupo": "House",
+    "pais": "Israel"
+  },
+  {
+    "nome": "Nihanna",
+    "estilo": "Organic House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Sonju",
+    "estilo": "Deep Tech",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "ShalomTeck",
+    "estilo": "Tech House",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Dessanti",
+    "estilo": "A confirmar",
+    "grupo": "House",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Cesare vs Disorder",
+    "estilo": "Minimal techno e house",
+    "grupo": "Techno",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Brisotti",
+    "estilo": "House e tech house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Fatsync",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bauhouse",
+    "estilo": "House e techno",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bigfett",
+    "estilo": "Melodic house e techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "HOO",
+    "estilo": "Melodic house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Andre Torquato",
+    "estilo": "Deep house e house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Coppola",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Doguez",
+    "estilo": "Melodic techno e progressive house",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Elisa Amaral",
+    "estilo": "Afro house e tech house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Gabriel Brasil",
+    "estilo": "Melodic techno psicodélico",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Nezello",
+    "estilo": "House e techno orgânicos",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Olga Korol",
+    "estilo": "Minimal techno e deep house",
+    "grupo": "Techno",
+    "pais": "Ucrânia"
+  },
+  {
+    "nome": "Renan Mendes",
+    "estilo": "House e techno",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Rod Brito",
+    "estilo": "Melodic techno e progressive house",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Scorz",
+    "estilo": "Progressive trance e melodic techno",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Zaro",
+    "estilo": "A confirmar",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Benan",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Blazy",
+    "estilo": "Progressive psytrance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bruna Val",
+    "estilo": "House, soul e techno",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Cactunes",
+    "estilo": "Música eletrônica underground",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Carol Seubert",
+    "estilo": "House e tech house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Caroles",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Dig",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "DJ Meme",
+    "estilo": "House, disco e dance music",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "From House to Disco",
+    "estilo": "House e disco",
+    "grupo": "Disco",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Gedrah",
+    "estilo": "Organic house",
+    "grupo": "House",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Gui Accula",
+    "estilo": "Organic house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Junior C",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Kiko Franco",
+    "estilo": "Afro house e electro",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Marta Supernova",
+    "estilo": "House e tech house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Meriva",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Rafael Cerato",
+    "estilo": "Melodic techno e tech house",
+    "grupo": "Tech house",
+    "pais": "A confirmar"
+  },
+  {
+    "nome": "Ragie Ban",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "simo not simon",
+    "estilo": "Disco, house e electro",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Steve Angello",
+    "estilo": "Progressive house e electro house",
+    "grupo": "House",
+    "pais": "Suécia"
+  },
+  {
+    "nome": "Agents of Time",
+    "estilo": "Techno melódico",
+    "grupo": "Techno",
+    "pais": "Itália"
+  },
+  {
+    "nome": "Acid Asian",
+    "estilo": "Acid techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Wrecked Machines",
+    "estilo": "Trance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Villain Mode",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Acrobatik",
+    "estilo": "Progressive house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Alexiz BcX",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Aleakim",
+    "estilo": "Techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "TropiCals",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Witz",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Anønimat",
+    "estilo": "Progressive house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Axwell",
+    "estilo": "Progressive house",
+    "grupo": "EDM",
+    "pais": "Suécia"
+  },
+  {
+    "nome": "Baldacci",
+    "estilo": "Deep house e tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bernardo Campos",
+    "estilo": "House e disco brasileiro",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Breno Mos",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Bruce Leroys",
+    "estilo": "House, deep house e nu-grooves",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "D-Nox & Beckers",
+    "estilo": "Progressive house e techno melódico",
+    "grupo": "House",
+    "pais": "Alemanha"
+  },
+  {
+    "nome": "Edu Schwartz",
+    "estilo": "Melodic house e progressive house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Emi Galvan",
+    "estilo": "Progressive house e melodic techno",
+    "grupo": "House",
+    "pais": "Argentina"
+  },
+  {
+    "nome": "ENNE",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Fel C",
+    "estilo": "Melodic techno e indie dance",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Joyce Muniz",
+    "estilo": "House, tech house e afro house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "KAF3R",
+    "estilo": "Melodic techno",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Kobbaia",
+    "estilo": "Techno e progressive house",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Lomike",
+    "estilo": "Electro e italo house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Luciano Scheffer",
+    "estilo": "Progressive house e techno",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Miguel Bastida",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Espanha"
+  },
+  {
+    "nome": "Nick Curly",
+    "estilo": "House e techno",
+    "grupo": "House",
+    "pais": "Alemanha"
+  },
+  {
+    "nome": "Nana Torres",
+    "estilo": "House e techno",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Pedräda",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Pedro Gariani",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Pete Tong",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Reino Unido"
+  },
+  {
+    "nome": "Lysia",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Magda",
+    "estilo": "Minimal techno",
+    "grupo": "Techno",
+    "pais": "Polônia"
+  },
+  {
+    "nome": "Magri",
+    "estilo": "House e techno",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Mai Lawson",
+    "estilo": "House e melodic",
+    "grupo": "House",
+    "pais": "Argentina"
+  },
+  {
+    "nome": "Marcio S",
+    "estilo": "House e techno",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Mau Lopes",
+    "estilo": "Techno e house",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Melon Blush",
+    "estilo": "Eletrônica híbrida",
+    "grupo": "Techno",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Solara",
+    "estilo": "Eletrônica melódica",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "SONE",
+    "estilo": "A confirmar",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Sonic Massala",
+    "estilo": "Psytrance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Soulfie",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Synthatic",
+    "estilo": "Psytrance",
+    "grupo": "Trance",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Thariel",
+    "estilo": "House",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Trallez",
+    "estilo": "Tech house",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Trepanado",
+    "estilo": "House e disco",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "WhoMadeWho",
+    "estilo": "Melodic house",
+    "grupo": "House",
+    "pais": "Dinamarca"
+  },
+  {
+    "nome": "Zopelar",
+    "estilo": "Acid house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Adana Twins",
+    "estilo": "House melódico",
+    "grupo": "House",
+    "pais": "Alemanha"
+  },
+  {
+    "nome": "Alex Gaudino",
+    "estilo": "Electro house",
+    "grupo": "House",
+    "pais": "Itália"
+  },
+  {
+    "nome": "Marian",
+    "estilo": "Minimal e deep house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Roddy Lima",
+    "estilo": "Tech house e techno",
+    "grupo": "Tech house",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "André Moret",
+    "estilo": "Progressive house",
+    "grupo": "House",
+    "pais": "Brasil",
+    "br": true
+  },
+  {
+    "nome": "Andrey Pushkarev",
+    "estilo": "Techno minimalista e dub",
+    "grupo": "Techno",
+    "pais": "Rússia"
+  },
+  {
+    "nome": "Andromedik",
+    "estilo": "Drum and bass",
+    "grupo": "EDM",
+    "pais": "Bélgica"
+  },
+  {
+    "nome": "OSGEMEOS",
+    "estilo": "Artes visuais e música (house, disco, electrofunk, nu-disco)",
+    "grupo": "House",
     "pais": "Brasil",
     "br": true
   }

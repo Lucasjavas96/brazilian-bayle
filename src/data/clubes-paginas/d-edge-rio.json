@@ -1,0 +1,67 @@
+{
+  "slug": "d-edge-rio",
+  "nome": "D-EDGE Rio",
+  "grafias": ["D-Edge Rio", "D-EDGE Rio de Janeiro", "Centro Cultural D-EDGE"],
+  "cidade": "Rio de Janeiro/RJ",
+  "venues": ["D-EDGE Rio"],
+  "temperaturaClub": "d-edge-rio",
+  "apelidos": { "Ratier": "Renato Ratier" },
+  "site": "https://www.d-edge.com.br/",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Centro+Cultural+D-EDGE+Av+Rodrigues+Alves+293+Rio+de+Janeiro",
+  "fundacao": "2023-11-11",
+  "ondeTexto": "O D-EDGE Rio fica na Avenida Rodrigues Alves, 293, na Saúde, zona portuária do Rio, no Boulevard Olímpico, ao lado do Museu do Amanhã.",
+  "kicker": "Zona portuária, Rio de Janeiro · desde 2023",
+  "lede": "A casa carioca da marca D-EDGE. Abriu em novembro de 2023, num armazém histórico ao lado do Museu do Amanhã, com duas pistas, luz de LED assinada por Muti Randolph e um rooftop sobre a Baía de Guanabara.",
+  "descricao": "D-EDGE Rio: a história do complexo cultural de Renato Ratier na zona portuária, fotos, a estreia com Charlotte de Witte e todas as festas de 2026 com line-up.",
+  "hero": "dr-pista-vermelha-ampla",
+  "heroTam": [1600, 900],
+  "agendaKicker": "Próximas noites",
+  "stats": [
+    ["2023", "ano de abertura, em 11 de novembro"],
+    ["1.000+", "pessoas na noite de estreia"],
+    ["2.500 m²", "de área, com duas pistas"],
+    ["93", "festas na agenda do site em 2026"]
+  ],
+  "historia": [
+    { "ano": "2023", "titulo": "A estreia com Charlotte de Witte", "foto": "dr-pista-lasers-vermelho",
+      "texto": "Em 11 de novembro de 2023, o D-EDGE Rio abre no Boulevard Olímpico com [[Charlotte de Witte]] na Pista 1. Mais de mil pessoas passam pela primeira noite. A Pista 2 fica com a curadoria dos coletivos locais 220v e Inception." },
+    { "ano": "2023", "titulo": "Um armazém de 1900 na zona portuária", "foto": "dr-fachada-historica",
+      "texto": "[[Renato Ratier]] leva a marca D-EDGE para um antigo armazém de comerciantes, ao lado do Museu do Amanhã. O complexo tem 2.500 m², duas pistas, mais de 2 mil metros de fita de LED e um rooftop com vista para a Baía de Guanabara. O visual e a luz são de Muti Randolph, o mesmo do D-EDGE São Paulo." },
+    { "ano": "2024", "titulo": "Carnaval e programação semanal",
+      "texto": "Em janeiro, a agenda estreia com CLOSER, Bug Pixel e os D-Edge Locals. O Carnaval tem [[Sasha]], Priku e [[East End Dubs]]. A casa passa a funcionar com programação semanal que muda de estilo a cada noite." },
+    { "ano": "2024", "titulo": "Um ano de casa", "foto": "dr-rooftop-noite",
+      "texto": "O D-EDGE Rio completa um ano como centro cultural, com a galeria de arte Cosmos e a Ratier Store, de moda urbana e vinil. No primeiro ano passam por ali [[Pete Tong]], [[Gerd Janson]] e Âme, entre outros." },
+    { "ano": "2025", "titulo": "Dois anos",
+      "texto": "O aniversário de novembro tem programação própria. A edição de dois anos do Ratier & Friends, em 14 de novembro, reúne Jackson, Marie Bouret e Solarce Brothers." },
+    { "ano": "2026", "titulo": "Noites fixas e agenda cheia", "foto": "dr-pista-lasers-azuis",
+      "texto": "Com 93 festas na agenda do site, o ano tem noites que voltam sempre, como Innersounds, Ratier & Friends, Red Night e Selvagem. A temporada fecha em dezembro com Giu Sounds Cool e Innersounds." }
+  ],
+  "casa": [
+    ["Luz que toca com o som", "Muti Randolph assina o projeto visual, com mais de 2 mil metros de fita de LED e mais de 1.250 pontos de luz."],
+    ["Som exclusivo", "O sistema é da KW Audio, com projeto de Nelson Stanisci e falantes italianos."],
+    ["Mais que pista", "A galeria de arte Cosmos, a Ratier Store e uma programação de exposições e debates dividem o prédio com as pistas."],
+    ["Rooftop", "Terraço com vista para a Baía de Guanabara, que vira pista ao pôr do sol."]
+  ],
+  "galeria": [
+    ["dr-pista-vermelha-ampla", "Pista com teto de linhas de luz vermelhas convergindo para a cabine, com o público ao fundo", "largo"],
+    ["dr-fachada-historica", "Fachada histórica do prédio, com colunas iluminadas à noite", "alto"],
+    ["dr-pista-lasers-vermelho", "Pista com teto de lasers vermelhos e azul-esverdeados, vista de trás do público", ""],
+    ["dr-escada-pista-grande-angular", "Pista em grande angular, com pé-direito alto, escada e teto de luz vermelha", "largo"],
+    ["dr-pista-verde-espelhada", "Pista vazia com linhas de luz verdes no teto e piso espelhado", ""],
+    ["dr-rooftop-noite", "Rooftop à noite, com o público de costas olhando a baía", ""],
+    ["dr-pista-laser-verde", "Pista ampla com laser verde e paredes de luz vermelhas", ""],
+    ["dr-loja-galeria", "Loja e galeria no térreo, com tijolo aparente e araras de roupa", ""],
+    ["dr-pista-lasers-azuis", "Pista com lasers azuis e fumaça sobre a multidão", "largo"]
+  ],
+  "fotosCredito": "Fotos: divulgação D-EDGE Rio, via Wego Out, Tasendo, Play BPM e When We Dip.",
+  "fontes": [
+    ["Tudobeats: estreia no Rio com Charlotte de Witte", "https://www.tudobeats.com.br/home/aguardada-estreia-no-rio-com-charlotte-de-witte-d-edge-inaugura-complexo-cultural-dia-11-11/"],
+    ["Diário do Rio: D-EDGE chega ao Centro do Rio", "https://diariodorio.com/sucesso-em-sao-paulo-clube-d-edge-chega-ao-centro-do-rio-com-musica-gastronomia-e-programacao-cultural/"],
+    ["The Groove Cartel: D-EDGE Club 2024", "https://thegroovecartel.com/news/d-edge-club-2024/"],
+    ["EDM Board: D-EDGE Rio completa 1 ano", "https://edmboard.com/?p=4204"],
+    ["Techno Airlines: D-EDGE Rio", "https://www.technoairlines.com/club/d-edge-rio-rio-de-janeiro"],
+    ["Billboard Brasil: Renato Ratier sobre o Rio", "https://billboard.com.br/?p=201322"],
+    ["Wego Out: D-EDGE Rio de Janeiro", "https://wegoout.com.br/noticias/d-edge-rio-de-janeiro"],
+    ["Site oficial do D-EDGE", "https://www.d-edge.com.br/"]
+  ]
+}

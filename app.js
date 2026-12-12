@@ -58,15 +58,14 @@ document.querySelectorAll('.club-motion').forEach(button => {
   button.addEventListener('click', () => setPaused(!section.classList.contains('paused')));
 });
 
+/* ---------- agenda: encontro com data-ate some sozinho quando passa ----------
+   data-ate aceita "AAAA-MM-DD" (vale até 23h59 do dia, horário de Brasília) ou data com hora ("2026-12-06T08:00:00-03:00").
+   Sem nenhum encontro no ar, aparece o cartão "Próximo encontro" (data-agenda-vazia). */
 (() => {
-  if (!$("#cdD")) return;
-  const AFTER = new Date("2026-10-31T23:59:00-03:00").getTime();
-  const tick = () => {
-    let s = Math.max(0, Math.floor((AFTER - Date.now()) / 1000));
-    const d = Math.floor(s / 86400); s -= d * 86400; const h = Math.floor(s / 3600); s -= h * 3600; const m = Math.floor(s / 60); s -= m * 60;
-    [["#cdD", d], ["#cdH", h], ["#cdM", m], ["#cdS", s]].forEach(([id, n]) => $(id).textContent = String(n).padStart(2, "0"));
-  };
-  tick(); setInterval(tick, 1000);
+  const fim = v => new Date(v.includes("T") ? v : v + "T23:59:59-03:00").getTime();
+  $$("[data-ate]").forEach(el => { if (Date.now() > fim(el.dataset.ate)) el.remove(); });
+  const vazia = $("[data-agenda-vazia]");
+  if (vazia && !$(".agenda-festa")) vazia.hidden = false;
 })();
 
 /* ---------- critérios e catálogo de DJs ---------- */
@@ -102,13 +101,23 @@ const mmrTxt = d => Math.round(d.mmr).toLocaleString("pt-BR");
 const provBadge = d => Number.isFinite(d.pos) && d.provisorio ? '<span class="prov-b mono" title="Ainda sem apresentação pontuada">provisório</span>' : "";
 const scoreCell = d => Number.isFinite(d.pos) ? mmrTxt(d) : d.votos > 0 ? fmt2(d.m) : "Sem avaliação";
 function table() {
- const rated=new Set(officialRows.map(row=>row.name));
- const today=new Date().toLocaleDateString('sv-SE',{timeZone:'America/Sao_Paulo'}),known=new Set([...DJS.map(d=>d[0]),...rated]);
- const pedia=new Set(window.BRB_PEDIA||[]),played=[];(window.BRB_EVENTS||[]).filter(e=>e.date<=today).forEach(e=>(e.lineup||[]).forEach(n=>{if(!known.has(n)&&pedia.has(slug(n))){known.add(n);played.push([n,'Eletrônica']);}}));
- return [...officialRows.map(row=>({...row})),...[...DJS,...played].filter(([name])=>!rated.has(name)).map(([name,style])=>({name,style,pos:Infinity,nota:null,media:null,som:null,harmonia:null,energia:null,sofisticacao:null,votos:0,festas:0,unrated:true}))];
+ // compara pelo slug (sem acento e sem caixa): "Ruback" do line-up e "RUBACK" do catálogo são o mesmo DJ e aparecem uma vez só
+ const rated=new Set(officialRows.map(row=>slug(row.name)));
+ const today=new Date().toLocaleDateString('sv-SE',{timeZone:'America/Sao_Paulo'}),known=new Set([...DJS.map(d=>slug(d[0])),...rated]);
+ const pedia=new Set(window.BRB_PEDIA||[]),played=[];(window.BRB_EVENTS||[]).filter(e=>e.date<=today).forEach(e=>(e.lineup||[]).forEach(n=>{if(!known.has(slug(n))&&pedia.has(slug(n))){known.add(slug(n));played.push([n,'Eletrônica']);}}));
+ return [...officialRows.map(row=>({...row})),...[...DJS,...played].filter(([name])=>!rated.has(slug(name))).map(([name,style])=>({name,style,pos:Infinity,nota:null,media:null,som:null,harmonia:null,energia:null,sofisticacao:null,votos:0,festas:0,unrated:true}))];
 }
 const meter = v => { const full = Math.floor(v), half = v - full >= .5; return `<span class="meter" aria-hidden="true">${Array.from({ length: 10 }, (_, i) => `<i class="${i < full ? "on" : i === full && half ? "half" : ""}"></i>`).join("")}</span>` };
 const pad = n => Number.isFinite(n) ? String(n).padStart(2, "0") : "—";
+
+/* ---------- foto de DJ que não existe (erro 404): tenta a figurinha do álbum e, por último, o papagaio da marca ---------- */
+document.addEventListener("error", e => {
+  const img = e.target;
+  if (!(img instanceof HTMLImageElement) || !img.matches(".ge-portrait, .pc-ph img:not(.pc-papa)")) return;
+  const s = (img.getAttribute("src").match(/([^/]+)\.webp$/) || [])[1];
+  if (!img.dataset.tent && s) { img.dataset.tent = "1"; img.src = `/assets/album/fotos/${s}.webp`; return; }
+  if (img.dataset.tent !== "2") { img.dataset.tent = "2"; img.src = "/assets/papagaio-bayle-192.webp"; img.classList.add("sem-foto"); }
+}, true);
 
 /* ---------- pódio ---------- */
 function rankAward(position) {
@@ -123,7 +132,7 @@ function podiumCard(pos, name, style, note, label, prov) {
   return `<div class="pod pc p${pos}" style="--c:var(--pc${pos})">
     <div class="pc-score"><span class="pc-n" aria-label="${label}">${note}</span></div>
     <div class="pc-ph"><img src="/assets/djs/${slug(name)}.webp" alt="${name}" width="500" height="500" loading="lazy" decoding="async"><p class="pc-wm"><b>Brazilian <em>Bayle</em></b></p><img class="pc-papa" src="/assets/papagaio-bayle-192.webp" alt="" width="96" height="192" loading="lazy" decoding="async"></div>
-    <div class="pc-t"><p class="pc-name"><a href="/djindex/${slug(name)}">${name}</a></p><p class="pc-st mono">${pos}º lugar${prov ? " · provisório" : ""}</p></div>
+    <div class="pc-t"><p class="pc-name"><a href="/djindex/${slug(name)}">${name}</a></p><p class="pc-st mono">${pos}º lugar${prov ? " · " + (prov === true ? "provisório" : prov) : ""}</p></div>
   </div>`;
 }
 function renderPodium() {
@@ -134,8 +143,13 @@ function renderPodium() {
    el.setAttribute('aria-label','DJs aguardando avaliações');
    el.innerHTML = DJS.slice(0,3).map(([name,style],index)=>podiumCard(index+1,name,style,"—","Sem avaliação")).join("");return;
   }
-  el.setAttribute('aria-label','Os três primeiros da classificação');
-  el.innerHTML = official.slice(0, 3).map(d => podiumCard(d.pos, d.name, d.style, mmrTxt(d), "MMR " + mmrTxt(d), d.provisorio)).join("");
+  // pódio só é "oficial" com pelo menos MIN_PODIO votantes; abaixo disso a posição aparece como provisória, com a contagem de votantes
+  const MIN_PODIO = 10, top3 = official.slice(0, 3), cedo = top3.some(d => d.votos < MIN_PODIO);
+  el.setAttribute('aria-label', cedo ? 'Pódio provisório: os três primeiros até agora' : 'Os três primeiros da classificação');
+  el.innerHTML = top3.map(d => podiumCard(d.pos, d.name, d.style, mmrTxt(d), "MMR " + mmrTxt(d), d.votos < MIN_PODIO ? `provisório · ${d.votos} ${d.votos === 1 ? "votante" : "votantes"}` : d.provisorio)).join("");
+  let aviso = el.parentNode.querySelector(".podio-aviso");
+  if (cedo) { if (!aviso) { aviso = document.createElement("p"); aviso.className = "podio-aviso hint mono"; el.after(aviso); } aviso.textContent = `Pódio provisório: a posição vira oficial quando o DJ passa de ${MIN_PODIO} votantes. Avalie o line-up da última festa que você foi.`; }
+  else if (aviso) aviso.remove();
 }
 
 /* ---------- tabela ---------- */
@@ -275,7 +289,7 @@ renderPodium();
   const groups = [
     [party.closest('.field')],
     [lineup.closest('fieldset')],
-    [$('#vSliders').closest('fieldset'), $('#vComment').closest('.field')],
+    [$('#vSliders').closest('fieldset'), $('#vComment').closest('.field'), $('#vPhotoField')],
     [$('#voteIdentity'), $('#vConsent').closest('label'), $('#eConsent'), $('.vote-actions', form)]
   ];
   const titles = ['Em qual clube e festa você esteve?', 'Quem você quer avaliar?', 'Como foi o set?', 'Confira e registre sua avaliação'];
@@ -324,6 +338,22 @@ renderPodium();
     CRIT.forEach(([key], index) => $('#row_' + key).hidden = index !== criterion);
     noteProgress.textContent = `Critério ${criterion + 1} de 4`;
     $('#vComment').closest('.field').hidden = criterion !== 3;
+    $('#vPhotoField').hidden = criterion !== 3;
+  };
+  // foto opcional da festa (o antigo Spotted, agora dentro da avaliação): reduz para 1080px em webp antes de enviar
+  let photo = '';
+  const clearPhoto = () => { photo = ''; $('#vPhoto').value = ''; $('#vPhotoPrev').hidden = true; err('ePhoto', ''); };
+  $('#vPhotoDel').onclick = clearPhoto;
+  $('#vPhoto').onchange = async () => {
+    const f = $('#vPhoto').files[0]; err('ePhoto', ''); if (!f) return clearPhoto();
+    if (!/^image\/(jpeg|png|webp)$/.test(f.type)) { clearPhoto(); return err('ePhoto', 'Use uma foto JPG, PNG ou WEBP.'); }
+    if (f.size > 12e6) { clearPhoto(); return err('ePhoto', 'A foto passa de 12 MB. Escolha outra.'); }
+    try {
+      const img = await createImageBitmap(f), s = Math.min(1, 1080 / Math.max(img.width, img.height));
+      const c = document.createElement('canvas'); c.width = Math.round(img.width * s); c.height = Math.round(img.height * s);
+      c.getContext('2d').drawImage(img, 0, 0, c.width, c.height); photo = c.toDataURL('image/webp', .72);
+      $('img', $('#vPhotoPrev')).src = photo; $('#vPhotoPrev').hidden = false;
+    } catch { clearPhoto(); err('ePhoto', 'Não foi possível abrir essa foto. Tente outra.'); }
   };
   const showStep = (index, focus = true) => {
     step = index; panels.forEach((panel, i) => panel.hidden = i !== step);
@@ -369,16 +399,30 @@ renderPodium();
     } catch (error) {
       say('err', 'Não foi possível registrar: ' + error.message);
       return;
-    } finally { btn.classList.remove('loading'); btn.removeAttribute('aria-busy'); btn.disabled = false; }
-    say('ok', '<b>Avaliação recebida.</b> Ela já entrou no cálculo do ranking.');
+    } finally { if (!photo) { btn.classList.remove('loading'); btn.removeAttribute('aria-busy'); btn.disabled = false; } }
+    // foto opcional: vira post (o gatilho dá os 5 giros) e é ligada à festa para aparecer em /intermediacao/<id>
+    const festa = PARTIES.find(p => p.id === party.value), comment = $('#vComment').value.trim();
+    let fotoMsg = '';
+    if (photo) {
+      try {
+        const post = await BRB.rpc('post_create', { title: (dj + ' · ' + (festa?.label.split(' · ').pop() || 'Festa')).slice(0, 80), party: (festa?.label || party.value).slice(0, 120), text: comment.slice(0, 500), img: photo, anon: $('#vPhotoAnon').checked });
+        await BRB.partyPost(post.id, party.value);
+        fotoMsg = ' Sua foto entrou em "Fotos da pista" na página da festa e valeu <b>+5 giros</b> no álbum.';
+        clearPhoto(); window.dispatchEvent(new Event('brb-points-changed'));
+      } catch (error) {
+        fotoMsg = ' A foto não foi enviada: ' + String(error.message).replace(/</g, '&lt;') + ' Tente de novo em instantes.';
+      } finally { btn.classList.remove('loading'); btn.removeAttribute('aria-busy'); btn.disabled = false; }
+    }
+    say('ok', '<b>Avaliação recebida.</b> Ela já entrou no cálculo do ranking.' + fotoMsg);
     toast('Avaliação enviada com sucesso.');
     await refreshOfficialRanking();
     $("#vComment").value = "";
     const follow = document.createElement('div'); follow.className = 'vote-followup';
     const another = document.createElement('button'); another.type = 'button'; another.className = 'btn btn-line-light'; another.textContent = 'Avaliar outro DJ';
-    another.onclick = () => { dj = null; touched.clear(); criterion = 0; renderLineup(); updateAvg(); $$('.fader', form).forEach(f => f.reset()); showStep(0); };
+    another.onclick = () => { dj = null; touched.clear(); criterion = 0; clearPhoto(); renderLineup(); updateAvg(); $$('.fader', form).forEach(f => f.reset()); showStep(0); };
     const rankingLink = document.createElement('a'); rankingLink.href = '#t-rank'; rankingLink.textContent = 'Voltar ao ranking'; rankingLink.className = 'link-arrow';
-    follow.append(another, rankingLink); $('#voteMsg').append(follow);
+    const festaLink = document.createElement('a'); festaLink.href = '/intermediacao/' + encodeURIComponent(party.value); festaLink.textContent = 'Ver a página da festa'; festaLink.className = 'link-arrow';
+    follow.append(another, festaLink, rankingLink); $('#voteMsg').append(follow);
   };
 })();
 
@@ -826,7 +870,7 @@ refreshOfficialRanking();
   const latest = ([venue, days]) => all.filter(e => e.venue === venue && e.date >= ago(days)).sort((a, b) => b.date.localeCompare(a.date) || b.lineup.length - a.lineup.length)[0];
   const where = e => PLACE[e.venue] || [e.venue, ""];
   const dj = n => hasPedia(n) ? `<a href="/djindex/${slug(n)}">${esc(n)}</a>` : esc(n);
-  const acts = e => `<div class="wk-actions"><a class="btn btn-y" href="/ranking?festa=${esc(e.id)}#votar">Avaliar o line-up</a><a class="btn btn-silver" href="/spotted">Publicar Spotted</a></div>`;
+  const acts = e => `<div class="wk-actions"><a class="btn btn-y" href="/ranking?festa=${esc(e.id)}#votar">Avaliar o line-up</a><a class="btn btn-silver" href="/intermediacao/${esc(e.id)}">Ver a festa</a></div>`;
   const title = n => { const m = String(n).match(/^(.+?)( · | \+ | & )(.+)$/); return m ? `${esc(m[1])}${esc(m[2])}<em>${esc(m[3])}</em>` : esc(n); };
   const fmt = d => `${d.slice(8)}/${d.slice(5, 7)}`;
   const dates = list => { const ds = [...new Set(list.map(e => e.date))].sort().map(fmt); return ds.length > 1 ? ds.slice(0, -1).join(", ") + " e " + ds[ds.length - 1] : ds[0] || ""; };
@@ -847,7 +891,14 @@ refreshOfficialRanking();
   };
 
   if (home) {
-    const list = HOME.map(latest).filter(Boolean);
+    // o último fim de semana, seja qual for o clube: festas dos últimos 7 dias (sexta a domingo primeiro), uma por clube,
+    // as de line-up maior; se faltar, completa com a última festa de cada clube principal
+    const fds = e => [0, 5, 6].includes(at(e.date).getUTCDay()), porClube = new Map();
+    all.filter(e => e.date >= ago(7))
+      .sort((a, b) => fds(b) - fds(a) || b.lineup.length - a.lineup.length || ord(a) - ord(b) || b.date.localeCompare(a.date))
+      .forEach(e => { if (!porClube.has(e.venue)) porClube.set(e.venue, e); });
+    let list = [...porClube.values()].slice(0, 3);
+    if (list.length < 3) list = list.concat(HOME.map(latest).filter(e => e && !list.some(x => x.venue === e.venue))).slice(0, 3);
     fill(home, list);
     const p = document.getElementById("wkHomeHead"); if (p && list.length) p.textContent = "Últimas festas · " + dates(list);
   }

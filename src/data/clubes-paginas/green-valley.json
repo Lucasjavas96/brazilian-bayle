@@ -1,0 +1,227 @@
+{
+  "slug": "green-valley",
+  "nome": "Green Valley",
+  "grafias": [
+    "Greenvalley",
+    "GV"
+  ],
+  "cidade": "Camboriú/SC",
+  "venues": [
+    "Greenvalley",
+    "Green Valley",
+    "Arena Open"
+  ],
+  "temperaturaClub": "greenvalley",
+  "site": "https://www.greenvalleybr.com/",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=Greenvalley+Cambori%C3%BA+SC",
+  "fundacao": "2007-11-17",
+  "ondeTexto": "A pista fica em Camboriú, vizinha de Balneário Camboriú, no litoral norte de Santa Catarina.",
+  "kicker": "Camboriú, Santa Catarina · desde 2007",
+  "lede": "Nasceu em 2007 como uma pista no meio da Mata Atlântica e virou o clube brasileiro mais premiado do mundo: cinco vezes eleito o número 1 pela DJ Mag.",
+  "descricao": "Green Valley (Greenvalley), em Camboriú/SC: história do clube eleito cinco vezes o melhor do mundo pela DJ Mag, fotos, todas as festas de 2026 com line-up e a agenda da temporada Greenvalley Summer.",
+  "hero": "gv-mata-noite",
+  "agendaKicker": "Temporada Greenvalley Summer",
+  "stats": [
+    [
+      "2007",
+      "inauguração, em 17 de novembro"
+    ],
+    [
+      "5×",
+      "número 1 do mundo na DJ Mag"
+    ],
+    [
+      "16",
+      "anos seguidos no top 3 mundial"
+    ],
+    [
+      "10 mil",
+      "pessoas na pista, a céu aberto"
+    ]
+  ],
+  "historia": [
+    {
+      "ano": "2007",
+      "titulo": "Uma pista no meio da mata",
+      "foto": "gv-por-do-sol",
+      "texto": "Em 17 de novembro de 2007, o clube abriu as portas em Camboriú, com uma estrutura simples cercada pela Mata Atlântica. Quem tocou na primeira noite foi [[Carl Cox]]. Nos primeiros anos, [[Alok]] e [[Vintage Culture]] eram residentes da casa."
+    },
+    {
+      "ano": "2008",
+      "titulo": "A segunda-feira de Carnaval",
+      "texto": "[[Tiësto]] lotou a pista numa segunda-feira de Carnaval. Depois, a procura por ingressos para o show de [[David Guetta]] obrigou a casa à primeira ampliação."
+    },
+    {
+      "ano": "2011",
+      "titulo": "Chega ao pódio mundial",
+      "texto": "A DJ Mag coloca a Green Valley em 3º lugar no Top 100 Clubs. Em 2012, sobe para 2º. A cabine recebe nomes como [[Hardwell]], [[Armin van Buuren]], [[Alesso]] e [[Nicky Romero]]."
+    },
+    {
+      "ano": "2013",
+      "titulo": "O melhor clube do mundo",
+      "foto": "gv-pista-cheia",
+      "texto": "Pela primeira vez, a DJ Mag elege a Green Valley o melhor clube do planeta. O título volta em 2015."
+    },
+    {
+      "ano": "2018",
+      "titulo": "Tenda nova e mais títulos",
+      "foto": "gv-tendas-noite",
+      "texto": "A tenda original dá lugar a uma maior, de pé-direito alto. No mesmo ano, [[Martin Garrix]] e [[Vintage Culture]] passam pela cabine, e o clube volta ao topo da DJ Mag, que repete o título em 2019 e em 2020. São cinco vitórias, a segunda maior marca da história do ranking."
+    },
+    {
+      "ano": "2020",
+      "titulo": "O ciclone",
+      "texto": "Em junho de 2020, com as festas paradas pela pandemia, um ciclone-bomba derrubou a estrutura, inclusive a tenda nova. A casa chegou a dizer que não sabia se voltaria. A resposta foi a campanha Together We Rise: ingressos para uma festa ainda sem data, uma coleção de roupas feita com a lona da tenda destruída e o nome de cada apoiador gravado nas paredes."
+    },
+    {
+      "ano": "2021",
+      "titulo": "A volta",
+      "foto": "gv-palco-estrutura",
+      "texto": "Em dezembro de 2021, a pista reabriu com três dias de festa, palco novo e a cenografia de floresta eletrônica que virou marca da casa."
+    },
+    {
+      "ano": "2024",
+      "titulo": "17 anos",
+      "texto": "Aniversário com sunset das 14h à meia-noite e [[Michael Bibi]] na cabine. No mesmo verão, [[Steve Angello]] voltou ao clube depois de seis anos."
+    },
+    {
+      "ano": "2025",
+      "titulo": "18 anos e o verão",
+      "texto": "Festa do começo da noite ao meio-dia seguinte, com long set de [[Michael Bibi]] e o breakfast with Bibi. A temporada abre com [[The Martinez Brothers]] e [[ANNA]] em 27/12, [[Adam Port]] em 30/12 e [[WhoMadeWho]] na virada."
+    },
+    {
+      "ano": "2026",
+      "titulo": "Segundo melhor do mundo",
+      "foto": "gv-dj-brasil",
+      "texto": "A DJ Mag coloca a Green Valley em 2º lugar, atrás do UNVRS, de Ibiza, e como a melhor da América Latina. [[RÜFÜS DU SOL]] fecha o verão em 28 de fevereiro, com o Social Ticket (um quilo de alimento na entrada reduz o valor), e o Winter Music de julho traz [[Claptone]] e [[Illusionize]]."
+    }
+  ],
+  "djmag": {
+    "2011": 3,
+    "2012": 2,
+    "2013": 1,
+    "2014": 2,
+    "2015": 1,
+    "2016": 2,
+    "2017": 3,
+    "2018": 1,
+    "2019": 1,
+    "2020": 1,
+    "2021": 2,
+    "2022": 3,
+    "2023": 3,
+    "2024": 2,
+    "2025": 2,
+    "2026": 2
+  },
+  "djmagTitulo": "5 vezes o <em>melhor do mundo</em>",
+  "djmagTexto": "Posição no ranking mundial de clubes, ano a ano. Desde 2011, a Green Valley nunca saiu do pódio.",
+  "djmagFonte": "Posições no Top 100 Clubs da DJ Mag: 2011 a 2024 conforme a Wikipédia, que cita a DJ Mag; 2025 e 2026 conforme NSC Total e Página 3.",
+  "casa": [
+    [
+      "Open air",
+      "Pista principal, área VIP, backstage, camarotes e mesas, com bares e banheiros por setor."
+    ],
+    [
+      "Tendas sob as palmeiras",
+      "As tendas brancas e a cenografia de floresta eletrônica viraram a assinatura visual do clube."
+    ],
+    [
+      "Winter Music",
+      "O evento de julho já somou mais de 200 mil pessoas e cerca de 400 artistas ao longo das edições."
+    ],
+    [
+      "Pista que cuida",
+      "Separação de resíduos e estruturas modulares, com certificação ESG em andamento."
+    ]
+  ],
+  "galeria": [
+    [
+      "gv-tendas-dia",
+      "As tendas brancas da Green Valley sob as palmeiras, com a pista cheia de dia",
+      "largo"
+    ],
+    [
+      "gv-palco-fogo",
+      "Labaredas no palco principal com o público de braços para cima",
+      ""
+    ],
+    [
+      "gv-entardecer",
+      "Pista ao entardecer, com o sol atravessando as palmeiras",
+      "alto"
+    ],
+    [
+      "gv-headliner-fogo",
+      "DJ no palco iluminado de vermelho, entre colunas de fumaça",
+      ""
+    ],
+    [
+      "gv-bandeira",
+      "Bandeira do Brasil levantada na pista, com a borboleta verde da casa",
+      ""
+    ],
+    [
+      "gv-palco-estrutura",
+      "Estrutura metálica do palco vista de cima, com a pista lotada",
+      "largo"
+    ],
+    [
+      "gv-smile",
+      "Neon de carinha sorridente sobre a pista",
+      ""
+    ],
+    [
+      "gv-cabine-dia",
+      "DJs na cabine durante uma festa de dia",
+      ""
+    ],
+    [
+      "gv-por-do-sol",
+      "Pôr do sol cor-de-rosa sobre as tendas do clube",
+      "alto"
+    ],
+    [
+      "gv-tendas-noite",
+      "Tendas iluminadas à noite, com milhares de pessoas na pista",
+      "largo"
+    ],
+    [
+      "gv-pista-cheia",
+      "Pista lotada em frente à cabine, com luz amarela",
+      ""
+    ],
+    [
+      "gv-lounge",
+      "Lounge de madeira com sofás e plantas",
+      ""
+    ]
+  ],
+  "fotosCredito": "Fotos: divulgação Greenvalley (greenvalleybr.com).",
+  "fontes": [
+    [
+      "NSC Total: a história e os momentos marcantes do clube de Camboriú (jun/2025)",
+      "https://www.nsctotal.com.br/noticias/a-historia-e-os-momentos-marcantes-do-clube-de-camboriu-entre-os-melhores-do-mundo"
+    ],
+    [
+      "Wego Out: Greenvalley, a história do club que chegou ao topo do mundo",
+      "https://wegoout.com.br/noticias/greenvalley-historia"
+    ],
+    [
+      "Página 3: Greenvalley é eleito o 2º melhor club do mundo pela DJ Mag (abr/2026)",
+      "https://pagina3.com.br/geral/greenvalley-e-eleito-o-2o-melhor-club-do-mundo-em-ranking-da-dj-mag-lideranca-e-do-unvrs-em-ibiza"
+    ],
+    [
+      "Wikipédia (inglês): Green Valley (club)",
+      "https://en.wikipedia.org/wiki/Green_Valley_(club)"
+    ],
+    [
+      "DJ Mag: Top 100 Clubs",
+      "https://djmag.com/top100clubs"
+    ],
+    [
+      "Site oficial da Greenvalley",
+      "https://www.greenvalleybr.com/"
+    ]
+  ]
+}

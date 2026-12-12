@@ -978,5 +978,1629 @@
     "source": "Divulgação",
     "width": 720,
     "height": 720
+  },
+  "yamagucci": {
+    "path": "assets/djs/yamagucci.webp",
+    "thumb": "assets/djs/thumbs/yamagucci.webp",
+    "source": "https://www.beatport.com/artist/yamagucci/1017813",
+    "width": 336,
+    "height": 404
+  },
+  "abbud": {
+    "path": "assets/djs/abbud.webp",
+    "thumb": "assets/djs/thumbs/abbud.webp",
+    "source": "https://www.beatport.com/artist/abbud/1009376",
+    "width": 336,
+    "height": 404
+  },
+  "camila-jun": {
+    "path": "assets/djs/camila-jun.webp",
+    "thumb": "assets/djs/thumbs/camila-jun.webp",
+    "source": "https://www.beatport.com/artist/camila-jun/1053153",
+    "width": 336,
+    "height": 404
+  },
+  "kream": {
+    "path": "assets/djs/kream.webp",
+    "thumb": "assets/djs/thumbs/kream.webp",
+    "source": "Wikimedia Commons",
+    "width": 531,
+    "height": 637
+  },
+  "silvio-soul": {
+    "path": "assets/djs/silvio-soul.webp",
+    "thumb": "assets/djs/thumbs/silvio-soul.webp",
+    "source": "https://www.beatport.com/artist/silvio-soul/84090",
+    "width": 336,
+    "height": 404
+  },
+  "giu": {
+    "path": "assets/djs/giu.webp",
+    "thumb": "assets/djs/thumbs/giu.webp",
+    "source": "https://www.beatport.com/artist/giu/467527",
+    "width": 336,
+    "height": 404
+  },
+  "brn": {
+    "path": "assets/djs/brn.webp",
+    "thumb": "assets/djs/thumbs/brn.webp",
+    "source": "https://www.beatport.com/artist/brn/716252",
+    "width": 336,
+    "height": 404
+  },
+  "pricila-diaz": {
+    "path": "assets/djs/pricila-diaz.webp",
+    "thumb": "assets/djs/thumbs/pricila-diaz.webp",
+    "source": "https://www.beatport.com/artist/pricila-diaz/1031006",
+    "width": 336,
+    "height": 404
+  },
+  "gadas": {
+    "path": "assets/djs/gadas.webp",
+    "thumb": "assets/djs/thumbs/gadas.webp",
+    "source": "https://www.beatport.com/artist/gadas/1028822",
+    "width": 336,
+    "height": 404
+  },
+  "heloah": {
+    "path": "assets/djs/heloah.webp",
+    "thumb": "assets/djs/thumbs/heloah.webp",
+    "source": "https://www.beatport.com/artist/heloah/1156384",
+    "width": 336,
+    "height": 404
+  },
+  "mary-mesk": {
+    "path": "assets/djs/mary-mesk.webp",
+    "thumb": "assets/djs/thumbs/mary-mesk.webp",
+    "source": "https://www.beatport.com/artist/mary-mesk/760032",
+    "width": 336,
+    "height": 404
+  },
+  "rafz": {
+    "path": "assets/djs/rafz.webp",
+    "thumb": "assets/djs/thumbs/rafz.webp",
+    "source": "https://www.beatport.com/artist/rafz/1202325",
+    "width": 336,
+    "height": 404
+  },
+  "tonaco": {
+    "path": "assets/djs/tonaco.webp",
+    "thumb": "assets/djs/thumbs/tonaco.webp",
+    "source": "https://www.amsterdam-dance-event.nl/en/artists-speakers/tonaco/2770519/",
+    "width": 481,
+    "height": 577
+  },
+  "perote": {
+    "path": "assets/djs/perote.webp",
+    "thumb": "assets/djs/thumbs/perote.webp",
+    "source": "https://www.beatport.com/artist/perote/1218967",
+    "width": 336,
+    "height": 404
+  },
+  "eloy": {
+    "path": "assets/djs/eloy.webp",
+    "thumb": "assets/djs/thumbs/eloy.webp",
+    "source": "https://www.beatport.com/artist/eloy-br/1339993",
+    "width": 336,
+    "height": 404
+  },
+  "guss": {
+    "path": "assets/djs/guss.webp",
+    "thumb": "assets/djs/thumbs/guss.webp",
+    "source": "https://www.beatport.com/artist/guss-br/845903",
+    "width": 336,
+    "height": 404
+  },
+  "adria": {
+    "path": "assets/djs/adria.webp",
+    "thumb": "assets/djs/thumbs/adria.webp",
+    "source": "https://www.beatport.com/artist/adria/165704",
+    "width": 336,
+    "height": 404
+  },
+  "marian-flow": {
+    "path": "assets/djs/marian-flow.webp",
+    "thumb": "assets/djs/thumbs/marian-flow.webp",
+    "source": "https://www.beatport.com/artist/marian-flow/1139562",
+    "width": 336,
+    "height": 404
+  },
+  "drunky-daniels": {
+    "path": "assets/djs/drunky-daniels.webp",
+    "thumb": "assets/djs/thumbs/drunky-daniels.webp",
+    "source": "https://www.beatport.com/artist/drunky-daniels/357791",
+    "width": 336,
+    "height": 404
+  },
+  "melgazzo": {
+    "path": "assets/djs/melgazzo.webp",
+    "thumb": "assets/djs/thumbs/melgazzo.webp",
+    "source": "https://www.beatport.com/artist/melgazzo/792913",
+    "width": 336,
+    "height": 404
+  },
+  "bervon": {
+    "path": "assets/djs/bervon.webp",
+    "thumb": "assets/djs/thumbs/bervon.webp",
+    "source": "https://www.beatport.com/artist/bervon/669978",
+    "width": 336,
+    "height": 404
+  },
+  "vini-pistori": {
+    "path": "assets/djs/vini-pistori.webp",
+    "thumb": "assets/djs/thumbs/vini-pistori.webp",
+    "source": "https://www.beatport.com/artist/vini-pistori/436800",
+    "width": 336,
+    "height": 404
+  },
+  "jame-c": {
+    "path": "assets/djs/jame-c.webp",
+    "thumb": "assets/djs/thumbs/jame-c.webp",
+    "source": "https://www.beatport.com/artist/jame-c/890094",
+    "width": 336,
+    "height": 404
+  },
+  "demi-requisimo": {
+    "path": "assets/djs/demi-requisimo.webp",
+    "thumb": "assets/djs/thumbs/demi-requisimo.webp",
+    "source": "https://www.beatport.com/artist/demi-riquisimo/675302",
+    "width": 336,
+    "height": 404
+  },
+  "malive": {
+    "path": "assets/djs/malive.webp",
+    "thumb": "assets/djs/thumbs/malive.webp",
+    "source": "https://www.beatport.com/artist/malive/535365",
+    "width": 336,
+    "height": 404
+  },
+  "afonso-caravaggio": {
+    "path": "assets/djs/afonso-caravaggio.webp",
+    "thumb": "assets/djs/thumbs/afonso-caravaggio.webp",
+    "source": "https://www.beatport.com/artist/afonso-caravaggio/1250455",
+    "width": 336,
+    "height": 404
+  },
+  "sergio-saffe": {
+    "path": "assets/djs/sergio-saffe.webp",
+    "thumb": "assets/djs/thumbs/sergio-saffe.webp",
+    "source": "https://www.beatport.com/artist/sergio-saffe/110029",
+    "width": 336,
+    "height": 404
+  },
+  "do-santos": {
+    "path": "assets/djs/do-santos.webp",
+    "thumb": "assets/djs/thumbs/do-santos.webp",
+    "source": "https://www.beatport.com/artist/do-santos/58905",
+    "width": 336,
+    "height": 404
+  },
+  "duarte": {
+    "path": "assets/djs/duarte.webp",
+    "thumb": "assets/djs/thumbs/duarte.webp",
+    "source": "https://www.beatport.com/artist/duarte-br/954927",
+    "width": 336,
+    "height": 404
+  },
+  "pedroz": {
+    "path": "assets/djs/pedroz.webp",
+    "thumb": "assets/djs/thumbs/pedroz.webp",
+    "source": "https://www.beatport.com/artist/pedroz-br/1179686",
+    "width": 336,
+    "height": 404
+  },
+  "transvegana": {
+    "path": "assets/djs/transvegana.webp",
+    "thumb": "assets/djs/thumbs/transvegana.webp",
+    "source": "https://m.soundcloud.com/transvegana",
+    "width": 200,
+    "height": 240
+  },
+  "bllack-rose": {
+    "path": "assets/djs/bllack-rose.webp",
+    "thumb": "assets/djs/thumbs/bllack-rose.webp",
+    "source": "https://m.soundcloud.com/nblackrose",
+    "width": 200,
+    "height": 240
+  },
+  "murphy": {
+    "path": "assets/djs/murphy.webp",
+    "thumb": "assets/djs/thumbs/murphy.webp",
+    "source": "https://www.amsterdam-dance-event.nl/en/artists-speakers/dj-murphy/6624",
+    "width": 481,
+    "height": 577
+  },
+  "jean-claude-ades": {
+    "path": "assets/djs/jean-claude-ades.webp",
+    "thumb": "assets/djs/thumbs/jean-claude-ades.webp",
+    "source": "https://www.amsterdam-dance-event.nl/en/artists-speakers/jean-claude-ades/18843/",
+    "width": 481,
+    "height": 577
+  },
+  "franky-rizardo": {
+    "path": "assets/djs/franky-rizardo.webp",
+    "thumb": "assets/djs/thumbs/franky-rizardo.webp",
+    "source": "https://amsterdam-dance-event.nl/en/artists-speakers/franky-rizardo/18192",
+    "width": 481,
+    "height": 577
+  },
+  "bob-sinclar": {
+    "path": "assets/djs/bob-sinclar.webp",
+    "thumb": "assets/djs/thumbs/bob-sinclar.webp",
+    "source": "Wikimedia Commons",
+    "width": 366,
+    "height": 439
+  },
+  "kungs": {
+    "path": "assets/djs/kungs.webp",
+    "thumb": "assets/djs/thumbs/kungs.webp",
+    "source": "Wikimedia Commons",
+    "width": 531,
+    "height": 637
+  },
+  "chapa-castelo": {
+    "path": "assets/djs/chapa-castelo.webp",
+    "thumb": "assets/djs/thumbs/chapa-castelo.webp",
+    "source": "https://www.beatport.com/artist/chapa-castelo/899280",
+    "width": 336,
+    "height": 404
+  },
+  "bob-tosh": {
+    "path": "assets/djs/bob-tosh.webp",
+    "thumb": "assets/djs/thumbs/bob-tosh.webp",
+    "source": "https://www.beatport.com/artist/bob-tosh/762443",
+    "width": 336,
+    "height": 404
+  },
+  "sebastien-leger": {
+    "path": "assets/djs/sebastien-leger.webp",
+    "thumb": "assets/djs/thumbs/sebastien-leger.webp",
+    "source": "Wikimedia Commons",
+    "width": 531,
+    "height": 637
+  },
+  "juan-hansen": {
+    "path": "assets/djs/juan-hansen.webp",
+    "thumb": "assets/djs/thumbs/juan-hansen.webp",
+    "source": "https://www.beatport.com/artist/juan-hansen/642629",
+    "width": 336,
+    "height": 404
+  },
+  "kolombo": {
+    "path": "assets/djs/kolombo.webp",
+    "thumb": "assets/djs/thumbs/kolombo.webp",
+    "source": "https://www.beatport.com/artist/kolombo/18647",
+    "width": 336,
+    "height": 404
+  },
+  "fran-bortolossi": {
+    "path": "assets/djs/fran-bortolossi.webp",
+    "thumb": "assets/djs/thumbs/fran-bortolossi.webp",
+    "source": "https://www.beatport.com/artist/fran-bortolossi/273540",
+    "width": 336,
+    "height": 404
+  },
+  "loulou-players": {
+    "path": "assets/djs/loulou-players.webp",
+    "thumb": "assets/djs/thumbs/loulou-players.webp",
+    "source": "https://www.beatport.com/artist/loulou-players/5757",
+    "width": 336,
+    "height": 404
+  },
+  "ubbah": {
+    "path": "assets/djs/ubbah.webp",
+    "thumb": "assets/djs/thumbs/ubbah.webp",
+    "source": "https://www.beatport.com/artist/ubbah/412689",
+    "width": 336,
+    "height": 404
+  },
+  "nahs": {
+    "path": "assets/djs/nahs.webp",
+    "thumb": "assets/djs/thumbs/nahs.webp",
+    "source": "https://www.beatport.com/artist/nahs/827521",
+    "width": 336,
+    "height": 404
+  },
+  "sharam-jey": {
+    "path": "assets/djs/sharam-jey.webp",
+    "thumb": "assets/djs/thumbs/sharam-jey.webp",
+    "source": "https://www.beatport.com/artist/sharam-jey/6336",
+    "width": 336,
+    "height": 404
+  },
+  "dafthill": {
+    "path": "assets/djs/dafthill.webp",
+    "thumb": "assets/djs/thumbs/dafthill.webp",
+    "source": "https://soundcloud.com/dafthill",
+    "width": 416,
+    "height": 500
+  },
+  "gaddi": {
+    "path": "assets/djs/gaddi.webp",
+    "thumb": "assets/djs/thumbs/gaddi.webp",
+    "source": "https://www.beatport.com/artist/gaddi/335891",
+    "width": 336,
+    "height": 404
+  },
+  "schurtz": {
+    "path": "assets/djs/schurtz.webp",
+    "thumb": "assets/djs/thumbs/schurtz.webp",
+    "source": "https://soundcloud.com/cleverson-schurtz",
+    "width": 416,
+    "height": 500
+  },
+  "ishimaru": {
+    "path": "assets/djs/ishimaru.webp",
+    "thumb": "assets/djs/thumbs/ishimaru.webp",
+    "source": "https://www.beatport.com/artist/ishimaru/434433",
+    "width": 336,
+    "height": 404
+  },
+  "m-k": {
+    "path": "assets/djs/m-k.webp",
+    "thumb": "assets/djs/thumbs/m-k.webp",
+    "source": "https://www.beatport.com/artist/mok-br/1315600",
+    "width": 336,
+    "height": 404
+  },
+  "zaark": {
+    "path": "assets/djs/zaark.webp",
+    "thumb": "assets/djs/thumbs/zaark.webp",
+    "source": "https://www.beatport.com/artist/zaark/664000",
+    "width": 336,
+    "height": 404
+  },
+  "jho-roscioli": {
+    "path": "assets/djs/jho-roscioli.webp",
+    "thumb": "assets/djs/thumbs/jho-roscioli.webp",
+    "source": "https://www.beatport.com/artist/jho-roscioli/777587",
+    "width": 336,
+    "height": 404
+  },
+  "balanka": {
+    "path": "assets/djs/balanka.webp",
+    "thumb": "assets/djs/thumbs/balanka.webp",
+    "source": "https://www.beatport.com/artist/balanka/1216580",
+    "width": 336,
+    "height": 404
+  },
+  "gustavo-mota": {
+    "path": "assets/djs/gustavo-mota.webp",
+    "thumb": "assets/djs/thumbs/gustavo-mota.webp",
+    "source": "https://www.beatport.com/artist/gustavo-mota/74295",
+    "width": 336,
+    "height": 404
+  },
+  "inndrive": {
+    "path": "assets/djs/inndrive.webp",
+    "thumb": "assets/djs/thumbs/inndrive.webp",
+    "source": "https://www.beatport.com/artist/inndrive/724778",
+    "width": 336,
+    "height": 404
+  },
+  "inntraw": {
+    "path": "assets/djs/inntraw.webp",
+    "thumb": "assets/djs/thumbs/inntraw.webp",
+    "source": "https://www.beatport.com/artist/inntraw/1178369",
+    "width": 336,
+    "height": 404
+  },
+  "lemex": {
+    "path": "assets/djs/lemex.webp",
+    "thumb": "assets/djs/thumbs/lemex.webp",
+    "source": "https://www.beatport.com/artist/lemex/620633",
+    "width": 336,
+    "height": 404
+  },
+  "rocksted": {
+    "path": "assets/djs/rocksted.webp",
+    "thumb": "assets/djs/thumbs/rocksted.webp",
+    "source": "https://soundcloud.com/rocksted",
+    "width": 416,
+    "height": 500
+  },
+  "tim-baresko": {
+    "path": "assets/djs/tim-baresko.webp",
+    "thumb": "assets/djs/thumbs/tim-baresko.webp",
+    "source": "https://www.beatport.com/artist/tim-baresko/160757",
+    "width": 336,
+    "height": 404
+  },
+  "adam-ten": {
+    "path": "assets/djs/adam-ten.webp",
+    "thumb": "assets/djs/thumbs/adam-ten.webp",
+    "source": "https://www.beatport.com/artist/adam-ten/786170",
+    "width": 336,
+    "height": 404
+  },
+  "amine-edge": {
+    "path": "assets/djs/amine-edge.webp",
+    "thumb": "assets/djs/thumbs/amine-edge.webp",
+    "source": "https://www.beatport.com/artist/amine-edge/43524",
+    "width": 336,
+    "height": 404
+  },
+  "avrosse": {
+    "path": "assets/djs/avrosse.webp",
+    "thumb": "assets/djs/thumbs/avrosse.webp",
+    "source": "https://www.beatport.com/artist/avrosse/81764",
+    "width": 336,
+    "height": 404
+  },
+  "fluxzone": {
+    "path": "assets/djs/fluxzone.webp",
+    "thumb": "assets/djs/thumbs/fluxzone.webp",
+    "source": "https://www.beatport.com/artist/flux-zone/627560",
+    "width": 336,
+    "height": 404
+  },
+  "juicce": {
+    "path": "assets/djs/juicce.webp",
+    "thumb": "assets/djs/thumbs/juicce.webp",
+    "source": "https://www.beatport.com/artist/juicce/805944",
+    "width": 336,
+    "height": 404
+  },
+  "kanio": {
+    "path": "assets/djs/kanio.webp",
+    "thumb": "assets/djs/thumbs/kanio.webp",
+    "source": "https://www.beatport.com/artist/kanio/53842",
+    "width": 336,
+    "height": 404
+  },
+  "louie-cut": {
+    "path": "assets/djs/louie-cut.webp",
+    "thumb": "assets/djs/thumbs/louie-cut.webp",
+    "source": "https://www.beatport.com/artist/louie-cut/128321",
+    "width": 336,
+    "height": 404
+  },
+  "marco-strous": {
+    "path": "assets/djs/marco-strous.webp",
+    "thumb": "assets/djs/thumbs/marco-strous.webp",
+    "source": "https://www.beatport.com/artist/marco-strous/437626",
+    "width": 336,
+    "height": 404
+  },
+  "ale-vaz": {
+    "path": "assets/djs/ale-vaz.webp",
+    "thumb": "assets/djs/thumbs/ale-vaz.webp",
+    "source": "https://www.beatport.com/artist/ale-vaz/749043",
+    "width": 336,
+    "height": 404
+  },
+  "backhaze": {
+    "path": "assets/djs/backhaze.webp",
+    "thumb": "assets/djs/thumbs/backhaze.webp",
+    "source": "https://www.beatport.com/artist/backhaze/811717",
+    "width": 336,
+    "height": 404
+  },
+  "chapeleiro": {
+    "path": "assets/djs/chapeleiro.webp",
+    "thumb": "assets/djs/thumbs/chapeleiro.webp",
+    "source": "https://www.beatport.com/artist/chapeleiro/268628",
+    "width": 336,
+    "height": 404
+  },
+  "pacs": {
+    "path": "assets/djs/pacs.webp",
+    "thumb": "assets/djs/thumbs/pacs.webp",
+    "source": "https://www.beatport.com/artist/pacs/900131",
+    "width": 336,
+    "height": 404
+  },
+  "sarah-stenzel": {
+    "path": "assets/djs/sarah-stenzel.webp",
+    "thumb": "assets/djs/thumbs/sarah-stenzel.webp",
+    "source": "https://www.beatport.com/artist/sarah-stenzel/711063",
+    "width": 336,
+    "height": 404
+  },
+  "ranger-trucco": {
+    "path": "assets/djs/ranger-trucco.webp",
+    "thumb": "assets/djs/thumbs/ranger-trucco.webp",
+    "source": "https://www.beatport.com/artist/ranger-trucco/925144",
+    "width": 336,
+    "height": 404
+  },
+  "toman": {
+    "path": "assets/djs/toman.webp",
+    "thumb": "assets/djs/thumbs/toman.webp",
+    "source": "https://www.beatportal.com/articles/586794-amsterdams-toman-is-set-to-release-his-first-ep-on-cecille-records",
+    "width": 405,
+    "height": 486
+  },
+  "anonimat": {
+    "path": "assets/djs/anonimat.webp",
+    "thumb": "assets/djs/thumbs/anonimat.webp",
+    "source": "https://balancemusic.com.au/balance-selections-337-anonimat/",
+    "width": 531,
+    "height": 637
+  },
+  "james-zabiela": {
+    "path": "assets/djs/james-zabiela.webp",
+    "thumb": "assets/djs/thumbs/james-zabiela.webp",
+    "source": "Wikimedia Commons",
+    "width": 531,
+    "height": 637
+  },
+  "cj-jeff": {
+    "path": "assets/djs/cj-jeff.webp",
+    "thumb": "assets/djs/thumbs/cj-jeff.webp",
+    "source": "https://www.beatport.com/artist/cj-jeff/107185",
+    "width": 336,
+    "height": 404
+  },
+  "philou": {
+    "path": "assets/djs/philou.webp",
+    "thumb": "assets/djs/thumbs/philou.webp",
+    "source": "https://www.beatport.com/artist/philou/973016",
+    "width": 336,
+    "height": 404
+  },
+  "sweely": {
+    "path": "assets/djs/sweely.webp",
+    "thumb": "assets/djs/thumbs/sweely.webp",
+    "source": "https://www.amsterdam-dance-event.nl/en/artists-speakers/sweely/26276/",
+    "width": 225,
+    "height": 270
+  },
+  "waltervelt": {
+    "path": "assets/djs/waltervelt.webp",
+    "thumb": "assets/djs/thumbs/waltervelt.webp",
+    "source": "https://www.beatport.com/artist/waltervelt/578757",
+    "width": 336,
+    "height": 404
+  },
+  "antrim": {
+    "path": "assets/djs/antrim.webp",
+    "thumb": "assets/djs/thumbs/antrim.webp",
+    "source": "https://soundcloud.com/antrim",
+    "width": 416,
+    "height": 500
+  },
+  "adnan-sharif": {
+    "path": "assets/djs/adnan-sharif.webp",
+    "thumb": "assets/djs/thumbs/adnan-sharif.webp",
+    "source": "https://www.mixcloud.com/adnansharif/",
+    "width": 500,
+    "height": 600
+  },
+  "echonomist": {
+    "path": "assets/djs/echonomist.webp",
+    "thumb": "assets/djs/thumbs/echonomist.webp",
+    "source": "https://soundcloud.com/echonomist",
+    "width": 416,
+    "height": 500
+  },
+  "meca": {
+    "path": "assets/djs/meca.webp",
+    "thumb": "assets/djs/thumbs/meca.webp",
+    "source": "https://soundcloud.com/mecaaaa",
+    "width": 416,
+    "height": 500
+  },
+  "south-birds": {
+    "path": "assets/djs/south-birds.webp",
+    "thumb": "assets/djs/thumbs/south-birds.webp",
+    "source": "https://soundcloud.com/southbirdsmusic",
+    "width": 416,
+    "height": 500
+  },
+  "little-fritter": {
+    "path": "assets/djs/little-fritter.webp",
+    "thumb": "assets/djs/thumbs/little-fritter.webp",
+    "source": "https://soundcloud.com/little-fritter",
+    "width": 416,
+    "height": 500
+  },
+  "schillist": {
+    "path": "assets/djs/schillist.webp",
+    "thumb": "assets/djs/thumbs/schillist.webp",
+    "source": "https://soundcloud.com/schillist",
+    "width": 416,
+    "height": 500
+  },
+  "morgana-ferrer": {
+    "path": "assets/djs/morgana-ferrer.webp",
+    "thumb": "assets/djs/thumbs/morgana-ferrer.webp",
+    "source": "https://soundcloud.com/morganaferrer",
+    "width": 416,
+    "height": 500
+  },
+  "temple-gate": {
+    "path": "assets/djs/temple-gate.webp",
+    "thumb": "assets/djs/thumbs/temple-gate.webp",
+    "source": "https://soundcloud.com/templegate",
+    "width": 416,
+    "height": 500
+  },
+  "pandora": {
+    "path": "assets/djs/pandora.webp",
+    "thumb": "assets/djs/thumbs/pandora.webp",
+    "source": "https://www.beatport.com/artist/pandora/150452",
+    "width": 336,
+    "height": 404
+  },
+  "solist": {
+    "path": "assets/djs/solist.webp",
+    "thumb": "assets/djs/thumbs/solist.webp",
+    "source": "https://soundcloud.com/solistdj",
+    "width": 416,
+    "height": 500
+  },
+  "vermont": {
+    "path": "assets/djs/vermont.webp",
+    "thumb": "assets/djs/thumbs/vermont.webp",
+    "source": "https://www.beatport.com/artist/vermont-br/314825",
+    "width": 336,
+    "height": 404
+  },
+  "bruno-furlan": {
+    "path": "assets/djs/bruno-furlan.webp",
+    "thumb": "assets/djs/thumbs/bruno-furlan.webp",
+    "source": "https://www.beatport.com/artist/bruno-furlan/428838",
+    "width": 336,
+    "height": 404
+  },
+  "puka": {
+    "path": "assets/djs/puka.webp",
+    "thumb": "assets/djs/thumbs/puka.webp",
+    "source": "https://www.beatport.com/artist/puka/377266",
+    "width": 336,
+    "height": 404
+  },
+  "waff": {
+    "path": "assets/djs/waff.webp",
+    "thumb": "assets/djs/thumbs/waff.webp",
+    "source": "https://www.beatport.com/artist/waff/165434",
+    "width": 336,
+    "height": 404
+  },
+  "barja": {
+    "path": "assets/djs/barja.webp",
+    "thumb": "assets/djs/thumbs/barja.webp",
+    "source": "https://www.beatport.com/artist/barja/454542",
+    "width": 336,
+    "height": 404
+  },
+  "bry-ortega": {
+    "path": "assets/djs/bry-ortega.webp",
+    "thumb": "assets/djs/thumbs/bry-ortega.webp",
+    "source": "https://www.beatport.com/artist/bry-ortega/347732",
+    "width": 336,
+    "height": 404
+  },
+  "pranksters": {
+    "path": "assets/djs/pranksters.webp",
+    "thumb": "assets/djs/thumbs/pranksters.webp",
+    "source": "https://www.beatport.com/artist/pranksters/708680",
+    "width": 336,
+    "height": 404
+  },
+  "castelani": {
+    "path": "assets/djs/castelani.webp",
+    "thumb": "assets/djs/thumbs/castelani.webp",
+    "source": "https://www.beatport.com/artist/castelani/870169",
+    "width": 336,
+    "height": 404
+  },
+  "d-ribeiro": {
+    "path": "assets/djs/d-ribeiro.webp",
+    "thumb": "assets/djs/thumbs/d-ribeiro.webp",
+    "source": "https://www.beatport.com/artist/d-ribeiro/768051",
+    "width": 336,
+    "height": 404
+  },
+  "hot-sync": {
+    "path": "assets/djs/hot-sync.webp",
+    "thumb": "assets/djs/thumbs/hot-sync.webp",
+    "source": "https://www.beatport.com/artist/hot-sync/686321",
+    "width": 336,
+    "height": 404
+  },
+  "hngt": {
+    "path": "assets/djs/hngt.webp",
+    "thumb": "assets/djs/thumbs/hngt.webp",
+    "source": "https://www.beatport.com/artist/hngt/960834",
+    "width": 336,
+    "height": 404
+  },
+  "bianco-vargas": {
+    "path": "assets/djs/bianco-vargas.webp",
+    "thumb": "assets/djs/thumbs/bianco-vargas.webp",
+    "source": "https://www.beatport.com/artist/bianco-vargas/860336",
+    "width": 336,
+    "height": 404
+  },
+  "vivi-seixas": {
+    "path": "assets/djs/vivi-seixas.webp",
+    "thumb": "assets/djs/thumbs/vivi-seixas.webp",
+    "source": "https://www.beatport.com/artist/vivi-seixas/182332",
+    "width": 336,
+    "height": 404
+  },
+  "joaum": {
+    "path": "assets/djs/joaum.webp",
+    "thumb": "assets/djs/thumbs/joaum.webp",
+    "source": "https://www.beatport.com/artist/joaum/1215462",
+    "width": 336,
+    "height": 404
+  },
+  "alaikke": {
+    "path": "assets/djs/alaikke.webp",
+    "thumb": "assets/djs/thumbs/alaikke.webp",
+    "source": "https://www.beatport.com/artist/alaikke/687305",
+    "width": 336,
+    "height": 404
+  },
+  "fabricio-pecanha": {
+    "path": "assets/djs/fabricio-pecanha.webp",
+    "thumb": "assets/djs/thumbs/fabricio-pecanha.webp",
+    "source": "https://www.beatport.com/artist/fabricio-pecanha/65283",
+    "width": 336,
+    "height": 404
+  },
+  "bob-moses": {
+    "path": "assets/djs/bob-moses.webp",
+    "thumb": "assets/djs/thumbs/bob-moses.webp",
+    "source": "https://www.beatport.com/artist/bob-moses/275288",
+    "width": 336,
+    "height": 404
+  },
+  "club-de-combat": {
+    "path": "assets/djs/club-de-combat.webp",
+    "thumb": "assets/djs/thumbs/club-de-combat.webp",
+    "source": "https://www.beatport.com/artist/club-de-combat/1047832",
+    "width": 336,
+    "height": 404
+  },
+  "nihanna": {
+    "path": "assets/djs/nihanna.webp",
+    "thumb": "assets/djs/thumbs/nihanna.webp",
+    "source": "https://www.beatport.com/artist/nihanna/1010715",
+    "width": 336,
+    "height": 404
+  },
+  "sonju": {
+    "path": "assets/djs/sonju.webp",
+    "thumb": "assets/djs/thumbs/sonju.webp",
+    "source": "https://www.beatport.com/artist/sonju/1311280",
+    "width": 336,
+    "height": 404
+  },
+  "shalomteck": {
+    "path": "assets/djs/shalomteck.webp",
+    "thumb": "assets/djs/thumbs/shalomteck.webp",
+    "source": "https://www.beatport.com/artist/shalomteck/786562",
+    "width": 336,
+    "height": 404
+  },
+  "omiki": {
+    "path": "assets/djs/omiki.webp",
+    "thumb": "assets/djs/thumbs/omiki.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "pytt-gardin": {
+    "path": "assets/djs/pytt-gardin.webp",
+    "thumb": "assets/djs/thumbs/pytt-gardin.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "trey-mykail": {
+    "path": "assets/djs/trey-mykail.webp",
+    "thumb": "assets/djs/thumbs/trey-mykail.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "quint-eme": {
+    "path": "assets/djs/quint-eme.webp",
+    "thumb": "assets/djs/thumbs/quint-eme.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "brisotti": {
+    "path": "assets/djs/brisotti.webp",
+    "thumb": "assets/djs/thumbs/brisotti.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "fatsync": {
+    "path": "assets/djs/fatsync.webp",
+    "thumb": "assets/djs/thumbs/fatsync.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "coppola": {
+    "path": "assets/djs/coppola.webp",
+    "thumb": "assets/djs/thumbs/coppola.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "gabriel-brasil": {
+    "path": "assets/djs/gabriel-brasil.webp",
+    "thumb": "assets/djs/thumbs/gabriel-brasil.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "zaro": {
+    "path": "assets/djs/zaro.webp",
+    "thumb": "assets/djs/thumbs/zaro.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "benan": {
+    "path": "assets/djs/benan.webp",
+    "thumb": "assets/djs/thumbs/benan.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "blazy": {
+    "path": "assets/djs/blazy.webp",
+    "thumb": "assets/djs/thumbs/blazy.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "carol-seubert": {
+    "path": "assets/djs/carol-seubert.webp",
+    "thumb": "assets/djs/thumbs/carol-seubert.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "caroles": {
+    "path": "assets/djs/caroles.webp",
+    "thumb": "assets/djs/thumbs/caroles.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "dig": {
+    "path": "assets/djs/dig.webp",
+    "thumb": "assets/djs/thumbs/dig.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "dj-meme": {
+    "path": "assets/djs/dj-meme.webp",
+    "thumb": "assets/djs/thumbs/dj-meme.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "kiko-franco": {
+    "path": "assets/djs/kiko-franco.webp",
+    "thumb": "assets/djs/thumbs/kiko-franco.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "marta-supernova": {
+    "path": "assets/djs/marta-supernova.webp",
+    "thumb": "assets/djs/thumbs/marta-supernova.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "axwell": {
+    "path": "assets/djs/axwell.webp",
+    "thumb": "assets/djs/thumbs/axwell.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "emi-galvan": {
+    "path": "assets/djs/emi-galvan.webp",
+    "thumb": "assets/djs/thumbs/emi-galvan.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "enne": {
+    "path": "assets/djs/enne.webp",
+    "thumb": "assets/djs/thumbs/enne.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "fel-c": {
+    "path": "assets/djs/fel-c.webp",
+    "thumb": "assets/djs/thumbs/fel-c.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "pete-tong": {
+    "path": "assets/djs/pete-tong.webp",
+    "thumb": "assets/djs/thumbs/pete-tong.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "magda": {
+    "path": "assets/djs/magda.webp",
+    "thumb": "assets/djs/thumbs/magda.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "magri": {
+    "path": "assets/djs/magri.webp",
+    "thumb": "assets/djs/thumbs/magri.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "mai-lawson": {
+    "path": "assets/djs/mai-lawson.webp",
+    "thumb": "assets/djs/thumbs/mai-lawson.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "mau-lopes": {
+    "path": "assets/djs/mau-lopes.webp",
+    "thumb": "assets/djs/thumbs/mau-lopes.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "thariel": {
+    "path": "assets/djs/thariel.webp",
+    "thumb": "assets/djs/thumbs/thariel.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "whomadewho": {
+    "path": "assets/djs/whomadewho.webp",
+    "thumb": "assets/djs/thumbs/whomadewho.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "adana-twins": {
+    "path": "assets/djs/adana-twins.webp",
+    "thumb": "assets/djs/thumbs/adana-twins.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "alex-gaudino": {
+    "path": "assets/djs/alex-gaudino.webp",
+    "thumb": "assets/djs/thumbs/alex-gaudino.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "osgemeos": {
+    "path": "assets/djs/osgemeos.webp",
+    "thumb": "assets/djs/thumbs/osgemeos.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "betriza": {
+    "path": "assets/djs/betriza.webp",
+    "thumb": "assets/djs/thumbs/betriza.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "from-house-to-disco": {
+    "path": "assets/djs/from-house-to-disco.webp",
+    "thumb": "assets/djs/thumbs/from-house-to-disco.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "andromedik": {
+    "path": "assets/djs/andromedik.webp",
+    "thumb": "assets/djs/thumbs/andromedik.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "acid-asian": {
+    "path": "assets/djs/acid-asian.webp",
+    "thumb": "assets/djs/thumbs/acid-asian.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "bruce-leroys": {
+    "path": "assets/djs/bruce-leroys.webp",
+    "thumb": "assets/djs/thumbs/bruce-leroys.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "visage": {
+    "path": "assets/djs/visage.webp",
+    "thumb": "assets/djs/thumbs/visage.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "ragie-ban": {
+    "path": "assets/djs/ragie-ban.webp",
+    "thumb": "assets/djs/thumbs/ragie-ban.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "d-nox-beckers": {
+    "path": "assets/djs/d-nox-beckers.webp",
+    "thumb": "assets/djs/thumbs/d-nox-beckers.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "scorz": {
+    "path": "assets/djs/scorz.webp",
+    "thumb": "assets/djs/thumbs/scorz.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "mita-gami": {
+    "path": "assets/djs/mita-gami.webp",
+    "thumb": "assets/djs/thumbs/mita-gami.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "renan-mendes": {
+    "path": "assets/djs/renan-mendes.webp",
+    "thumb": "assets/djs/thumbs/renan-mendes.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "agents-of-time": {
+    "path": "assets/djs/agents-of-time.webp",
+    "thumb": "assets/djs/thumbs/agents-of-time.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "miguel-bastida": {
+    "path": "assets/djs/miguel-bastida.webp",
+    "thumb": "assets/djs/thumbs/miguel-bastida.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "joyce-muniz": {
+    "path": "assets/djs/joyce-muniz.webp",
+    "thumb": "assets/djs/thumbs/joyce-muniz.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "nocapz": {
+    "path": "assets/djs/nocapz.webp",
+    "thumb": "assets/djs/thumbs/nocapz.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "bernardo-campos": {
+    "path": "assets/djs/bernardo-campos.webp",
+    "thumb": "assets/djs/thumbs/bernardo-campos.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "kobbaia": {
+    "path": "assets/djs/kobbaia.webp",
+    "thumb": "assets/djs/thumbs/kobbaia.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "nick-curly": {
+    "path": "assets/djs/nick-curly.webp",
+    "thumb": "assets/djs/thumbs/nick-curly.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "rafael-cerato": {
+    "path": "assets/djs/rafael-cerato.webp",
+    "thumb": "assets/djs/thumbs/rafael-cerato.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "rod-brito": {
+    "path": "assets/djs/rod-brito.webp",
+    "thumb": "assets/djs/thumbs/rod-brito.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "vinter": {
+    "path": "assets/djs/vinter.webp",
+    "thumb": "assets/djs/thumbs/vinter.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "steve-angello": {
+    "path": "assets/djs/steve-angello.webp",
+    "thumb": "assets/djs/thumbs/steve-angello.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "luciano-scheffer": {
+    "path": "assets/djs/luciano-scheffer.webp",
+    "thumb": "assets/djs/thumbs/luciano-scheffer.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "synthatic": {
+    "path": "assets/djs/synthatic.webp",
+    "thumb": "assets/djs/thumbs/synthatic.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "andre-moret": {
+    "path": "assets/djs/andre-moret.webp",
+    "thumb": "assets/djs/thumbs/andre-moret.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "marcio-s": {
+    "path": "assets/djs/marcio-s.webp",
+    "thumb": "assets/djs/thumbs/marcio-s.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "bauhouse": {
+    "path": "assets/djs/bauhouse.webp",
+    "thumb": "assets/djs/thumbs/bauhouse.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "doguez": {
+    "path": "assets/djs/doguez.webp",
+    "thumb": "assets/djs/thumbs/doguez.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "simo-not-simon": {
+    "path": "assets/djs/simo-not-simon.webp",
+    "thumb": "assets/djs/thumbs/simo-not-simon.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "trepanado": {
+    "path": "assets/djs/trepanado.webp",
+    "thumb": "assets/djs/thumbs/trepanado.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "nezello": {
+    "path": "assets/djs/nezello.webp",
+    "thumb": "assets/djs/thumbs/nezello.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "villain-mode": {
+    "path": "assets/djs/villain-mode.webp",
+    "thumb": "assets/djs/thumbs/villain-mode.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "trallez": {
+    "path": "assets/djs/trallez.webp",
+    "thumb": "assets/djs/thumbs/trallez.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "hoo": {
+    "path": "assets/djs/hoo.webp",
+    "thumb": "assets/djs/thumbs/hoo.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "gui-accula": {
+    "path": "assets/djs/gui-accula.webp",
+    "thumb": "assets/djs/thumbs/gui-accula.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "maya-fourteen": {
+    "path": "assets/djs/maya-fourteen.webp",
+    "thumb": "assets/djs/thumbs/maya-fourteen.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "nana-torres": {
+    "path": "assets/djs/nana-torres.webp",
+    "thumb": "assets/djs/thumbs/nana-torres.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "junior-c": {
+    "path": "assets/djs/junior-c.webp",
+    "thumb": "assets/djs/thumbs/junior-c.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "wrecked-machines": {
+    "path": "assets/djs/wrecked-machines.webp",
+    "thumb": "assets/djs/thumbs/wrecked-machines.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "roddy-lima": {
+    "path": "assets/djs/roddy-lima.webp",
+    "thumb": "assets/djs/thumbs/roddy-lima.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "elisa-amaral": {
+    "path": "assets/djs/elisa-amaral.webp",
+    "thumb": "assets/djs/thumbs/elisa-amaral.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "sonic-massala": {
+    "path": "assets/djs/sonic-massala.webp",
+    "thumb": "assets/djs/thumbs/sonic-massala.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "lysia": {
+    "path": "assets/djs/lysia.webp",
+    "thumb": "assets/djs/thumbs/lysia.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "diogo-accioly": {
+    "path": "assets/djs/diogo-accioly.webp",
+    "thumb": "assets/djs/thumbs/diogo-accioly.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "pedrada": {
+    "path": "assets/djs/pedrada.webp",
+    "thumb": "assets/djs/thumbs/pedrada.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "andre-torquato": {
+    "path": "assets/djs/andre-torquato.webp",
+    "thumb": "assets/djs/thumbs/andre-torquato.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "bruna-val": {
+    "path": "assets/djs/bruna-val.webp",
+    "thumb": "assets/djs/thumbs/bruna-val.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "pedro-gariani": {
+    "path": "assets/djs/pedro-gariani.webp",
+    "thumb": "assets/djs/thumbs/pedro-gariani.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "mari-anna": {
+    "path": "assets/djs/mari-anna.webp",
+    "thumb": "assets/djs/thumbs/mari-anna.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "kaka-franco": {
+    "path": "assets/djs/kaka-franco.webp",
+    "thumb": "assets/djs/thumbs/kaka-franco.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "adam-sellouk": {
+    "path": "assets/djs/adam-sellouk.webp",
+    "thumb": "assets/djs/thumbs/adam-sellouk.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "olga-korol": {
+    "path": "assets/djs/olga-korol.webp",
+    "thumb": "assets/djs/thumbs/olga-korol.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "andrey-pushkarev": {
+    "path": "assets/djs/andrey-pushkarev.webp",
+    "thumb": "assets/djs/thumbs/andrey-pushkarev.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "bigfett": {
+    "path": "assets/djs/bigfett.webp",
+    "thumb": "assets/djs/thumbs/bigfett.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "kaf3r": {
+    "path": "assets/djs/kaf3r.webp",
+    "thumb": "assets/djs/thumbs/kaf3r.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "tao-andra": {
+    "path": "assets/djs/tao-andra.webp",
+    "thumb": "assets/djs/thumbs/tao-andra.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "solara": {
+    "path": "assets/djs/solara.webp",
+    "thumb": "assets/djs/thumbs/solara.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "melon-blush": {
+    "path": "assets/djs/melon-blush.webp",
+    "thumb": "assets/djs/thumbs/melon-blush.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "marian": {
+    "path": "assets/djs/marian.webp",
+    "thumb": "assets/djs/thumbs/marian.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "etta": {
+    "path": "assets/djs/etta.webp",
+    "thumb": "assets/djs/thumbs/etta.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "breno-mos": {
+    "path": "assets/djs/breno-mos.webp",
+    "thumb": "assets/djs/thumbs/breno-mos.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "cour-t": {
+    "path": "assets/djs/cour-t.webp",
+    "thumb": "assets/djs/thumbs/cour-t.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "soulfie": {
+    "path": "assets/djs/soulfie.webp",
+    "thumb": "assets/djs/thumbs/soulfie.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "gedrah": {
+    "path": "assets/djs/gedrah.webp",
+    "thumb": "assets/djs/thumbs/gedrah.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "zopelar": {
+    "path": "assets/djs/zopelar.webp",
+    "thumb": "assets/djs/thumbs/zopelar.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "acrobatik": {
+    "path": "assets/djs/acrobatik.webp",
+    "thumb": "assets/djs/thumbs/acrobatik.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "aleakim": {
+    "path": "assets/djs/aleakim.webp",
+    "thumb": "assets/djs/thumbs/aleakim.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "alexiz-bcx": {
+    "path": "assets/djs/alexiz-bcx.webp",
+    "thumb": "assets/djs/thumbs/alexiz-bcx.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "tropicals": {
+    "path": "assets/djs/tropicals.webp",
+    "thumb": "assets/djs/thumbs/tropicals.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "ricardo-lin": {
+    "path": "assets/djs/ricardo-lin.webp",
+    "thumb": "assets/djs/thumbs/ricardo-lin.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "lomike": {
+    "path": "assets/djs/lomike.webp",
+    "thumb": "assets/djs/thumbs/lomike.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "cactunes": {
+    "path": "assets/djs/cactunes.webp",
+    "thumb": "assets/djs/thumbs/cactunes.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "gian-granito": {
+    "path": "assets/djs/gian-granito.webp",
+    "thumb": "assets/djs/thumbs/gian-granito.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "witz": {
+    "path": "assets/djs/witz.webp",
+    "thumb": "assets/djs/thumbs/witz.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "east-brothers": {
+    "path": "assets/djs/east-brothers.webp",
+    "thumb": "assets/djs/thumbs/east-brothers.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "nicolau-marinho": {
+    "path": "assets/djs/nicolau-marinho.webp",
+    "thumb": "assets/djs/thumbs/nicolau-marinho.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "meriva": {
+    "path": "assets/djs/meriva.webp",
+    "thumb": "assets/djs/thumbs/meriva.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "cris-hoefling": {
+    "path": "assets/djs/cris-hoefling.webp",
+    "thumb": "assets/djs/thumbs/cris-hoefling.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "dessanti": {
+    "path": "assets/djs/dessanti.webp",
+    "thumb": "assets/djs/thumbs/dessanti.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "an-nimat": {
+    "path": "assets/djs/an-nimat.webp",
+    "thumb": "assets/djs/thumbs/an-nimat.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "edu-schwartz": {
+    "path": "assets/djs/edu-schwartz.webp",
+    "thumb": "assets/djs/thumbs/edu-schwartz.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "teclas": {
+    "path": "assets/djs/teclas.webp",
+    "thumb": "assets/djs/thumbs/teclas.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "gromma": {
+    "path": "assets/djs/gromma.webp",
+    "thumb": "assets/djs/thumbs/gromma.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "sone": {
+    "path": "assets/djs/sone.webp",
+    "thumb": "assets/djs/thumbs/sone.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "cesare-vs-disorder": {
+    "path": "assets/djs/cesare-vs-disorder.webp",
+    "thumb": "assets/djs/thumbs/cesare-vs-disorder.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "baldacci": {
+    "path": "assets/djs/baldacci.webp",
+    "thumb": "assets/djs/thumbs/baldacci.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
+  },
+  "caran": {
+    "path": "assets/djs/caran.webp",
+    "thumb": "assets/djs/thumbs/caran.webp",
+    "source": "Divulgação",
+    "width": 720,
+    "height": 720
   }
 }

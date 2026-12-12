@@ -16,7 +16,7 @@ const NAV = [
   ["conta", "/conta", "Login / Cadastro"],
   ["ranking", "/ranking", "Avaliação dos DJs"],
   ["temperatura", "/intermediacao", "Intermediação de ingressos"],
-  ["spotted", "/spotted", "Spotted Bayle"],
+  ["clubes", "/clubes", "Clubes do Brasil"],
   ["after", "/after", "Onde é o after?"],
   ["album", "/album", "Bayle All Stars Album"],
   ["clube", "/clube", "BB Network"],
@@ -54,12 +54,12 @@ const CLARITY_TAG = "<script type=\"text/javascript\">(function(c,l,a,r,i,t,y){\
 
 function layout(meta, body) {
   if (meta.nav === 'moderacao') return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Moderação · Brazilian Bayle</title><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#1c2430"><link rel="icon" href="/assets/favicon-32.png"><link rel="stylesheet" href="/moderacao.css">${CLARITY_TAG}</head><body>${body.trim()}<script src="/assets/vendor/supabase-2.49.8.js"></script><script src="/backend-config.js"></script><script src="/backend.js"></script><script src="/events-2026.js"></script><script src="/moderation.js"></script></body></html>`;
-  if (meta.nav === 'links') return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Links oficiais · Brazilian Bayle</title><meta name="description" content="${esc(meta.description)}"><link rel="canonical" href="${SITE}/links"><meta name="theme-color" content="#080908"><meta property="og:type" content="website"><meta property="og:title" content="Brazilian Bayle · Links oficiais"><meta property="og:description" content="${esc(meta.description)}"><meta property="og:url" content="${SITE}/links"><meta property="og:image" content="${SITE}/assets/og-brazilian-v3.jpg"><link rel="icon" href="/assets/favicon-32.png"><link rel="preload" href="/assets/fonts/syne-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/hero-dj-poster-800.webp" as="image"><link rel="stylesheet" href="/styles.css">${CLARITY_TAG}</head><body class="page-links"><a class="skip" href="#conteudo">Pular para os links</a>${body.trim()}<script src="/media-guard.js" defer></script></body></html>`;
+  if (meta.nav === 'links') return `<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Links oficiais · Brazilian Bayle</title><meta name="robots" content="noindex"><meta name="description" content="${esc(meta.description)}"><link rel="canonical" href="${SITE}/links"><meta name="theme-color" content="#080908"><meta property="og:type" content="website"><meta property="og:title" content="Brazilian Bayle · Links oficiais"><meta property="og:description" content="${esc(meta.description)}"><meta property="og:url" content="${SITE}/links"><meta property="og:image" content="${SITE}/assets/og-brazilian-v3.jpg"><link rel="icon" href="/assets/favicon-32.png"><link rel="preload" href="/assets/fonts/syne-700.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/hero-dj-poster-800.webp" as="image"><link rel="stylesheet" href="/styles.css">${CLARITY_TAG}</head><body class="page-links"><a class="skip" href="#conteudo">Pular para os links</a>${body.trim()}<script src="/media-guard.js" defer></script></body></html>`;
   const url = SITE + (meta.path === "/" ? "/" : meta.path);
-  const title = meta.path === "/" ? meta.title : `${meta.title} · Brazilian Bayle`;
+  const title = meta.path === "/" || meta.title.endsWith("Brazilian Bayle") ? meta.title : `${meta.title} · Brazilian Bayle`;
   const jsonld = [ORG, WEBSITE, ...(meta.jsonld || [])].map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join("\n");
   const navLinks = NAV.map(([k, href, label, only], i) =>
-    `<li${only ? " hidden data-owner-only" : ""}><a href="${href}"${meta.nav === k ? ' aria-current="page"' : ""}><span class="mono">${String(i + 1).padStart(2, "0")}</span>${label}${only ? ' <span class="owner-badge" data-owner-badge hidden></span>' : ""}</a></li>`).join("\n        ");
+    `<li${only ? " hidden data-owner-only" : ""}><a href="${href}"${meta.nav === k || (k === "temperatura" && meta.nav === "festa") ? ' aria-current="page"' : ""}><span class="mono">${String(i + 1).padStart(2, "0")}</span>${label}${only ? ' <span class="owner-badge" data-owner-badge hidden></span>' : ""}</a></li>`).join("\n        ");
 
   return `<!doctype html>
 <html lang="pt-BR">
@@ -107,7 +107,7 @@ ${CLARITY_TAG}</head>
   <p class="mbar-tag"><b><img class="mbar-wordmark" src="/assets/logo-menu-b6-240.webp" alt="Brazilian Bayle" width="115" height="54"></b></p>
   <div class="mbar-access">
   <a href="/" class="mbar-logo" aria-label="Brazilian Bayle, início"><img src="/assets/papagaio-logo.png?v=2" alt="" width="79" height="180"></a>
-  <div class="account-nav"><a class="mbar-account" id="headerLogin" href="/conta">Entrar/Cadastrar</a><button type="button" class="header-user" id="headerUser" aria-expanded="false" aria-controls="headerAccountMenu" hidden><span id="headerNickname"></span><span aria-hidden="true">⌄</span></button><div class="header-account-menu" id="headerAccountMenu" hidden><a href="/conta">Configurações da conta</a><a href="/album">Meu álbum</a><a href="/spotted">Spotted</a><a href="/moderacao" data-owner-only hidden>👑 Moderação <span class="owner-badge" data-owner-badge hidden></span></a><button type="button" id="headerSignOut">Sair da conta</button><p id="headerAccountStatus" role="status"></p></div></div>
+  <div class="account-nav"><a class="mbar-account" id="headerLogin" href="/conta">Entrar/Cadastrar</a><button type="button" class="header-user" id="headerUser" aria-expanded="false" aria-controls="headerAccountMenu" hidden><span id="headerNickname"></span><span aria-hidden="true">⌄</span></button><div class="header-account-menu" id="headerAccountMenu" hidden><a href="/conta">Configurações da conta</a><a href="/album">Meu álbum</a><a href="/moderacao" data-owner-only hidden>👑 Moderação <span class="owner-badge" data-owner-badge hidden></span></a><button type="button" id="headerSignOut">Sair da conta</button><p id="headerAccountStatus" role="status"></p></div></div>
   </div>
 </div>
 
@@ -201,6 +201,7 @@ ${meta.nav === "after" ? '<script src="/assets/vendor/leaflet-1.9.4/leaflet.js" 
 ${meta.nav === "album" ? '<script src="/album.js" defer></script>' : ""}
 ${meta.nav === "manifesto" ? '<script src="/manifesto.js" defer></script>' : ""}
 ${meta.nav === "temperatura" ? '<script src="/temperatura.js" defer></script><script src="/ingressos.js" defer></script>' : ""}
+${meta.nav === "festa" ? '<script src="/ingressos.js" defer></script><script src="/festa.js" defer></script>' : ""}
 </body>
 </html>
 `;
@@ -235,6 +236,10 @@ for (const f of fs.readdirSync(OUT)) if (f.endsWith(".html")) fs.rmSync(path.joi
 
 const pages = fs.readdirSync(path.join(ROOT, "src/pages")).filter(f => f.endsWith(".html"));
 const urls = [];
+// lastmod do sitemap: data do último commit dos arquivos de onde a página sai (mudança só de layout não conta)
+const { execSync } = require("child_process");
+const lastmod = {}, gitDates = {};
+const gitDate = files => gitDates[files.join("|")] ??= (() => { try { return execSync(`git log -1 --format=%cs -- ${files.map(x => JSON.stringify(x)).join(" ")}`, { cwd: ROOT, encoding: "utf8" }).trim(); } catch { return ""; } })();
 for (const f of pages) {
   const raw = fs.readFileSync(path.join(ROOT, "src/pages", f), "utf8");
   const m = raw.match(/^<!--meta\s*([\s\S]*?)-->/);
@@ -250,7 +255,7 @@ for (const f of pages) {
   const out = path.join(OUT, `${name}.html`); // /ranking → ranking.html (cleanUrls no vercel.json)
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, html);
-  if (!meta.noindex) urls.push(meta.path);
+  if (!meta.noindex) { urls.push(meta.path); lastmod[meta.path] = gitDate([`src/pages/${f}`]); }
 }
 
 /* ---------- DJ Pédia: índice A–Z e um verbete por DJ (dados em src/data) ----------
@@ -264,6 +269,7 @@ const ALBUM_PEDIA = readJson("album-pedia.json").filter(a => !HIDDEN.has(a.slug)
 const DJLIST = [...readJson("djs.json"), ...readJson("curitiba.json").map(d => ({ ...d, curitiba: true })), ...ALBUM_PEDIA.map(a => ({ nome: a.nome, estilo: a.genero, grupo: a.grupo, album: a })), ...readJson("pedia-extra.json").map(e => ({ ...e, extra: true }))]; // pedia-extra: DJs só da DJ Pédia, sem figurinha
 const PROFILES = Object.fromEntries(readJson("djpedia.json").map(p => [p.slug, p]));
 const NI = "não informado";
+const DJ_ALIAS = readJson("dj-alias.json"); // grafia do line-up -> slug do verbete (Ratier -> renato-ratier)
 const DJ_PHOTOS = readJson("dj-photos.json");
 // verbete automático dos DJs do álbum: só com o que está na figurinha (país, gênero, DJ Mag, início, faixa)
 for (const a of ALBUM_PEDIA) {
@@ -285,19 +291,19 @@ function rankingOrder() {
     return seed.SEED.map(d => ({ n: d.name, nota: seed.CRIT.reduce((a, [k]) => a + d.sums[k] / d.w, 0) })).sort((a, b) => b.nota - a.nota).map(d => d.n);
   } catch { return readJson("djs.json").map(d => d.nome) } // sem o app.js, cai na ordem do djs.json
 }
-const writePage = (rel, meta, body) => {
+const writePage = (rel, meta, body, sources = []) => {
   const out = path.join(OUT, rel + ".html");
   fs.mkdirSync(path.dirname(out), { recursive: true });
   fs.writeFileSync(out, optimize(layout(meta, body)));
-  if (!meta.noindex) urls.push(meta.path);
+  if (!meta.noindex) { urls.push(meta.path); if (sources.length) lastmod[meta.path] = gitDate(sources); }
 };
 /* ---------- Loja: uma página por camiseta (/loja/<slug>) ---------- */
 fs.rmSync(path.join(OUT, "loja"), { recursive: true, force: true });
-for (const pg of require("./produto.js")(readJson("produtos.json"), SITE)) writePage(pg.rel, pg.meta, pg.body);
-for (const pg of require("./cropped.js")(readJson("croppeds.json"), SITE)) writePage(pg.rel, pg.meta, pg.body);
+for (const pg of require("./produto.js")(readJson("produtos.json"), SITE)) writePage(pg.rel, pg.meta, pg.body, ["src/data/produtos.json", "_local/produto.js"]);
+for (const pg of require("./cropped.js")(readJson("croppeds.json"), SITE)) writePage(pg.rel, pg.meta, pg.body, ["src/data/croppeds.json", "_local/cropped.js"]);
 const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/${s}.${x}`).find(f => fs.existsSync(path.join(ROOT, f)));
 {
-  fs.rmSync(path.join(OUT, "djindex"), { recursive: true, force: true });
+  fs.rmSync(path.join(OUT, "djindex"), { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
   const sorted = [...DJLIST].sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR", { sensitivity: "base" }));
   // gênero principal = o primeiro da ficha; dentro de cada gênero, a ordem do ranking (notas da pré-temporada do app.js)
   const cap = g => g ? g[0].toUpperCase() + g.slice(1).toLowerCase() : "Outros";
@@ -354,7 +360,7 @@ const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/
         <ul>${groups[l].map(d => { const s = slugify(d.nome), p = PROFILES[s], full = p?.fontes?.length || p?.fonte_texto;
           return `<li id="${s}"><a class="wiki-item${full ? "" : " is-soon"}" href="/djindex/${s}">
             ${DJ_PHOTOS[s] ? `<img class="wiki-portrait" src="/${DJ_PHOTOS[s].thumb}?v=2" alt="${esc(d.nome)}" width="384" height="288" loading="lazy" decoding="async">` : `<span class="ge-badge" aria-hidden="true">${ini(d.nome)}</span>`}
-            <span class="wiki-name">${esc(d.nome)}</span>
+            <span class="wiki-name">${esc(d.nome)}</span>${Object.entries(DJ_ALIAS).filter(([, v]) => v === s).map(([k]) => `<span class="sr-only"> ${esc(k.replace(/-/g, " "))}</span>`).join("")}
             <span class="wiki-meta">${d.curitiba ? "Bayle Curitibano" : (p?.origem && p.origem !== NI ? p.origem + " · " : "") + d.estilo}</span>
             <span class="wiki-status mono">${full ? "Ler verbete →" : d.album ? "Ver ficha →" : "Ficha em construção →"}</span>
           </a></li>` }).join("")}</ul>
@@ -362,7 +368,7 @@ const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/
     </div>
     <p class="example-note mono">Os textos são enviados pela Brazilian Bayle, reunidos de todas as fontes públicas.</p>
   </div>
-</section>`);
+</section>`, ["src/data/djs.json", "src/data/curitiba.json", "src/data/album-pedia.json", "src/data/pedia-extra.json", "src/data/djpedia.json"]);
 
   const list = arr => (arr || []).filter(Boolean);
   for (const d of sorted) {
@@ -418,15 +424,44 @@ const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/
       </div>
     </div>
   </div>
-</article>`);
+</article>`, ["src/data/djpedia.json", "src/data/dj-photos.json"]);
   }
+}
+
+/* ---------- Intermediação: uma página por festa (/intermediacao/<id>), montada em _local/festa.js ---------- */
+fs.rmSync(path.join(OUT, "intermediacao"), { recursive: true, force: true, maxRetries: 5, retryDelay: 200 });
+let FESTA_ALIAS = {}; // id da agenda -> id da página, quando a mesma festa tem dois ids
+{
+  const djSlugs = new Set(DJLIST.map(d => slugify(d.nome)));
+  const hoje = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
+  const fotoDJ = s => DJ_PHOTOS[s]?.thumb || (fs.existsSync(path.join(ROOT, "assets/djs/thumbs", s + ".webp")) ? "assets/djs/thumbs/" + s + ".webp" : null);
+  const paginas = require("./festa.js")({ temp: readJson("temperatura.json"), events: readJson("events-2026.json").events, SITE, slugify, temDJ: s => djSlugs.has(s), fotoDJ, hoje, alias: DJ_ALIAS });
+  FESTA_ALIAS = paginas.aliases;
+  for (const pg of paginas)
+    writePage(pg.rel, pg.meta, pg.body, ["src/data/temperatura.json", "src/data/events-2026.json", "_local/festa.js"]);
+}
+
+/* ---------- Clubes do Brasil: /clubes e uma página por clube (/clubes/<slug>), montadas em _local/clube.js ----------
+   Conteúdo em src/data/clubes-paginas/*.json; fotos em assets/clubes/<slug>/; estilo em _local/clube.css (vai embutido
+   na página) e galeria ampliada em clubes.js. */
+fs.rmSync(path.join(OUT, "clubes"), { recursive: true, force: true });
+{
+  const dir = path.join(ROOT, "src/data/clubes-paginas");
+  const paginas = fs.readdirSync(dir).filter(f => f.endsWith(".json")).sort().map(f => JSON.parse(fs.readFileSync(path.join(dir, f), "utf8")));
+  const djSlugs = new Set(DJLIST.map(d => slugify(d.nome)));
+  const hoje = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
+  const fotoDJ = s => DJ_PHOTOS[s]?.thumb || (fs.existsSync(path.join(ROOT, "assets/djs/thumbs", s + ".webp")) ? "assets/djs/thumbs/" + s + ".webp" : null);
+  const css = `<style>${fs.readFileSync(path.join(__dirname, "clube.css"), "utf8").replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n")}</style>`;
+  for (const pg of require("./clube.js")({ paginas, temp: readJson("temperatura.json"), events: readJson("events-2026.json").events, SITE, slugify, temDJ: s => djSlugs.has(s), fotoDJ, hoje, nomeDJ: s => DJLIST.find(d => slugify(d.nome) === s)?.nome, temFesta: id => fs.existsSync(path.join(OUT, "intermediacao", id + ".html")) }))
+    writePage(pg.rel, pg.meta, css + pg.body + '<script src="/clubes.js" defer></script>', ["src/data/clubes-paginas", "src/data/temperatura.json", "src/data/events-2026.json", "_local/clube.js", "_local/clube.css"]);
+  fs.copyFileSync(path.join(ROOT, "clubes.js"), path.join(OUT, "clubes.js"));
 }
 
 copyDir(path.join(ROOT, "assets"), path.join(OUT, "assets"));
 const css = fs.readFileSync(path.join(ROOT, "assets/fonts/fonts.css"), "utf8") + fs.readFileSync(path.join(ROOT, "styles.css"), "utf8");
 // CSS enxuto: fontes embutidas, sem comentários nem espaços sobrando
 fs.writeFileSync(path.join(OUT, "styles.css"), css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n"));
-for (const js of ["backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
+for (const js of ["backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "festa.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
 // promoções ligadas em src/data/vitrine.json valem também na sacola (commerce.js)
 { const ativas = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/vitrine.json"), "utf8")).promocoes.filter(p => p.ativo).map(p => p.id);
   const f = path.join(OUT, "commerce.js"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("/*PROMOS*/[]", JSON.stringify(ativas))); }
@@ -435,10 +470,12 @@ fs.copyFileSync(path.join(ROOT, "moderacao.css"), path.join(OUT, "moderacao.css"
 fs.mkdirSync(path.join(OUT, "quiz"), { recursive: true });
 for (const f of ["index.html", "quiz.css", "quiz.js", "trilha1.json", "extra.css", "extra.js"]) fs.copyFileSync(path.join(ROOT, "quiz-src", f), path.join(OUT, "quiz", f));
 fs.copyFileSync(path.join(ROOT, "assets", "favicon.ico"), path.join(OUT, "favicon.ico"));
+// validação do Google Search Console (propriedade https://brazilianbayle.com.br/): não remover
+fs.writeFileSync(path.join(OUT, "googleca34e42dc6a5d378.html"), "google-site-verification: googleca34e42dc6a5d378.html");
 fs.writeFileSync(path.join(OUT, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.writeFileSync(path.join(OUT, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${urls.map(u => `  <url><loc>${SITE}${u}</loc></url>`).join("\n")}
+${urls.map(u => `  <url><loc>${SITE}${u}</loc>${lastmod[u] ? `<lastmod>${lastmod[u]}</lastmod>` : ""}</url>`).join("\n")}
 </urlset>
 `);
 fs.writeFileSync(path.join(OUT, "llms.txt"), `# Brazilian Bayle
@@ -454,7 +491,6 @@ Instagram: ${IG}
 - [Avaliação dos DJs](${SITE}/ranking): nota da pista aos DJs, festa a festa, por clube.
 - [DJ Index](${SITE}/djindex): enciclopédia dos principais DJs do Brasil e do mundo, por gênero, com origem e trajetória.
 - [Agenda](${SITE}/agenda): próximos encontros da comunidade, incluindo a Brazilian Bayle, a Festa (05/12/2026).
-- [Spotted Bayle](${SITE}/spotted): registros e comentários da pista nas festas.
 - [Onde é o after?](${SITE}/after): como a comunidade encontra o after de cada festa.
 - [Bayle All Stars Album](${SITE}/album): álbum de figurinhas dos DJs.
 - [BB Network](${SITE}/clube): rede de clubes e casas parceiras.
@@ -470,7 +506,7 @@ Instagram: ${IG}
 const BR_RE = /Brasil|, (São Paulo|Rio de Janeiro|Minas Gerais|Goiás|Paraná|Santa Catarina|Mato Grosso|Bahia|Pernambuco|Ceará|Rio Grande|Distrito)|^(São Paulo|Rio de Janeiro|Minas Gerais|Goiás|Santa Catarina|Rio Grande do Sul)|^Florian|Goiânia|Curitiba|Brasília/;
 const isBrazilian = d => { const s = slugify(d.nome), p = PROFILES[s] || {}; if (d.curitiba) return true; if (d.extra) return d.pais === "Brasil" || d.br === true || d.pais === "A confirmar"; if (d.album) return d.album.paisNome === "Brasil"; if (s === "cloonee") return false; return BR_RE.test(p.origem || "") || (!p.origem && /brasileir/i.test(p.resumo || "")); };
 const DJNAMES = (() => { const m = fs.readFileSync(path.join(ROOT, "app.js"), "utf8").match(/const DJS = \[[\s\S]*?\]\];/); if (!m) return []; const v = {}; new Function("v", m[0].replace("const DJS", "v.d") + ";")(v); return (v.d || []).map(d => d[0]); })();
-fs.writeFileSync(path.join(OUT,"events-2026.js"),"window.BRB_DJNAMES="+JSON.stringify(DJNAMES)+";window.BRB_BR="+JSON.stringify([...new Set(DJLIST.filter(isBrazilian).map(d=>slugify(d.nome)))])+";window.BRB_PEDIA="+JSON.stringify([...new Set(DJLIST.filter(d=>!d.curitiba).map(d=>slugify(d.nome)))])+";window.BRB_EVENTS="+JSON.stringify(readJson("events-2026.json").events)+";window.BRB_CLUBS="+JSON.stringify(readJson("clubes.json").clubes)+";window.BRB_TEMP="+JSON.stringify((({ clubs, festas }) => ({ clubs, festas }))(readJson("temperatura.json")))+";");
+fs.writeFileSync(path.join(OUT,"events-2026.js"),"window.BRB_DJNAMES="+JSON.stringify(DJNAMES)+";window.BRB_BR="+JSON.stringify([...new Set(DJLIST.filter(isBrazilian).map(d=>slugify(d.nome)))])+";window.BRB_PEDIA="+JSON.stringify([...new Set(DJLIST.filter(d=>!d.curitiba).map(d=>slugify(d.nome)))])+";window.BRB_DJPAGE="+JSON.stringify([...new Set(DJLIST.filter(d=>!HIDDEN.has(slugify(d.nome))).map(d=>slugify(d.nome)))])+";window.BRB_DJALIAS="+JSON.stringify(DJ_ALIAS)+";window.BRB_EVENTS="+JSON.stringify(readJson("events-2026.json").events)+";window.BRB_CLUBS="+JSON.stringify(readJson("clubes.json").clubes)+";window.BRB_TEMP="+JSON.stringify((({ clubs, festas }) => ({ clubs, festas: festas.map(f => FESTA_ALIAS[f.id] ? { ...f, pagina: FESTA_ALIAS[f.id] } : f) }))(readJson("temperatura.json")))+";");
 // Content hashes prevent old CSS and card scripts being mixed after a deploy.
 const crypto = require('crypto');
 const versioned = ['styles.css','meta-shop.js','commerce.js','card-effects.js','app.js','support.js','session-menu.js','points-badge.js','account.js','management.js','backend.js','spotted.js','album.js','after.js','djedit.js','djindex.js','moderation.js','temperatura.js','ingressos.js','events-2026.js','after-motion.js'].map(file => [file, crypto.createHash('sha256').update(fs.readFileSync(path.join(OUT,file))).digest('hex').slice(0,12)]);
@@ -514,7 +550,10 @@ RewriteRule ^loja/camiseta-thay9/?$ /loja/camiseta-i-want-your-soul [R=301,L]
 RewriteRule ^loja/camiseta-thay1/?$ /loja/camiseta-sorry-im-nonverbal-right-now [R=301,L]
 RewriteRule ^loja/camiseta-thay2/?$ /loja/camiseta-the-last-romantic [R=301,L]
 RewriteRule ^temperatura/?$ /intermediacao [R=301,L]
+RewriteRule ^spotted/?$ /ranking#votar [R=301,NE,L]
+${Object.entries(FESTA_ALIAS).map(([de, para]) => `RewriteRule ^intermediacao/${de}/?$ /intermediacao/${para} [R=301,L]`).join(String.fromCharCode(10))}
 RewriteRule ^djpedia/?$ /djindex [R=301,L]
+${Object.entries(DJ_ALIAS).map(([de, para]) => `RewriteRule ^djindex/${de}/?$ /djindex/${para} [R=301,L]`).join(String.fromCharCode(10))}
 RewriteRule ^djpedia/(.+)$ /djindex/$1 [R=301,L]
 RewriteRule ^loja/camiseta-(?:vintage-culture|techno-addict|thay3)/?$ /loja [R=301,L]
 RewriteRule ^loja/camiseta-a-pista-e-brasileira/?$ /loja [R=301,L]

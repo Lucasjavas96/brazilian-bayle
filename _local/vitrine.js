@@ -83,8 +83,7 @@ const modelo = (p, who, cor) => {
   return existe(est) ? sm(est) : "";
 };
 
-function produtos(data) {
-  return data.produtos.map(p => {
+function card(p) {
     const who = p.tipo === "cropped" ? "mulher" : "homem";
     const comFem = p.categorias.includes("feminino") && p.tipo !== "cropped";
     const cs = coresCard(p);
@@ -99,6 +98,21 @@ function produtos(data) {
     const dots = cs.map((c, k) => `<button type="button" class="bbs-dot" data-cor="${c}" style="--c:${corHex(p, c)}" aria-pressed="${k ? "false" : "true"}" aria-label="${esc(corNome(p, c))}"></button>`).join("");
     return `<article class="bbs-card" data-cat="${p.categorias.join(" ")} ${p.tipo}" data-id="${esc(p.id)}" data-tipo="${p.tipo}" data-price="${Number(String(p.preco).replace(",", ""))}" data-nome="${esc(p.nome)}" data-thumb="${photo(p, who, "preta")}" data-cor="preta" data-fotos="${esc(JSON.stringify(fotos))}"><a class="bbs-card-photo" href="/loja/${esc(p.slug)}"><img class="bbs-card-main${f0.p ? " bbs-card-peca" : ""}" src="${main}" alt="${esc(p.nome)}, ${TIPO[p.tipo].toLowerCase()} preta, estampa nas costas" width="860" height="1142" loading="lazy"><img class="bbs-card-alt" src="${alt}" alt="" width="860" height="1142" loading="lazy">${p.tipo === "cropped" ? `<span class="bbs-tag">Cropped</span>` : ""}</a>
 <div class="bbs-card-info"><h3><a href="/loja/${esc(p.slug)}">${esc(p.nome)}</a></h3><p class="bbs-card-type">${TIPO[p.tipo]}</p><div class="bbs-card-row"><p class="bbs-price">R$ ${esc(p.preco)}</p><div class="bbs-colors" role="group" aria-label="Cor de ${esc(p.nome)}">${dots}</div></div><div class="bbs-sizes" role="group" aria-label="Tamanho de ${esc(p.nome)}">${sizes}</div><a class="bbs-buy" href="/loja/${esc(p.slug)}" aria-label="Comprar ${esc(p.nome)}">Comprar</a></div></article>`;
+}
+
+/* grade dividida em coleções (drops), na ordem de data.colecoes; o que sobra vai para "Mais da loja" */
+function produtos(data) {
+  const byId = new Map(data.produtos.map(p => [p.id, p]));
+  const usados = new Set();
+  const grupos = (data.colecoes || []).map(c => ({ ...c, itens: c.ids.map(id => byId.get(id)).filter(Boolean) }));
+  grupos.forEach(c => c.itens.forEach(p => usados.add(p.id)));
+  const resto = data.produtos.filter(p => !usados.has(p.id));
+  if (!grupos.length) return `<div class="bbs-grid">${resto.map(card).join("")}</div>`;
+  if (resto.length) grupos.push({ nome: "Mais da loja", itens: resto });
+  return grupos.map((c, i) => {
+    const id = "drop-" + c.nome.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+    const kicker = c.kicker ? esc(c.kicker) : i < (data.colecoes || []).length ? `Coleção ${String(i + 1).padStart(2, "0")}${c.sub ? " · " + esc(c.sub) : ""}` : "Outras peças";
+    return `<section class="bbs-drop" id="${id}" aria-labelledby="${id}-t"><header class="bbs-drop-head"><p class="bbs-kicker">${kicker}</p><h3 class="bbs-drop-title" id="${id}-t">${esc(c.nome)}</h3><p class="bbs-drop-n">${c.itens.length} ${c.itens.length === 1 ? "estampa" : "estampas"}</p></header><div class="bbs-grid">${c.itens.map(card).join("")}</div></section>`;
   }).join("");
 }
 
