@@ -33,3 +33,4 @@ __pycache__/
 
 # Arquivos de impressão das estampas: privados, ficam fora do repo (pasta BRB/estampas-zip-privado)
 assets/shop/estampas-costas/**/*.zip
+graphify-out/

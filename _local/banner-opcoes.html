@@ -1,0 +1,84 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Opções de banner · Loja Brazilian Bayle</title>
+<link rel="stylesheet" href="/styles.css">
+<style>
+@font-face{font-family:Syne;src:url(/assets/fonts/syne-700.woff2);font-weight:700 800}
+@font-face{font-family:"Inter Tight";src:url(/assets/fonts/intertight-400.woff2);font-weight:400 700}
+@font-face{font-family:Cormorant;src:url(/assets/fonts/cormorantgaramond-i500.woff2);font-style:italic}
+@font-face{font-family:"JetBrains Mono";src:url(/assets/fonts/jetbrainsmono-500.woff2)}
+body.bo{margin:0;background:#0a0a0a;color:#f6f4ef;font-family:"Inter Tight",Arial,sans-serif;--neon:#5CFF2E}
+.bo .wrap{padding:0 clamp(16px,3vw,40px) 72px}
+.bo .op{margin:56px 0 18px;display:flex;gap:6px 18px;align-items:baseline;flex-wrap:wrap}
+.bo .op b{font:700 22px Syne;color:#FFD400}.bo .op span{color:#a3a09a;font-size:15px;max-width:64ch}
+.bo .bn{position:relative;display:block;height:clamp(460px,40vw,600px);overflow:hidden;border-radius:4px;background:#111;color:#f6f4ef;isolation:isolate}
+.bo .bn h2{font:700 clamp(40px,5.4vw,88px)/.95 Syne;letter-spacing:-.03em;margin:0;text-wrap:balance}
+.bo .bn em{font:italic 500 1.12em/.8 Cormorant,serif;letter-spacing:-.01em}
+.bo .bn p{margin:0;font-size:17px;line-height:1.4}
+.bo .cta{display:inline-block;font-weight:700;font-size:16px;padding:16px 28px;border-radius:999px;background:#FFD400;color:#0a0a0a;align-self:flex-start;text-decoration:none}
+.bo .cta:hover{transform:translate(2px,2px)}
+.bo .bn img{display:block}
+/* 1 */
+.bo .b1{background:#050505;display:grid;grid-template-columns:1fr 1fr}
+.b1 .t{padding:clamp(24px,3.4vw,48px);display:flex;flex-direction:column;gap:22px;justify-content:center}
+.bo .b1 em{color:var(--neon)}.bo .b1 .cta{background:var(--neon)}
+.b1 .f{overflow:hidden}.b1 .f img{width:100%;height:100%;object-fit:cover;object-position:50% 24%}
+/* 2 */
+.bo .b2{background:#FFD400;color:#0a0a0a}
+.b2 .t{padding:20px clamp(24px,3.4vw,48px);display:flex;justify-content:space-between;align-items:center;gap:20px;height:36%;box-sizing:border-box}
+.bo .b2 h2{font-size:clamp(34px,4.4vw,70px)}.bo .b2 em{color:#002776}
+.bo .b2 .cta{background:#0a0a0a;color:#FFD400;flex:none;align-self:center}
+.b2 .row{display:grid;grid-template-columns:repeat(5,1fr);height:64%}
+.b2 .row a{overflow:hidden}.b2 .row img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;transition:transform .4s}.b2 .row a:hover img{transform:scale(1.05)}
+/* 3 */
+.bo .b3{background:#009C3B;display:grid;grid-template-columns:1.5fr 1fr}
+.b3 .t{padding:clamp(22px,3vw,42px);display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.b3 ol{list-style:none;margin:0;padding:0}.bo .b3 li a{font:700 clamp(25px,3.5vw,54px)/1.12 Syne;letter-spacing:-.03em;color:#FFD400;text-decoration:none;display:block}
+.bo .b3 li a:hover,.bo .b3 li a:focus-visible{color:#fff}
+.b3 .hd{display:flex;justify-content:space-between;gap:12px}.bo .b3 em{font-size:26px;line-height:1}
+.b3 .f{overflow:hidden}.b3 .f img{width:100%;height:100%;object-fit:cover;object-position:50% 24%}
+/* 4 */
+.b4 video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%;z-index:-2}
+.b4::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.86),rgba(0,0,0,.45) 55%,rgba(0,0,0,.1))}
+.b4 .t{height:100%;box-sizing:border-box;padding:clamp(24px,3.4vw,48px);display:flex;flex-direction:column;justify-content:flex-end;gap:20px}
+.bo .b4 em{color:#FFD400}
+/* 5 */
+.bo .b5{background:#002776;display:grid;grid-template-columns:1fr 1.1fr 1fr}
+.b5 .f{overflow:hidden}.b5 .f img{width:100%;height:100%;object-fit:cover;object-position:50% 24%}
+.b5 .t{display:flex;flex-direction:column;justify-content:center;gap:22px;padding:24px clamp(16px,2vw,32px);text-align:center}
+.bo .b5 h2{font-size:clamp(36px,4vw,64px)}.bo .b5 em{color:#FFD400}.bo .b5 .cta{align-self:center}
+/* promos iguais às da loja, empilhadas */
+.bo .bbs{min-height:0;background:none}.bo .bbs-hero{margin:0}.bo .bbs-track{gap:24px}.bo .bbs-slide{grid-area:auto;opacity:1;visibility:visible}.bo .bbs-dots{display:none}
+@media(max-width:700px){
+.bo .bn{height:600px}.bo .bn h2{font-size:40px}
+.bo .b1{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}.b1 .f{order:-1;min-height:0}.b1 .t{gap:14px;padding:20px}
+.b2 .t{flex-direction:column;align-items:flex-start;justify-content:center;height:42%;gap:16px}.bo .b2 .cta{align-self:flex-start}.b2 .row{grid-template-columns:1fr 1fr;height:58%}.b2 .row a:nth-child(n+3){display:none}
+.bo .b3{grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr)}.b3 .f{min-height:0}.b3 .t{padding:20px}.bo .b3 li a{font-size:25px}
+.bo .b5{grid-template-columns:1fr 1fr;grid-template-rows:minmax(0,1fr) auto}.b5 .f{min-height:0}.b5 .t{grid-column:1/-1;order:3;padding:20px;gap:14px}
+}
+@media(prefers-reduced-motion:reduce){.b2 .row img{transition:none}}
+</style></head><body class="bo page-loja"><main class="wrap">
+<div class="op"><b>1. Papagaio neon</b><span>O símbolo da marca na frente. Foto colorida, verde neon no preto.</span></div>
+<section class="bn b1"><div class="t"><h2>A pista é brasileira. E sempre <em>vai ser.</em></h2><p>Papagaio Neon · Oversized · R$ 149,90</p><a class="cta" href="/loja/camiseta-papagaio-neon">Vestir o papagaio</a></div><div class="f"><img src="/assets/shop/estudio-hotprint/techno-addict-papagaio-neon-oversized-homem-preta.webp" alt="Camiseta Papagaio Neon preta, de costas"></div></section>
+<div class="op"><b>2. Pelas costas</b><span>Cinco estampas lado a lado. Cada foto leva para a sua camiseta.</span></div>
+<section class="bn b2"><div class="t"><h2>A galera se reconhece <em>pelas costas.</em></h2><a class="cta" href="/loja#vitrine">Escolher a minha</a></div><div class="row">
+<a href="/loja/camiseta-thay6"><img src="/assets/shop/estudio-hotprint/lost-in-the-groove-oversized-homem-off-white.webp" alt="Lost in the Groove"></a>
+<a href="/loja/camiseta-keep-following-the-bayle"><img src="/assets/shop/estudio-hotprint/keep-following-oversized-mulher-preta.webp" alt="Keep Following the Bayle"></a>
+<a href="/loja/camiseta-make-djs-mix-again"><img src="/assets/shop/estudio-hotprint/make-djs-mix-again-oversized-homem-cinza.webp" alt="Make DJs Mix Again"></a>
+<a href="/loja/cropped-girls-just-wanna-have-techno"><img src="/assets/shop/estudio-hotprint/girls-just-wanna-have-techno-cropped-mulher-preta.webp" alt="Girls just wanna have techno"></a>
+<a href="/loja/camiseta-que-festa-boa"><img src="/assets/shop/estudio-hotprint/que-festa-boa-oversized-homem-off-white.webp" alt="Que Festa Boa"></a></div></section>
+<div class="op"><b>3. Line-up</b><span>As frases das camisas como cartaz de festa. Passe o mouse e a foto troca.</span></div>
+<section class="bn b3"><div class="t"><div class="hd"><em>Line-up da casa</em><p>Oversized e cropped</p></div><ol>
+<li><a href="/loja/camiseta-make-djs-mix-again" data-f="make-djs-mix-again-oversized-homem-preta">Make DJs mix again</a></li>
+<li><a href="/loja/camiseta-thay6" data-f="lost-in-the-groove-oversized-homem-preta">Lost in the groove</a></li>
+<li><a href="/loja/camiseta-que-festa-boa" data-f="que-festa-boa-oversized-homem-preta">Que festa boa</a></li>
+<li><a href="/loja/camiseta-nem-bateu" data-f="nem-bateu-oversized-homem-preta">Nem bateu</a></li>
+<li><a href="/loja/cropped-girls-just-wanna-have-techno" data-f="girls-just-wanna-have-techno-cropped-mulher-preta">Girls just wanna have techno</a></li></ol><p>Da cabine pra resenha.</p></div><div class="f"><img id="lu" src="/assets/shop/estudio-hotprint/make-djs-mix-again-oversized-homem-preta.webp" alt=""></div></section>
+<div class="op"><b>4. Vídeo da cabine</b><span>O set de verdade rolando no fundo. Vende o momento antes da peça.</span></div>
+<section class="bn b4"><video src="/assets/hero-dj.mp4" poster="/assets/hero-dj-poster.jpg" muted loop playsinline></video><div class="t"><h2>Do set ao after, <em>de Bayle.</em></h2><p>Camisetas feitas por quem vive a pista.</p><a class="cta" href="/loja#vitrine">Ver as camisetas</a></div></section>
+<div class="op"><b>5. Dois lados da pista</b><span>Oversized de um lado, cropped do outro. Azul do Brasil no meio.</span></div>
+<section class="bn b5"><div class="f"><img src="/assets/shop/estudio-hotprint/keep-following-oversized-homem-off-white.webp" alt="Keep Following the Bayle, oversized"></div><div class="t"><h2>Larga ou cropped. A pista <em>é sua.</em></h2><p>Keep following the Bayle.</p><a class="cta" href="/loja#vitrine">Escolher o corte</a></div><div class="f"><img src="/assets/shop/estudio-hotprint/sorry-i-only-date-djs-cropped-mulher-preta.webp" alt="Sorry, I only date DJs, cropped"></div></section>
+<div class="op"><b>Promos mantidas</b><span>Na loja estão ligadas a 2ª com 50% e a 3 por R$ 349,90. A Compre 2 leve 3 segue desligada, aqui só para ver junto.</span></div>
+<div class="bbs"><!--PROMOS--></div>
+</main><script>
+const im=document.getElementById('lu');document.querySelectorAll('[data-f]').forEach(a=>['pointerenter','focus'].forEach(e=>a.addEventListener(e,()=>im.src='/assets/shop/estudio-hotprint/'+a.dataset.f+'.webp')));
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelector('video').play().catch(()=>{});
+</script></body></html>
