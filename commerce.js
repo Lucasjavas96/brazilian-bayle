@@ -122,6 +122,7 @@
    if(el('pdpLadoLinha'))el('pdpLadoLinha').textContent=colorName(id,color)+LADO_TXT[lado][1];
    if(el('pdpOutroNome'))el('pdpOutroNome').textContent='Do outro lado · '+(outro==='dia'?'o dia':'a noite');
    pdp.querySelectorAll('.pdp-more img[data-dia]').forEach(img=>{const src=img.dataset[outro];if(img.getAttribute('src')!==src)img.src=src;const a=img.closest('a'),u=new URL(a.href);outro==='dia'?u.searchParams.set('cor','off-white'):u.searchParams.delete('cor');a.href=u.pathname+u.search;});
+   pdp.querySelectorAll('[data-vira]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.vira===color)));
    syncPar();
   };
   const LADOS={preta:'noite',cinza:'sol','off-white':'dia'};
@@ -154,15 +155,20 @@
   if(['P','M','G','GG','XG'].includes(params.get('tamanho')))form.elements.size.value=params.get('tamanho');
   showColor();
   /* Trocar de lado: o novo tema abre em círculo a partir da cor tocada (sem animação para quem desligou). */
+  let viraDe=null;
   const viraLado=event=>{
    const antes=pdp.dataset.lado,novo=LADOS[selected().color]||'noite',root=document.documentElement;
    if(antes===novo||!document.startViewTransition||matchMedia('(prefers-reduced-motion: reduce)').matches)return showColor();
-   const r=event.target.closest('label').getBoundingClientRect();
+   const r=(viraDe||event.target.closest('label')).getBoundingClientRect();
    root.style.setProperty('--lado-x',Math.round(r.left+r.width/2)+'px');root.style.setProperty('--lado-y',Math.round(r.top+r.height/2)+'px');
    root.classList.add('lado-vt');
    document.startViewTransition(showColor).finished.finally(()=>root.classList.remove('lado-vt'));
   };
   form.addEventListener('change',event=>{error.textContent='';if(['color','variant'].includes(event.target.name)){viraLado(event);el('pdpSlides').scrollTo({left:0,behavior:'smooth'});}syncUrl();});
+  /* No celular, os três lados também ficam sobre a foto: tocar marca a cor no formulário. */
+  pdp.querySelectorAll('[data-vira]').forEach(b=>b.addEventListener('click',()=>{
+   const alvo=form.querySelector('[name=variant][data-color="'+b.dataset.vira+'"]')||form.querySelector('[name=color][value="'+b.dataset.vira+'"]');
+   if(!alvo||alvo.checked)return;viraDe=b;alvo.checked=true;alvo.dispatchEvent(new Event('change',{bubbles:true}));viraDe=null;}));
   /* As fotos das outras cores já ficam carregadas, para a troca de lado não piscar. */
   const aquecer=()=>{form.querySelectorAll('[name=color],[name=variant]').forEach(input=>{const c=input.dataset.color||input.value,i=input.dataset.productId||id;for(const src of [variantPhoto(i,c),pecaPhoto(i,c)])if(src)new Image().src=src;});};
   form.querySelector('.pdp-colors')?.addEventListener('pointerenter',aquecer,{once:true});

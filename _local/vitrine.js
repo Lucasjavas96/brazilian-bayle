@@ -139,6 +139,14 @@ function menu(data) {
   return `<nav class="bbs-cats" aria-label="Categorias"><ul>${cats}</ul></nav>`;
 }
 
+/* Os dois lados da pista: Noite / Nascer do sol / Dia trocam o tema da loja e a cor de todas as peças
+   (loja-vitrine.js). O lado inicial vem de lado.js: o escolhido antes ou a hora do relógio. */
+function lados() {
+  const { glyph } = require("./produto.js").lados;
+  const b = (lado, cor, nome, pecas) => `<button type="button" data-lado="${lado}" data-cor="${cor}" aria-pressed="false">${glyph(lado)}<b>${nome}</b><span>${pecas}</span></button>`;
+  return `<div class="bbs-lados" id="lados"><div><p class="bbs-lados-t">A pista tem <em>dois</em> lados.</p><p class="bbs-lados-s">Sol, som e suor. Escolha o seu e a loja vira junto.</p></div><div class="bbs-lados-sw" role="group" aria-label="Escolher o lado da pista">${b("noite", "preta", "Noite", "Peças pretas")}${b("sol", "cinza", "Nascer do sol", "Peças grafite")}${b("dia", "off-white", "Dia", "Peças claras")}</div></div>`;
+}
+
 /* banners de categoria logo abaixo do carrossel */
 function categorias(data) {
   const tiles = data.menu.map(c => {
@@ -154,5 +162,6 @@ module.exports = (body, data) => (FEM = body.includes('data-filter="feminino"'),
   .replace("<!--VITRINE_CATEGORIAS-->", () => categorias(data))
   .replace("<!--VITRINE_BANNERS-->", () => banners(data))
   .replace("<!--VITRINE_PRODUTOS-->", () => produtos(data))
+  .replace("<!--VITRINE_LADOS-->", () => lados())
   .replace("<!--VITRINE_LINEUP-->", () => lineup(data))
   .replace(/<!--VITRINE_TOTAL-->/g, () => String(data.produtos.length));

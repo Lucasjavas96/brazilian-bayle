@@ -93,6 +93,7 @@ ${meta.noindex ? '<meta name="robots" content="noindex">' : ""}
 <meta name="twitter:image" content="${meta.ogImage || SITE + "/assets/og-brazilian-v3.jpg"}">
 <link rel="preload" href="/assets/fonts/syne-700.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/intertight-400.woff2" as="font" type="font/woff2" crossorigin>
+${["/loja","/loja-feminina"].includes(meta.path) || meta.nav === "produto" ? '<script src="/lado.js"></script>' : ""}
 <link rel="stylesheet" href="/styles.css">
 ${meta.nav === "after" ? '<link rel="stylesheet" href="/assets/vendor/leaflet-1.9.4/leaflet.css">' : ""}
 ${meta.path === "/pista" ? '<link rel="stylesheet" href="/pista.css">' : ""}${meta.preload || ""}
@@ -462,7 +463,7 @@ copyDir(path.join(ROOT, "assets"), path.join(OUT, "assets"));
 const css = fs.readFileSync(path.join(ROOT, "assets/fonts/fonts.css"), "utf8") + fs.readFileSync(path.join(ROOT, "styles.css"), "utf8");
 // CSS enxuto: fontes embutidas, sem comentários nem espaços sobrando
 fs.writeFileSync(path.join(OUT, "styles.css"), css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n"));
-for (const js of ["pista.js", "pista.css", "backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "festa.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
+for (const js of ["lado.js", "pista.js", "pista.css", "backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "festa.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
 // promoções ligadas em src/data/vitrine.json valem também na sacola (commerce.js)
 { const ativas = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/vitrine.json"), "utf8")).promocoes.filter(p => p.ativo).map(p => p.id);
   const f = path.join(OUT, "commerce.js"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("/*PROMOS*/[]", JSON.stringify(ativas))); }
@@ -510,7 +511,7 @@ const DJNAMES = (() => { const m = fs.readFileSync(path.join(ROOT, "app.js"), "u
 fs.writeFileSync(path.join(OUT,"events-2026.js"),"window.BRB_DJNAMES="+JSON.stringify(DJNAMES)+";window.BRB_BR="+JSON.stringify([...new Set(DJLIST.filter(isBrazilian).map(d=>slugify(d.nome)))])+";window.BRB_PEDIA="+JSON.stringify([...new Set(DJLIST.filter(d=>!d.curitiba).map(d=>slugify(d.nome)))])+";window.BRB_DJPAGE="+JSON.stringify([...new Set(DJLIST.filter(d=>!HIDDEN.has(slugify(d.nome))).map(d=>slugify(d.nome)))])+";window.BRB_DJALIAS="+JSON.stringify(DJ_ALIAS)+";window.BRB_EVENTS="+JSON.stringify(readJson("events-2026.json").events)+";window.BRB_CLUBS="+JSON.stringify(readJson("clubes.json").clubes)+";window.BRB_TEMP="+JSON.stringify((({ clubs, festas }) => ({ clubs, festas: festas.map(f => FESTA_ALIAS[f.id] ? { ...f, pagina: FESTA_ALIAS[f.id] } : f) }))(readJson("temperatura.json")))+";");
 // Content hashes prevent old CSS and card scripts being mixed after a deploy.
 const crypto = require('crypto');
-const versioned = ['styles.css','pista.css','pista.js','meta-shop.js','commerce.js','card-effects.js','app.js','support.js','session-menu.js','points-badge.js','account.js','management.js','backend.js','spotted.js','album.js','after.js','djedit.js','djindex.js','moderation.js','temperatura.js','ingressos.js','events-2026.js','after-motion.js'].map(file => [file, crypto.createHash('sha256').update(fs.readFileSync(path.join(OUT,file))).digest('hex').slice(0,12)]);
+const versioned = ['styles.css','lado.js','pista.css','pista.js','meta-shop.js','commerce.js','card-effects.js','app.js','support.js','session-menu.js','points-badge.js','account.js','management.js','backend.js','spotted.js','album.js','after.js','djedit.js','djindex.js','moderation.js','temperatura.js','ingressos.js','events-2026.js','after-motion.js'].map(file => [file, crypto.createHash('sha256').update(fs.readFileSync(path.join(OUT,file))).digest('hex').slice(0,12)]);
 function versionHtml(dir) {
   for (const entry of fs.readdirSync(dir,{withFileTypes:true})) {
     const file = path.join(dir,entry.name);

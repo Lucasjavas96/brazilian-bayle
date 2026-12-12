@@ -97,6 +97,7 @@ ${p.noVideo ? "" : `<li class="pdp-slide"><video src="/assets/shop/bayle/andando
 ${p.studioOnly || ["13-papagaio-neon","15-thay6","16-thay9"].includes(p.id) ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.id, "completo")}" alt="Camiseta ${esc(p.name)} preta, frente e costas lado a lado" width="1536" height="1024" loading="lazy"></li>`}
 </ul>
 <p class="pdp-dots" aria-hidden="true">${peca ? "<i></i>" : ""}<i></i>${p.studioOnly ? "" : ["13-papagaio-neon","15-thay6","16-thay9"].includes(p.id) ? "<i></i>" : "<i></i><i></i>"}${p.noVideo ? "" : "<i></i>"}</p>
+${doisLados ? `<div class="pdp-vira" role="group" aria-label="Trocar o lado">${[...new Set((variants.length ? variants.map(v => v.color ?? THAY8_VARIANTS[v.id].color) : colorsFor(p).map(([v]) => v)))].sort((a, b) => ["preta", "cinza", "off-white"].indexOf(a) - ["preta", "cinza", "off-white"].indexOf(b)).map(c => `<button type="button" data-vira="${c}" aria-pressed="false" aria-label="${LADO_NOME[LADO[c]]}: ${COLORS.find(([v]) => v === c)[1].toLowerCase()}">${glyph(LADO[c])}<b>${LADO_NOME[LADO[c]]}</b></button>`).join("")}</div>` : ""}
 <p class="pdp-mock">Mockup ilustrativo da cor selecionada.</p>
 </section>
 <section class="pdp-buy" aria-labelledby="pdpTitle">
