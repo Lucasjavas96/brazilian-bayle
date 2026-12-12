@@ -4719,3 +4719,13 @@ html[data-lado="dia"] .page-loja .bbs :is(.bbs-drop-head .bbs-kicker,.bbs-count 
 html[data-lado="dia"] .page-loja .bbs .shop-newsletter h2 em{color:#009C3B;-webkit-text-fill-color:#009C3B}
 html[data-lado="dia"] .page-loja .bbs .bbs-dot[aria-pressed="true"]{outline-color:#002776;border-color:#002776}
 @media(max-width:640px){.bbs-drop-title{font-size:clamp(24px,7.6vw,40px)}}
+
+/* lado do dia: o que fica sobre a foto continua claro no escuro (nome da categoria, tamanhos e Comprar do card) */
+html[data-lado="dia"] .page-loja .bbs .bbs-tile{color:#f6f4ef}
+html[data-lado="dia"] .page-loja .bbs .bbs-dot[aria-pressed="true"]::before{box-shadow:0 0 0 2px var(--k),0 0 0 3.5px #002776}
+@media (hover:hover) and (pointer:fine) and (min-width:701px){
+ html[data-lado="dia"] .page-loja .bbs .bbs-card .bbs-sizes button{background:rgba(246,244,239,.94);color:#0a0b0a;border-color:#d8d3c7}
+ html[data-lado="dia"] .page-loja .bbs .bbs-card .bbs-sizes button[aria-pressed="true"]{background:#002776;color:#f6f4ef;border-color:#002776}
+ html[data-lado="dia"] .page-loja .bbs .bbs-card:not(.has-size) .bbs-buy{background:rgba(246,244,239,.96)!important}
+ html[data-lado="dia"] .page-loja .bbs .bbs-card:not(.has-size) .bbs-buy:hover{background:#002776!important}
+}
