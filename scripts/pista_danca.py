@@ -38,8 +38,17 @@ def camiseta(img: np.ndarray) -> np.ndarray:
     escuro = (img.max(axis=2) < 70).astype(np.uint8)
     _, rot, stats, _ = cv2.connectedComponentsWithStats(escuro, connectivity=8)
     peca = (rot == 1 + int(np.argmax(stats[1:, cv2.CC_STAT_AREA]))).astype(np.uint8)
-    contornos, _ = cv2.findContours(peca, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
-    return cv2.drawContours(np.zeros_like(peca), contornos, -1, 1, -1)
+    contornos, hier = cv2.findContours(peca, cv2.RETR_CCOMP, cv2.CHAIN_APPROX_SIMPLE)
+    cheia = cv2.drawContours(np.zeros_like(peca), [c for c, h in zip(contornos, hier[0]) if h[3] < 0], -1, 1, -1)
+    miolo = cv2.erode(cheia, np.ones((13, 13), np.uint8))
+    for i, c in enumerate(contornos):
+        if hier[0][i][3] < 0:
+            continue
+        furo = cv2.drawContours(np.zeros_like(peca), [c], -1, 1, -1)
+        # furo encostado na borda é o vão entre o braço e o corpo, não a estampa
+        if miolo[furo > 0].all():
+            peca |= furo
+    return peca
 
 
 def recorte(img: np.ndarray, sessao) -> np.ndarray:
@@ -64,8 +73,15 @@ def recorte(img: np.ndarray, sessao) -> np.ndarray:
     meio = ys[0] + int((ys[-1] - ys[0]) * .4)
     dist = np.linalg.norm(img[:meio].astype(np.float32) - fundo, axis=2)
     chave = np.clip((dist - 18) / 24, 0, 1)
-    chave[camiseta(img)[:meio] > 0] = 1
+    peca = camiseta(img)
+    chave[peca[:meio] > 0] = 1
     alpha[:meio] = (alpha[:meio] * chave).astype(np.uint8)
+    # mão borrada pelo movimento: o que é bem diferente do fundo e encosta na pessoa fica opaco
+    perto = cv2.dilate((alpha[:meio] > 40).astype(np.uint8), np.ones((5, 5), np.uint8))
+    firme = np.clip((dist - 45) / 30, 0, 1) * 255 * perto
+    alpha[:meio] = np.maximum(alpha[:meio], firme.astype(np.uint8))
+    # letra clara da estampa não pode ficar transparente
+    alpha[cv2.erode(peca, np.ones((7, 7), np.uint8)) > 0] = 255
     return cv2.GaussianBlur(cv2.erode(alpha, np.ones((3, 3), np.uint8)), (3, 3), 0)
 
 
