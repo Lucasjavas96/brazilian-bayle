@@ -162,6 +162,6 @@ module.exports = (body, data) => (FEM = body.includes('data-filter="feminino"'),
   .replace("<!--VITRINE_CATEGORIAS-->", () => categorias(data))
   .replace("<!--VITRINE_BANNERS-->", () => banners(data))
   .replace("<!--VITRINE_PRODUTOS-->", () => produtos(data))
-  .replace("<!--VITRINE_LADOS-->", () => lados())
+  .replace("<!--VITRINE_LADOS-->", "")
   .replace("<!--VITRINE_LINEUP-->", () => lineup(data))
   .replace(/<!--VITRINE_TOTAL-->/g, () => String(data.produtos.length));

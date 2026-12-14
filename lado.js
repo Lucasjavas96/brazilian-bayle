@@ -5,7 +5,8 @@
 (function(){
  var d=document.documentElement,l=null;
  try{l=localStorage.getItem('brb-lado');}catch(e){/* armazenamento bloqueado: segue pelo relógio */}
- if(!/^(noite|sol|dia)$/.test(l||'')){var h=new Date().getHours();l=h>=7&&h<18?'dia':h>=5&&h<7?'sol':'noite';}
+ /* loja simples (14/12): o clima fica fixo na noite, sem seletor; os botões data-lado saíram das páginas */
+ l='noite';
  d.setAttribute('data-lado',l);
  document.addEventListener('DOMContentLoaded',function(){
   var btns=[].slice.call(document.querySelectorAll('button[data-lado]'));

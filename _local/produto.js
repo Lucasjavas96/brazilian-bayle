@@ -28,7 +28,7 @@ const glyph = lado => `<svg class="pdp-lado-g" viewBox="0 0 32 20" width="32" he
   : lado === "sol" ? '<path d="M9.5 15.5a6.5 6.5 0 0 1 13 0z" fill="currentColor"/><path d="M16 4.2v2.4M7.6 7.9l1.7 1.7M24.4 7.9l-1.7 1.7" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>'
   : '<circle cx="16" cy="7.2" r="4.8" fill="currentColor"/>'}</svg>`;
 /* clima do site na página de produto: mesmos três lados da vitrine, sem mexer na cor da peça */
-const vira = () => `<div class="pdp-vira" role="group" aria-label="Clima do site">${Object.entries(LADO_NOME).map(([l, n]) => `<button type="button" data-lado="${l}" aria-pressed="false" aria-label="${n}" title="${n}">${glyph(l)}</button>`).join("")}</div>`;
+const vira = () => ""; // loja simples: sem seletor de clima
 // última palavra do nome em itálico (regra da marca: uma palavra por título em Cormorant)
 const titulo = name => { const i = name.lastIndexOf(" "); return i < 0 ? esc(name) : `${esc(name.slice(0, i))} <em>${esc(name.slice(i + 1))}</em>`; };
 const esc = s => String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
@@ -88,9 +88,9 @@ function body(p, all) {
 <div class="pdp-top">
 <section class="pdp-gallery" aria-label="Fotos da camiseta ${esc(p.name)}">
 <ul class="pdp-slides" id="pdpSlides">
-${peca ? `<li class="pdp-slide pdp-slide-peca"><span class="pdp-face">Lado A · costas</span><img id="pdpPeca" src="${peca}" alt="Camiseta ${esc(p.name)} ${esc(primaryColor.toLowerCase())}, só a peça, de costas" width="860" height="1142" fetchpriority="high"></li>` : ""}
+${peca ? `<li class="pdp-slide pdp-slide-peca"><span class="pdp-face">Costas</span><img id="pdpPeca" src="${peca}" alt="Camiseta ${esc(p.name)} ${esc(primaryColor.toLowerCase())}, só a peça, de costas" width="860" height="1142" fetchpriority="high"></li>` : ""}
 <li class="pdp-slide pdp-slide-main"><img id="pdpBack" src="${shot(p.id, "costas")}" alt="Camiseta ${esc(p.name)} ${esc(primaryColor.toLowerCase())}, vista de costas: ${esc(p.art)}" width="768" height="1024"${peca ? "" : ' fetchpriority="high"'}></li>
-${p.studioOnly ? "" : `<li class="pdp-slide"><span class="pdp-face">Lado B · frente</span><img src="${shot(p.id, "frente")}" alt="Camiseta ${esc(p.name)} preta, vista de frente com o papagaio verde no peito" width="768" height="1024" loading="lazy"></li>`}
+${p.studioOnly ? "" : `<li class="pdp-slide"><span class="pdp-face">Frente</span><img src="${shot(p.id, "frente")}" alt="Camiseta ${esc(p.name)} preta, vista de frente com o papagaio verde no peito" width="768" height="1024" loading="lazy"></li>`}
 ${p.noVideo ? "" : `<li class="pdp-slide"><video src="/assets/shop/bayle/andando/${p.id}-andando.mp4" poster="/assets/shop/bayle/andando/${p.id}-andando.webp" width="720" height="720" muted loop playsinline autoplay preload="none" aria-label="Vídeo da camiseta ${esc(p.name)} no corpo, girando"></video></li>`}
 ${p.studioOnly || ["13-papagaio-neon","15-thay6","16-thay9"].includes(p.id) ? "" : `<li class="pdp-slide pdp-slide-wide"><img src="${shot(p.id, "completo")}" alt="Camiseta ${esc(p.name)} preta, frente e costas lado a lado" width="1536" height="1024" loading="lazy"></li>`}
 </ul>
@@ -136,7 +136,7 @@ ${p.story ? `<section class="pdp-block" aria-labelledby="estampa"><h2 id="estamp
 <details><summary>Posso desistir da compra?</summary><p>Sim. Você tem 7 dias depois de receber a peça para desistir, como garante o Código de Defesa do Consumidor (art. 49). Fale com a gente pelo botão Ajuda.</p></details>
 </section>
 </div>
-<div class="pdp-horizonte" aria-hidden="true"><p>A pista tem <em>dois</em> lados.</p><span>Sol, som e suor.</span></div>
+
 <section class="pdp-more" aria-labelledby="outras"><h2 id="outras">Outras estampas da <em>coleção</em></h2><ul>${others.map(o => `<li><a href="/loja/${o.slug}"><img src="${shot(o.id, "costas")}" alt="" width="768" height="1024" loading="lazy"><span>${esc(o.name)}</span><small>${money(PRICE_CENTS)}</small></a></li>`).join("")}</ul></section>
 <p class="pdp-legal">Brazilian Bayle é um projeto independente, sem vínculo com os artistas citados nas estampas.</p>
 <div class="pdp-bar" id="pdpBar" hidden><div><b>${esc(p.name)}</b><span data-pdp-price>${money(PRICE_CENTS)}</span></div><button type="button" class="commerce-primary" id="pdpBarBuy">Comprar</button></div>

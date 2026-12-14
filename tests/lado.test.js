@@ -13,13 +13,10 @@ const clima = ({ salvo = null, hora = 12, bloqueado = false, busca = "" } = {}) 
   return attrs["data-lado"];
 };
 
-test("na primeira visita o clima segue o relógio", () => {
-  for (const [hora, lado] of [[4, "noite"], [5, "sol"], [6, "sol"], [7, "dia"], [17, "dia"], [18, "noite"], [23, "noite"]]) assert.equal(clima({ hora }), lado, `${hora}h`);
-});
-test("o clima escolhido vale mais que o relógio, e valor inválido ou bloqueado não quebra", () => {
-  assert.equal(clima({ salvo: "sol", hora: 12 }), "sol");
-  assert.equal(clima({ salvo: "xyz", hora: 12 }), "dia");
-  assert.equal(clima({ bloqueado: true, hora: 23 }), "noite");
+test("loja simples: o clima fica fixo na noite, seja qual for a hora ou o que estava salvo", () => {
+  for (const hora of [4, 6, 12, 23]) assert.equal(clima({ hora }), "noite", `${hora}h`);
+  assert.equal(clima({ salvo: "dia", hora: 12 }), "noite");
+  assert.equal(clima({ bloqueado: true, hora: 12 }), "noite");
 });
 test("a cor da peça não muda o clima do site", () => {
   assert.equal(clima({ salvo: "noite", busca: "?cor=off-white" }), "noite");
