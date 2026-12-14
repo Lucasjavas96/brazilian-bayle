@@ -4516,3 +4516,48 @@ span.fs-dj small{color:rgba(255,255,255,.5)}
 .bbs-drop-title{font:800 clamp(32px,4.6vw,64px)/.92 Syne,sans-serif;letter-spacing:-.03em;text-transform:uppercase;color:var(--p);margin:0}
 .bbs-drop-n{font:500 12px "JetBrains Mono",monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
 @media (max-width:640px){.bbs-drop-title{font-size:clamp(28px,9vw,40px)}}
+
+/* ---------- DJ Index: Dá o play (player oficial do artista, aberto no toque) ---------- */
+.dj-play{margin:26px 0 8px;padding:18px;border-radius:18px;background:var(--k0);color:#fff;border:1px solid rgba(255,212,0,.4);display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:14px 16px}
+.dj-play-head{display:flex;align-items:center;gap:14px;min-width:0}
+.dj-play-head h2{font-family:'Syne','Syne Fallback',sans-serif;font-weight:800;text-transform:uppercase;font-size:20px;line-height:1.1;color:var(--y);margin:0}
+.paper .dj-play-head p{margin:4px 0 0;font-size:15px;line-height:1.35;color:rgba(255,255,255,.82);overflow-wrap:anywhere}
+.dj-play-eq{flex:none;display:flex;align-items:flex-end;gap:3px;width:34px;height:34px;padding:7px 6px;border-radius:50%;background:#151615;border:1px solid rgba(11,251,18,.5)}
+.dj-play-eq i{flex:1;height:40%;border-radius:2px;background:#0BFB12;transform-origin:bottom}
+.dj-play-eq i:nth-child(2){height:90%}.dj-play-eq i:nth-child(3){height:60%}.dj-play-eq i:nth-child(4){height:75%}
+.dj-play.on .dj-play-eq i{animation:djEq .9s ease-in-out infinite alternate}
+.dj-play.on .dj-play-eq i:nth-child(2){animation-delay:-.35s}.dj-play.on .dj-play-eq i:nth-child(3){animation-delay:-.6s}.dj-play.on .dj-play-eq i:nth-child(4){animation-delay:-.15s}
+@keyframes djEq{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+.dj-play-btn{white-space:nowrap}
+.dj-play.on .dj-play-btn{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.dj-play-frame{grid-column:1/-1;border-radius:12px;overflow:hidden;background:#151615}
+.dj-play-frame iframe{display:block;width:100%;border:0}
+.paper .dj-play-note{grid-column:1/-1;margin:0;font-size:10px;letter-spacing:.06em;color:rgba(255,255,255,.6)}
+@media(max-width:560px){.dj-play{grid-template-columns:minmax(0,1fr);padding:16px}.dj-play-btn{width:100%}}
+@media(prefers-reduced-motion:reduce){.dj-play.on .dj-play-eq i{animation:none}}
+
+/* ---------- DJ Index: Quem estava lá (fotos da pista por festa) ---------- */
+.la-list{display:grid;gap:18px}
+.wiki-sec .la-count{font-size:11px;color:var(--muted);margin:0}
+.la-festa header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin-bottom:10px}
+.la-festa header a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--y);text-decoration-thickness:3px;text-underline-offset:3px;font-size:17px}
+.la-festa header span{font-size:11px;color:var(--muted)}
+.wiki-sec .la-fotos{list-style:none;padding:0;margin:0;display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:8px;-webkit-overflow-scrolling:touch}
+.wiki-sec .la-fotos li{flex:none;width:min(46vw,190px);margin:0;scroll-snap-align:start;display:grid;gap:6px;font-size:10px;line-height:1.3;color:var(--muted)}
+.la-foto{display:block;width:100%;padding:0;border:0;border-radius:14px;overflow:hidden;background:#111;cursor:zoom-in;aspect-ratio:4/5;box-shadow:none;backdrop-filter:none}
+.la-foto img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){.la-foto:hover img{transform:scale(1.04)}}
+.la-foto:focus-visible{outline:3px solid var(--g);outline-offset:2px}
+.wiki-sec .la-more{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:0;font-size:16px}
+.la-list>.btn{justify-self:start}
+
+/* ---------- Ranking: card "Eu vi" depois da avaliação (imagem 9:16 para o story) ---------- */
+.ev-scrim{position:fixed;inset:0;z-index:320;background:rgba(0,0,0,.82);display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}
+.ev-box{position:relative;width:min(420px,100%);background:#101110;color:#fff;border:1px solid rgba(255,212,0,.5);border-radius:22px;padding:18px;display:grid;gap:14px;max-height:100%}
+.ev-box h2{font-family:'Syne','Syne Fallback',sans-serif;font-weight:800;text-transform:uppercase;font-size:20px;margin:0;padding-right:84px}
+.ev-box p{margin:0;font-size:14px;color:rgba(255,255,255,.78)}
+.ev-x{position:absolute;top:14px;right:14px;padding:8px 14px;font-size:11px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.ev-prev{display:block;width:auto;max-width:100%;max-height:min(58vh,560px);aspect-ratio:9/16;margin:0 auto;border-radius:14px;background:#0A0B0A;border:1px solid rgba(255,255,255,.14)}
+.ev-actions{display:flex;flex-wrap:wrap;gap:10px}
+.ev-actions .btn{flex:1 1 140px;text-align:center}
+.ev-msg{min-height:1.2em;font-size:11px}

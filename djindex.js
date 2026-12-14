@@ -103,6 +103,85 @@
         + `<div class="mmr-grid"><div>Apresentações oficiais<b>${r.sets}</b></div><div>Apresentações avaliadas<b>${r.festas}</b></div><div>Votos válidos<b>${r.votos}</b></div><div>Média geral<b>${n2(r.m)}</b></div><div>Som<b>${n1(r.som)}</b></div><div>Harmonia<b>${n1(r.harmonia)}</b></div><div>Vibe<b>${n1(r.energia)}</b></div><div>Sofisticação<b>${n1(r.sofisticacao)}</b></div></div>`
         + (rows ? `<div class="mmr-scroll"><table class="mmr-hist"><thead><tr><th>Data</th><th>Clube</th><th>Votantes</th><th>Média</th><th>Variação</th><th>MMR depois</th><th>Status</th></tr></thead><tbody>${rows}</tbody></table></div>` : "")
         + `<p class="mono"><button type="button" class="pista-link" data-mmr-info>Entender a metodologia do MMR</button></p>`;
-      (art.querySelector(".lead") || art.querySelector("h1")).insertAdjacentElement("afterend", sec);
+      (art.querySelector(".dj-play") || art.querySelector(".lead") || art.querySelector("h1")).insertAdjacentElement("afterend", sec);
     }).catch(() => {});
+})();
+
+/* DJ Index: Dá o play. O player oficial do artista (Spotify, SoundCloud ou Deezer) só é carregado quando a pessoa toca no botão,
+   e a música de fundo do site é desligada para não tocar por cima. */
+(() => {
+  const box = document.querySelector(".dj-play[data-play-id]");
+  if (!box) return;
+  const kind = box.dataset.playKind, id = box.dataset.playId, btn = box.querySelector("[data-play-open]"), frame = box.querySelector(".dj-play-frame");
+  const name = document.querySelector("#t-dj")?.textContent?.trim() || "artista";
+  const SRC = {
+    spotify: () => ["https://open.spotify.com/embed/artist/" + encodeURIComponent(id) + "?utm_source=generator&theme=0", 352],
+    soundcloud: () => ["https://w.soundcloud.com/player/?url=" + encodeURIComponent("https://soundcloud.com/" + id) + "&color=%2300c853&auto_play=true&hide_related=true&show_comments=false&show_reposts=false&show_teaser=false&visual=false", 320],
+    deezer: () => ["https://widget.deezer.com/widget/dark/artist/" + encodeURIComponent(id) + "/top_tracks?autoplay=true", 320],
+  };
+  if (!SRC[kind] || !/^[\w-]+$/.test(id)) { box.hidden = true; return; }
+  const open = () => {
+    const snd = document.getElementById("site-snd");
+    if (snd?.getAttribute("aria-pressed") === "true") snd.click();
+    const [src, h] = SRC[kind]();
+    const f = document.createElement("iframe");
+    f.src = src; f.title = "Player de " + name; f.loading = "eager"; f.height = h;
+    f.allow = "autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture";
+    frame.replaceChildren(f); frame.hidden = false;
+    box.classList.add("on"); btn.setAttribute("aria-expanded", "true"); btn.textContent = "Fechar o player";
+  };
+  const close = () => { frame.replaceChildren(); frame.hidden = true; box.classList.remove("on"); btn.setAttribute("aria-expanded", "false"); btn.textContent = "Tocar agora"; };
+  btn.addEventListener("click", () => btn.getAttribute("aria-expanded") === "true" ? close() : open());
+})();
+
+/* DJ Index: Quem estava lá. Fotos da pista que a galera postou ao avaliar (brb_party_photos), agrupadas pelas festas em que o DJ tocou.
+   Só aparece para DJ com festa passada na agenda, e só busca as fotos quando a seção chega perto da tela. */
+(() => {
+  const sec = document.querySelector("[data-dj-la]"), cfg = typeof BRB_CONFIG !== "undefined" ? BRB_CONFIG : null;
+  if (!sec || !cfg) return;
+  const name = sec.dataset.djLa, list = sec.querySelector(".la-list");
+  const esc = t => String(t ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  const slug = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  const alias = window.BRB_DJALIAS || {}, key = slug(name), is = n => { const s = slug(n); return s === key || alias[s] === key; };
+  const today = new Date().toLocaleDateString("sv-SE", { timeZone: "America/Sao_Paulo" });
+  const festas = (window.BRB_EVENTS || []).filter(e => e.date <= today && Array.isArray(e.lineup) && e.lineup.some(is)).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 10);
+  if (!festas.length) return;
+  sec.hidden = false;
+  const fd = s => s.slice(8) + "/" + s.slice(5, 7) + "/" + s.slice(0, 4);
+  const cta = t => `<button type="button" class="btn btn-k" data-avaliar="${esc(name)}">${t}</button>`;
+  const empty = () => { list.innerHTML = `<p>Ainda não tem foto de quem viu ${esc(name)} tocar. Você estava lá? Avalia o set e posta a sua. Vale 5 giros no álbum.</p>${cta("Avaliar e postar foto")}`; };
+  const rpc = id => fetch(cfg.url + "/rest/v1/rpc/brb_party_photos", { method: "POST", headers: { apikey: cfg.publishableKey, "Content-Type": "application/json" }, body: JSON.stringify({ party_id: id }) })
+    .then(r => r.ok ? r.json() : []).catch(() => []);
+  let all = [];
+  const zoom = i => {
+    let dlg = document.getElementById("fsFotoDlg");
+    if (!dlg) {
+      dlg = document.createElement("dialog"); dlg.id = "fsFotoDlg"; dlg.className = "fs-foto-dlg";
+      dlg.innerHTML = '<button type="button" class="fs-foto-x" aria-label="Fechar">×</button><img alt=""><p class="mono"></p>';
+      dlg.addEventListener("click", e => { if (e.target === dlg || e.target.closest(".fs-foto-x")) dlg.close(); });
+      document.body.append(dlg);
+    }
+    const f = all[i]; if (!f) return;
+    dlg.querySelector("img").src = f.img; dlg.querySelector("img").alt = "Foto da pista em " + f.festa;
+    dlg.querySelector("p").textContent = (f.nick ? "@" + f.nick : "Anônimo") + " · " + f.festa + (f.texto ? " · " + f.texto : "");
+    dlg.showModal();
+  };
+  list.addEventListener("click", e => { const b = e.target.closest("[data-la-foto]"); if (b) zoom(+b.dataset.laFoto); });
+  const load = async () => {
+    list.innerHTML = "<p>Buscando as fotos da pista…</p>";
+    const res = await Promise.all(festas.map(e => rpc(e.id)));
+    all = [];
+    const groups = festas.map((e, i) => ({ e, fotos: (Array.isArray(res[i]) ? res[i] : []).filter(f => f && typeof f.img === "string" && /^(https:\/\/|\/|data:image\/)/.test(f.img)).slice(0, 12) })).filter(g => g.fotos.length);
+    if (!groups.length) return empty();
+    const total = groups.reduce((a, g) => a + g.fotos.length, 0);
+    list.innerHTML = `<p class="la-count mono">${total} foto${total > 1 ? "s" : ""} de quem estava na pista</p>` + groups.map(g => {
+      const festa = g.e.name + " · " + g.e.venue;
+      return `<article class="la-festa"><header><a href="/intermediacao/${encodeURIComponent(g.e.id)}"><b>${esc(g.e.name)}</b></a><span class="mono">${esc(g.e.venue)} · ${fd(g.e.date)}</span></header>
+        <ul class="la-fotos">${g.fotos.map(f => { const i = all.push({ ...f, festa }) - 1, who = f.nick ? "@" + esc(f.nick) : "Anônimo";
+          return `<li><button type="button" class="la-foto" data-la-foto="${i}" aria-label="Ampliar a foto de ${who} em ${esc(festa)}"><img src="${esc(f.img)}" alt="Foto da pista em ${esc(festa)}, postada por ${who}" loading="lazy" decoding="async"></button><span class="mono">${who}</span></li>`; }).join("")}</ul></article>`;
+    }).join("") + `<p class="la-more">Estava lá também? ${cta("Avaliar e postar foto")}</p>`;
+  };
+  if (!("IntersectionObserver" in window)) return void load();
+  const io = new IntersectionObserver(en => { if (en.some(x => x.isIntersecting)) { io.disconnect(); load(); } }, { rootMargin: "600px 0px" });
+  io.observe(sec);
 })();
