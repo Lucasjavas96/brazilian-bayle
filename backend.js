@@ -143,6 +143,12 @@
       if (!r.ok) throw new Error(body.error || 'Não foi possível enviar o e-mail.');
       return body;
     },
+    // comunidade BB Network (/network): feed, resumo, post, like, comment, report, delete, aprovar
+    async network(action, payload = {}) {
+      const { data, error } = await client.rpc('brb_network', { action, payload });
+      if (error) throw new Error(error.message || 'Não foi possível atualizar a comunidade.');
+      return data;
+    },
     async rpc(action, payload = {}) {
       const { data, error } = await client.rpc('brb_action', { action, payload });
       if (error) throw new Error(error.message || 'Não foi possível enviar. Tente novamente.');
