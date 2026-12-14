@@ -52,7 +52,7 @@
     if (!link) return;
     const url = new URL(link.href,location.href);
     const external = { 'instagram.com':'ClickInstagram','www.instagram.com':'ClickInstagram','wa.me':'ClickWhatsApp','api.whatsapp.com':'ClickWhatsApp' };
-    const destinations = {'/loja':'ClickStore','/ranking':'ClickRanking','/clube':'ClickNetwork','/intermediacao':'ClickTickets'};
+    const destinations = {'/loja':'ClickStore','/ranking':'ClickRanking','/network':'ClickNetwork','/intermediacao':'ClickTickets'};
     const name = url.origin === location.origin ? destinations[url.pathname] : external[url.hostname];
     if (name) track(name,{},undefined,true);
   });

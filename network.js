@@ -1,4 +1,4 @@
-/* Comunidade BB Network (/network).
+/* Comunidade BRB Network (/network).
    Prévia: os posts, curtidas e comentários ficam só neste navegador (localStorage) até o back end entrar.
    Festas, clubes, datas, line-ups e fotos de DJs vêm de /network-data.json (montado da agenda do site). */
 (() => {
@@ -199,20 +199,20 @@
 
   function vMembros() {
     const l = MEMBROS.filter(m => membroFiltro === "todos" || m[1] === membroFiltro);
-    return { titulo: "Membros", main: `<div class="nw-sec" style="margin-top:0"><h2>Membros</h2><span class="mono" style="color:var(--nw-mut)">exemplo</span></div><p class="nw-sub" style="margin:-4px 0 16px">O diretório mostra quem é do BB Network: frequentadores, DJs, fotógrafos e produtores.</p>
+    return { titulo: "Membros", main: `<div class="nw-sec" style="margin-top:0"><h2>Membros</h2><span class="mono" style="color:var(--nw-mut)">exemplo</span></div><p class="nw-sub" style="margin:-4px 0 16px">O diretório mostra quem é do BRB Network: frequentadores, DJs, fotógrafos e produtores.</p>
       <div class="nw-chips" style="margin-bottom:16px"><button type="button" class="nw-chip${membroFiltro === "todos" ? " on" : ""}" data-membro="todos">Todos</button>${Object.entries(PAPEL).map(([k, t]) => `<button type="button" class="nw-chip${membroFiltro === k ? " on" : ""}" data-membro="${k}">${t}</button>`).join("")}</div>
       <div class="nw-mem">${l.map(([n, p, c]) => `<div class="nw-memc">${av(n)}<b>${esc(n)}</b><small>${esc(c)}</small><span>${chipPapel(p) || '<span class="nw-chip">Membro</span>'}</span></div>`).join("")}</div>`, rail: wWhats() + wRegras() };
   }
 
   function vRegras() {
-    return { titulo: "Regras", main: `<div class="nw-sec" style="margin-top:0"><h2>Regras da comunidade</h2></div><section class="nw-card"><ol class="nw-rules" style="font-size:15px"><li><b>Respeito sempre.</b> Aqui todo mundo gosta da pista. Sem ofensa, sem preconceito, sem assédio.</li><li><b>Foto sua ou com crédito.</b> Se não foi você que tirou, marque quem tirou.</li><li><b>Resenha honesta.</b> Conte como foi de verdade. Crítica é bem-vinda quando é construtiva.</li><li><b>Sem spam e sem venda.</b> Divulgação só no espaço dos DJs, e com algo para trocar.</li><li><b>Link seguro.</b> Só SoundCloud, Spotify, YouTube, Bandcamp e afins. Link suspeito é apagado.</li><li><b>Privacidade.</b> Não poste endereço, telefone ou foto de quem não autorizou.</li></ol><p style="margin:16px 0 0;color:var(--nw-mut);font-size:14px">A equipe da Brazilian Bayle modera. Qualquer pessoa pode denunciar um post, e quem quebra as regras perde o acesso ao BB Network.</p></section>`, rail: wWhats() };
+    return { titulo: "Regras", main: `<div class="nw-sec" style="margin-top:0"><h2>Regras da comunidade</h2></div><section class="nw-card"><ol class="nw-rules" style="font-size:15px"><li><b>Respeito sempre.</b> Aqui todo mundo gosta da pista. Sem ofensa, sem preconceito, sem assédio.</li><li><b>Foto sua ou com crédito.</b> Se não foi você que tirou, marque quem tirou.</li><li><b>Resenha honesta.</b> Conte como foi de verdade. Crítica é bem-vinda quando é construtiva.</li><li><b>Sem spam e sem venda.</b> Divulgação só no espaço dos DJs, e com algo para trocar.</li><li><b>Link seguro.</b> Só SoundCloud, Spotify, YouTube, Bandcamp e afins. Link suspeito é apagado.</li><li><b>Privacidade.</b> Não poste endereço, telefone ou foto de quem não autorizou.</li></ol><p style="margin:16px 0 0;color:var(--nw-mut);font-size:14px">A equipe da Brazilian Bayle modera. Qualquer pessoa pode denunciar um post, e quem quebra as regras perde o acesso ao BRB Network.</p></section>`, rail: wWhats() };
   }
 
   /* ---------- estrutura geral ---------- */
   function lateral(r) {
     const itens = [["inicio", "", "Início", ""], ["festas", "festas", "Festas", D.festas.length], ["djs", "djs", "DJs", nDJs()], ...(API ? [] : [["membros", "membros", "Membros", MEMBROS.length]]), ["regras", "regras", "Regras", ""]];
     const ativo = r.a === "festa" ? "festas" : r.a === "dj" ? "djs" : r.a === "post" ? (S.posts.find(p => p.id === r.b)?.espaco === "festa" ? "festas" : "djs") : r.a;
-    return `<aside class="nw-side"><div class="nw-me">${API && !logado ? `<div><b>Visitante</b><small><a href="/conta" style="color:var(--y)">Entrar para participar</a></small></div>` : `${av(EU.nick)}<div><b>${esc(EU.nick)}</b><small>Membro do BB Network</small></div>`}</div>
+    return `<aside class="nw-side"><div class="nw-me">${API && !logado ? `<div><b>Visitante</b><small><a href="/conta" style="color:var(--y)">Entrar para participar</a></small></div>` : `${av(EU.nick)}<div><b>${esc(EU.nick)}</b><small>Membro do BRB Network</small></div>`}</div>
       <p class="nw-nav-t mono">Espaços</p><nav class="nw-nav" aria-label="Comunidade">${itens.map(([k, h, l, n]) => `<a href="#/${h}"${ativo === k ? ' aria-current="page"' : ""}>${l}${n !== "" ? `<span class="n">${n}</span>` : ""}</a>`).join("")}</nav></aside>`;
   }
 
@@ -228,9 +228,9 @@
     }
     const v = r.a === "festas" ? vFestas() : r.a === "festa" ? vFesta(r.b) : r.a === "djs" ? vDJs() : r.a === "dj" ? vDJ(r.b) : r.a === "post" ? vPost(r.b) : r.a === "membros" ? vMembros() : r.a === "regras" ? vRegras() : vInicio();
     root.innerHTML = `${API ? "" : `<div class="nw-demo"><span><b>Prévia local.</b> As festas e os DJs vêm da agenda do site. Os posts com a etiqueta Exemplo são de mentira, e o que você publicar aqui fica só neste navegador.</span><button type="button" class="nb sm" data-reset>Restaurar exemplos</button></div>`}
-      <header class="nw-head"><div><span class="mono">BB Network</span><div class="nw-title">Comunidade <em>Bayle</em></div><p class="nw-sub">Onde quem vive a pista conta como foi, mostra as fotos e troca ideia.</p></div></header>
+      <header class="nw-head"><div><span class="mono">BRB Network</span><div class="nw-title">Comunidade <em>Bayle</em></div><p class="nw-sub">Onde quem vive a pista conta como foi, mostra as fotos e troca ideia.</p></div></header>
       <div class="nw-shell">${lateral(r)}<div class="nw-main">${v.main}</div><div class="nw-rail">${v.rail}</div></div>`;
-    document.title = `${v.titulo} · Comunidade BB Network · Brazilian Bayle`;
+    document.title = `${v.titulo} · Comunidade BRB Network · Brazilian Bayle`;
     window.scrollTo(0, rota === ultimaRota ? y : 0); ultimaRota = rota;
   }
 
