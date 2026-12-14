@@ -596,6 +596,11 @@
           "data": "31/12",
           "nome": "Almanac",
           "evento": "club-vibe-2026-12-31"
+        },
+        {
+          "data": "09/01/2027",
+          "nome": "FATSYNC - Opening 2027",
+          "evento": "club-vibe-2027-01-09"
         }
       ]
     },

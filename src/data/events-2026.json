@@ -6456,6 +6456,19 @@
       "checked_at": "2026-11-30"
     },
     {
+      "id": "d-edge-rio-2026-12-18",
+      "date": "2026-12-18",
+      "venue": "D-EDGE Rio",
+      "name": "In Da Club",
+      "lineup": [
+        "Victor Ruiz",
+        "Murphy"
+      ],
+      "source": "Ingresse, flyer: Victor Ruiz e Girls Techno DJs (Murphy); sem descrição de texto (https://www.ingresse.com/d-edge-rio-apresenta-in-da-club-w-victor-ruiz/).",
+      "checked_at": "2026-12-14",
+      "photo": "/assets/djs/victor-ruiz.webp"
+    },
+    {
       "id": "terraza-2026-12-19",
       "date": "2026-12-19",
       "venue": "Terraza Music Park",
@@ -6539,6 +6552,18 @@
       "photo": "/assets/djs/lary-lima.webp"
     },
     {
+      "id": "privilege-buzios-2026-12-19",
+      "date": "2026-12-19",
+      "venue": "Privilège Búzios",
+      "name": "F.U.S.C.A. (Summertime) com Marian",
+      "lineup": [
+        "Marian"
+      ],
+      "source": "Ingresse; descrição diz que os artistas convidados serão anunciados em breve (https://www.ingresse.com/fusca-summertime-no-privilege-buzios/).",
+      "checked_at": "2026-12-14",
+      "photo": "/assets/djs/marian.webp"
+    },
+    {
       "id": "d-edge-sao-paulo-2026-12-20",
       "date": "2026-12-20",
       "venue": "D-EDGE São Paulo",
@@ -6591,6 +6616,18 @@
       ],
       "source": "Site oficial do Green Valley (26 de dezembro, 22h, data extra) e Guichê Web (https://www.guicheweb.com.br/charlotte-de-witte-no-greenvalley-summer_57141).",
       "checked_at": "2026-11-27"
+    },
+    {
+      "id": "d-edge-rio-2026-12-26",
+      "date": "2026-12-26",
+      "venue": "D-EDGE Rio",
+      "name": "Patrice Bäumel",
+      "lineup": [
+        "Patrice Bäumel"
+      ],
+      "source": "We Go Out, página do evento (venda pela Ingresse) (https://wegoout.com.br/eventos/d-edge-rio-patrice-baumel).",
+      "checked_at": "2026-12-14",
+      "photo": "/assets/djs/patrice-baumel.webp"
     },
     {
       "id": "surreal-park-2026-12-27",
@@ -6850,22 +6887,22 @@
       "venue": "D-EDGE São Paulo",
       "name": "Réveillon D-EDGE SP",
       "lineup": [
-        "Indira Paganotto",
         "Adnan Sharif",
-        "Anas.tacia",
         "Anderson Noise",
-        "BAPP",
+        "Indira Paganotto",
         "Bllack Rose",
         "Betriza",
         "Murphy",
-        "Lu.cian",
-        "Mary Gripa",
+        "BAPP",
         "Miracle",
+        "Lu.cian",
+        "Vinter",
         "Miss Belini",
-        "Vinter"
+        "Anas.tacia",
+        "O.Caetano"
       ],
       "source": "Ingresse, página do evento: flyer oficial \"NYE 31/12\" com Indira Paganotto + 12 nomes (A-Z), das 22h às 12h; Bllack Rose b2b Betriza separados (https://www.ingresse.com/d-edge-sp-reveillon-2026-2027/).",
-      "checked_at": "2026-11-23",
+      "checked_at": "2026-12-14",
       "photo": "/assets/djs/bapp.webp"
     },
     {
@@ -6881,6 +6918,17 @@
       ],
       "source": "Blueticket, flyer oficial atualizado (Alaikke b2b Cris Hoefling e Ricardo Lin) (https://www.blueticket.com.br/evento/42107/terraza-sunrise-2027-after-reveillon-fabricio-pecanha).",
       "checked_at": "2026-11-18"
+    },
+    {
+      "id": "privilege-buzios-2027-01-01",
+      "date": "2027-01-01",
+      "venue": "Privilège Búzios",
+      "name": "Santo Beat",
+      "lineup": [
+        "Santo Beat"
+      ],
+      "source": "Top Ingressos, programação da Semana de Réveillon 2026/2027 (line-up completo em breve) (https://topingressos.com.br/privilege-buzios-ingressos/).",
+      "checked_at": "2026-12-14"
     },
     {
       "id": "greenvalley-2027-01-02",
@@ -6994,11 +7042,25 @@
         "D-Nox",
         "Clüb De Combat",
         "Philou",
-        "Ricardo Lin"
+        "Vinter",
+        "Camila Jun",
+        "Cosmjn"
       ],
       "source": "Blueticket, página do evento (vendas abertas; line-up ainda não divulgado na página, mantido o que já estava no site) (https://www.blueticket.com.br/evento/42115/infnty-festival).",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-14",
       "photo": "/assets/djs/bob-moses.webp"
+    },
+    {
+      "id": "club-vibe-2027-01-09",
+      "date": "2027-01-09",
+      "venue": "Club Vibe",
+      "name": "FATSYNC - Opening 2027",
+      "lineup": [
+        "FatSync"
+      ],
+      "source": "Site oficial do Club Vibe (agenda) e Blueticket, abertura 23h; divulgação só com o headliner, sem apoio anunciado (https://clubvibe.com.br/).",
+      "checked_at": "2026-12-14",
+      "photo": "/assets/djs/fatsync.webp"
     },
     {
       "id": "p12-2027-01-15",
