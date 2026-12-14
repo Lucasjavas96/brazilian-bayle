@@ -197,6 +197,7 @@ ${meta.nav === "spotted" ? '<script src="/spotted.js" defer></script>' : ""}
 ${/^\/djindex\/./.test(meta.path) ? '<script src="/djedit.js" defer></script><script src="/djindex.js" defer></script>' : ""}
 ${meta.nav === "moderacao" ? '<script src="/moderation.js" defer></script>' : ""}
 ${meta.path === "/djindex" ? '<script src="/djhero.js" defer></script>' : ""}
+${meta.nav === "ranking" ? '<script src="/euvi.js" defer></script>' : ""}
 ${meta.nav === "after" ? '<script src="/assets/vendor/leaflet-1.9.4/leaflet.js" defer></script><script src="/after.js" defer></script><script src="/assets/vendor/gsap-3.13.0.min.js" defer></script><script src="/assets/vendor/scrolltrigger-3.13.0.min.js" defer></script><script src="/after-motion.js" defer></script>' : ""}
 ${meta.nav === "album" ? '<script src="/album.js" defer></script>' : ""}
 ${meta.nav === "manifesto" ? '<script src="/manifesto.js" defer></script>' : ""}
@@ -271,6 +272,9 @@ const PROFILES = Object.fromEntries(readJson("djpedia.json").map(p => [p.slug, p
 const NI = "não informado";
 const DJ_ALIAS = readJson("dj-alias.json"); // grafia do line-up -> slug do verbete (Ratier -> renato-ratier)
 const DJ_PHOTOS = readJson("dj-photos.json");
+// Dá o play: id do player oficial de cada DJ (Spotify, SoundCloud ou Deezer), montado por _local/dj-players.js
+const DJ_PLAYERS = fs.existsSync(path.join(ROOT, "src/data/dj-players.json")) ? readJson("dj-players.json") : {};
+const PLAYER_NAME = { spotify: "Spotify", soundcloud: "SoundCloud", deezer: "Deezer" };
 // verbete automático dos DJs do álbum: só com o que está na figurinha (país, gênero, DJ Mag, início, faixa)
 for (const a of ALBUM_PEDIA) {
   DJ_PHOTOS[a.slug] = { path: a.foto, thumb: a.thumb, source: "Fornecida pela Brazilian Bayle", width: a.w, height: a.h };
@@ -377,6 +381,7 @@ const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/
     const box = [["Nome artístico", p.nome], ["Nome real", v(p.nome_civil)], ...(p.nascimento || !p.pais_nome ? [["Local de nascimento", v(p.nascimento)]] : [["País", p.pais_nome]]), ["DJ desde", v(p.ativo_desde)],
       ["Principais gêneros", v(list(p.estilos).join(", "))], ...(list(p.gravadoras).length ? [["Selos", p.gravadoras.join(", ")]] : [])];
     const img = djPhoto(s), foto = p.foto;
+    const play = ["spotify", "soundcloud", "deezer"].map(k => [k, DJ_PLAYERS[s]?.[k]]).find(x => x[1]);
     const sec = (id, title, html) => html ? `<section class="wiki-sec" aria-labelledby="${id}"><h2 id="${id}">${title}</h2>${html}</section>` : "";
     const ul = arr => list(arr).length ? `<ul>${list(arr).map(x => `<li>${esc(x)}</li>`).join("")}</ul>` : "";
     const full = list(p.historia).length > 0;
@@ -414,10 +419,17 @@ const djPhoto = s => DJ_PHOTOS[s]?.path || ["webp", "jpg"].map(x => `assets/djs/
         <h1 class="display" id="t-dj">${esc(p.nome)}</h1>
         ${p.especial ? `<p class="wiki-especial-selo mono">${esc(p.especial.selo)}</p><p class="wiki-especial-frase">${esc(p.especial.frase)}</p>` : ""}
         ${p.resumo ? `<p class="lead">${esc(p.resumo)}</p>` : ""}
+        ${play ? `<section class="dj-play" aria-labelledby="h-play" data-play-kind="${play[0]}" data-play-id="${esc(play[1])}">
+          <div class="dj-play-head"><span class="dj-play-eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span><div><h2 id="h-play">Dá o play</h2><p>O som de ${esc(p.nome)}, sem sair da pista.</p></div></div>
+          <button type="button" class="btn btn-y dj-play-btn" data-play-open aria-expanded="false" aria-controls="djPlayFrame">Tocar agora</button>
+          <div class="dj-play-frame" id="djPlayFrame" hidden></div>
+          <p class="dj-play-note mono">Player oficial do ${PLAYER_NAME[play[0]]}. Abre só quando você toca.</p>
+        </section>` : ""}
         ${sec("h-hist", "Trajetória como DJ", hist)}
         ${sec("h-faixas", "Faixas marcantes", ul(p.faixas_marcantes))}
         ${sec("h-marcos", "Marcos da carreira", ul(p.marcos))}
         ${sec("h-infl", "Influências musicais", ul(p.referencias_musicais))}
+        <section class="wiki-sec la-sec" aria-labelledby="h-la" data-dj-la="${esc(p.nome)}" hidden><h2 id="h-la">Quem estava lá</h2><div class="la-list" aria-live="polite"></div></section>
         ${sec("h-pista", "Opinião da pista", `<div class="pista-list" data-dj-reviews="${esc(p.nome)}" aria-live="polite"><p>Carregando a opinião da pista…</p></div>`)}
         ${credit ? `<p class="example-note mono">Crédito da imagem: ${credit}</p>` : ""}
         <p class="example-note mono">Última revisão: outubro de 2026</p>
@@ -461,7 +473,7 @@ copyDir(path.join(ROOT, "assets"), path.join(OUT, "assets"));
 const css = fs.readFileSync(path.join(ROOT, "assets/fonts/fonts.css"), "utf8") + fs.readFileSync(path.join(ROOT, "styles.css"), "utf8");
 // CSS enxuto: fontes embutidas, sem comentários nem espaços sobrando
 fs.writeFileSync(path.join(OUT, "styles.css"), css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "\n"));
-for (const js of ["backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "festa.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
+for (const js of ["backend-config.js", "backend.js", "app.js", "meta-shop.js", "commerce.js", "spotted.js", "account.js", "media-guard.js", "music.js", "card-effects.js", "support.js", "session-menu.js", "points-badge.js", "management.js", "album.js", "after.js", "djedit.js", "djindex.js", "moderation.js", "temperatura.js", "ingressos.js", "festa.js", "djhero.js", "manifesto.js", "after-motion.js", "loja-vitrine.js", "euvi.js"]) fs.copyFileSync(path.join(ROOT, js), path.join(OUT, js));
 // promoções ligadas em src/data/vitrine.json valem também na sacola (commerce.js)
 { const ativas = JSON.parse(fs.readFileSync(path.join(ROOT, "src/data/vitrine.json"), "utf8")).promocoes.filter(p => p.ativo).map(p => p.id);
   const f = path.join(OUT, "commerce.js"); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace("/*PROMOS*/[]", JSON.stringify(ativas))); }
@@ -507,9 +519,15 @@ const BR_RE = /Brasil|, (São Paulo|Rio de Janeiro|Minas Gerais|Goiás|Paraná|S
 const isBrazilian = d => { const s = slugify(d.nome), p = PROFILES[s] || {}; if (d.curitiba) return true; if (d.extra) return d.pais === "Brasil" || d.br === true || d.pais === "A confirmar"; if (d.album) return d.album.paisNome === "Brasil"; if (s === "cloonee") return false; return BR_RE.test(p.origem || "") || (!p.origem && /brasileir/i.test(p.resumo || "")); };
 const DJNAMES = (() => { const m = fs.readFileSync(path.join(ROOT, "app.js"), "utf8").match(/const DJS = \[[\s\S]*?\]\];/); if (!m) return []; const v = {}; new Function("v", m[0].replace("const DJS", "v.d") + ";")(v); return (v.d || []).map(d => d[0]); })();
 fs.writeFileSync(path.join(OUT,"events-2026.js"),"window.BRB_DJNAMES="+JSON.stringify(DJNAMES)+";window.BRB_BR="+JSON.stringify([...new Set(DJLIST.filter(isBrazilian).map(d=>slugify(d.nome)))])+";window.BRB_PEDIA="+JSON.stringify([...new Set(DJLIST.filter(d=>!d.curitiba).map(d=>slugify(d.nome)))])+";window.BRB_DJPAGE="+JSON.stringify([...new Set(DJLIST.filter(d=>!HIDDEN.has(slugify(d.nome))).map(d=>slugify(d.nome)))])+";window.BRB_DJALIAS="+JSON.stringify(DJ_ALIAS)+";window.BRB_EVENTS="+JSON.stringify(readJson("events-2026.json").events)+";window.BRB_CLUBS="+JSON.stringify(readJson("clubes.json").clubes)+";window.BRB_TEMP="+JSON.stringify((({ clubs, festas }) => ({ clubs, festas: festas.map(f => FESTA_ALIAS[f.id] ? { ...f, pagina: FESTA_ALIAS[f.id] } : f) }))(readJson("temperatura.json")))+";");
+// Card "Eu vi" (depois da avaliação): caminho da foto grande de cada DJ, buscado só na hora de montar o card.
+{
+  const fotos = Object.fromEntries([...new Set(DJLIST.map(d => slugify(d.nome)))].filter(s => !HIDDEN.has(s)).map(s => [s, djPhoto(s)]).filter(x => x[1]));
+  for (const [de, para] of Object.entries(DJ_ALIAS)) if (fotos[para]) fotos[de] = fotos[para];
+  fs.writeFileSync(path.join(OUT, "dj-fotos.json"), JSON.stringify(fotos));
+}
 // Content hashes prevent old CSS and card scripts being mixed after a deploy.
 const crypto = require('crypto');
-const versioned = ['styles.css','meta-shop.js','commerce.js','card-effects.js','app.js','support.js','session-menu.js','points-badge.js','account.js','management.js','backend.js','spotted.js','album.js','after.js','djedit.js','djindex.js','moderation.js','temperatura.js','ingressos.js','events-2026.js','after-motion.js'].map(file => [file, crypto.createHash('sha256').update(fs.readFileSync(path.join(OUT,file))).digest('hex').slice(0,12)]);
+const versioned = ['styles.css','meta-shop.js','commerce.js','card-effects.js','app.js','support.js','session-menu.js','points-badge.js','account.js','management.js','backend.js','spotted.js','album.js','after.js','djedit.js','djindex.js','moderation.js','temperatura.js','ingressos.js','events-2026.js','after-motion.js','euvi.js'].map(file => [file, crypto.createHash('sha256').update(fs.readFileSync(path.join(OUT,file))).digest('hex').slice(0,12)]);
 function versionHtml(dir) {
   for (const entry of fs.readdirSync(dir,{withFileTypes:true})) {
     const file = path.join(dir,entry.name);

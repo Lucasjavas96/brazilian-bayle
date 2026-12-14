@@ -423,6 +423,14 @@ renderPodium();
     const rankingLink = document.createElement('a'); rankingLink.href = '#t-rank'; rankingLink.textContent = 'Voltar ao ranking'; rankingLink.className = 'link-arrow';
     const festaLink = document.createElement('a'); festaLink.href = '/intermediacao/' + encodeURIComponent(party.value); festaLink.textContent = 'Ver a página da festa'; festaLink.className = 'link-arrow';
     follow.append(another, festaLink, rankingLink); $('#voteMsg').append(follow);
+    // card "Eu vi" (euvi.js): imagem 9:16 com a foto do DJ, a festa e a nota que a pessoa acabou de dar
+    if (window.BRBEuVi) {
+      const ev = (window.BRB_EVENTS || []).find(x => x.id === party.value);
+      const cardData = { dj, festa: ev?.name || '', clube: ev?.venue || '', data: ev ? `${ev.date.slice(8)}/${ev.date.slice(5, 7)}/${ev.date.slice(0, 4)}` : '', notas: { ...notas } };
+      const card = document.createElement('button'); card.type = 'button'; card.className = 'btn btn-y'; card.textContent = 'Gerar meu card "Eu vi"';
+      card.onclick = () => window.BRBEuVi.open(cardData, card);
+      follow.prepend(card);
+    }
   };
 })();
 
