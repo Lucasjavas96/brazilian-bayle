@@ -6,6 +6,11 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/clube",
+      "destination": "/network",
+      "permanent": true
+    },
+    {
       "source": "/temperatura",
       "destination": "/intermediacao",
       "permanent": true

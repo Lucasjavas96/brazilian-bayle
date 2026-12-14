@@ -19,8 +19,7 @@ const NAV = [
   ["clubes", "/clubes", "Clubes do Brasil"],
   ["after", "/after", "Onde é o after?"],
   ["album", "/album", "Bayle All Stars Album"],
-  ["clube", "/clube", "BB Network"],
-  ["network", "/network", "Comunidade"],
+  ["network", "/network", "BRB Network"],
   ["manifesto", "/manifesto", "Manifesto"],
   ["djindex", "/djindex", "DJ Index"],
   ["curitiba", "/curitiba", "Bayle Curitibano"],
@@ -122,7 +121,7 @@ ${CLARITY_TAG}</head>
         ${navLinks}
     </ul>
   </nav>
-  <a href="/clube#candidatura" class="btn btn-y side-cta">Faça parte</a>
+  <a href="/conta" class="btn btn-y side-cta">Faça parte</a>
   <div class="side-foot">
     <a href="${IG}" target="_blank" rel="noopener" class="mono">Instagram ↗</a>
     <span class="mono">Curitiba</span>
@@ -141,7 +140,7 @@ ${body.trim()}
     ${meta.nofootjoin ? "" : `<div class="wrap foot-join">
       <h2 class="display foot-title">Faça parte de tudo <em>isso.</em></h2>
       <div class="foot-cta">
-        <a href="/clube#candidatura" class="btn btn-y">Quero fazer parte do BB Network</a>
+        <a href="/conta" class="btn btn-y">Criar minha conta e entrar no BRB Network</a>
         <a href="/ranking#votar" class="btn btn-ghost">Avaliar um DJ</a>
       </div>
     </div>`}
@@ -497,7 +496,7 @@ Instagram: ${IG}
 - [Agenda](${SITE}/agenda): próximos encontros da comunidade, incluindo a Brazilian Bayle, a Festa (05/12/2026).
 - [Onde é o after?](${SITE}/after): como a comunidade encontra o after de cada festa.
 - [Bayle All Stars Album](${SITE}/album): álbum de figurinhas dos DJs.
-- [BB Network](${SITE}/clube): rede de clubes e casas parceiras.
+- [BRB Network](${SITE}/network): a comunidade da Brazilian Bayle, com resenhas e fotos de cada festa e o espaço dos DJs.
 - [Loja](${SITE}/loja): camisetas da coleção própria da Brazilian Bayle.
 - [Manifesto](${SITE}/manifesto): o que a Brazilian Bayle defende.
 
@@ -560,6 +559,7 @@ RewriteRule ^loja/camiseta-thay8-off-white-preta/?$ /loja/camiseta-thay8?variant
 RewriteRule ^loja/camiseta-thay8-grafite-branca/?$ /loja/camiseta-thay8?variante=12-thay8-grafite-branca [R=302,L]
 RewriteRule ^loja/camiseta-lost-in-the-groove-estampa-branca/?$ /loja/camiseta-thay6?variante=15-thay6-branca [R=302,L]
 RewriteRule ^temperatura/?$ /intermediacao [R=301,L]
+RewriteRule ^clube/?$ /network [R=301,L]
 RewriteRule ^spotted/?$ /ranking#votar [R=301,NE,L]
 ${Object.entries(FESTA_ALIAS).map(([de, para]) => `RewriteRule ^intermediacao/${de}/?$ /intermediacao/${para} [R=301,L]`).join(String.fromCharCode(10))}
 RewriteRule ^djpedia/?$ /djindex [R=301,L]
