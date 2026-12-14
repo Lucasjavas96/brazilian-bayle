@@ -414,7 +414,7 @@
   const refresh=async()=>{const result=await request('status',order);show(result);return result;};
   try{
    await configuration;const result=await request('status',order);state=result;
-   if(config.mode==='production' && result.status!=='paid')window.brbShopMetric?.('InitiateCheckout',{},'checkout-'+order.order_id);
+   if(config.mode==='production' && result.status!=='paid')window.brbShopMetric?.('InitiateCheckout',{value:order.total_cents/100,currency:'BRL',content_type:'product',content_ids:[...new Set((result.items||[]).map(item=>item.id))],num_items:(result.items||[]).reduce((sum,item)=>sum+item.quantity,0)},'checkout-'+order.order_id);
    lines(el('paymentLines'),result.items||[]);el('paymentSubtotal').textContent=money(result.subtotal_cents-(result.discount_cents||0));el('paymentShipping').textContent=money(result.shipping_cents);el('paymentTotal').textContent=money(result.total_cents);
    if(config.mode==='test')notice('Ambiente de teste Mercado Pago. Utilize somente cartões e compradores de teste.');
    if(!config.enabled){message('O pagamento está temporariamente indisponível.');return;}
@@ -423,7 +423,14 @@
   }catch(error){message(error.message);return;}
   async function pay(payment){if(busy)return;setBusy(true);message('Processando pagamento…');
    if(!attempt)attempt=uuid();retryPayment=payment;
-   try{show(await request('pay',{...order,attempt_id:attempt,payment}));}
+   try{
+    const result=await request('pay',{...order,attempt_id:attempt,payment});
+    if(config.mode==='production' && (result.qr_code || ['pending','paid'].includes(result.status))){
+     window.brbShopMetric?.('AddPaymentInfo',{payment_method:payment.method,value:order.total_cents/100,currency:'BRL'},'payment-info-'+order.order_id);
+     if(payment.method==='pix' && result.qr_code && result.status!=='paid')window.brbShopMetric?.('PixGenerated',{},'pix-'+attempt,true);
+    }
+    show(result);
+   }
    catch(error){message(error.message);el('refreshPayment').hidden=false;try{const result=await refresh();if(result.status==='created'||['failed','expired','canceled'].includes(result.status))setBusy(false);}catch{message(error.message+' Consulte o pagamento antes de tentar novamente.');}}
   }
   el('pixPay').addEventListener('click',()=>pay({method:'pix'}));
