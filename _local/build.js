@@ -182,7 +182,7 @@ ${fs.readFileSync(path.join(ROOT,"src/partials/support.html"),"utf8")}
 <script src="/backend.js" defer></script>
 <script src="/events-2026.js" defer></script>
 <script src="/app.js" defer></script>
-${(["/loja","/loja-feminina","/sacola","/checkout"].includes(meta.path) || meta.nav === "produto") ? '<button type="button" id="meta-settings" hidden>Cookies de publicidade</button><section id="meta-consent" aria-label="Cookies de publicidade" hidden style="position:fixed;z-index:9999;bottom:1rem;left:1rem;max-width:min(25rem,90vw);padding:1rem;background:#111;color:#fff;border:1px solid #ae945b"><p>Permitir que a Brazilian Bayle compartilhe visitas e compras com a Meta para medir anúncios? Para compras, enviamos o valor e uma versão protegida do seu e-mail (hash).</p><button type="button" data-choice="no">Recusar</button> <button type="button" data-choice="yes">Permitir</button></section><script src="/meta-shop.js" defer></script>' : ""}
+
 ${["/loja","/loja-feminina","/sacola","/checkout"].includes(meta.path) || meta.nav === "produto" ? '<script src="/commerce.js" defer></script>' : ""}
 ${["/loja","/loja-feminina"].includes(meta.path) ? '<script src="/loja-vitrine.js" defer></script>' : ""}
 <script src="/media-guard.js" defer></script>
@@ -516,6 +516,12 @@ function versionHtml(dir) {
     if (entry.isDirectory()) versionHtml(file);
     else if (entry.name.endsWith('.html')) {
       let html = fs.readFileSync(file,'utf8');
+      const route = path.relative(OUT,file).split(path.sep).join('/');
+      if (!/^(?:404|gestao|moderacao)(?:[/.]|$)/.test(route) && html.includes('</body>') && !html.includes('id="meta-consent"')) {
+        const consent = '<button type="button" id="meta-settings" hidden>Cookies de publicidade</button><section id="meta-consent" aria-label="Cookies de publicidade" hidden style="position:fixed;z-index:9999;bottom:1rem;left:1rem;max-width:min(25rem,90vw);padding:1rem;background:#111;color:#fff;border:1px solid #ae945b"><p>Permitir que a Brazilian Bayle compartilhe visitas e compras com a Meta para medir anúncios? Para compras, enviamos o valor e uma versão protegida do seu e-mail (hash).</p><button type="button" data-choice="no">Recusar</button> <button type="button" data-choice="yes">Permitir</button></section><script src="/meta-shop.js" defer></script>';
+        html = html.replace('</body>',consent + '</body>');
+      }
+
       for (const [asset,hash] of versioned) html = html.replaceAll(`/${asset}"`,`/${asset}?v=${hash}"`);
       html = html.replace(/\/assets\/shop\/bayle\/(?:03-vintage-culture|08-grafite|09-nem-bateu)(?:-off-white)?-(?:costas|completo)\.webp(?=")/g, url => url + "?v=mockups-v2");
       fs.writeFileSync(file,html);
