@@ -1,13 +1,48 @@
 {
+ "01-work-it-preta": {
+  "cx": 0.4838,
+  "h": 800,
+  "w": 449
+ },
  "02-make-djs-mix-again-preta": {
   "cx": 0.4354,
   "h": 800,
   "w": 430
  },
+ "04-546-im-yours-preta": {
+  "cx": 0.4577,
+  "h": 800,
+  "w": 594
+ },
+ "05-que-festa-boa-preta": {
+  "cx": 0.4939,
+  "h": 800,
+  "w": 447
+ },
+ "07-keep-following-preta": {
+  "cx": 0.3708,
+  "h": 800,
+  "w": 438
+ },
+ "08-grafite-preta": {
+  "cx": 0.458,
+  "h": 800,
+  "w": 541
+ },
+ "09-nem-bateu-preta": {
+  "cx": 0.4385,
+  "h": 800,
+  "w": 487
+ },
  "12-thay8-preta": {
   "cx": 0.4466,
   "h": 800,
   "w": 464
+ },
+ "13-papagaio-neon-preta": {
+  "cx": 0.4566,
+  "h": 800,
+  "w": 445
  },
  "15-thay6-preta": {
   "cx": 0.4957,
@@ -28,5 +63,25 @@
   "cx": 0.4509,
   "h": 800,
   "w": 444
+ },
+ "19-pica-pantera-preta": {
+  "cx": 0.472,
+  "h": 800,
+  "w": 498
+ },
+ "21-cropped-techno-preta": {
+  "cx": 0.4781,
+  "h": 800,
+  "w": 534
+ },
+ "22-vintage-clube-john-preta": {
+  "cx": 0.4874,
+  "h": 800,
+  "w": 470
+ },
+ "23-cropped-afterparty-preta": {
+  "cx": 0.4586,
+  "h": 800,
+  "w": 540
  }
 }
