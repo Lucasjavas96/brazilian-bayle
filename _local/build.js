@@ -580,6 +580,20 @@ Header set Cache-Control "no-cache"
 </FilesMatch>
 </IfModule>
 `);
+/* Fotos da loja: o host manda o navegador guardar imagem por 7 dias. Quando uma foto é trocada
+   sem mudar de nome, quem já visitou continua vendo a antiga. Subir FOTOS_V força baixar de novo. */
+const FOTOS_V = "m2212";
+const versionarFotos = dir => {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
+    const alvo = path.join(dir, e.name);
+    if (e.isDirectory()) { if (e.name !== "vendor") versionarFotos(alvo); continue; }
+    if (!/\.(html|js)$/.test(e.name)) continue;
+    const antes = fs.readFileSync(alvo, "utf8");
+    const depois = antes.replace(/\.webp(\?v=[\w-]+)?(?=["'`\s,)<])/g, ".webp?v=" + FOTOS_V);
+    if (depois !== antes) fs.writeFileSync(alvo, depois);
+  }
+};
+versionarFotos(OUT);
 console.log(`ok: ${pages.length} páginas em dist/`);
 
 const securityHeaders = JSON.parse(fs.readFileSync(path.join(ROOT,'vercel.json'),'utf8')).headers[0].headers;
