@@ -115,8 +115,8 @@ document.addEventListener("error", e => {
   const img = e.target;
   if (!(img instanceof HTMLImageElement) || !img.matches(".ge-portrait, .pc-ph img:not(.pc-papa)")) return;
   const s = (img.getAttribute("src").match(/([^/]+)\.webp$/) || [])[1];
-  if (!img.dataset.tent && s) { img.dataset.tent = "1"; img.src = `/assets/album/fotos/${s}.webp?v=m2212c`; return; }
-  if (img.dataset.tent !== "2") { img.dataset.tent = "2"; img.src = "/assets/papagaio-bayle-192.webp?v=m2212c"; img.classList.add("sem-foto"); }
+  if (!img.dataset.tent && s) { img.dataset.tent = "1"; img.src = `/assets/album/fotos/${s}.webp?v=m2212d`; return; }
+  if (img.dataset.tent !== "2") { img.dataset.tent = "2"; img.src = "/assets/papagaio-bayle-192.webp?v=m2212d"; img.classList.add("sem-foto"); }
 }, true);
 
 /* ---------- pódio ---------- */
@@ -131,7 +131,7 @@ function rankAward(position) {
 function podiumCard(pos, name, style, note, label, prov) {
   return `<div class="pod pc p${pos}" style="--c:var(--pc${pos})">
     <div class="pc-score"><span class="pc-n" aria-label="${label}">${note}</span></div>
-    <div class="pc-ph"><img src="/assets/djs/${slug(name)}.webp?v=m2212c" alt="${name}" width="500" height="500" loading="lazy" decoding="async"><p class="pc-wm"><b>Brazilian <em>Bayle</em></b></p><img class="pc-papa" src="/assets/papagaio-bayle-192.webp?v=m2212c" alt="" width="96" height="192" loading="lazy" decoding="async"></div>
+    <div class="pc-ph"><img src="/assets/djs/${slug(name)}.webp?v=m2212d" alt="${name}" width="500" height="500" loading="lazy" decoding="async"><p class="pc-wm"><b>Brazilian <em>Bayle</em></b></p><img class="pc-papa" src="/assets/papagaio-bayle-192.webp?v=m2212d" alt="" width="96" height="192" loading="lazy" decoding="async"></div>
     <div class="pc-t"><p class="pc-name"><a href="/djindex/${slug(name)}">${name}</a></p><p class="pc-st mono">${pos}º lugar${prov ? " · " + (prov === true ? "provisório" : prov) : ""}</p></div>
   </div>`;
 }
@@ -756,7 +756,7 @@ function mountGe(el) {
       const s = slug(d.name), href = hasPedia(d.name) ? `/djindex/${s}` : null, tag = href ? "a" : "span";
       return `<tr class="${d.name === flash ? " flash" : ""}">
         <td class="ge-pos"><b>${Number.isFinite(d.pos)?d.pos:"—"}</b>${mv}</td>
-        <th scope="row" class="ge-dj"><${tag}${href ? ` href="${href}"` : ""}><img class="ge-badge ge-portrait" src="/assets/djs/thumbs/${s}.webp?v=m2212c" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="ge-name">${d.name}</span></${tag}>${reviewBtn(d)}</th>
+        <th scope="row" class="ge-dj"><${tag}${href ? ` href="${href}"` : ""}><img class="ge-badge ge-portrait" src="/assets/djs/thumbs/${s}.webp?v=m2212d" alt="" width="32" height="32" loading="lazy" decoding="async"><span class="ge-name">${d.name}</span></${tag}>${reviewBtn(d)}</th>
         <td class="ge-nota${Number.isFinite(d.pos) || d.votos > 0 ? "" : " ge-wait"}">${scoreCell(d)}${provBadge(d)}${d.divisao ? `<span class="ge-div mono">${d.divisao}${d.ultima ? ` · <b class="${d.ultima > 0 ? "up" : "dn"}">${d.ultima > 0 ? "+" : "−"}${Math.abs(d.ultima)}</b>` : ""}</span>` : ""}${d.votos > 0 ? `<span class="ge-voters mono">${d.votos.toLocaleString("pt-BR")} ${d.votos === 1 ? "votante" : "votantes"}</span>` : ""}</td>
         <td>${d.votos > 0 && Number.isFinite(d.m) ? fmt2(d.m) : "—"}</td>
         <td>${d.votos.toLocaleString("pt-BR")}</td><td>${d.festas}</td>
@@ -875,7 +875,7 @@ refreshOfficialRanking();
   const fmt = d => `${d.slice(8)}/${d.slice(5, 7)}`;
   const dates = list => { const ds = [...new Set(list.map(e => e.date))].sort().map(fmt); return ds.length > 1 ? ds.slice(0, -1).join(", ") + " e " + ds[ds.length - 1] : ds[0] || ""; };
   // foto: a da festa, senão a figurinha ou a foto do DJ Index dos primeiros nomes do line-up; se nenhuma abrir, o card fica só com texto
-  const photos = e => [e.photo, ...e.lineup.slice(0, 4).flatMap(n => [`/assets/album/fotos/${slug(n)}.webp?v=m2212c`, `/assets/djs/${slug(n)}.webp?v=m2212c`])].filter(Boolean);
+  const photos = e => [e.photo, ...e.lineup.slice(0, 4).flatMap(n => [`/assets/album/fotos/${slug(n)}.webp?v=m2212d`, `/assets/djs/${slug(n)}.webp?v=m2212d`])].filter(Boolean);
   const bigCard = (e, i) => {
     const [nome, cidade] = where(e), d = at(e.date), ph = photos(e);
     const more = e.lineup.length > 8 ? `<li>e mais ${e.lineup.length - 8} atrações</li>` : "";
@@ -1037,7 +1037,7 @@ if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelect
     threeD.stop();
     panel3d.hidden = true; stage.classList.remove('is-3d'); image.hidden = false;
     const corrected = ["11-thay5","12-thay8","14-thay3","15-thay6","16-thay9","17-thay1","18-thay2"]; const suffix = color === 'preto' ? (corrected.includes(id) ? '-alpha-v2' : '') : '-' + color;
-    const next = '/assets/shop/bayle/' + id + suffix + '-' + view + '.webp?v=m2212c' + (view === 'costas' && ['03-vintage-culture','08-grafite','09-nem-bateu'].includes(id) ? '?v=mockups-v2' : '');
+    const next = '/assets/shop/bayle/' + id + suffix + '-' + view + '.webp?v=m2212d' + (view === 'costas' && ['03-vintage-culture','08-grafite','09-nem-bateu'].includes(id) ? '?v=mockups-v2' : '');
     tabs.forEach(b => b.setAttribute('aria-pressed', String(b.dataset.bayleView === view)));
     if (image.src.endsWith(next)) return;
     image.alt = title + ': ' + (view === 'frente' ? 'vista de frente com o papagaio no peito' : 'vista de costas com a estampa');
@@ -1146,7 +1146,7 @@ if (matchMedia('(prefers-reduced-motion: reduce)').matches) document.querySelect
 (() => {
   document.querySelectorAll('[data-cropped]').forEach(card => {
     card.querySelector('select').addEventListener('change', event => {
-      const src = '/assets/shop/cropped/' + card.dataset.cropped + '-' + event.target.value + (card.dataset.cropped === 'girls-just-wanna-have-techno' ? '-v2' : '') + '.webp?v=m2212c';
+      const src = '/assets/shop/cropped/' + card.dataset.cropped + '-' + event.target.value + (card.dataset.cropped === 'girls-just-wanna-have-techno' ? '-v2' : '') + '.webp?v=m2212d';
       const image = card.querySelector('img');
       image.src = src;
       image.alt = card.querySelector('h3').textContent + ' · ' + event.target.selectedOptions[0].textContent + ' · costas';

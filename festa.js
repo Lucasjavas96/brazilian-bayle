@@ -71,7 +71,7 @@
     return { votantes: 63, nota: 8.2, criterios: { som: 8.6, harmonia: 8.0, energia: 8.4, sofisticacao: 7.8 }, djs,
       resenhas: nomes.slice(0, 3).map((n, i) => ({ nick: ["marinapista", "gui.techno", "bayleira"][i], dj: n, texto: frases[i], nota: djs[i].nota })) };
   }
-  const fotosExemplo = () => [1, 2, 3, 4].map((n, i) => ({ img: `/assets/real-after-${n}-800.webp?v=m2212c`, nick: ["marinapista", null, "gui.techno", "bayleira"][i], texto: ["O nascer do sol na pista.", "", "Fim de set, ninguém foi embora.", ""][i] }));
+  const fotosExemplo = () => [1, 2, 3, 4].map((n, i) => ({ img: `/assets/real-after-${n}-800.webp?v=m2212d`, nick: ["marinapista", null, "gui.techno", "bayleira"][i], texto: ["O nascer do sol na pista.", "", "Fim de set, ninguém foi embora.", ""][i] }));
 
   const rpc = (fn, body) => fetch(BRB_CONFIG.url + "/rest/v1/rpc/" + fn, { method: "POST", headers: { apikey: BRB_CONFIG.publishableKey, "Content-Type": "application/json" }, body: JSON.stringify(body) })
     .then(res => { if (!res.ok) throw Error(fn); return res.json(); });
