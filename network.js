@@ -12,7 +12,7 @@
   const TIPOS = { release: "Release", set: "Set ou mix", musica: "Música", ideia: "Troca de ideia", collab: "Collab" };
   const PAPEL = { dj: "DJ", fotografo: "Fotógrafo", produtor: "Produtor", membro: "Membro", owner: "Owner" };
   const PROV = [["soundcloud", "SoundCloud", "SC"], ["spotify", "Spotify", "SP"], ["youtu", "YouTube", "YT"], ["bandcamp", "Bandcamp", "BC"], ["mixcloud", "Mixcloud", "MX"], ["beatport", "Beatport", "BP"], ["hearthis", "HearThis", "HT"]];
-  const F = ["/assets/real-after-1-800.webp?v=m2212", "/assets/real-after-2-800.webp?v=m2212", "/assets/real-after-4-800.webp?v=m2212", "/assets/real-after-5-800.webp?v=m2212", "/assets/real-galera-800.webp?v=m2212", "/assets/real-festival-800.webp?v=m2212"];
+  const F = ["/assets/real-after-1-800.webp?v=m2212b", "/assets/real-after-2-800.webp?v=m2212b", "/assets/real-after-4-800.webp?v=m2212b", "/assets/real-after-5-800.webp?v=m2212b", "/assets/real-galera-800.webp?v=m2212b", "/assets/real-festival-800.webp?v=m2212b"];
   const MEMBROS = [["@juliana.dance", "membro", "Curitiba"], ["@clicks.da.pista", "fotografo", "São Paulo"], ["@gabs.bpm", "membro", "Curitiba"], ["@kaue.beats", "dj", "Curitiba"], ["@duo.exemplo", "dj", "Florianópolis"], ["@mari.nas.pistas", "membro", "Campinas"], ["@lente.noturna", "fotografo", "Curitiba"], ["@sub.grave", "dj", "Rio de Janeiro"], ["@roberta.clubber", "membro", "Belo Horizonte"], ["@pedro.after", "membro", "Curitiba"], ["@loop.studio", "produtor", "Porto Alegre"], ["@bia.vinil", "dj", "São Paulo"]];
   let D = null, S = null, rascunho = novoRascunho(), filtro = { q: "", clube: "", so: false }, aba = { festa: "resenhas", dj: "festas" }, tipoFiltro = "todos", ultimaRota = "", membroFiltro = "todos";
 

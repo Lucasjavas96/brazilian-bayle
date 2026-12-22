@@ -48,7 +48,7 @@ function start() {
   function setFoot(html, cls) { footIn.innerHTML = html; foot.className = 'foot' + (cls ? ' ' + cls : ''); foot.hidden = false; }
   function hud() {
     $('hearts').textContent = S.hearts; $('xp').textContent = S.xp;
-    $('lvl').innerHTML = '<img src="/assets/quiz/papagaio.webp?v=m2212" alt="">Nível ' + Math.min(levelOf(S.done.size) + 1, STATIONS.length);
+    $('lvl').innerHTML = '<img src="/assets/quiz/papagaio.webp?v=m2212b" alt="">Nível ' + Math.min(levelOf(S.done.size) + 1, STATIONS.length);
     const pct = Math.round(S.done.size / Q.length * 100);
     $('barFill').style.width = pct + '%';
     document.querySelector('.bar').setAttribute('aria-valuenow', pct);
@@ -442,7 +442,7 @@ function start() {
   const best = () => { try { return +localStorage.getItem(STORE) || 0; } catch (e) { return 0; } };
   const saveBest = n => { try { if (n > best()) localStorage.setItem(STORE, String(n)); } catch (e) {} };
   const levelOf = n => STATIONS.filter(s => n >= s.to).length; // estações completas
-  const PARROT = '/assets/quiz/papagaio.webp?v=m2212';
+  const PARROT = '/assets/quiz/papagaio.webp?v=m2212b';
 
   function intro() {
     $('top').hidden = true;
@@ -462,7 +462,7 @@ function start() {
     const done = reached >= Q.length ? `<img class="parrot" src="${PARROT}" alt="" style="position:relative;left:auto;bottom:auto;margin:0 auto;display:block;width:64px">` : '';
     app.innerHTML = `
       <section class="map screen">
-        <div class="map-head"><img src="/assets/quiz/logo.webp?v=m2212" alt="Brazilian Bayle"><span class="eyebrow">${esc(META.course)} · Trilha ${META.topic.number}</span></div>
+        <div class="map-head"><img src="/assets/quiz/logo.webp?v=m2212b" alt="Brazilian Bayle"><span class="eyebrow">${esc(META.course)} · Trilha ${META.topic.number}</span></div>
         <h1>${esc(META.topic.title).replace(/:(.*)$/, ':<em>$1</em>')}</h1>
         <p>Ajude o papagaio da Bayle a sair da fila e chegar na cabine. ${Q.length} desafios rápidos de música eletrônica: bateu o olho, tocou, pronto.</p>
         <div class="mstats">
