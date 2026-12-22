@@ -582,7 +582,7 @@ Header set Cache-Control "no-cache"
 `);
 /* Fotos da loja: o host manda o navegador guardar imagem por 7 dias. Quando uma foto é trocada
    sem mudar de nome, quem já visitou continua vendo a antiga. Subir FOTOS_V força baixar de novo. */
-const FOTOS_V = "m2212";
+const FOTOS_V = "m2212b";
 const versionarFotos = dir => {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const alvo = path.join(dir, e.name);

@@ -17,12 +17,12 @@
     },
     {
       "nome": "Feminino",
-      "foto": "../bayle/16-thay9-preta-costas-v3",
+      "foto": "../bayle/16-thay9-feminino-menu",
       "itens": [
         {
           "nome": "Oversized",
           "ver": "feminino-oversized",
-          "foto": "../bayle/16-thay9-preta-costas-v3"
+          "foto": "../bayle/16-thay9-feminino-menu"
         },
         {
           "nome": "Cropped",
