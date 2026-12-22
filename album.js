@@ -6,7 +6,7 @@
   const albumMessage = text => { $("#abStatus").textContent = text; };
   const albumError = error => /JWT|expired|session/i.test(error?.message || '') ? 'Sua sessão expirou. Entre novamente para continuar.' : error?.message || 'Não foi possível carregar seu álbum. Tente novamente.';
   const esc = s => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-  const flag = f => f ? `/assets/flags/${f}.webp?v=m2212b` : "";
+  const flag = f => f ? `/assets/flags/${f}.webp?v=m2212c` : "";
   /* cabeçalho das páginas = escudo de seleção (escolha do Lucas, 06/11/2026): bandeira em SVG redonda + faixa com as cores do país */
   const ESCUDO = f => `/assets/flags-svg/${f}.svg`;
   const CORES = { za: ["#007749", "#ffb612", "#000", "#de3831", "#002395"], de: ["#000", "#d00", "#ffce00"], ar: ["#74acdf", "#fff", "#f6b40e"],
@@ -52,7 +52,7 @@
         <div class="djc-flavor"><p>${esc(c.texto)}</p>${c.faixa ? `<small>♪ ${esc(c.faixa)}</small>` : ""}</div>
         <div class="djc-foot"><b>★ ${c.rar}</b><span>Brazilian Bayle · 2026</span></div>
       </div>${c.cls === "lendaria" ? `<div class="djc-spark"></div><i class="djc-gem g1"></i><i class="djc-gem g2"></i><i class="djc-gem g3"></i><i class="djc-gem g4"></i>` : ""}<div class="djc-foil"></div><div class="djc-glare"></div></div>
-      ${mini ? "" : `<div class="djc-face djc-back"><img src="/assets/album/verso.webp?v=m2212b" alt="Verso: Bayle All Stars Album"><div class="djc-glare"></div></div>`}
+      ${mini ? "" : `<div class="djc-face djc-back"><img src="/assets/album/verso.webp?v=m2212c" alt="Verso: Bayle All Stars Album"><div class="djc-glare"></div></div>`}
     </div>`;
   }
   // encolhe o nome para caber na placa: lê tudo de uma vez e escreve de uma vez (rápido com 253 cartas)
