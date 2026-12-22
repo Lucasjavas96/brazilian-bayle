@@ -52,9 +52,8 @@
     "frase": "Pra quem fica até",
     "destaque": "o fim.",
     "botao": "Ver a coleção",
-    "foto": "see-u-on-the-dance-floor-off-white-estampa-preta",
+    "foto": "lost-in-the-groove-off-white-preta-v3",
     "faixa": [
-      "See u on the dance floor",
       "Lost in the groove",
       "Make DJs mix again",
       "I want your soul",
@@ -96,13 +95,6 @@
       "botao": "Comprar o cropped",
       "slug": "cropped-sorry-i-only-date-djs",
       "foto": "../cropped/sorry-i-only-date-djs-preta-v3"
-    },
-    {
-      "frase": "See u on the dance floor",
-      "sub": "Oversized · R$ 149,90 · P ao XG",
-      "botao": "Comprar a camiseta",
-      "slug": "camiseta-thay8",
-      "foto": "see-u-on-the-dance-floor-oversized-homem-preta"
     }
   ],
   "promocoes": [
@@ -116,7 +108,7 @@
       "nota": "Só nas oversized · desconto aplicado na sacola",
       "fotos": [
         "lost-in-the-groove-preta-verde-v3",
-        "see-u-on-the-dance-floor-off-white-estampa-preta"
+        "the-last-romantic-oversized-homem-preta"
       ],
       "curto": "2ª camiseta com 50%"
     },
@@ -145,7 +137,7 @@
       "botao": "Garantir as 3",
       "nota": "A mais barata sai de graça na sacola",
       "fotos": [
-        "see-u-on-the-dance-floor-oversized-homem-preta"
+        "lost-in-the-groove-preta-verde-v3"
       ],
       "curto": "Compre 2, leve 3"
     }
@@ -156,7 +148,6 @@
       "nome": "Intensifies",
       "ids": [
         "15-thay6",
-        "12-thay8",
         "18-thay2",
         "16-thay9",
         "17-thay1"
@@ -225,22 +216,6 @@
       "fotos": {
         "preta": "estudio-hotprint/lost-in-the-groove-preta-verde-v3",
         "off-white": "estudio-hotprint/lost-in-the-groove-off-white-preta-v3"
-      },
-      "fem_nova": false
-    },
-    {
-      "id": "12-thay8",
-      "slug": "camiseta-thay8",
-      "nome": "See U on the Dance Floor",
-      "tipo": "oversized",
-      "foto": "see-u-on-the-dance-floor",
-      "categorias": [
-        "masculino",
-        "feminino"
-      ],
-      "preco": "149,90",
-      "fotos": {
-        "off-white": "estudio-hotprint/see-u-on-the-dance-floor-off-white-estampa-preta"
       },
       "fem_nova": false
     },

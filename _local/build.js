@@ -554,9 +554,7 @@ RewriteCond %{HTTP:X-Forwarded-Proto} !https
 RewriteRule ^ https://brazilianbayle.com.br%{REQUEST_URI} [R=301,L]
 RewriteCond %{HTTP_HOST} ^loja\\.brazilianbayle\\.com\\.br$ [NC]
 RewriteRule ^$ loja.html [L]
-RewriteRule ^loja/camiseta-thay8-preta-branca/?$ /loja/camiseta-thay8?variante=12-thay8-preta-branca [R=302,L]
-RewriteRule ^loja/camiseta-thay8-off-white-preta/?$ /loja/camiseta-thay8?variante=12-thay8-off-white-preta [R=302,L]
-RewriteRule ^loja/camiseta-thay8-grafite-branca/?$ /loja/camiseta-thay8?variante=12-thay8-grafite-branca [R=302,L]
+RewriteRule ^loja/camiseta-thay8(?:-preta-branca|-off-white-preta|-grafite-branca)?/?$ /loja [R=302,L]
 RewriteRule ^loja/camiseta-lost-in-the-groove-estampa-branca/?$ /loja/camiseta-thay6?variante=15-thay6-branca [R=302,L]
 RewriteRule ^temperatura/?$ /intermediacao [R=301,L]
 RewriteRule ^clube/?$ /network [R=301,L]
@@ -582,7 +580,7 @@ Header set Cache-Control "no-cache"
 `);
 /* Fotos da loja: o host manda o navegador guardar imagem por 7 dias. Quando uma foto é trocada
    sem mudar de nome, quem já visitou continua vendo a antiga. Subir FOTOS_V força baixar de novo. */
-const FOTOS_V = "m2212b";
+const FOTOS_V = "m2212c";
 const versionarFotos = dir => {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     const alvo = path.join(dir, e.name);

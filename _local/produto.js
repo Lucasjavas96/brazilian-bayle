@@ -120,7 +120,9 @@ ${variants.length ? `<div class="pdp-variant-links">${variants.map(v => `<label>
 </div>`;
 }
 
-module.exports = function productPages(products, SITE) {
+module.exports = function productPages(todos, SITE) {
+  // See U on the Dance Floor saiu da loja (22/12/2026)
+  const products = todos.filter(p => p.variantGroup !== "thay8");
   return products.filter(p => (!p.variantGroup || p.id === "12-thay8") && p.id !== "15-thay6-branca").map(p => {
     if (p.variantGroup) p = {...p, name:"See U on the Dance Floor", story:"See u on the dance floor em quatro combinações de camiseta e estampa.", art:"See You on the Dance Floor"};
     const url = `${SITE}/loja/${p.slug}`;
